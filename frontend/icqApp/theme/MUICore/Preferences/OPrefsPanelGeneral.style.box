@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelGeneral.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OwnerPrefsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+		Details Dialog Resources
+	****************************************************************************  -->
+	
+    <!-- Images for Owner Preferences screen -->
+
+    <style id="icqOPrefsPanelGeneral" tag="icqOPrefsPanelGeneral" >
+		<part name="idCLDoubleClickRadioBox" paddingTop="-4" />
+		<part name="idInputShowMeAsAway" inherits="#minutesComboBox" />
+		<part name="idInputShowMeAsNA" inherits="#minutesComboBox" />		
+		<part name="idAutoSmsGroup" flex="1" hAlign="end"/>
+		<part name="idAutoSmsImage" icon="url(#image.Status.ICQ.AutoSMS)" paddingRight="4"/>
+		<part name="idChangeAutoSmsPhoneNumber" paddingLeft="4"/>
+	</style>
+	
+	<style id="sPrefEditCombo">
+		<part name="inputField" padding="3 4 1 9" />
+	</style>
+
+	<style id="ShowMeAsItem" margin="1 0 1 0"/>
+	
+	<style id="DoubleClickBoxStyle" paddingTop="3" />
+
+  <style id="valignCenter" valign="center"/>
+
+  <style id="generalPrefsCheck" maxWidth="149" crop="right"></style>
+</library>

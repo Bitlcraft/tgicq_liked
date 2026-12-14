@@ -1,0 +1,33 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Kontakt hinzufügen">
+<!ENTITY AddUserDlg.Title "&#37;s zu meiner Kontaktliste hinzufügen">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Eine Nachricht an &#37;s schreiben">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Meinen Status freigeben">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "S">
+<!ENTITY addUserDlg.groupLabel "Zur Gruppe hinzufügen:">
+
+<!ENTITY addUserDlg.cancelButton "Abbrechen">
+<!ENTITY addUserDlg.cancelButton_accessKey "B">
+<!ENTITY addUserDlg.cancelButtonTooltip "Abbrechen">
+<!ENTITY addUserDlg.addButton "Hinzufügen">
+<!ENTITY addUserDlg.addButton_accessKey "H">
+<!ENTITY addUserDlg.addButtonTooltip "Hinzufügen">
+
+<!ENTITY AddUserDlg.CantAddOwner "Du kannst Dich nicht selbst zu Deiner Kontaktliste hinzufügen.">
+<!ENTITY AddUserDlg.FailedAddingUser "Hoppla, da lief 'was falsch. &#37;s wurde Deiner Kontaktliste nicht hinzugefügt.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Du kannst keine weiteren Benutzer zu Deiner Kontaktliste hinzufügen.">
+<!ENTITY AddUserBaseDlg.GroupError "Hoppla, da lief 'was falsch. &#37;s wurde in die allgemeine Gruppe aufgenommen.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s ist bereits in Deiner Kontaktliste">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s wurde Deiner Kontaktliste hinzugefügt">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,21 @@
+﻿<!ENTITY  0 " " >
+<!ENTITY  1 "Leden" >
+<!ENTITY  2 "Únor" >
+<!ENTITY  3 "Březen" >
+<!ENTITY  4 "Duben" >
+<!ENTITY  5 "Květen" >
+<!ENTITY  6 "Červen" >
+<!ENTITY  7 "Červenec" >
+<!ENTITY  8 "Srpen" >
+<!ENTITY  9 "Září" >
+<!ENTITY  10 "Říjen" >
+<!ENTITY  11 "Listopad" >
+<!ENTITY  12 "Prosinec" >		
+	
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigMonths.dtd">
+%englishFallbackDTD;

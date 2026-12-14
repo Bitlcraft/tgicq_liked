@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?boxely version="1.0"?>
+
+<!-- ICQ6 Main Dialog Transition Panel content box file -->
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlgPanelLogin.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+		xmlns:box="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd">
+	<!-- ****************************************************************************
+		Transition panel gadget - Used for logout and switch user modes
+	****************************************************************************  -->         
+	<style id="icqMainDlgPanelTransition" tag="icqMainDlgPanelTransition" layer="stack" flex="1">
+		<part name="mainBox" flex="1" vAlign="center" hAlign="center" />
+	</style>
+		
+	<gadget id="icqMainDlgPanelTransition" type="control">
+		<attributes blockEvents="true" />
+		<parts>
+			<box:mainDlgBox top_collpased="true" style="mainDlgBoxLogin"  bottom_collpased="true" loginBottom_collapsed="false">
+				<box:vbox id="mainBox">
+					<box:aolLabel value="Set your text via the 'text' attribute" style="sGlbMaxWidth_125">
+						<box:binding elementSource="_gadget" targetProperty="value" path="text" method="oneWay" />
+					</box:aolLabel>
+				</box:vbox>
+			</box:mainDlgBox>
+		</parts>
+	</gadget>
+</library>

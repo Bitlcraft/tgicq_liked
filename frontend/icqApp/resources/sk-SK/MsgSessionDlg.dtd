@@ -1,0 +1,72 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Konverzácie - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopírovať">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Vybrať">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Zmazať">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Delete">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Prilepiť">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Vybrať všetko">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Hľadať na webe výskyt slova #PHRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Oddeliť panel správ">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Zatvoriť panel správ">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Späť">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Ďalší">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Ďalšie konverzácie" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Vybrať súbory">
+<!ENTITY MsgSessionDlg.FileXferFilter "Všetky súbory (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Tento kontakt používa verziu nepodporujúcu prenos súborov">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Znovu odoslať">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Nepodarilo sa odoslať správu">
+<!ENTITY MsgSessionDlg.SendErrorColor "červená" >
+
+<!ENTITY Error.EmptyMessage "Nie je možné odoslať prázdnu správu.">
+<!ENTITY Error.MessageIsTooLong "Vaša správa je príliš dlhá. Napíšte kratšiu správu.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Ak zatvoríte toto okno, zatvoria sa všetky prebiehajúce konverzácie">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Chcete pokračovať v prenose súborov napriek tomu, že je okno so správami zatvorené?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Naozaj si želáte blokovať tento kontakt? Nezabudnite, že od blokovaných kontaktov vám nebudú doručené žiadne udalosti.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Naozaj chcete nahlásiť tohto používateľa?">
+
+<!-- "Odoslať/Prijať kontakt" (AKA "Zdieľanie s kamarátmi") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Tomuto kamarátovi nemôžete odoslať kontakty. Tento kamarát je offline alebo používa verziu, ktorá nepodporuje zdieľanie kontaktov.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Nemôžete odoslať kontakt na užívateľa jemu samotnému.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Tento kontakt nie je možné odoslať užívateľovi.">
+<!ENTITY SendContact.MsgSucceeded "Predstavili ste používateľa &#37;s používateľovi &#37;s">
+<!ENTITY SendContact.MsgFailed "Predstavenie používateľa &#37;s používateľovi &#37;s zlyhalo">
+<!ENTITY SendContact.MsgFailedError "Operácia sa nepodarila">
+<!ENTITY ReceiveContact.Msg "Používateľ &#37;s vám predstavuje používateľa &#37;s">
+<!ENTITY ReceiveContact.InContactList "Kontakt používateľa &#37;s je vo vašom zozname kontaktov">
+<!ENTITY ReceiveContact.InBlockList "Kontakt &#37;s je na zozname blokovaných kontaktov!">
+<!ENTITY ReceiveContact.ToasterTitle "Predstavenie kontaktu">
+<!ENTITY ReceiveContact.ToasterBody "Používateľ &#37;s vám odoslal kontakt">
+
+<!ENTITY SendContactLinks.Resend "Znovu odoslať kontakt">
+
+<!ENTITY ReceiveContactLinks.AddUser "Pridať používateľa">
+<!ENTITY ReceiveContactLinks.ViewProfile "Zobraziť profil">
+<!ENTITY ReceiveContactLinks.SendMsg "Odoslať správu">
+<!ENTITY ReceiveContactLinks.OpenMsg "Len na čítanie">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Oslava narodenín">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Používateľ &#37;s má narodeniny!">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

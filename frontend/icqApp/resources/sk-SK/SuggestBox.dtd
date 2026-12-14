@@ -1,0 +1,13 @@
+<!ENTITY Suggest.SearchWebForStyle "searchWebLabel">
+<!ENTITY Suggest.ClearHistory "Zmazať">
+<!ENTITY Suggest.SuggestSearchWebHeader "Web">
+<!ENTITY Suggest.SuggestHistoryHeader "História">
+<!ENTITY Suggest.SearchWebFormat "Hľadať na webe používateľa '&#37;s'">
+
+<!ENTITY Suggest.HintText "Hľadať používateľov, prehľadávať web...">
+<!ENTITY Suggest.HintTextColor "#a9d3d6">
+<!ENTITY Suggest.TextColor "#000000">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SuggestBox.dtd">
+%englishFallbackDTD;

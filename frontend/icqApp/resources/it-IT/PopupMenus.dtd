@@ -1,0 +1,104 @@
+﻿<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Mostra/nascondi">
+  <!ENTITY popup.ShowOrHide_accessKey "M">
+
+<!ENTITY contacts.showHide.ShowGroups "Gruppi">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "G">
+<!ENTITY contacts.showHide.ShowOffline "Contatti offline">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "C">
+
+<!ENTITY contacts.showHide.ShowContactLine "Accesso rapido">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "r">
+<!ENTITY contacts.showHide.ShowContactDevil "Diavoletti">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "v">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Ordina per">
+    <!ENTITY popup.SortContacts_accessKey   "d">
+
+<!ENTITY contacts.sortContacts.ByName   "Nome">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "N">
+<!ENTITY contacts.sortContacts.ByStatus   "Stato">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "S">
+<!ENTITY contacts.sortContacts.ByPopularity   "Popolarità">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Contatto recente">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Contatto recente">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Elenchi privacy">
+  <!ENTITY popup.PrivacyLists_accessKey   "p">
+<!ENTITY contacts.privacyLists.AddToVisible				"Aggiungi al mio elenco visibili">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"v">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Rimuovi dal mio elenco visibili">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"R">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Aggiungi al mio elenco invisibili">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"g">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Rimuovi dal mio elenco invisibili">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"u">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Aggiungi al mio elenco bloccati">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"m">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Rimuovi dal mio elenco bloccati">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"b">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Aggiungi al mio Elenco contatti">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Aggiungi al mio elenco bloccati">
+<!ENTITY contacts.notInList.ReportAsSpam				"Segnala come spam">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Modifica il mio stato">
+  <!ENTITY status.ChangeStatus_accessKey   "s">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Inizia...">
+  <!ENTITY popup.CommTools_accessKey  "z">
+<!ENTITY user.commTools.IM "Messaggio">
+  <!ENTITY user.commTools.IM_accessKey "M">
+<!ENTITY user.commTools.SMS "Messaggio SMS">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Chiamata">
+  <!ENTITY user.commTools.VoiceCall_accessKey "h">
+<!ENTITY user.commTools.VideoCall "Videochiamata">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Chiamata">
+  <!ENTITY user.commTools.PhoneCall_accessKey "C">
+<!ENTITY user.commTools.FileTransfter "Trasferimento file">
+  <!ENTITY user.commTools.FileTransfter_accessKey "f">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Elimina">
+  <!ENTITY user.contact.Delete_accessKey "E">
+<!ENTITY user.contact.Rename "Rinomina">
+  <!ENTITY user.contact.Rename_accessKey "R">
+<!ENTITY user.contact.MoveToGroup "Sposta">
+  <!ENTITY user.contact.MoveToGroup_accessKey "p">
+<!ENTITY user.contact.RequestAuthorization "Ottieni stato">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "s">
+<!ENTITY user.contact.AddNotInListUser "Aggiungi al mio Elenco contatti">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "c">
+<!ENTITY user.contact.ReportAsSpam "Segnala come spam">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "g">
+
+<!ENTITY user.receivePendingEvent "Apri messaggi">
+<!ENTITY user.ignorePendingEvent "Ignora messaggi">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Gruppi">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Crea un nuovo gruppo">
+  <!ENTITY groups.NewGroup_accessKey "n">
+<!ENTITY groups.CloseAll "Comprimi tutti i gruppi">
+  <!ENTITY groups.CloseAll_accessKey "C">
+<!ENTITY groups.OpenAll "Espandi tutti i gruppi">
+  <!ENTITY groups.OpenAll_accessKey "p">
+<!ENTITY groups.Rename "Rinomina">
+  <!ENTITY groups.Rename_accessKey "R">
+<!ENTITY groups.Delete "Elimina">
+  <!ENTITY groups.Delete_accessKey "E">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

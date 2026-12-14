@@ -1,0 +1,52 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ-pakkeinstallation">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Hvad vil du have installeret med &#37;s-pakken?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Gør &#37;s til min standardsøgning">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Gør &#37;s til min standardhjemmeside">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Installer &#37;s-værktøjslinjen">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Downloader ny version">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Er du sikker på, at du ønsker at standse download af den nye version?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Igang">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s-pakken er allerede installeret. Ønsker du at geninstallere?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ kører aktuelt med &#37;s-pakken. Hvis du vælger at fortsætte, vil ICQ afinstallere &#37;s. Ønsker du at fortsætte?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Downloader opdateringer...">
+<!ENTITY InstallPackage.DownloadToolBar		"Downloader værktøjslinje...">
+<!ENTITY InstallPackage.Completed			"Installation fuldført">
+<!ENTITY InstallPackage.RestartNeededMessage "For at anvende ændringerne skal ICQ genstartes. Ønsker du at genstarte ICQ nu? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Installationspakken registrerede en fejl. Handlingen annulleres.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Fjern pakken">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Er du sikker på, at du ønsker at slette &#37;s-pakken?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Fjern">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Gendan">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Denne handling fjerner pakken">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Pakken fjernes, når ICQ genstarter">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Genstart">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Er du sikker på, at du ønsker, at ICQ skal genstarte nu? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"Denne pakke indeholder ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Eksisterende Add-ons">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Alle de ændringer, du har udført, bliver anvendt, når du genstarter ICQ.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Tema">
+<!ENTITY PackageDescription.Sound		"Lyd">
+<!ENTITY PackageDescription.Language	"Sprog">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Følelsesikoner">
+<!ENTITY PackageDescription.Tzers		"Tzers">
+<!ENTITY PackageDescription.Dictionary	"Ordbog">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

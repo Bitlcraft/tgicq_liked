@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "Ups, ICQ har et problem!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Klik her for at forfine din tilslutningsindstillinger.">
+
+<!ENTITY Error.ErrorGeneric		"Generel fejl (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Du kan ikke tilføje flere grupper eller brugere til din kontaktliste.">
+<!ENTITY Error.0x80040201   "Desværre, din meddelelse er for lang. Skriv en kortere meddelelse.">
+<!ENTITY Error.0x80040202   "Desværre, vi kan ikke imødekomme din anmodning.">
+<!ENTITY Error.0x80040203   "Ups, der var et eller andet, der gik galt. Forsøg igen senere.">
+<!ENTITY Error.0x80040204   "Desværre, vi kan ikke imødekomme din anmodning.">
+<!ENTITY Error.0x80040205   "Desværre, vi kan ikke imødekomme din anmodning.">
+<!ENTITY Error.0x80040210   "Desværre, vi har forsøgt at udføre handlingen for mange gange. Forsøg igen senere.">
+<!ENTITY Error.0x80040211   "Du er afkoblet fra ICQ, så vi kunne ikke udføre din anmodning.">
+<!ENTITY Error.0x80040213   "Forkert adgangskode eller ICQ-konto.">
+<!ENTITY Error.0x80040214   "Desværre, vi kan ikke imødekomme din anmodning.">
+<!ENTITY Error.0x80040215   "Desværre, vi kan ikke imødekomme din anmodning.">
+<!ENTITY Error.0x80040218   "Frigiv chat: Den aktuelle bruger har ikke tilladelse til at udføre denne handling.">
+<!ENTITY Error.0x80040220   "Den fil, ud forsøger at sende, kan ikke findes.">
+<!ENTITY Error.0x80040221   "Filen kunne ikke gemmes.">
+<!ENTITY Error.0x80040222   "Forkert adgangskode eller ICQ-konto.">
+<!ENTITY Error.0x80040223   "Filen kunne ikke modtages.">
+<!ENTITY Error.0x80040224   "Den fil du modtog ser ud til at være ødelagt.">
+<!ENTITY Error.0x80040225   "Desværre, du kan ikke sende meddelelser.">
+<!ENTITY Error.0x80040226   "Desværre, der kunne ikke etableres opkald.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Ups, der var et eller andet, der gik galt. Prøv igen.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "Det angivne værtsnavn for serveren er ugyldigt. ">
+<!ENTITY Error.0x80040231   "Kunne ikke tilslutte til serveren.">
+<!ENTITY Error.0x80040232   "Det angivne værtsnavn for proxy er ugyldigt.">
+<!ENTITY Error.0x80040233   "Kunne ikke tilslutte til proxy.">
+<!ENTITY Error.0x80040234   "Ugyldig proxy-server-brugernavn eller adgangskode.">
+<!ENTITY Error.0x80040235   "Det angivne værtsnavn for HTTP-tunnelen er ugyldigt.">
+<!ENTITY Error.0x80040236   "Kunne ikke tilslutte til HTTP-tunnel."> 
+<!ENTITY Error.0x80040237   "Der er nogen, der har logget på din konto fra en anden computer.">
+<!ENTITY Error.0x8004023f   "Forbindelsen til ICQ-netværket er afbrudt."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Du kan ikke logge på, da din konto er suspenderet.">
+<!ENTITY Error.0x80040241   "Desværre, du skal downloade den nyeste ICQ-version, før du kan logge på.">
+<!ENTITY Error.0x80040242   "Dit SecureID-nummer er ugyldigt."> 
+<!ENTITY Error.0x80040243   "Desværre, aldersrestriktioner forhindrer dig i at logge på.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "Frigiv chat: Sessionen er fuld, og der kan ikke tilføjes flere brugere."> 
+<!ENTITY Error.0x80040254   "Frigiv chat: Det angivne navn for denne session er ugyldigt."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "Frigiv chat: Den angivne inviterede er blokeret af dig.">
+<!ENTITY Error.0x80040261   "Desværre, det ser ud til, at din kontakt ikke understøtter denne funktion.">
+<!ENTITY Error.0x80040262   "Denne kontakt kan ikke modtage offline-meddelelser.">
+<!ENTITY Error.0x80040263   "Desværre, vi kan udføre din anmodning, på grund af kontaktens forældrekontrolrestriktioner.">
+<!ENTITY Error.0x80040267   "Du kan kun rapportere spammere, hvis de har sendt en meddelelse til dig.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Kontakten har afvist din invitation.">
+<!ENTITY Error.0x80040271   "Kontakten er ikke til stede og kan derfor ikke acceptere din invitation.">
+<!ENTITY Error.0x80040272   "Desværre, vi kan ikke imødekomme din anmodning.">
+<!ENTITY Error.0x80040273   "Desværre, vi kan ikke imødekomme din anmodning.">
+<!ENTITY Error.0x80040274   "Kontakten er optaget og kan derfor ikke acceptere din invitation.">
+<!ENTITY Error.0x80040278   "Invitationen er annulleret. Inviter kontakten igen.">
+<!ENTITY Error.0x80040279   "Din invitation er udløbet.">
+<!ENTITY Error.0x8004027a   "Desværre, vi kan ikke imødekomme din anmodning."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "Frigiv stemme-chat: Denne session er lukket af ejeren.">
+<!ENTITY Error.0x80040281   "Frigiv stemme-chat: Denne session overskrider tidsgrænsen.">
+<!ENTITY Error.0x80040282   "Frigiv stemme-chat: Sessionen blev afsluttet, da serveren er taget ned.">
+<!ENTITY Error.0x80040283   "Frigiv stemme-chat: Deltageren blev udstødt af en anden bruger.">
+<!ENTITY Error.0x8004028f   "Den anmodning kan ikke udføres, sessionen tilsluttes i øjeblikket, så prøv igen senere.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Kontroller, at mikrofonen eller kameraet er installeret korrekt.">
+<!ENTITY Error.0x80040324   "Multimedia-enheden bruges af et andet program."> 
+<!ENTITY Error.0x80042006   "Desværre, vi kunne ikke etablere dit opkald."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Desværre, vi kunne ikke tilføje kontakten.">
+<!ENTITY Error.0x80040628   "Du kan ikke tilføje dig selv til din egen kontaktliste.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Desværre, gates til ICQ-visningsversionen er lukket. Du skal være inviteret eller registrere dig, når den er tilgængelig.">
+<!ENTITY Error.0x80040901   "Kontakten er ikke til stede og kan derfor ikke acceptere din invitation.">
+<!ENTITY Error.0x80040902   "Det ser ud til, at du er blevet afbrudt fra internetforbindelsen.">
+<!ENTITY Error.0x80040903   "Du skal have installeret Flash for at kunne bruge denne funktion. For at downloade Flash nu &lt;a href=http://www.macromedia.com&gt;skal du klikke her &lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Denne e-mail er allerede i brug af et andet ICQ-nummer.">
+<!ENTITY Error.0x80040941	"Indtast en gyldig e-mail-adresse.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Du har kun #&#37;s SMS-meddelelser tilbage til afsendelse.">
+<!ENTITY Error.0x80040951   "Indtast et gyldigt mobiltelefonnummer.">
+<!ENTITY Error.0x80040952   "Du kan i øjeblikket ikke sende SMS-meddelelser til dette land eller cellenetværk.">
+<!ENTITY Error.0x80040953   "Du kan ikke sende flere SMS-meddelelser i dag. Vend tilbage i morgen.">
+<!ENTITY Error.0x80040954   "Du skal aktivere din konto, før du kan sende SMS-meddelelser.">
+<!ENTITY Error.0x80040955   "Du kan ikke sende flere SMS-meddelelser.">
+<!ENTITY Error.0x80040956   "Du skal logge på servicen, før du kan sende SMS-meddelelser.">
+<!ENTITY Error.0x80040957   "Du skal angive dine kontooplysninger, før du kan sende SMS-meddelelser.">
+<!ENTITY Error.0x80040958   "Din konto er suspenderet i øjeblikket.">
+<!ENTITY Error.0x80040959   "Du kan ikke sende flere SMS-meddelelser.">
+<!ENTITY Error.0x80040960   "Du skal angive dine kontooplysninger, før du kan sende SMS-meddelelser.">
+<!ENTITY Error.0x80040961   "Du kan ikke sende flere SMS-meddelelser.">
+<!ENTITY Error.0x80040962   "Du skal angive et mobiltelefonnummer, før du kan sende SMS-meddelelser.">
+<!ENTITY Error.0x00040951   "Der er ikke flere SMS-meddelelser tilbage. Der er pålagt et gebyr på HK$0,8.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Xtra kunne ikke indlæses.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

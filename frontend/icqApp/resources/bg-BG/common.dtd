@@ -1,0 +1,63 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "О">
+
+<!ENTITY common.dialog.cancel "Отмени">
+  <!ENTITY common.dialog.cancel_accessKey "т">
+
+<!ENTITY common.dialog.yes "Да">
+  <!ENTITY common.dialog.yes_accessKey "Д">
+
+<!ENTITY common.dialog.no "Не">
+  <!ENTITY common.dialog.no_accessKey "Н">
+
+<!ENTITY common.dialog.set "Задай">
+  <!ENTITY common.dialog.set_accessKey "З">
+
+<!ENTITY common.dialog.apply "Приложи">
+<!ENTITY common.dialog.apply_accessKey "П">
+
+<!ENTITY ConnectAs.OnLine "Онлайн">
+<!ENTITY ConnectAs.Away "Отсъствам">
+<!ENTITY ConnectAs.NotAvailable "Няма информация">
+<!ENTITY ConnectAs.Busy "Зает(а)">
+<!ENTITY ConnectAs.OffLine "Прекъсни връзката">
+<!ENTITY ConnectAs.Waiting "Чакане">
+<!ENTITY ConnectAs.Standby "Готовност">
+<!ENTITY ConnectAs.NoConnection "Прекъсни връзката">
+<!ENTITY ConnectAs.Connecting "Свързване">
+<!ENTITY ConnectAs.AutoSMS "Следвай ме">
+<!ENTITY ConnectAs.AutoSmsPrompt "Всички съобщения ще бъдат препратени към този номер на мобилен телефон:">
+
+<!ENTITY ConnectInvisibility.NotActive "Не е активен">
+<!ENTITY ConnectInvisibility.Active "Активен">
+
+<!ENTITY ConnectMood.Standard "ICQ по подразбиране">
+<!ENTITY ConnectMenu.MoodsMenu "Лични състояния">
+<!ENTITY ConnectMenu.VisibilityMenu "Режим на невидимост">
+<!ENTITY ConnectMenu.MoodsManager "Диспечер на личните състояния">
+
+<!ENTITY Error.PhoneDisabled "Телефонните обаждания са невъзможни в ICQ 6 Beta.">
+
+<!ENTITY Authorization.ReRequestSent "Заявка за състояние беше изпратена на &#37;s">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Не можете да изпращате файлове на това лице. Това лице е офлайн и използва версия, която не поддържа прехвърляне на файлове.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Въведете валиден телефонен номер.">
+
+<!ENTITY Time.OneMinute "1 минута">
+<!ENTITY Time.Minutes "Минути">
+<!ENTITY Time.OneHour "1 час">
+<!ENTITY Time.Hours "Часа">
+<!ENTITY Time.OneDay "1 ден">
+<!ENTITY Time.Days "Дни">
+
+<!ENTITY ExternalCommand.OfflineUser "Действието не може да се завърши. Трябва да сте влезли в ICQ.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

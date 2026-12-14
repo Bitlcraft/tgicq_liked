@@ -1,0 +1,43 @@
+﻿<!ENTITY BeenAddedMsgDlg.windowTitle "Felvettek partnerként">
+<!ENTITY BeenAddedDlg.Header "&#37;s felvett a partnerlistájába.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Üzenet küldése">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "e">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Mi történjen?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Felvétel a partnerlistára">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Felvétel a partnerlistára">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Állapotom mutatása">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Letiltás">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Letiltás és eltávolítás a partnerlistámról">
+
+<!ENTITY BeenAddedDlg.Discard "Eldobás">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Spam jelentése">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s fel lett véve a partnerlistába.">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s fel lett véve a letiltottak listájába.">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Felvettek partnerként">
+<!ENTITY AuthorizationController.SelfAddedTitle "Felvettek partnerként">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) felvett partnerként">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) felvett partnerként">
+
+<!ENTITY AuthorizationController.AcceptedToaster "&#37;s fel lett véve partnerként">
+<!ENTITY AuthorizationController.IgnoredToaster "&#37;s le lett tiltva">
+<!ENTITY AuthorizationController.DiscardToaster "&#37;s el lett dobva">
+
+<!ENTITY AuthorizationController.Add "Hozzáadás">
+<!ENTITY AuthorizationController.Share "Megosztás">
+<!ENTITY AuthorizationController.Accept "Hozzáadás">
+<!ENTITY AuthorizationController.Ignore "Letiltás">
+<!ENTITY AuthorizationController.Discard "Eldobás">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

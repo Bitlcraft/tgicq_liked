@@ -1,0 +1,54 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICoreLib/AvServiceAccountBar.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelSMS.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	persists="true">
+	<gadget id="icqOPrefsPanelSMS" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes disableOwner="false" />
+		<parts>
+			<box:vbox id="sOPrefsPanelSmsMainContainer">
+				<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />
+				
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">
+					
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.SMS.headers.signature;">
+						<box:vbox>
+							<box:hbox id="signatureInputHBox" >
+								<box:aolLabel id="idChangeSignature" value="&ownerPrefsDlg.SMS.changeSignature;" s:maxWidth="151" s:width="100" s:minWidth="100"  s:crop="right"/>
+								<!-- max length is the same as max display name length -->
+								<box:aolInput id="idSignature" maxlength="20" on:modified="gadget:OnSignatureModified();"/>
+								<box:aolTextButton id="idDefaultSignatureLink" style="sGlbMaxWidth_150" s:flex="1" label="&ownerPrefsDlg.SMS.defaultSignatureLink;" toolTip="&ownerPrefsDlg.SMS.defaultSignatureLink_toolTip;" accessKey="&ownerPrefsDlg.SMS.defaultSignatureLink_accessKey;" on:command="gadget:OnDefaultSignature();"/>
+							</box:hbox>
+							<box:hbox>
+								<box:aolLabel id="idSignaturePreview" value="&ownerPrefsDlg.SMS.signaturePreview;" s:maxWidth="100" s:width="100" s:minWidth="100"  s:crop="right" style__="idSignatureLabelStyle"/>
+								<box:aolLabel id="idSignatureOutput" style="idSignatureOutputStyle"/>
+							</box:hbox>
+						</box:vbox>
+					</box:icqPrefsGroupBox>
+					
+					<box:vbox inherits="collapsed=disableOwner">
+						<box:icqSeparator style="prefIcqSeparator"/>
+						
+						<box:icqPrefsGroupBox title="&ownerPrefsDlg.SMS.headers.pc2phone;" >
+							<box:icqAvServiceAccountBar id="pc2phoneAccountBar"/>
+						</box:icqPrefsGroupBox>
+					</box:vbox>
+					
+					<box:hbox s:flex="1"/>					
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>					
+			</box:vbox>
+		</parts>
+	</gadget>
+</library>

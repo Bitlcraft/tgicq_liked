@@ -1,0 +1,33 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Contact toevoegen">
+<!ENTITY AddUserDlg.Title "&#37;s toevoegen aan mijn lijst van contactpersonen">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Een bericht schrijven voor &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Mijn status delen">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "s">
+<!ENTITY addUserDlg.groupLabel "Toevoegen aan groep:">
+
+<!ENTITY addUserDlg.cancelButton "Annuleren">
+<!ENTITY addUserDlg.cancelButton_accessKey "A">
+<!ENTITY addUserDlg.cancelButtonTooltip "Annuleren">
+<!ENTITY addUserDlg.addButton "Toevoegen">
+<!ENTITY addUserDlg.addButton_accessKey "T">
+<!ENTITY addUserDlg.addButtonTooltip "Toevoegen">
+
+<!ENTITY AddUserDlg.CantAddOwner "U kunt uzelf niet toevoegen aan uw lijst met contactpersonen.">
+<!ENTITY AddUserDlg.FailedAddingUser "Er is iets fout gegaan. &#37;s is niet aan uw Contactpersonen toegevoegd.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "U kunt geen bijkomende gebruikers aan uw lijst van contactpersonen toevoegen.">
+<!ENTITY AddUserBaseDlg.GroupError "Er is iets fout gegaan. &#37;s is aan de algemene groep toegevoegd.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s staat al bij uw Contactpersonen">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s is toegevoegd aan uw lijst van contactpersonen">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

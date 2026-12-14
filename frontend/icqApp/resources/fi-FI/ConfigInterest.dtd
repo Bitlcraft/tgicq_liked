@@ -1,0 +1,54 @@
+﻿<!ENTITY   137  "50-luku" >
+<!ENTITY   134  "60-luku" >
+<!ENTITY   135  "70-luku" >
+<!ENTITY   136  "80-luku" >
+<!ENTITY   100  "Taide" >
+<!ENTITY   128  "Tähtitiede" >
+<!ENTITY   147  "Ääni ja kuva" >
+<!ENTITY   125  "Liiketoiminta" >
+<!ENTITY   146  "Yrityspalvelut" >
+<!ENTITY   101  "Autot" >
+<!ENTITY   102  "Julkkisfanit" >
+<!ENTITY   130  "Vaatteet" >
+<!ENTITY   103  "Kokoelmat" >
+<!ENTITY   104  "Tietokoneet" >
+<!ENTITY   105  "Kulttuuri" >
+<!ENTITY   122  "Ekologia" >
+<!ENTITY   139  "Viihde" >
+<!ENTITY   138  "Rahoitus ja yritykset" >
+<!ENTITY   106  "Fitness" >
+<!ENTITY   142  "Kauneus ja terveys" >
+<!ENTITY   108  "Harrastukset" >
+<!ENTITY   150  "Kodin automatiikka" >
+<!ENTITY   144  "Kodin laitteet" >
+<!ENTITY   107  "Pelit" >
+<!ENTITY   124  "Valtio" >
+<!ENTITY   109  "ICQ - ohje" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Elämäntapa" >
+<!ENTITY   145  "Postimyyntiluettelo" >
+<!ENTITY   143  "Media" >
+<!ENTITY   112  "Elokuvat ja tv" >
+<!ENTITY   113  "Musiikki" >
+<!ENTITY   126  "Mystiikka" >
+<!ENTITY   123  "Uutiset ja tiedonvälitys" >
+<!ENTITY   114  "Ulkoilu" >
+<!ENTITY   115  "Vanhemmuus" >
+<!ENTITY   131  "Juhlat" >
+<!ENTITY   116  "Lemmikit ja eläimet" >
+<!ENTITY   149  "Julkaisu" >
+<!ENTITY   117  "Uskonto" >
+<!ENTITY   141  "Vähittäiskaupat" >
+<!ENTITY   118  "Tiede" >
+<!ENTITY   119  "Taidot" >
+<!ENTITY   133  "Yhteiskuntatieteet" >
+<!ENTITY   129  "Avaruus" >
+<!ENTITY   148  "Yleisurheilu" >
+<!ENTITY   120  "Urheilu" >
+<!ENTITY   127  "Matkailu" >
+<!ENTITY   121  "Web-suunnittelu" >
+<!ENTITY   132  "Naiset" >
+<!ENTITY   0  	" Määrittämätön" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

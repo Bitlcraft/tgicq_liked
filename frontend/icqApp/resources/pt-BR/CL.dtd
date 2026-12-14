@@ -1,0 +1,34 @@
+<!ENTITY CLItemGroup.OpenGroup "Expandir grupo">
+<!ENTITY CLItemGroup.CloseGroup "Reduzir o grupo">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "O nome do grupo digitado não é válido.">
+<!ENTITY GroupNameError.TooLong "O nome do grupo digitado é muito longo.">
+<!ENTITY GroupNameError.Exists "Já existe um grupo com este nome.">
+<!ENTITY Group.InitialNewName "Grupo novo">
+<!ENTITY Group.InitialNewNameNextTemplate "Grupo novo &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "O nome de exibição digitado não é válido.">
+<!ENTITY UserDisplayNameError.TooLong "O nome de exibição digitado é muito longo.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Clique aqui para pesquisar e adicionar contatos">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Você tem contatos off-line, clique aqui para exibi-los">
+<!ENTITY EmptyCLBox.GoOnline				"Você não está conectado ao ICQ, clique aqui para iniciar a seção">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s foi adicionado à sua lista de bloqueios">
+<!ENTITY IgnoreList.AddUserFailed "Falha ao adicionar &#37;s à sua lista de bloqueios">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s foi removido de sua lista de bloqueios">
+<!ENTITY IgnoreList.RemoveUserFailed "Falha na remoção de &#37;s de sua lista de bloqueios">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s foi adicionado à sua lista invisível">
+<!ENTITY InvisibleList.AddUserFailed "Falha ao adicionar &#37;s à sua lista invisível">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s foi removido de sua lista invisível">
+<!ENTITY InvisibleList.RemoveUserFailed "Falha na remoção de &#37;s de sua lista invisível">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s foi adicionado à sua lista visível">
+<!ENTITY VisibleList.AddUserFailed "Falha ao adicionar &#37;s à sua lista visível">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s foi removido de sua lista visível">
+<!ENTITY VisibleList.RemoveUserFailed "Falha na remoção de &#37;s de sua lista visível">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

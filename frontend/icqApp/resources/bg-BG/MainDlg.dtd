@@ -1,0 +1,92 @@
+﻿<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Главно меню">
+	<!ENTITY mainMenu.Main_accessKey "Г">
+
+	<!ENTITY mainMenu.main.MyDetails "Редактиране на моя профил">
+	<!ENTITY mainMenu.main.ViewMyDetails "Покажи моя профил">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "п">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Промени моя дяволче">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "ж">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Промени моето състояние">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "с">
+
+	<!ENTITY mainMenu.main.Options "Опции">
+    <!ENTITY mainMenu.main.Options_accessKey "ц">
+
+<!ENTITY mainMenu.main.Customize "Промени моето ICQ">
+  <!ENTITY mainMenu.main.Customize_accessKey "т">
+
+<!ENTITY mainMenu.main.Dock "Закачи моето ICQ">
+  <!ENTITY mainMenu.main.Dock_accessKey "д">
+
+		<!ENTITY mainMenu.main.DockLeft "Отляво">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "м">
+
+		<!ENTITY mainMenu.main.DockRight "Отдясно">
+      <!ENTITY mainMenu.main.DockRight_accessKey "я">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Добре дошли в ICQ">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "Д">
+
+	<!ENTITY mainMenu.Help "Помощ">
+		<!ENTITY mainMenu.Help_accessKey "П">
+		<!ENTITY mainMenu.help.IcqHelp "Помощ за ICQ">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "щ">
+		<!ENTITY mainMenu.help.AboutIcq "За ICQ">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "З">
+
+	<!ENTITY mainMenu.main.SwitchUser "Превключване на акаунти">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "к">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Изход">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "х">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Излизане на &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "И">
+
+	<!ENTITY mainMenu.Contacts "Контакти">
+  	<!ENTITY mainMenu.Contacts_accessKey "К">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Добави контакти">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Покани в ICQ">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "о">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Импортиране/експортиране на контакти">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "И">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Импортирай от файл">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "ф">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Експотирай във файл">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "Е">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Сортирай групите">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "г">
+
+	<!ENTITY mainMenu.contacts.History "Покажи хронологията">
+    <!ENTITY mainMenu.contacts.History_accessKey "х">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "Излизане">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "н">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "Трябва да имате поне една група в списъка ви с контакти. Съвет: можете да скривате групи от менюто „Контакти”">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Скрий моите данни (Alt+Д)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "д">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Покажи моите данни (Alt+Д)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "д">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,62 @@
+﻿<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Акаунт:">
+<!ENTITY loginDlg.passwordLabel "Парола:">
+
+<!ENTITY loginDlg.savePassword "Запомни паролата ми">
+<!ENTITY loginDlg.savePassword_toolTip "Запомни паролата ми за следващия път, когато се стартира ICQ">
+<!ENTITY loginDlg.savePassword_accessKey "т">
+<!ENTITY loginDlg.autoLogin "Автоматично влизане">
+<!ENTITY loginDlg.autoLogin_toolTip "Нека следващия път да вляза автоматично, когато се стартира ICQ">
+<!ENTITY loginDlg.autoLogin_accessKey "п">
+<!ENTITY loginDlg.guest "Не ме помни">
+<!ENTITY loginDlg.guest_toolTip "Не помни нищо от моите данни или хронология">
+<!ENTITY loginDlg.guest_accessKey "Н">
+<!ENTITY loginDlg.startICQ "Отваряй при стартиране">
+<!ENTITY loginDlg.startICQ_toolTip "Отваряй ICQ, когато стартирам Windows">
+<!ENTITY loginDlg.startICQ_accessKey "О">
+<!ENTITY loginDlg.connectAs "Влизане">
+<!ENTITY loginDlg.connectAs_toolTip "Влизане в ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "В">
+<!ENTITY loginDlg.cancel "Отмени">
+<!ENTITY loginDlg.cancel_toolTip "Отмени">
+<!ENTITY loginDlg.cancel_accessKey "т">
+
+<!ENTITY loginDlg.newAccount "Нов номер">
+<!ENTITY loginDlg.newAccount_toolTip "Ако нямате ICQ акаунт, щракнете тук, за да се абонирате.">
+<!ENTITY loginDlg.removeAccount_toolTip "Премахни акаунта">
+<!ENTITY loginDlg.retrievePassword "Забравих си паролата">
+<!ENTITY loginDlg.retrievePassword_toolTip "Щракнете тук, ако сте забравили данните и паролата за акаунта си.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s беше премахнат успешно от компютъра ви">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Изберете ICQ акаунт">
+<!ENTITY loginDlg.password_toolTip "Въведете вашата парола за ICQ">
+<!ENTITY loginDlg.loginStatus_toolTip "Изберете статус">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Вече има нова версия. Трябва да инсталирате ICQ, за да се абонирате за услугата. Желаете ли да я инсталирате сега?">
+<!ENTITY LoginDlgError.EmptyPassword		"Въведете парола.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Изберете или въведете акаунт.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Изберете или въведете валиден акаунт.">
+<!ENTITY LoginDlgError.InvalidPassword		"Данните ви за акаунта или паролата са неправилни.">
+<!ENTITY LoginDlgError.SignInFailed			"Опа-а, нещо не е наред. Опитайте да влезете отново">
+
+<!ENTITY ConnectionStatus.Connecting		"Свързване...">
+<!ENTITY ConnectionStatus.Challenging		"Свързване...">
+<!ENTITY ConnectionStatus.Discovering		"Свързване...">
+<!ENTITY ConnectionStatus.Validating		"Проверяване...">
+<!ENTITY ConnectionStatus.Transferring		"Стартиране...">
+<!ENTITY ConnectionStatus.Negotiating		"Стартиране...">
+<!ENTITY ConnectionStatus.Starting			"Стартиране...">
+<!ENTITY ConnectionStatus.Online			"Зареждане на контактите...">
+<!ENTITY ConnectionStatus.Disconnected		"С прекъсната връзка">
+<!ENTITY ConnectionStatus.Standby			"Готовност">
+<!ENTITY ConnectionStatus.Waiting			"Изчакване...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Повторно свързване след &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Повторно свързване след &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Актуализиране на данните &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

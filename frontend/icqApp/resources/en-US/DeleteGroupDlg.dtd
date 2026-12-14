@@ -1,0 +1,9 @@
+<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Delete Group">
+<!ENTITY DeleteGroupDlg.Message "Are you sure you want to delete the '&#37;s' group?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Move contacts to:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Delete all contacts in '&#37;s'">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Move contacts to your ignore list">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "M">
+
+

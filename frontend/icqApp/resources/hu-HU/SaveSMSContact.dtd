@@ -1,0 +1,12 @@
+<!ENTITY SaveSMSContactDlg.windowTitle "SMS-partner mentése">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Szeretnéd menteni ezt a felhasználót a partnerlistába?">
+<!ENTITY SaveSMSContact.Nickname "Név:">
+<!ENTITY SaveSMSContact.Group "Csoport:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Soha ne kérdezzen rá az SMS-partnerek mentésére">
+<!ENTITY SaveSMSContact.Yes "Igen">
+<!ENTITY SaveSMSContact.No "Nem">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

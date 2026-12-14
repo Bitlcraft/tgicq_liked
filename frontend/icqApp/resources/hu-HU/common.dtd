@@ -1,0 +1,62 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Mégse">
+  <!ENTITY common.dialog.cancel_accessKey "M">
+
+<!ENTITY common.dialog.yes "Igen">
+  <!ENTITY common.dialog.yes_accessKey "I">
+
+<!ENTITY common.dialog.no "Nem">
+  <!ENTITY common.dialog.no_accessKey "N">
+
+<!ENTITY common.dialog.set "Beállítás">
+  <!ENTITY common.dialog.set_accessKey "B">
+
+<!ENTITY common.dialog.apply "Alkalmaz">
+<!ENTITY common.dialog.apply_accessKey "A">
+
+<!ENTITY ConnectAs.OnLine "On-line">
+<!ENTITY ConnectAs.Away "Nem vagyok a gépnél">
+<!ENTITY ConnectAs.NotAvailable "Nem elérheto">
+<!ENTITY ConnectAs.Busy "Elfoglalt">
+<!ENTITY ConnectAs.OffLine "Kapcsolat bontása">
+<!ENTITY ConnectAs.Waiting "Várakozás">
+<!ENTITY ConnectAs.Standby "Készenléti állapot">
+<!ENTITY ConnectAs.NoConnection "Kapcsolat bontása">
+<!ENTITY ConnectAs.Connecting "Kapcsolás">
+<!ENTITY ConnectAs.AutoSMS "Kövess">
+<!ENTITY ConnectAs.AutoSmsPrompt "Minden üzenet továbbítva lesz erre a mobiltelefonszámra:">
+
+<!ENTITY ConnectInvisibility.NotActive "Nem aktív">
+<!ENTITY ConnectInvisibility.Active "Aktív">
+
+<!ENTITY ConnectMood.Standard "ICQ alapértelmezés">
+<!ENTITY ConnectMenu.MoodsMenu "Személyes állapotok">
+<!ENTITY ConnectMenu.VisibilityMenu "Láthatatlan mód">
+<!ENTITY ConnectMenu.MoodsManager "Személyes állapot kezeloje">
+
+<!ENTITY Error.PhoneDisabled "Az ICQ 6 Beta verzióval nem lehet telefonálni.">
+
+<!ENTITY Authorization.ReRequestSent "Lekérted &#37;s állapotát.">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Ennek a partnernek nem küldhetsz fájlokat. Ez a partner nem kapcsolódik, vagy olyan verziót használ, amely nem támogatja fájlok átvitelét.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Érvényes telefonszámot adj meg:">
+
+<!ENTITY Time.OneMinute "1 perc">
+<!ENTITY Time.Minutes "perc">
+<!ENTITY Time.OneHour "1 óra">
+<!ENTITY Time.Hours "óra">
+<!ENTITY Time.OneDay "1 nap">
+<!ENTITY Time.Days "nap">
+
+<!ENTITY ExternalCommand.OfflineUser "A muveletet nem lehet elvégezni. Elobb be kell jelentkezned az ICQ-ba.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

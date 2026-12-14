@@ -1,0 +1,10 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "INTRODUCEŢI">
+<!ENTITY InstallPackageOptionsDlg.title				"Instalare pachet ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Ce doriţi să instalaţi împreună cu pachetul &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Setează &#37;s drept căutare implicită.">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Setează &#37;s drept pagina de start implicită.">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Instalează bara de instrumente &#37;s">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

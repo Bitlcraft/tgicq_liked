@@ -1,0 +1,72 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d разговора - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Копирай">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Изрежи">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Изчисти">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Постави">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Избери всички">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Търси #PHRASE# в Интернет">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Разгрупирай панела на съобщенията">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Затвори панела на съобщенията">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Назад">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Напред">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Още разговори" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Избор на файлове">
+<!ENTITY MsgSessionDlg.FileXferFilter "Всички файлове (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Това лице използва версия, която не поддържа прехвърляне на файлове">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Изпрати пак">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Неуспешно изпращане на съобщение">
+<!ENTITY MsgSessionDlg.SendErrorColor "червено" >
+
+<!ENTITY Error.EmptyMessage "Не можете да изпратите празно съобщение.">
+<!ENTITY Error.MessageIsTooLong "Съжаляваме, но вашето съобщение е твърде дълго.Напишете по-кратко съобщение.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Затварянето на този прозорец ще предизвика затваряне на всички текущи разговори.">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Желаете ли прехвърлянето на файла да продължи, макар прозорецът на съобщението да е затворен? ">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Наистина ли искате да блокирате това лице? Имайте предвид, че няма да можете да получавате нищо от блокирани лица.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Сигурни ли сте, че искате да докладвате за този потребител?">
+
+<!-- "Изпращане/Получаване на контакт" (AKA "Споделяне с познат") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Не можете да изпращате контакти на този познат. Това познат е офлайн и използва версия, която не поддържа споделяне на контакти.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Не можете да изпратите контакта на потребител на самия него. ">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Не можете да изпратите този контакт на този потребител.">
+<!ENTITY SendContact.MsgSucceeded "вие запознахте &#37;s с &#37;s">
+<!ENTITY SendContact.MsgFailed "Запознаването на &#37;s с &#37;s не беше успешно">
+<!ENTITY SendContact.MsgFailedError "Неуспешно">
+<!ENTITY ReceiveContact.Msg "&#37;s ви се представя от &#37;s">
+<!ENTITY ReceiveContact.InContactList "Контактът на &#37;s вече е във вашия списък с контакти.">
+<!ENTITY ReceiveContact.InBlockList "Контактът на &#37;s вече е във вашия списък с блокирани.">
+<!ENTITY ReceiveContact.ToasterTitle "Представяне на контакт ">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s ви изпрати контакт">
+
+<!ENTITY SendContactLinks.Resend "Изпрати контакта пак">
+
+<!ENTITY ReceiveContactLinks.AddUser "Добавяне на потребител">
+<!ENTITY ReceiveContactLinks.ViewProfile "Покажи профила">
+<!ENTITY ReceiveContactLinks.SendMsg "Изпращане на съобщение">
+<!ENTITY ReceiveContactLinks.OpenMsg "Прочети">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Празнуване на рожден ден">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Рожден ден на &#37;s!">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

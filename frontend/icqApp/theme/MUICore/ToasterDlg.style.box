@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: ToasterDlg.style.box -->
+<!-- This file contains resources and styles which are used solely within the Toaster screen -->
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+		Toaster Dialog Resources
+	****************************************************************************  -->
+	
+    <!-- Images for Toaster screen -->
+             
+    <bitmap id="toaster.input_normal" src="../images/Common/icqToasterWindow/in-t.png"/>
+	<bitmap id="toaster.input_focus" src="../images/Common/icqToasterWindow/in-t-f.png"/>	
+	<bitmap id="summary.input_normal" src="../images/Common/icqToasterWindow/in-s.png"/>	
+	<bitmap id="summary.input_focus" src="../images/Common/icqToasterWindow/in-s-f.png"/>	
+	<bitmap id="toaster.but_normal" src="../images/Common/icqToasterWindow/tb.png"/>
+	<bitmap id="toaster.but_focus" src="../images/Common/icqToasterWindow/tb-f.png"/>
+	
+	<bitmap id="toaster.middlebottom" src="../images/Common/IcqGeneralWindows/summary-middle.png"/>
+	<bitmap id="summary.middlebottom" src="../images/Common/IcqGeneralWindows/summary-middle-more.png"/>
+	<bitmap id="image.titlegroupe" src="../images/Common/IcqGeneralWindows/summary-top.png"/>
+		
+	<style id="icqToasterWindow" tag="icqToasterWindow" position="fixed" layer="stack" orient="vertical" top="center" left="center" padding="0"
+            opacity="0%" width="228" height="118" minWidth="228" minHeight="118"
+			overflow="none" translucent="false" chromeless="true">
+
+        <attribute name="active" value="false" stroke="#D5DBE3"/>
+        <attribute name="active" value="false" bevelRadius="0"/>
+        <attribute name="active" value="false" />
+		
+        <part name="titleBar" padding="1 0 1 0" vAlign="center" orient="horizontal" overflow="hidden">
+            <attribute name="active" value="true"/>
+       </part>	   
+		<part name="titleBarIconBox" position="fixed" top="13" left="20" zIndex="5" />	   
+        <part name="titleBarIcon">
+        </part>
+		<part name="windowBar"/>		
+        <part name="titleGroup" fill="url(#image.titlegroupe)" width="228" height="31" paddingLeft="10">
+            <attribute name="active" value="true"/>
+        </part>
+		<part name="titleBarBox" zIndex="2" >
+        </part>		
+        <part name="titleBarLabel" position="fixed" left="30" top="13"  padding="0" 
+            fontFamily="Tahoma" fontSize="11px" fontBold="true" textColor="#ffffff" crop="right" maxWidth="156">
+        </part>					
+        <part name="windowControls" vAlign="center" hSpace="1" padding="8 0 0 0"  width="37" zIndex="2"/>
+        <part name="titleBarMin"  top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="titleBarMax" stroke="blue" strokeWidth="1" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+
+        <part name="titleBarRestore" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="titleBarClose" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="aolTitleBarSpacer" fill="#DCDCDC" height="1" left="0" right="0" />
+        <part name="aolWindowContent" inherits__="#windowPane" flex="1" fill="none" margin="0 0 0 0" zIndex="2" maxHeight="auto" maxWidth="auto" overflow="hidden"/>
+
+        <part name="aolWindowStatusBar" height="52"/>
+        <attribute name="translucent" value="true" />
+    </style>
+	
+	 <style id="toasterInput" tag="toasterInput" fill="url(#toaster.input_normal)" padding="2 -5 0 5" width="180" height="16"
+        cursor="text"  margin="0 0 0 5" fontFamily="Tahoma" fontSize="10px" hAlign="center" vAlign="center" crop="right"
+        textColor="#3984C4" overflow="scroll">
+        <part name="selection" textColor="#ffffff" />
+        <state name="disabled" textColor="#a5a5a5" fill="url(#toaster.input_normal)" />
+        <state name="focused" textColor="#000000" fill="url(#toaster.input_focus)"/>
+        <attribute name="invalidInput" animate="url(#inputInvalid)"/>
+        <attribute name="invalidData" value="true" fill="url(#toaster.input_normal)"/>
+        <attribute name="search" value="true" fill="url(#toaster.input_normal)" >
+            <state name="disabled" textColor="#94C37F" fill="url(#toaster.input_normal)" />
+            <state name="focused" fill="url(#toaster.input_normal)"/>
+        </attribute>
+    </style>
+	
+	 <style id="summaryInput" tag="summaryInput" fill="url(#summary.input_normal)"  padding="2 -5 0 5" width="119" height="16"
+        cursor="text"  margin="0 0 0 5" fontFamily="Tahoma" fontSize="10px" hAlign="center" vAlign="center" crop="right"
+        textColor="#3984C4" overflow="scroll">
+        <part name="selection" textColor="#ffffff" />
+        <state name="disabled" textColor="#a5a5a5" fill="url(#summary.input_normal)" />
+        <state name="focused" textColor="#000000" fill="url(#summary.input_focus)"/>
+        <attribute name="invalidInput" animate="url(#inputInvalid)"/>
+        <attribute name="invalidData" value="true" fill="url(#summary.input_normal)"/>
+        <attribute name="search" value="true" fill="url(#summary.input_normal)" >
+            <state name="disabled" textColor="#94C37F" fill="url(#summary.input_normal)" />
+            <state name="focused" fill="url(#summary.input_normal)"/>
+        </attribute>
+    </style>
+	
+  <style tag="toasterButton" vAlign="center" inherits__="#aolcontrol" padding="0" margin="0" width="15" height="16" >
+        <part name="iconbox" />
+        <part name="icon" left="center" top="center" >
+			<attribute name="inputFocused" value="false" fill="url(#toaster.but_normal)" />
+	        <attribute name="inputFocused" value="true" fill="url(#toaster.but_focus)" />
+		</part>
+  </style>
+		   
+	<style id="toaster" fill="url(#toaster.middlebottom)" />
+	<style id="toasterTop" maxHeight="55" minHeight="54" paddingLeft="15" hspace="20"/>
+	<style id="toasterTop1" marginLeft="-15"/>
+	<style id="toasterDevil" cursor="pointer" width="40" height="50" paddingTop="2" paddingLeft="5"/>
+	<style id="toasterLinks" hspace="8" paddingTop="-6" cursor="pointer"/>
+	<style id="toasterLinks1" hspace="8" paddingTop="-6" cursor="pointer"/>
+	<style id="toasterMessage" paddingTop="2" minWidth="120" Width="120" maxWidth="120" minHeight="46" maxHeight="46" height="46" fill="none" crop="right">
+        <attribute name="isBtn" value="true" fill="none" maxHeight="55" height="55"/>
+        <attribute name="isBtn" value="false" fill="none" maxHeight="46" height="46"/>
+	</style>
+	<style id="toasterBottom" paddingTop="2" paddingLeft="10" />	
+     
+  
+	<style id="summary" fill="url(#summary.middlebottom)" marginLeft="0" />		
+	<style id="summary-1" maxHeight="49" minHeight="49" paddingLeft="15" hspace="20" zIndex="5"/>
+	<style id="summary-1-2Light" fill="none" paddingTop="2" minWidth="120" Width="120" height="55" minHeight="55" maxHeight="55" zIndex="2" crop="right"/>
+	<style id="summary-1-1" width="38" height="49" marginRight="0" paddingRight="0" paddingTop="1" />
+	<style id="summary-1-2Message" zIndex="5"/>
+	<style id="summary-1-2" minHeight="49" maxHeight="49" maxWidth="160" margin="0" padding="0" />
+	<style id="summary-1-3" hspace="8" paddingLeft="5" marginTop="0" zIndex="3" cursor="pointer"/>
+	<style id="summary-2" paddingLeft="15" paddingTop="2" zIndex="1" />
+	<style id="summary-2-2" zindex="7" paddingTop="10" maxHeight="20" maxWidth="50" minWidth="50" />
+	<style id="summary-2-2-1" height="15" width="10" />
+	<style id="summary-2-2-2" flex="1" hAlign="center" />
+	<style id="summary-2-2-2-1" padding="2 0 0 0" margin="0" fontFamily="Tahoma" fontSize="9px" textColor="#3984C4" overflow="hidden" />
+	<style id="summary-2-2-2-1-b" padding="2 0 0 0" margin="0" fontFamily="Tahoma" fontSize="9px" fontBold="true" textColor="#3984C4" overflow="hidden" />
+	
+	 <style id="toaster-link1" cursor="pointer" >
+		<attribute name="link2Exist" value="false" />
+		<attribute name="link2Exist" value="true" flex="1" />
+        <part name="text" textColor="#1a5586" fontUnderline="false" maxWidth="50" crop="right">
+		<attribute name="link2Exist" value="true" maxWidth="100" crop="right" />
+            <state name="hovered" fontUnderline="true"/> 
+            <state name="pressed">
+                <state name="hovered" textColor="#000000"/>
+            </state>
+            <state name="focused" stroke="#336a6a6a" strokeWidth="1" animate="url(#checkRadioStrokeFadeIn)" animateExit="url(#checkRadioStrokeFadeOut)"/>
+            <state name="disabled" textColor="#6a6a6a" fontUnderline="true" animate="url(#controlTextDisable)" animateExit="url(#controlTextEnable)"/>
+		</part>
+    </style>
+
+	<style id="toaster-link2" cursor="pointer" >
+		<attribute name="link2Exist" value="false" />
+		<attribute name="link2Exist" value="true" flex="1" />
+		<part name="text" textColor="#1a5586" fontUnderline="false" maxWidth="35" crop="right">
+			<attribute name="link2Exist" value="true" maxWidth="100" crop="right" />
+			<state name="hovered" fontUnderline="true"/>
+			<state name="pressed">
+				<state name="hovered" textColor="#000000"/>
+			</state>
+			<state name="focused" stroke="#336a6a6a" strokeWidth="1" animate="url(#checkRadioStrokeFadeIn)" animateExit="url(#checkRadioStrokeFadeOut)"/>
+			<state name="disabled" textColor="#6a6a6a" fontUnderline="true" animate="url(#controlTextDisable)" animateExit="url(#controlTextEnable)"/>
+		</part>
+	</style>
+	
+</library>
+       	         

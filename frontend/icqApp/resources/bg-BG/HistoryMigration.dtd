@@ -1,0 +1,11 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Хронология на вашите ICQ съобщения">
+<!ENTITY HistoryMigration.MessageBody					"Щракнете тук, за да се покаже хронологията на старите ви съобщения в новата версия на ICQ.">
+<!ENTITY HistoryMigration.FinishPrompt					"Мигрирането на хронологията завърши. Желаете ли да изтриете файловете на старата хронология?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Мигрирането на хронологията завърши, но някои от вашите файлове не можаха да бъдат преместени.  Желаете ли да изтриете файловете на старата хронология?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Съжаляваме, но не успяхме да изтрием файловете на старата ви хронология?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

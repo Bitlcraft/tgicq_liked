@@ -1,0 +1,12 @@
+﻿<!ENTITY KnockKnockController.Title "Mesaj">
+
+<!ENTITY KnockKnockController.MessageReceived "Aţi primit un mesaj de la &#37;s (nu se află în lista dumneavoastră).">
+<!ENTITY KnockKnockController.Accepted "Mesajul de la &#37;s a fost citit.">
+
+<!ENTITY KnockKnockController.Accept "Citire">
+<!ENTITY KnockKnockController.Reject "Ştergere">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

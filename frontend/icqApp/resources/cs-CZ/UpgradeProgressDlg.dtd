@@ -1,0 +1,13 @@
+﻿<!-- Upgrade progress dialog strings -->
+
+<!ENTITY UpgradeProgressDlg.Title "Stahování nové verze">
+<!ENTITY UpgradeProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY UpgradeProgressDlg.Cancel "Storno">
+<!ENTITY UpgradeProgressDlg.AbortDownload "Opravdu chcete ukončit stahování nové verze?">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeProgressDlg.dtd">
+%englishFallbackDTD;

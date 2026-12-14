@@ -1,0 +1,18 @@
+﻿<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Uue versiooni allalaadimine">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Kas olete kindel, et soovite katkestada uue versiooni allalaadimise?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Käimas">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s-i pakett on juba installitud. Kas soovite installida uuesti?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ töötab hetkel &#37;s-i LSP abiga. Kui te valite jätkamise variandi, siis ICQ desinstallib &#37;s-i. Kas soovite jätkata? ">
+<!ENTITY InstallPackage.DownloadingUpdates	"Värskenduste allalaadimine...">
+<!ENTITY InstallPackage.DownloadToolBar		"Tööriistariba allalaadimine...">
+<!ENTITY InstallPackage.Completed			"Installimine lõpuni viidud">
+<!ENTITY InstallPackage.RestartNeededMessage "Muutuste rakendamiseks tuleb ICQ taaskäivitada. Kas soovite ICQ taaskäivitada praegu? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Paketiinstalleerija avastas vea. Pakett eemaldatakse.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

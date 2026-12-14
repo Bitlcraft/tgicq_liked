@@ -1,0 +1,12 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"Installera ICQ-paket">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Vad vill du installera med &#37;s-paketet?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Gör &#37;s till förvald sökmotor">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Gör &#37;s till förvald hemsida">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Installera &#37;s-verktygsfält">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

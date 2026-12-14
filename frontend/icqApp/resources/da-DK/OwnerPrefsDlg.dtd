@@ -1,0 +1,303 @@
+<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Indstillinger">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"minutter">
+<!ENTITY ownerPrefsDlg.setPerContact						"Sæt pr. kontakt">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"Dine specielle kontaktindstillinger nulstilles. Er du sikker på, at du ønsker at fortsætte?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"For at anvende ændringerne skal ICQ genstartes. Ønsker du at genstarte ICQ nu?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"For at anvende ændringerne skal ICQ genstartes. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"Du skal indtaste et nummer.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"Nummeret &#37;d er ugyldigt.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Generelt">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"Åbn ICQ ved opstart">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"o">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Vis 'Velkomstskærm', når ICQ starter">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"n">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"Vis altid ICQ øverst">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"a">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Kontaktliste">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"i">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Vis mini-profil over mine kontakter">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"m">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Husk min søge-historik på internettet">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"s">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"Når jeg dobbeltklikker på kontaktlisten">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"d">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Åbn en meddelelse">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"l">
+<!ENTITY ownerPrefsDlg.general.startACall					"Start et opkald">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"t">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Status-indstillinger">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"u">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"Vis mig som &quot;ikke til stede&quot;, når jeg er inaktiv">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"V">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"Vis mig som &quot;Intet svar&quot;, når jeg er inaktiv">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"g">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"Vis mig som &quot;Optaget&quot;, når jeg kører fuldskærmsprogrammer">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"p">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Bloker bakkebeskeder og afvis automatisk invitationer, når jeg er registreret som 'Optaget'">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"B">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Videresend meddelelser til min mobiltelefon, når jeg er &quot;Ikke til stede&quot; eller offline">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "f">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Skift nummer">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Aktiver Boss Mode vha.">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"h">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Temaer">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Vælg tema:">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"Flere temaer">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"Flere temaer (Alt+T)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"t">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Sprog">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"S">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Vælg sprog:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"Flere sprog">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"Flere sprog (Alt+L)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"l">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Lyde">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"d">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Vælg lydindstilling:">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Vælg lyde:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"Flere lyde">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"Flere lyde (Alt+F)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"f">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Standardtema">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"n">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Meddelelser">
+<!ENTITY ownerPrefsDlg.notifications.show					"Vis meddelelser, når:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"meddelelsesvinduet ikke er åbent">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"meddelelsesvinduet er åbent, men ikke vist øverst">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"e">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"jeg får en meddelelse">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"m">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"jeg får en meddelelse fra brugere, der ikke er på min liste">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"n">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"nogen ringer til mig">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"t">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"nogen tilføjer mig">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"l">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"jeg modtager filer">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"f">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"jeg inviteres til Xtraz">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"jeg modtager info-alarmer">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"a">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Vis meddelelser, når en kontakt:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"Går online">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"i">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"Går offline">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"G">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Ikke læst oversigt">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Vis ikke læst oversigt:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Kontaktlisteindikationer">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Vis indikator, når jeg får kontaktopdateringer">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"Når jeg logger på ICQ">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"j">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"Når jeg vender tilbage fra 'Ikke til stede', 'Intet svar', 'Optaget'">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"r">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Påmind mig hver">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"v">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Meddelelsesdisplay">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Vis følelsesikoner">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"n">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Vis specielle følelsesikoner">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"e">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"Afspil automatisk tZers">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Tilsidesæt kontakternes meddelelsesindstillinger">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"T">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Vis tidsstempel for hver meddelelse">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"V">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Gruppemeddelelser der blev afsendt eller modtaget på samme tidspunkt">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"p">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Generelt">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Vis samtaler:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"I samme vindue">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"s">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"I separate vinduer">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"a">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Filer">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Accepter automatisk filer fra mine kontakter">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"F">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Fortsæt filoverførslen, når jeg afslutter samtalen">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"o">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Gem filer i:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Gem filer i en bestemt kontakt-mappe">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"b">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Speciel mappe">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "c">
+<!ENTITY ownerPrefsDlg.message.browse						"Gennemse">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Gennemse (Alt+G)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"G">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"Historik">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Vedligeholdelses-historik">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Gem historik">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "e">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"Kontakter, der ikke er på min liste">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"n">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Gem historik for:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Tekstmeddelelser (IM, SMS &amp; tZers)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"k">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Opkald">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"O">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Xtra-invitationer">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"X">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Filer">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"i">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Info-alarmer">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"a">
+<!ENTITY ownerPrefsDlg.history.other						"Andet">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"d">
+<!ENTITY ownerPrefsDlg.history.chat							"Chat">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"h">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Gem historik for:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 uge">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 måned">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 måneder">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 måneder">
+<!ENTITY ownerPrefsDlg.history.Forever						"Altid">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Dan vedligeholdelses-historik nu!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Dan vedligeholdelses-historik nu! (Alt+G)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"g">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Mind mig om at udføre vedligeholdelse">
+<!ENTITY ownerPrefsDlg.history.every						"Hver">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"v">
+<!ENTITY ownerPrefsDlg.history.months						"måneder">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Private indstillinger">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Accepter kun meddelelser fra kontakter">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"e">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Accepter ikke meddelelser fra internetbrugere">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"p">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Accepter kun opkald fra kontakter">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"c">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Tillad at andre ser, hvor lang tid jeg har været inaktiv">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"s">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Giv besked til andre, når jeg afslutter en samtale">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"n">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Del min status med ICQ og internetbrugere">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"d">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Min private profil">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Lav">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- Del mine oplysninger med alle">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Mellem">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- Del min telefon og e-mail med kontakter">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- Del resten af mine oplysninger med alle">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Høj">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Del kun mine oplysninger med mine kontakter">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Spam-kontrol">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Spørg mig, før der vises meddelelser fra personer, jeg ikke kender">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"g">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"Aktiver ICQ Anti-Spam for at filtrere spam-meddelelser">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"A">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Adgangskode">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Skift adgangskode">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Skift adgangskode (Alt+F)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"f">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"SMS-signatur">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"PC-2-telefon">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Skift signatur:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Standard-signatur">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Standard-signatur (Alt+S)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"S">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Vis signatur:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Indstilling af forbindelse">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Automatisk indstilling af forbindelse">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"e">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Manuel indstilling">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"i">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"ICQ-server:">
+<!ENTITY ownerPrefsDlg.connection.host						"Vært:">
+<!ENTITY ownerPrefsDlg.connection.port						"Port:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Definer din proxy-server:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Ingen">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Godkendelse nødvendig:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"n">
+<!ENTITY ownerPrefsDlg.connection.userName					"Brugernavn:">
+<!ENTITY ownerPrefsDlg.connection.password					"Adgangskode:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Gendan standardindstillinger">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Gendan standardindstillinger (Alt+G)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"G">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Indtast en gyldig server-adresse.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Indtast et gyldigt port-nummer.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Private lister">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Mine kontakter:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Bloker">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Usynlig">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Synlig">
+<!ENTITY ownerPrefsDlg.lists.notInList				"Kontakter, der ikke er på min liste:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Tilføj kontakt">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Klik her for at tilføje en kontakt, der ikke er på din kontaktliste til en af dine private lister (Alt+A)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"a">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"Denne kontakt findes allerede på din kontaktliste.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Avanceret meddelelses-indstilling">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Vis automatisk internetlinks som hyperlinks">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"e">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Vis kun den sidste">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"n">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"meddelelser om en samtale">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Afslut samtalen efter afsendelse af en meddelelse">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"l">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Åbn og minimer modtagne meddelelser">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"m">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Send en meddelelse ved at trykke på Enter">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"d">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Konverter altid teksten til Zlango">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"Aktiver Top Searches Service">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"S">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Pakker">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Afinstaller pakker">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"A">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Afinstaller pakker (Alt+A)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"For at anvende ændringerne skal ICQ genstartes. Ønsker du at genstarte ICQ nu? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Tastatur">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Aktiver tastaturgenveje">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"k">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Generelt">
+<!ENTITY OwnerPrefsDlg.Skin				"Tilpas Min ICQ">
+<!ENTITY OwnerPrefsDlg.Notifications	"Meddelelser">
+<!ENTITY OwnerPrefsDlg.Message			"Meddelelser &amp; Filer">
+<!ENTITY OwnerPrefsDlg.History			"Historik">
+<!ENTITY OwnerPrefsDlg.Privacy			"Privat">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS &amp; Telefon">
+<!ENTITY OwnerPrefsDlg.Connection		"Forbindelse">
+<!ENTITY OwnerPrefsDlg.Lists			"Private lister">
+<!ENTITY OwnerPrefsDlg.Advanced			"Avanceret">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Brugertilpasning">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Privat &amp; Sikkerhed">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Avanceret">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

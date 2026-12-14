@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "Avaa ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "A">
+<!ENTITY trayPopupMenu.minimize "Pienennä">
+  <!ENTITY trayPopupMenu.minimize_accessKey "P">
+<!ENTITY trayPopupMenu.signIn "Kirjaudu sisään">
+  <!ENTITY trayPopupMenu.signIn_accessKey "K">
+<!ENTITY trayPopupMenu.signOut "Kirjaudu ulos ">
+  <!ENTITY trayPopupMenu.signOut_accessKey "j">
+<!ENTITY trayPopupMenu.exit "Poistu">
+<!ENTITY trayPopupMenu.open "Avaa">
+<!ENTITY trayPopupMenu.accept "Hyväksy">
+<!ENTITY trayPopupMenu.decline "Kieltäydy">
+<!ENTITY trayPopupMenu.openAll "Avaa kaikki">
+<!ENTITY trayPopupMenu.discard "Hylkää">
+<!ENTITY trayPopupMenu.discardAll "Hylkää kaikki">
+<!ENTITY TrayIcon.OpenMessage "Avaa viesti">
+<!ENTITY TrayIcon.DiscardMessage "Hylkää viesti">
+<!ENTITY trayPopupMenu.statusMenu "Muuta Oma status">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "O">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Lukematon viesti">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d lukematonta viestiä">
+
+<!ENTITY TrayIcon.LoginTooltip "Kirjaudu sisään ICQ:hun">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - Online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Poissa">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Varattu">
+<!ENTITY TrayIcon.NaTooltip "ICQ - Ei tavattavissa">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Seuraa minua">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s lähetti sinulle jotain">
+<!ENTITY TrayIcon.ConnectingTooltip "Kirjaudutaan sisään...">
+<!ENTITY TrayIcon.StandbyTooltip "Valmiustilassa......">
+<!ENTITY TrayIcon.WaitingTooltip "Yhdistetään uudelleen... ">
+<!ENTITY TrayIcon.BirthdayTooltip "Henkilöllä &#37;s on syntymäpäivä">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Näkymätön">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

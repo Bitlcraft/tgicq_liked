@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- 
+Filename: SmallWindow.style.box 
+This file contain all the small windows styles and size define.
+New Boxely Standard.. Author: Sami Asby Ver 1.001(ICQ 6 Beta)
+-->
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+		<!-- ====================================== content\MUICore\AddSMSContactDlg.box -->
+		<style id="sAddSmsCD" width="400" height="200" minWidth="400" minHeight="200"/>
+		<style id="sAddSmsCD_1" padding="5"/>
+		<style id="sAddSmsCD_2" hAlign="center"/>
+		<style id="sAddSmsCD_2_1" minWidth="100"/>
+		
+		
+		<!-- ====================================== content\MUICore\DeleteGroupDlg.box -->
+		<style id="sDelGDlg" width="300" height="auto"/>
+		<style id="sDelGDlg_1" minHeight="120" layer="stack" flex="1"/>
+		<style id="sDelGDlg_1_1" hspace="10"  padding="15 0 0 10"/>
+		<style id="sDelGDlg_1_2" width="100%" padding="10 0 0 10" />
+		<style id="sDelGDlg_1_2_1" padding="10 0 0 10"/>
+		<style id="sDelGDlg_1_2_1_1" minWidth="120" maxWidth="120" maxHeight="20" height="20" />
+		<style id="sDelGDlg_1_3" hspace="10" hAlign="center" paddingTop="7"/>
+		<style id="sDelGDlg_1_3_1" minWidth="45"/>
+
+
+		<!-- ====================================== content\MUICore\IcqDevilsDlg.box -->
+		<style id="sIcqDevilsDlg" width="640" height="480" minWidth="640" minHeight="480"/>
+		<style id="sIcqDevilsDlg_1" width="550" height="430"/>
+		
+		
+		<!-- ====================================== content\MUICore\LoginDlg.box -->
+		<style id="sLoginDlg" width="220" height="550" minWidth="220" minHeight="550"/>
+		
+		
+		
+		
+		
+</library>

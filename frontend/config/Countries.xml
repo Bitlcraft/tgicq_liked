@@ -1,0 +1,253 @@
+<r>
+	<fs>
+		<f name="Code" type="int" alias="c" index="true" />
+		<f name="Region" type="int" alias="r" />
+		<f name="Type" type="int" alias="t" />
+		<f name="Description" type="string" alias="d" localize="true" sortIndex="true"/>
+		<f name="Id" type="string" alias="i" />
+	</fs>
+	<is>
+		<i c="0" r="0" t="3" d=" Not specified" i=""/>
+		<i c="1" r="1" t="3" d="USA" i="us" />
+		<i c="101" r="1" t="3" d="Anguilla" i="ai" />		
+		<i c="1021" r="1" t="3" d="Antigua and Barbuda" i="ag" />
+		<i c="103" r="1" t="3" d="Bahamas" i="bs" />
+		<i c="104" r="1" t="3" d="Barbados" i="bb" />
+		<i c="105" r="1" t="3" d="Bermuda" i="bm" />
+		<i c="106" r="1" t="3" d="British Virgin Islands" i="vg" />
+		<i c="107" r="1" t="3" d="Canada" i="ca" />
+		<i c="108" r="1" t="3" d="Cayman Islands" i="xx"/>
+		<i c="109" r="1" t="3" d="Dominica" i="dm" />
+		<i c="110" r="1" t="3" d="Dominican Republic" i="do" />
+		<i c="111" r="1" t="3" d="Grenada" i="gd" />
+		<i c="112" r="1" t="3" d="Jamaica" i="jm" />
+		<i c="113" r="1" t="3" d="Montserrat" i="ms" />
+		<i c="114" r="1" t="6" d="Nevis" i="kn" />
+		<i c="115" r="1" t="6" d="St. Kitts" i="kn" />
+		<i c="1141" r="1" t="3" d="Saint Kitts and Nevis" i="kn" />
+		<i c="116" r="1" t="3" d="St. Vincent and the Grenadines" i="vc" />
+		<i c="117" r="1" t="3" d="Trinidad and Tobago" i="tt" />
+		<i c="118" r="1" t="3" d="Turks and Caicos Islands" i="tc" />
+		<i c="120" r="1" t="6" d="Barbuda" i="xx"/>
+		<i c="121" r="1" t="3" d="Puerto Rico, Common Wealth of" i="pr" />
+		<i c="122" r="1" t="3" d="Saint Lucia" i="lc" />
+		<i c="123" r="1" t="3" d="Virgin Islands of the United States" i="vi" />
+		<i c="178" r="1" t="3" d="Canary Islands" i="xx"/>
+		<i c="20" r="20" t="3" d="Egypt" i="eg" />
+		<i c="212" r="212" t="3" d="Morocco" i="ma" />
+		<i c="213" r="213" t="3" d="Algeria" i="dz" />
+		<i c="216" r="216" t="3" d="Tunisia" i="tn" />
+		<i c="218" r="218" t="3" d="Libyan Arab Jamahiriya" i="ly"/>
+		<i c="220" r="220" t="3" d="Gambia" i="gm" />
+		<i c="221" r="221" t="3" d="Senegal" i="sn" />
+		<i c="222" r="222" t="3" d="Mauritania" i="mr" />
+		<i c="223" r="223" t="3" d="Mali" i="ml" />
+		<i c="224" r="224" t="3" d="Guinea" i="gw" />
+		<i c="226" r="226" t="3" d="Burkina Faso" i="bf"/>
+		<i c="227" r="227" t="3" d="Niger" i="ne"/>
+		<i c="228" r="228" t="3" d="Togo" i="tg" />
+		<i c="229" r="229" t="3" d="Benin" i="bj" />
+		<i c="230" r="230" t="3" d="Mauritius" i="mu" />
+		<i c="231" r="231" t="3" d="Liberia" i="lr" />
+		<i c="232" r="232" t="3" d="Sierra Leone" i="sl" />
+		<i c="233" r="233" t="3" d="Ghana" i="gh" />
+		<i c="234" r="234" t="3" d="Nigeria" i="ng" />
+		<i c="235" r="235" t="3" d="Chad" i="td" />
+		<i c="236" r="236" t="3" d="Central African Republic" i="cf" />
+		<i c="237" r="237" t="3" d="Cameroon" i="cm" />
+		<i c="238" r="238" t="3" d="Cape Verde Islands" i="cv" />
+		<i c="240" r="240" t="3" d="Equatorial Guinea" i="gq" />
+		<i c="241" r="241" t="3" d="Gabon" i="ga" />
+		<i c="242" r="242" t="3" d="Congo, (Republic of the)" i="cd"/>
+		<i c="243" r="243" t="3" d="Congo, Democratic Republic of (Zaire)" i="cd"/>
+		<i c="244" r="244" t="3" d="Angola" i="ao" />
+		<i c="246" r="246" t="3" d="Diego Garcia" i="xx"/>
+		<i c="247" r="247" t="3" d="Ascension Island" i="xx"/>
+		<i c="248" r="248" t="3" d="Seychelles" i="sc" />
+		<i c="249" r="249" t="3" d="Sudan" i="sd" />
+		<i c="250" r="250" t="3" d="Rwanda" i="rw" />
+		<i c="251" r="251" t="3" d="Ethiopia" i="et" />
+		<i c="252" r="252" t="3" d="Somalia" i="so" />
+		<i c="253" r="253" t="3" d="Djibouti" i="dj" />
+		<i c="254" r="254" t="3" d="Kenya" i="ke" />
+		<i c="255" r="255" t="3" d="Tanzania, United Republic of" i="tz" />
+		<i c="256" r="256" t="3" d="Uganda" i="ug" />
+		<i c="257" r="257" t="3" d="Burundi" i="bi" />
+		<i c="258" r="258" t="3" d="Mozambique" i="mz" />
+		<i c="260" r="260" t="3" d="Zambia" i="zm" />
+		<i c="261" r="261" t="3" d="Madagascar" i="mg" />
+		<i c="262" r="262" t="3" d="Reunion Island" i="re" />
+		<i c="263" r="263" t="3" d="Zimbabwe" i="zw" />
+		<i c="264" r="264" t="3" d="Namibia" i="na" />
+		<i c="265" r="265" t="3" d="Malawi" i="mw" />
+		<i c="266" r="266" t="3" d="Lesotho" i="ls" />
+		<i c="267" r="267" t="3" d="Botswana" i="bw" />
+		<i c="268" r="268" t="3" d="Swaziland" i="sz" />
+		<i c="269" r="269" t="3" d="Mayotte Island" i="yt" />
+		<i c="2691" r="269" t="3" d="Comoros" i="km" />
+		<i c="27" r="27" t="3" d="South Africa" i="za" />
+		<i c="291" r="291" t="3" d="Eritrea" i="er" />
+		<i c="297" r="297" t="3" d="Aruba" i="aw" />
+		<i c="298" r="298" t="3" d="Faeroe Islands" i="xx"/>
+		<i c="299" r="299" t="3" d="Greenland" i="gl" />
+		<i c="30" r="30" t="3" d="Greece" i="gr" />
+		<i c="31" r="31" t="3" d="Netherlands" i="nl" />
+		<i c="32" r="32" t="3" d="Belgium" i="be" />
+		<i c="33" r="33" t="3" d="France" i="fr" />
+		<i c="34" r="34" t="3" d="Spain" i="es" />
+		<i c="350" r="350" t="3" d="Gibraltar" i="gi" />
+		<i c="351" r="351" t="3" d="Portugal" i="pt" />
+		<i c="352" r="352" t="3" d="Luxembourg" i="lu" />
+		<i c="353" r="353" t="3" d="Ireland" i="ie" />
+		<i c="354" r="354" t="3" d="Iceland" i="is" />
+		<i c="355" r="355" t="3" d="Albania" i="al" />
+		<i c="356" r="356" t="3" d="Malta" i="mt" />
+		<i c="357" r="357" t="3" d="Cyprus" i="cy" />
+		<i c="358" r="358" t="3" d="Finland" i="fi" />
+		<i c="359" r="359" t="3" d="Bulgaria" i="bg" />
+		<i c="36" r="36" t="3" d="Hungary" i="hu" />
+		<i c="370" r="370" t="3" d="Lithuania" i="lt" />
+		<i c="371" r="371" t="3" d="Latvia" i="lv" />
+		<i c="372" r="372" t="3" d="Estonia" i="ee" />
+		<i c="373" r="373" t="3" d="Moldova, Republic of" i="md" />
+		<i c="374" r="374" t="3" d="Armenia" i="am" />
+		<i c="375" r="375" t="3" d="Belarus" i="by" />
+		<i c="376" r="376" t="3" d="Andorra" i="ad" />
+		<i c="377" r="377" t="3" d="Monaco" i="mc" />
+		<i c="378" r="378" t="3" d="San Marino" i="sm" />
+		<i c="379" r="39" t="3" d="Vatican City" i="va" />
+		<i c="380" r="380" t="3" d="Ukraine" i="ua" />
+		<i c="381" r="381" t="6" d="Yugoslavia" i="xx"/>
+		<i c="385" r="385" t="3" d="Croatia" i="hr" />
+		<i c="386" r="386" t="3" d="Slovenia" i="si" />
+		<i c="387" r="387" t="3" d="Bosnia and Herzegovina" i="ba" />
+		<i c="39" r="39" t="3" d="Italy" i="it" />
+		<i c="40" r="40" t="3" d="Romania" i="ro" />
+		<i c="41" r="41" t="3" d="Switzerland" i="ch" />
+		<i c="4101" r="41" t="3" d="Liechtenstein" i="li" />
+		<i c="42" r="420" t="3" d="Czech Republic" i="cz" />
+		<i c="4201" r="421" t="3" d="Slovakia" i="sk" />
+		<i c="43" r="43" t="3" d="Austria" i="at" />
+		<i c="44" r="44" t="3" d="United Kingdom" i="uk" />
+		<i c="441" r="44" t="6" d="Wales" i="xx"/>
+		<i c="442" r="44" t="6" d="Scotland" i="xx"/>
+		<i c="45" r="45" t="3" d="Denmark" i="dk" />
+		<i c="46" r="46" t="3" d="Sweden" i="se" />
+		<i c="47" r="47" t="3" d="Norway" i="no" />
+		<i c="48" r="48" t="3" d="Poland" i="pl" />
+		<i c="49" r="49" t="3" d="Germany" i="de" />
+		<i c="500" r="500" t="3" d="Falkland Islands" i="fk" />
+		<i c="501" r="501" t="3" d="Belize" i="bz" />
+		<i c="502" r="502" t="3" d="Guatemala" i="gt" />
+		<i c="503" r="503" t="3" d="El Salvador" i="sv" />
+		<i c="504" r="504" t="3" d="Honduras" i="hn" />
+		<i c="505" r="505" t="3" d="Nicaragua" i="ni" />
+		<i c="506" r="506" t="3" d="Costa Rica" i="cr"/>
+		<i c="507" r="507" t="3" d="Panama" i="pa" />
+		<i c="509" r="509" t="3" d="Haiti" i="ht" />
+		<i c="51" r="51" t="3" d="Peru" i="pe" />
+		<i c="52" r="52" t="3" d="Mexico" i="mx" />
+		<i c="53" r="53" t="3" d="Cuba" i="cu" />
+		<i c="54" r="54" t="3" d="Argentina" i="ar" />
+		<i c="55" r="55" t="3" d="Brazil" i="br" />
+		<i c="56" r="56" t="3" d="Chile, Republic of" i="cl" />
+		<i c="57" r="57" t="3" d="Colombia" i="co" />
+		<i c="58" r="58" t="3" d="Venezuela" i="ve" />
+		<i c="590" r="590" t="3" d="Guadeloupe" i="gp" />
+		<i c="5901" r="590" t="6" d="French Antilles" i="xx"/>
+		<i c="5902" r="590" t="3" d="Antilles" i="xx"/>
+		<i c="591" r="591" t="3" d="Bolivia" i="bo" />
+		<i c="592" r="592" t="3" d="Guyana" i="gy" />
+		<i c="593" r="593" t="3" d="Ecuador" i="ec" />
+		<i c="594" r="594" t="3" d="French Guiana" i="gf" />
+		<i c="595" r="595" t="3" d="Paraguay" i="py" />
+		<i c="596" r="596" t="3" d="Martinique" i="mq" />
+		<i c="597" r="597" t="3" d="Suriname" i="sr" />
+		<i c="598" r="598" t="3" d="Uruguay" i="uy" />
+		<i c="599" r="599" t="3" d="Netherlands Antilles" i="an" />
+		<i c="60" r="60" t="3" d="Malaysia" i="my" />
+		<i c="61" r="61" t="3" d="Australia" i="au" />
+		<i c="6102" r="61" t="3" d="Cocos (Keeling) Islands" i="cc" />
+		<i c="62" r="62" t="3" d="Indonesia" i="id" />
+		<i c="63" r="63" t="3" d="Philippines" i="ph" />
+		<i c="64" r="64" t="3" d="New Zealand" i="nz" />
+		<i c="65" r="65" t="3" d="Singapore" i="sg" />
+		<i c="66" r="66" t="3" d="Thailand" i="th" />
+		<i c="670" r="670" t="3" d="Saipan Island" i="xx"/>
+		<i c="6701" r="670" t="3" d="Rota Island" i="xx"/>
+		<i c="6702" r="670" t="3" d="Tinian Island" i="xx"/>
+		<i c="671" r="671" t="3" d="Guam, US Territory of" i="gu" />
+		<i c="672" r="672" t="3" d="Christmas Island" i="cx" />
+		<i c="6722" r="672" t="3" d="Norfolk Island" i="nf" />
+		<i c="673" r="673" t="3" d="Brunei" i="bn" />
+		<i c="674" r="674" t="3" d="Nauru" i="nr" />
+		<i c="675" r="675" t="3" d="Papua New Guinea" i="pg" />
+		<i c="676" r="676" t="3" d="Tonga" i="to" />
+		<i c="677" r="677" t="3" d="Solomon Islands" i="sb" />
+		<i c="678" r="678" t="3" d="Vanuatu" i="vu" />
+		<i c="679" r="679" t="3" d="Fiji" i="fj" />
+		<i c="680" r="680" t="3" d="Palau" i="pw" />
+		<i c="681" r="681" t="3" d="Wallis and Futuna Islands" i="wf" />
+		<i c="682" r="682" t="3" d="Cook Islands" i="ck"/>
+		<i c="683" r="683" t="3" d="Niue" i="nu" />
+		<i c="684" r="684" t="3" d="Samoa" i="ws" />
+		<i c="685" r="685" t="3" d="Western Samoa" i="xx"/>
+		<i c="686" r="686" t="3" d="Kiribati" i="ki" />
+		<i c="687" r="687" t="3" d="New Caledonia" i="nc" />
+		<i c="688" r="688" t="3" d="Tuvalu" i="tv" />
+		<i c="689" r="689" t="3" d="French Polynesia" i="pf" />
+		<i c="690" r="690" t="3" d="Tokelau" i="tk" />
+		<i c="691" r="691" t="3" d="Micronesia, Federated States of" i="fm" />
+		<i c="692" r="692" t="3" d="Marshall Islands" i="mh" />
+		<i c="7" r="7" t="3" d="Russia" i="ru" />
+		<i c="705" r="7" t="3" d="Kazakhstan" i="kz" />
+		<i c="706" r="7" t="3" d="Kyrgyzstan" i="kg" />
+		<i c="708" r="7" t="3" d="Tajikistan" i="tj" />
+		<i c="709" r="993" t="3" d="Turkmenistan" i="tm" />
+		<i c="711" r="998" t="3" d="Uzbekistan" i="uz" />
+		<i c="81" r="81" t="3" d="Japan" i="jp" />
+		<i c="82" r="82" t="3" d="Korea (South Korea), Republic of"  i="kr"/>
+		<i c="84" r="84" t="3" d="Viet Nam" i="vn"/>
+		<i c="852" r="852" t="3" d="Hong Kong" i="hk" />
+		<i c="853" r="853" t="3" d="Macau" i="mo" />
+		<i c="855" r="855" t="3" d="Cambodia" i="kh" />
+		<i c="86" r="86" t="3" d="China" i="cn" />
+		<i c="880" r="880" t="3" d="Bangladesh" i="bd" />
+		<i c="886" r="886" t="3" d="Taiwan" i="tw" />
+		<i c="90" r="90" t="3" d="Turkey" i="tr" />
+		<i c="91" r="91" t="3" d="India" i="in" />
+		<i c="92" r="92" t="3" d="Pakistan" i="pk" />
+		<i c="93" r="93" t="3" d="Afghanistan" i="af" />
+		<i c="94" r="94" t="3" d="Sri Lanka" i="lk" />
+		<i c="95" r="95" t="3" d="Myanmar" i="mm" />
+		<i c="960" r="960" t="3" d="Maldives" i="mv" />
+		<i c="961" r="961" t="3" d="Lebanon" i="lb" />
+		<i c="962" r="962" t="3" d="Jordan" i="jo" />
+		<i c="963" r="963" t="3" d="Syrian Arab Republic" i="sy" />
+		<i c="964" r="964" t="3" d="Iraq" i="iq" />
+		<i c="965" r="965" t="3" d="Kuwait" i="kw" />
+		<i c="966" r="966" t="3" d="Saudi Arabia" i="sa" />
+		<i c="967" r="967" t="3" d="Yemen" i="ye" />
+		<i c="968" r="968" t="3" d="Oman" i="om" />
+		<i c="971" r="971" t="3" d="United Arab Emirates" i="ae" />
+		<i c="972" r="972" t="3" d="Israel" i="il" />
+		<i c="973" r="973" t="3" d="Bahrain" i="bh" />
+		<i c="974" r="974" t="3" d="Qatar" i="qa" />
+		<i c="975" r="975" t="3" d="Bhutan" i="bt" />
+		<i c="976" r="976" t="3" d="Mongolia" i="mn" />
+		<i c="977" r="977" t="3" d="Nepal" i="np" />
+		<i c="98" r="98" t="3" d="Iran (Islamic Republic of)" i="ir" />
+		<i c="994" r="994" t="3" d="Azerbaijan" i="az" />
+		<i c="995" r="995" t="3" d="Georgia" i="ge" />		
+		<i c="225" r="225" t="3" d="Cote d'Ivoire" i="ci" />
+		<i c="239" r="239" t="3" d="Sao Tome &amp; Principe" i="st" />
+		<i c="245" r="245" t="3" d="Guinea-Bissau" i="gn"/>
+		<i c="290" r="290" t="3" d="St. Helena" i="sh" />
+		<i c="3811" r="381" t="3" d="Yugoslavia - Serbia" i="xx"/>
+		<i c="382" r="381" t="3" d="Yugoslavia - Montenegro" i="cs" />
+		<i c="389" r="389" t="3" d="Macedonia (F.Y.R.O.M.)" i="mk" />
+		<i c="508" r="508" t="3" d="St. Pierre and Miquelon" i="pm" />		
+		<i c="850" r="850" t="3" d="Korea (North Korea), Democratic People's Republic of"  i="kp"/>
+		<i c="856" r="856" t="3" d="Lao People's Democratic Republic" i="la" />
+	</is>
+</r>

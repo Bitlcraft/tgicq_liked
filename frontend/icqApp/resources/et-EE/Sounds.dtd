@@ -1,0 +1,53 @@
+﻿<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Vaike">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Kõik helid">
+  <!ENTITY SoundMode.All_accessKey						"K">
+<!ENTITY SoundMode.Standard					"Standartne">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Hääletu">
+  <!ENTITY SoundMode.Silent_accessKey					"H">
+<!ENTITY SoundMode.Custom					"Kohandatud">
+  <!ENTITY SoundMode.Custom_accessKey					"o">
+<!ENTITY SoundMode.None						"Ei ükski">
+<!ENTITY SoundMode.None_accessKey						"E">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Onlaini teavitus">
+<!ENTITY SoundAlias.ContactSignOut			"Offlaini teavitus">
+<!ENTITY SoundAlias.ContactAdded			"Lisan kontakti">
+<!ENTITY SoundAlias.AddedByContact			"Te olete lisatud">
+<!ENTITY SoundAlias.IncomingIM				"Võtan sõnumi vastu ">
+<!ENTITY SoundAlias.IncomingSMS				"Võtan SMS-sõnumi vastu">
+<!ENTITY SoundAlias.IncomingChat			"Kutse vestlusele">
+<!ENTITY SoundAlias.IncomingTzer			"Võtan tZer-i vastu ">
+<!ENTITY SoundAlias.IncomingXtra			"Kutse Xtra-le">
+<!ENTITY SoundAlias.IncomingFile			"Võtan faili vastu">
+<!ENTITY SoundAlias.IncomingMail			"Võtan meilisõnumi vastu ">
+<!ENTITY SoundAlias.IncomingAlert			"Võtan info hoiatusi vastu">
+<!ENTITY SoundAlias.OutgoingIM				"Saadan sõnumi ">
+<!ENTITY SoundAlias.TypingIM				"Tipin">
+<!ENTITY SoundAlias.OutgoingSMS				"Saadan SMS-sõnumi">
+<!ENTITY SoundAlias.FileTransferDone		"Faili edastamine lõpuni viidud">
+<!ENTITY SoundAlias.FileTransferFailed		"Faili edastamine ebaõnnestus">
+<!ENTITY SoundAlias.UserSignIn				"Login sisse">
+<!ENTITY SoundAlias.UserSignOut				"Login välja">
+<!ENTITY SoundAlias.IncomingCall			"Telefonikõne">
+<!ENTITY SoundAlias.DigitsPressed			"Numbrilaud">
+<!ENTITY SoundAlias.CallRinging				"Kutsub...">
+<!ENTITY SoundAlias.CallBusy				"Kõne kinni">
+<!ENTITY SoundAlias.CallWaiting				"Kõne ootel">
+<!ENTITY SoundAlias.CallOnHold				"Kõne peatatud">
+<!ENTITY SoundAlias.CallHangup				"Kõne lõpetatud">
+<!ENTITY SoundAlias.CallError				"Kõne viga">
+<!ENTITY SoundAlias.System					"Üldine viga">
+<!ENTITY SoundAlias.BirthdayReminder		"Sünnipäeva meeldetuletus">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Numbrivalimisnupp vajutatud">
+<!ENTITY SoundAlias.CallConnected			"Kõne ühendatakse">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

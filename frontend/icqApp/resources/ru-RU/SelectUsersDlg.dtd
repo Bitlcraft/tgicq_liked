@@ -1,0 +1,11 @@
+﻿<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "Пригласить">
+<!ENTITY MultiChat.Select "Добавить">
+<!ENTITY MultiChat.Cancel "Отмена">
+<!ENTITY MultiChat.ClearAll "Очистить все">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SelectUsersDlg.dtd">
+%englishFallbackDTD;

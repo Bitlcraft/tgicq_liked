@@ -1,0 +1,44 @@
+﻿<!ENTITY BeenAddedMsgDlg.windowTitle "Te olete lisatud">
+<!ENTITY BeenAddedDlg.Header "&#37;s on teid lisanud oma kontaktide nimekirja">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profiil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Saada sõnum">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "m">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Mida ma peaksin tegema?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Lisa minu kontaktide nimekirja">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Lisa minu kontaktide nimekirja">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Näita minu olekut ühiskasutusega">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Blokeeri">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Blokeeri ja eemalda minu kontaktide nimekirjast">
+
+<!ENTITY BeenAddedDlg.Discard "Loobu">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Teavita spämmist">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;slisati teie kontaktide nimekirja">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s lisati teie blokeeritud kontaktide nimekirja">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Olete lisatud">
+<!ENTITY AuthorizationController.SelfAddedTitle "Olete lisatud">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s(&#37;s) on teid lisanud">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s(&#37;s) on teid lisanud">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Te lisasite e&#37;s-i">
+<!ENTITY AuthorizationController.IgnoredToaster "Te blokeerisite &#37;s-i">
+<!ENTITY AuthorizationController.DiscardToaster "Te loobusite &#37;s-st">
+
+<!ENTITY AuthorizationController.Add "Lisa">
+<!ENTITY AuthorizationController.Share "Jaga">
+<!ENTITY AuthorizationController.Accept "Lisa">
+<!ENTITY AuthorizationController.Ignore "Blokeeri">
+<!ENTITY AuthorizationController.Discard "Loobu">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

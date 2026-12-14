@@ -1,0 +1,62 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "אישור">
+  <!ENTITY common.dialog.ok_accessKey "א">
+
+<!ENTITY common.dialog.cancel "ביטול">
+  <!ENTITY common.dialog.cancel_accessKey "ב">
+
+<!ENTITY common.dialog.yes "כן">
+  <!ENTITY common.dialog.yes_accessKey "כ">
+
+<!ENTITY common.dialog.no "לא">
+  <!ENTITY common.dialog.no_accessKey "ל">
+
+<!ENTITY common.dialog.set "הגדר">
+  <!ENTITY common.dialog.set_accessKey "ג">
+
+<!ENTITY common.dialog.apply "החל">
+<!ENTITY common.dialog.apply_accessKey "ה">
+
+<!ENTITY ConnectAs.OnLine "מחובר">
+<!ENTITY ConnectAs.Away "לא נמצא">
+<!ENTITY ConnectAs.NotAvailable "לא זמין">
+<!ENTITY ConnectAs.Busy "עסוק">
+<!ENTITY ConnectAs.OffLine "נתק">
+<!ENTITY ConnectAs.Waiting "ממתין">
+<!ENTITY ConnectAs.Standby "המתן">
+<!ENTITY ConnectAs.NoConnection "נתק">
+<!ENTITY ConnectAs.Connecting "מקשר">
+<!ENTITY ConnectAs.AutoSMS "עקוב אחרי">
+<!ENTITY ConnectAs.AutoSmsPrompt "כל ההודעות יועברו למספר הטלפון הנייד הבא:">
+
+<!ENTITY ConnectInvisibility.NotActive "לא פעיל">
+<!ENTITY ConnectInvisibility.Active "פעיל">
+
+<!ENTITY ConnectMood.Standard "ברירת מחדל של ICQ">
+<!ENTITY ConnectMenu.MoodsMenu "סטטוסים אישיים">
+<!ENTITY ConnectMenu.VisibilityMenu "מצב בלתי נראה">
+<!ENTITY ConnectMenu.MoodsManager "מנהל הסטטוסים האישיים">
+
+<!ENTITY Error.PhoneDisabled "שיחות טלפון אינן זמינות בגירסת הביתא של ICQ 6.">
+
+<!ENTITY Authorization.ReRequestSent "בקשת סטטוס נשלחה אל &#37;s">
+
+<!-- Drag'ח'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "אינך יכול לשלוח קבצים לאיש קשר זה. איש קשר זה אינו מחובר או שהוא משתמש בגירסה שאינה תומכת בהעברת קבצים.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "הזן מספר טלפון חוקי:">
+
+<!ENTITY Time.OneMinute "1 דקה">
+<!ENTITY Time.Minutes "דקות">
+<!ENTITY Time.OneHour "1 שעה">
+<!ENTITY Time.Hours "שעות">
+<!ENTITY Time.OneDay "1 יום">
+<!ENTITY Time.Days "ימים">
+
+<!ENTITY ExternalCommand.OfflineUser "לא ניתן להשלים את הפעולה. עליך לבצע נוהל כניסה ל-ICQ.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

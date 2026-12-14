@@ -1,0 +1,22 @@
+﻿<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "E-mail szerkesztése">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "&#37;s módosítása erre:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Írj be egy e-mail címet:">
+<!ENTITY UpdateEmailDlg.EmailLabel "E-mail:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Nem adhatod meg kétszer ugyanazt az e-mail címet">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Feldolgozás...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Mégse">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Mégse">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "M">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

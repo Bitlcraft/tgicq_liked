@@ -1,0 +1,45 @@
+
+<!ENTITY AvSessionController.VoiceCall "Voice Call">
+<!ENTITY AvSessionController.VideoCall "Video Call">
+<!ENTITY AvSessionController.PhoneCall "Phone Call">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "You're already in call with &#37;s. Would you like to make a new call?">
+<!ENTITY AvSessionController.EndCallWarning "You're already in call with &#37;s. Would you like to end this call?">
+<!ENTITY AvSessionController.FatalError "The call failed. Retry call?">
+
+<!ENTITY AvSessionController.CallInitiated "Calling &#37;s...">
+<!ENTITY AvSessionController.CallReceived "&#37;s is calling...">
+<!ENTITY AvSessionController.CallWaiting "Call waiting from &#37;s...">
+<!ENTITY AvSessionController.CallConnecting "Connecting call with &#37;s...">
+<!ENTITY AvSessionController.CallConnected "You are talking to &#37;s">
+<!ENTITY AvSessionController.CallDisconnected "Your call with &#37;s ended &#37;s">
+<!ENTITY AvSessionController.CallRejected "&#37;s rejected your call">
+<!ENTITY AvSessionController.CallDeclined "You rejected a call from &#37;s">
+<!ENTITY AvSessionController.CallCanceled "You canceled a call with &#37;s">
+<!ENTITY AvSessionController.CallTimeout "Your call to &#37;s was not answered">
+<!ENTITY AvSessionController.CallBusy "&#37;s is busy and cannot answer your call">
+<!ENTITY AvSessionController.CallMissed "You missed a call from &#37;s">
+<!ENTITY AvSessionController.CallFailed "Your call with &#37;s failed">
+
+<!ENTITY AvSessionController.Call "Call Back">
+<!ENTITY AvSessionController.Retry "Redial">
+<!ENTITY AvSessionController.Accept "Answer">
+<!ENTITY AvSessionController.Reject "Reject">
+<!ENTITY AvSessionController.Switch "Switch">
+<!ENTITY AvSessionController.Cancel "Cancel">
+<!ENTITY AvSessionController.Hangup "Hang up">
+
+<!ENTITY AvSessionController.Call_AccelKey "C">
+<!ENTITY AvSessionController.Accept_AccelKey "A">
+<!ENTITY AvSessionController.Reject_AccelKey "R">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "H">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + C">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + A">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + R">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + H">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s at &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Please specify the number you wish to call">

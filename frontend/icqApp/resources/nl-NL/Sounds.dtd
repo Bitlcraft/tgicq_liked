@@ -1,0 +1,52 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Standaard">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Alle geluiden">
+  <!ENTITY SoundMode.All_accessKey						"A">
+<!ENTITY SoundMode.Standard					"Standaard">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Stil">
+  <!ENTITY SoundMode.Silent_accessKey					"t">
+<!ENTITY SoundMode.Custom					"Aangepast">
+  <!ENTITY SoundMode.Custom_accessKey					"n">
+<!ENTITY SoundMode.None						"Geen">
+<!ENTITY SoundMode.None_accessKey						"G">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Online melding">
+<!ENTITY SoundAlias.ContactSignOut			"Offline melding">
+<!ENTITY SoundAlias.ContactAdded			"Een contactpersoon toevoegen">
+<!ENTITY SoundAlias.AddedByContact			"U bent toegevoegd">
+<!ENTITY SoundAlias.IncomingIM				"Ontvangst bericht">
+<!ENTITY SoundAlias.IncomingSMS				"SMS-bericht wordt ontvangen">
+<!ENTITY SoundAlias.IncomingChat			"Uitnodiging om te chatten">
+<!ENTITY SoundAlias.IncomingTzer			"Ontvangst tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Uitnodiging voor Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Ontvangst bestand">
+<!ENTITY SoundAlias.IncomingMail			"E-mailbericht wordt ontvangen">
+<!ENTITY SoundAlias.IncomingAlert			"Ontvangst info-alarmen">
+<!ENTITY SoundAlias.OutgoingIM				"Verzending bericht">
+<!ENTITY SoundAlias.TypingIM				"Typen">
+<!ENTITY SoundAlias.OutgoingSMS				"Verzending SMS-bericht">
+<!ENTITY SoundAlias.FileTransferDone		"Bestandsoverdracht voltooid">
+<!ENTITY SoundAlias.FileTransferFailed		"Bestandsoverdracht mislukt">
+<!ENTITY SoundAlias.UserSignIn				"Aanmelden bezig">
+<!ENTITY SoundAlias.UserSignOut				"Afmelden bezig">
+<!ENTITY SoundAlias.IncomingCall			"Telefoonoproep">
+<!ENTITY SoundAlias.DigitsPressed			"Toetsenbord">
+<!ENTITY SoundAlias.CallRinging				"Belt...">
+<!ENTITY SoundAlias.CallBusy				"Oproep in gesprek">
+<!ENTITY SoundAlias.CallWaiting				"Oproepen in wachtrij plaatsen">
+<!ENTITY SoundAlias.CallOnHold				"Oproep gepauzeerd">
+<!ENTITY SoundAlias.CallHangup				"Oproep beëindigd">
+<!ENTITY SoundAlias.CallError				"Fout tijdens oproep">
+<!ENTITY SoundAlias.System					"Algemene fout">
+<!ENTITY SoundAlias.BirthdayReminder		"Herinnering aan verjaardag">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Belknop ingedrukt">
+<!ENTITY SoundAlias.CallConnected			"Verbinding wordt gemaakt">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

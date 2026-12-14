@@ -1,0 +1,19 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Edit Email">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Change &#37;s to:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Enter an email address:">
+<!ENTITY UpdateEmailDlg.EmailLabel "Email:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "You cannot enter the same email address twice">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Processing...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Cancel">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Cancel">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "C">
+
+

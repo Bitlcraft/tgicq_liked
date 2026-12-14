@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Fiók:">
+<!ENTITY loginDlg.passwordLabel "Jelszó:">
+
+<!ENTITY loginDlg.savePassword "Jelszó mentése">
+<!ENTITY loginDlg.savePassword_toolTip "Emlékezzen a jelszóra a következo indításkor">
+<!ENTITY loginDlg.savePassword_accessKey "E">
+<!ENTITY loginDlg.autoLogin "Automatikus bejelentkezés">
+<!ENTITY loginDlg.autoLogin_toolTip "Jelentkezzen be automatikusan a következo indításkor">
+<!ENTITY loginDlg.autoLogin_accessKey "J">
+<!ENTITY loginDlg.guest "Ne emlékezzen rám.">
+<!ENTITY loginDlg.guest_toolTip "Ne tárolja az adataim és az üzeneteim">
+<!ENTITY loginDlg.guest_accessKey "z">
+<!ENTITY loginDlg.startICQ "Megnyitás indításkor">
+<!ENTITY loginDlg.startICQ_toolTip "Induljon el az ICQ a Windows indításakor">
+<!ENTITY loginDlg.startICQ_accessKey "W">
+<!ENTITY loginDlg.connectAs "Bejelentkezés">
+<!ENTITY loginDlg.connectAs_toolTip "Bejelentkezés az ICQ-ba">
+<!ENTITY loginDlg.connectAs_accessKey "s">
+<!ENTITY loginDlg.cancel "Mégse">
+<!ENTITY loginDlg.cancel_toolTip "Mégse">
+<!ENTITY loginDlg.cancel_accessKey "M">
+
+<!ENTITY loginDlg.newAccount "Új fiók nyitása">
+<!ENTITY loginDlg.newAccount_toolTip "Ha még nincs ICQ-fiókod, kattints ide egy új fiók nyitásához.">
+<!ENTITY loginDlg.removeAccount_toolTip "Fiók eltávolítása">
+<!ENTITY loginDlg.retrievePassword "Elfelejtettem a jelszavam">
+<!ENTITY loginDlg.retrievePassword_toolTip "Kattints ide, ha elfelejtetted a fiókod adatait vagy jelszavát.">
+<!ENTITY loginDlg.ownerRemoved "A(z) &#37;s elem eltávolítása sikerült.">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Válassz egy ICQ-fiókot">
+<!ENTITY loginDlg.password_toolTip "Írd be a jelszavad">
+<!ENTITY loginDlg.loginStatus_toolTip "Válassz ki egy állapotot">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Elkészült a program új verziója. A bejelentkezéshez telepítened kell. Szeretnéd most telepíteni?">
+<!ENTITY LoginDlgError.EmptyPassword		"Írj be egy jelszót.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Válassz ki vagy írj be egy fiókot.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Érvényes fiókot válassz ki vagy írj be.">
+<!ENTITY LoginDlgError.InvalidPassword		"A fiók vagy a jelszó nem megfelelo.">
+<!ENTITY LoginDlgError.SignInFailed			"Valamibe hiba csúszott. Próbálj bejelentkezni újra.">
+
+<!ENTITY ConnectionStatus.Connecting		"Kapcsolás...">
+<!ENTITY ConnectionStatus.Challenging		"Kapcsolás...">
+<!ENTITY ConnectionStatus.Discovering		"Kapcsolás...">
+<!ENTITY ConnectionStatus.Validating		"Ellenorzés...">
+<!ENTITY ConnectionStatus.Transferring		"Indítás...">
+<!ENTITY ConnectionStatus.Negotiating		"Indítás...">
+<!ENTITY ConnectionStatus.Starting			"Indítás...">
+<!ENTITY ConnectionStatus.Online			"Partnerek betöltése...">
+<!ENTITY ConnectionStatus.Disconnected		"Nincs csatlakoztatva">
+<!ENTITY ConnectionStatus.Standby			"Készenléti állapot">
+<!ENTITY ConnectionStatus.Waiting			"Várakozás...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Újracsatlakozás: &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Újracsatlakozás: &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Adatok frissítése &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

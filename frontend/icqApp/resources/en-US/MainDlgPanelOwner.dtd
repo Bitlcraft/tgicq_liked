@@ -1,0 +1,10 @@
+<!ENTITY CLSuggest.SearchICQFor "Search ICQ for &#37;s">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Call &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Send SMS to &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Search the web for &#37;s">
+<!ENTITY CLSuggest.SuggestHistoryHeader "History">
+<!ENTITY CLSuggest.ClearHistory "Clear history">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz services coming up- game center, love, friendship, mobile and more.">

@@ -1,0 +1,55 @@
+<!ENTITY   137  "50-talet" >
+<!ENTITY   134  "60-talet" >
+<!ENTITY   135  "70-talet" >
+<!ENTITY   136  "80-talet" >
+<!ENTITY   100  "Konst" >
+<!ENTITY   128  "Astronomi" >
+<!ENTITY   147  "Ljud och bild" >
+<!ENTITY   125  "Affärer" >
+<!ENTITY   146  "Affärstjänster" >
+<!ENTITY   101  "Bilar" >
+<!ENTITY   102  "Kändisar" >
+<!ENTITY   130  "Kläder" >
+<!ENTITY   103  "Samlingar" >
+<!ENTITY   104  "Datorer" >
+<!ENTITY   105  "Kultur" >
+<!ENTITY   122  "Ekologi" >
+<!ENTITY   139  "Underhållning" >
+<!ENTITY   138  "Finans och företag" >
+<!ENTITY   106  "Motion" >
+<!ENTITY   142  "Hälsa och skönhet" >
+<!ENTITY   108  "Hobbies" >
+<!ENTITY   150  "Hemautomation" >
+<!ENTITY   144  "Hushållsprodukter" >
+<!ENTITY   107  "Spel" >
+<!ENTITY   124  "Myndigheter" >
+<!ENTITY   109  "ICQ - hjälp" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Livsstilar" >
+<!ENTITY   145  "Postorderkatalog" >
+<!ENTITY   143  "Media" >
+<!ENTITY   112  "Biofilm och TV" >
+<!ENTITY   113  "Musik" >
+<!ENTITY   126  "Mystik" >
+<!ENTITY   123  "Nyheter och media" >
+<!ENTITY   114  "Utomhus" >
+<!ENTITY   115  "Föräldraskap" >
+<!ENTITY   131  "Fester" >
+<!ENTITY   116  "Husdjur och vilda djur" >
+<!ENTITY   149  "Utgivning" >
+<!ENTITY   117  "Religion" >
+<!ENTITY   141  "Detaljhandel" >
+<!ENTITY   118  "Vetenskap" >
+<!ENTITY   119  "Färdigheter" >
+<!ENTITY   133  "Socialkunskap" >
+<!ENTITY   129  "Rymden" >
+<!ENTITY   148  "Elitidrott" >
+<!ENTITY   120  "Sport" >
+<!ENTITY   127  "Resor" >
+<!ENTITY   121  "Webbdesign" >
+<!ENTITY   132  "Kvinnor" >
+<!ENTITY   0  	" Ej specificerat" >
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

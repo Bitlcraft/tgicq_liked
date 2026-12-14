@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: MsgSessionDlg.style.box -->
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+<bitmap id="image.BeenAddedDlg.icon" src="../images/IcqMessageDlg/btnTextEffects.png"/>
+<bitmap id="image.BeenAddedMsgDlg.online" src="../images/status/status_avail.ico" />
+<bitmap id="image.BeenAddedMsgDlg.sendMsg" src="../images/Common/IcqIcons/SpecificIcons/AddUserDlg/sendMsg.png" />
+<bitmap id="image.BeenAddedMsgDlg.details" src="../images/Common/IcqIcons/SpecificIcons/AddUserDlg/userInfo.png" />
+<bitmap id="image.BeenAddedMsgDlg.icqDevil" src="../images/ContactList/Avatars/no_avatar.png"/>
+<style id="titleBox" width="330" margin="5 5 5 5" />
+<style id="userMsgStyle" height="40" width="240" flex="0" fontFamily="Tahoma" fontSize="11px" fontBold="false" textColor="#000000"/>
+<style id="statusIconStyle" width="16" height="16" marginRight="3"/>
+<style id="avatarStyle" width="58" height="65" stroke="#74B0B8" strokeWidth="2" />
+<style id="userBox" width="330" height="70" stroke="#9FD0D7" fill="url(#Brush.sGlbLinkAddUserORBeenAddDialogBG)" strokeWidth="1" justify="center" margin="5 5 10 5" padding="10 8 10 8" strokeCornerRadius="3" fillCornerRadius="3"/>
+<style id="actionBox" margin="5 10 5 5" />
+<style id="actionOptions" margin="0 10 15 10" />
+<style id="headerStyle" fontFamily="Tahoma" fontSize="11px" fontBold="true" textColor="url(#Brush.sGlbTitleBlue)" height="20" maxWidth="340" crop="right"/>
+<style id="actionTitle" fontFamily="Tahoma" fontSize="11px" fontBold="true" textColor="url(#Brush.sGlbTitleBlue)" marginLeft="5" maxWidth="340" crop="right"/>
+<style id="txtButton" cursor="pointer">
+	<part name="text" textColor="#000000" fontUnderline="false" fontFamily="Tahoma" fontSize="11px" fontBold="false"  />
+</style>
+
+  <style tag="icqBeenAddedButton" >
+    <state name="hovered" />
+    /*<part name="iconLeft" width="4">
+      <state name="hovered" fill="url(#image.BeenAddedDlg.cmd-btn-left-ov)"  />
+      <state name="pressed" fill="url(#image.BeenAddedDlg.cmd-btn-left-ov)"  />
+      <state name="disabled" fill=""  cursor="default" />
+    </part>
+    <part name="middleBox" fill="none" padding="1 5" minHeight="18" maxHeight="22" height="22">
+      <state name="hovered" fill="url(#brush.common.rollover-menu-ov)"/>
+      <state name="pressed" fill="url(#brush.common.rollover-menu-pr)"/>
+      <state name="popped" fill="url(#brush.common.rollover-menu-pr)"/>
+    </part>	*/
+    <part name="icon" height="22" margin="0" vAlign="center"/>
+
+    <part name="labelBox" height="22" margin="0" vAlign="center" padding="0 3 0 3" inherits="#sGlbLinkAddUserORBeenAdd">
+      <state name="hovered" inherits="#sGlbLinkAddUserORBeenAddOver" />
+      <state name="pressed" inherits="#sGlbLinkAddUserORBeenAddPress" />
+      <state name="disabled" fill=""  inherits="#sGlbLinkAddUserORBeenAddDis" />
+    </part>
+    <part name="label" height="22" margin="0" vAlign="center" padding="-1 3 0 3" inherits="#sGlbLinkAddUserORBeenAdd" crop="right" maxWidth="100" minWidth="80">
+      <state name="hovered" inherits="#sGlbLinkAddUserORBeenAddOver" />
+      <state name="pressed" inherits="#sGlbLinkAddUserORBeenAddPress" />
+      <state name="disabled" fill="none"  inherits="#sGlbLinkAddUserORBeenAddDis" />
+    </part>
+    /*<part name="iconRight" width="4" >
+      <state name="hovered" fill="url(#image.BeenAddedDlg.cmd-btn-right-ov)"  />
+      <state name="pressed" fill="url(#image.BeenAddedDlg.cmd-btn-right-ov)"  />
+      <state name="disabled" fill=""  />
+    </part>*/
+  </style>
+	
+<style tag="searchButtonWithImage" >
+	<part name="middleBox" fill="none" padding="1 5" minHeight="18" maxHeight="22" height="22">
+		<state name="hovered" fill="url(#brush.common.rollover-menu-ov)"/>
+		<state name="pressed" fill="url(#brush.common.rollover-menu-pr)"/>
+		<state name="popped" fill="url(#brush.common.rollover-menu-pr)"/>
+	</part>	
+	<part name="iconBox" height="22"  vAlign="center"/>
+	<part name="icon" height="22" margin="0" vAlign="center"/>
+	<part name="labelBox" height="22" margin="0" vAlign="center" padding="0 3 0 3" inherits="#sGlbLinkAddUserORBeenAdd" fontBold="true">
+		<state name="hovered" inherits="#sGlbLinkAddUserORBeenAddOver"/>
+		<state name="pressed" inherits="#sGlbLinkAddUserORBeenAddPress"/>
+		<state name="disabled" fill="none" inherits="#sGlbLinkAddUserORBeenAddDis"/>
+	</part>
+	<part name="label" height="22" margin="0" vAlign="center" padding="0 3 0 3" textColor="#12586c" fontBold="true" fontFamily="Tahoma" fontSize="12" crop="right" maxWidth="100" minWidth="80">
+		<state name="hovered" fillrepeat="x" textColor="#00745d"/>
+		<state name="pressed" textColor="#00416c"/>
+		<state name="disabled" fill="none"  textColor="#87adb6"/>
+	</part>
+  </style>
+		   
+</library>

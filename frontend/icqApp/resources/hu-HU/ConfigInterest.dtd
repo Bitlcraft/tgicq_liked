@@ -1,0 +1,54 @@
+﻿<!ENTITY   137  "50-es" >
+<!ENTITY   134  "60-as" >
+<!ENTITY   135  "70-es" >
+<!ENTITY   136  "80-as" >
+<!ENTITY   100  "Művészet" >
+<!ENTITY   128  "Csillagászat" >
+<!ENTITY   147  "Hang és kép" >
+<!ENTITY   125  "Üzlet" >
+<!ENTITY   146  "Üzleti szolgáltatások" >
+<!ENTITY   101  "Gépkocsik" >
+<!ENTITY   102  "Hírességek rajongói" >
+<!ENTITY   130  "Öltözködés" >
+<!ENTITY   103  "Gyűjtemények" >
+<!ENTITY   104  "Számítógépek" >
+<!ENTITY   105  "Kultúra" >
+<!ENTITY   122  "Ökológia" >
+<!ENTITY   139  "Szórakozás" >
+<!ENTITY   138  "Pénzügy" >
+<!ENTITY   106  "Fitnesz" >
+<!ENTITY   142  "Egészség és szépség" >
+<!ENTITY   108  "Hobbik" >
+<!ENTITY   150  "Otthoni automatizálás" >
+<!ENTITY   144  "Háztartási termékek" >
+<!ENTITY   107  "Játékok" >
+<!ENTITY   124  "Állami szektor" >
+<!ENTITY   109  "Az ICQ súgója" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Életstílus" >
+<!ENTITY   145  "Postai rendelési katalógus" >
+<!ENTITY   143  "Média" >
+<!ENTITY   112  "Filmek és TV" >
+<!ENTITY   113  "Zene" >
+<!ENTITY   126  "Misztika" >
+<!ENTITY   123  "Hírek és média" >
+<!ENTITY   114  "Szabadtéri tevékenységek" >
+<!ENTITY   115  "Gyermeknevelés" >
+<!ENTITY   131  "Partik" >
+<!ENTITY   116  "Háziállatok" >
+<!ENTITY   149  "Publikálás" >
+<!ENTITY   117  "Vallás" >
+<!ENTITY   141  "Üzletek" >
+<!ENTITY   118  "Tudomány" >
+<!ENTITY   119  "Képességek" >
+<!ENTITY   133  "Társadalomtudomány" >
+<!ENTITY   129  "Űr" >
+<!ENTITY   148  "Sport és atlétika" >
+<!ENTITY   120  "Sportok" >
+<!ENTITY   127  "Utazás" >
+<!ENTITY   121  "Webdesign" >
+<!ENTITY   132  "Nők" >
+<!ENTITY   0  	" Nincs megadva" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

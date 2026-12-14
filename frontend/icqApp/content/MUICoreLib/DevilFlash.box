@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/DevilFlash.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        >
+
+<gadget id="icqDevil" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+	<attributes showFlash="false" borderWidth="3" />
+	
+	<parts>
+		<box:vbox id="idMainVBox" inherits="$strokeWidth=borderWidth">
+			<box:image inherits="src=image" id="idImg">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showFlash" method="oneWay" />		
+					<box:binding elementSource="_gadget" targetProperty="$height" path="$height" method="oneWay" />		
+					<box:binding elementSource="_gadget" targetProperty="$width" path="$width" method="oneWay" />		
+					<box:binding elementSource="_gadget" targetProperty="$maxHeight" path="$maxHeight" method="oneWay"/>		
+					<box:binding elementSource="_gadget" targetProperty="$maxWidth" path="$maxWidth" method="oneWay" />		
+			</box:image>
+		</box:vbox>
+	</parts>
+	
+	<behavior>
+		<reaction event="initialized" action="gadget:OnFlashInit();" />
+		<reaction event="mouseUp" action="gadget:OnMouseUp();"/>
+	</behavior>
+</gadget>
+
+</library>

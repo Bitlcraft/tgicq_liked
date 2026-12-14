@@ -1,0 +1,131 @@
+<!-- ICQ6 User Search Dialog gadgets box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/SelectUsersDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/listGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/behaviors.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/SelectUsersDlg.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<gadget id="icqThinCLView" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" accRole="list" rightMouseMode="cursor" vscrollable="true" />
+		<parts>
+				<box:aolListBox id="idThinCL" view="datagrid" style="sListBox" on:doubleClick="gadget:OnRowDoubleClicked();" on:click="gadget:OnRowClicked();" on:select="gadget:OnSelectedIndexChanged();" selectMode="single">
+					<box:columns id="idColumns" header="false">
+						<box:icqColumn id="idColumnUIN" style="sThinCLGridColumn" Tooltip="" name="" />
+					</box:columns>
+					<box:rows id="idRows">
+						<box:binding collectionSource="_DataSource" targetProperty="content" method="oneWay" replication="lazy">
+							<box:template>								
+								<box:aolListItem style="rowContainer" blockEvents="false" entryMapIndex="{entryMapIndex}" s:overflow="scroll">
+									<box:icqTreeCell id="idScreenName" uin="{screenName}" icon="{icon}" label="{displayName}" style="{style}" hideCheckButton="{hideCheckButton}" checked="{checked}" disabled="{disabled}"/>
+								</box:aolListItem>
+							</box:template>
+						</box:binding>
+					</box:rows>
+				</box:aolListBox>
+		</parts>        
+	</gadget>
+	
+	<!-- ================================== -->
+	<gadget id="aolListBox" type="select">
+        <attributes view="grid" accRole="list" rightMouseMode="cursor" clearSelectionOnBlankClick="true"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#listBox"/>
+    </gadget>
+    
+    <!-- ================================== -->
+    <gadget id="columns" language="jscript" code="box://boxelyToolkit/content/listPack/columnHeader.js">
+        <attributes collapsable="false"/>
+        <behavior>
+            <reaction event="initialized" action="gadget:onInitialized();"/>
+        </behavior>
+    </gadget>
+    
+    <!-- ================================== -->
+    <gadget id="icqColumn" language="jscript" code="box://boxelyToolkit/content/listPack/aolColumn.js">
+        <attributes resizable="true"/>
+        <parts>
+            <box:aolButton id="name" focusMode="ignore" blockEvents="true" s:flex="1" s:maxWidth="auto" inherits="label=name,focused,toggled,tooltip,disabled=static">
+                <box:content/>
+                <box:image id="image">
+                    <box:binding elementSource="_gadget" targetProperty="sortIcon" path="sortIcon"/>
+                </box:image>
+            </box:aolButton>
+            <box:aolSplitter id="splitter" focusMode="ignore" blockEvents="true">
+                <box:binding elementSource="_gadget" targetProperty="disabled" path="resizable" sourceTransformer="toolkit:not" method="oneWay"/>
+            </box:aolSplitter>
+        </parts>
+        <behavior>
+            <reaction event="attributeSet" attributeName="collapsed" action="gadget:onCollapsed();"/>
+        </behavior>
+    </gadget>
+    
+    <!-- ================================== -->
+    <gadget id="aolListItem" type="control">
+            <attributes focusMode="defer" selectableMode="item" engaged="true" blockEvents="false" accRole="listItem"/>
+    </gadget>
+    
+    <!-- ================================== -->
+    <gadget id="icqTreeCell" type="box" language="jscript" code="box://boxelyToolkit/content/listPack/aolTreeControl.js">
+        <attributes focusMode="defer" label="" checked="" expanded="true" icon="" iconSelected="" container="false" textHighlightColor="white" highlightOnSelected="false" dragMode="data" accNameAt="idItemLabel"/>
+        <parts>
+            <!-- box:binding elementSource="_parent" targetProperty="container" path="container" method="twoWay" / -->
+            <box:hbox id="labelBox" tag="ItemBody" inherits="tooltip,instantTooltip,customTooltip" autoTooltip="idItemLabel" tooltipAlign="overlap">
+				<box:image id="icon" inherits="src=icon" ornament="true" tag="ItemBody"/>
+				<box:icqUserStatus collapsed="true" id="mood" tag="ItemBody" hideIcon="false" hideName="true" autoSms="false" focusMode="ignore" inherits="screenName=uin"/> <!-- moodIcon="#image.Status.ICQ.Available"   -->
+				<box:aolLabel dragMode="data" id="idItemLabel" tag="ItemBody" inherits="value=label,collapsed=renaming,$fontSize=fontSize,$fontBold=fontBold,$fontItalics=fontItalics,$textColor=textColor,selected,expanded,container,highlightOnSelected"/>
+				<box:aolCheckButton id="checkbutton" focusMode="ignore" inherits="toggled=checked,collapsed=hideCheckButton" command="cmdItemChecked" />
+			</box:hbox>
+			<!--
+            <box:vbox id="container"> 
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="expanded" method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                <box:content/>
+            </box:vbox>
+            -->
+        </parts>
+        <behavior>
+            <reaction event="doubleClick" action="gadget:toggleExpanded();"/>
+            <reaction event="keyPress" keyCode="ESCAPE" action="gadget:disableRenaming(false);"/>
+            <reaction event="keyPress" keyCode="ENTER" action="gadget:disableRenaming(true);"/>
+        </behavior>
+    </gadget>
+    
+    <!-- ================================== -->
+    <gadget id="icqTwisty" type="control">
+        <attributes focusMode="ignore" message="expand" toggleMode="two" small="false" accRole="pushButton" accName="Open" accDefaultAction="Open"/>
+        <parts>
+            <box:binding elementSource="_gadget" targetProperty="toggled" path="expanded" method="twoWay"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+    
+    <!-- ================================== -->
+    <gadget id="aolTwistyBox" type="box">
+        <attributes focusMode="defer" hideTwisty="false" icon="" expanded="false" accNameAt="aolTwistyBoxLabel"/>
+        <parts>
+            <box:hbox id="labelBox">
+                <box:icqTwisty id="twistyKnob" focusMode="ignore" selectableMode="block" inherits="collapsed=hideTwisty,accName"/>
+                <box:image id="icon" inherits="src=icon" ornament="true"/>
+                <box:aolLabel id="aolTwistyBoxLabel" inherits="value=label,$fontSize=fontSize,$fontBold=fontBold,dragMode" s:flex="1"/>
+            </box:hbox>
+            <box:vbox id="container">
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="expanded"
+                             method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                <box:content/>
+            </box:vbox>
+        </parts>
+        <behavior>
+            <reaction event="doubleClick" action="toolkit:Command"/>
+        </behavior>
+    </gadget>
+</library>	
+	
+	

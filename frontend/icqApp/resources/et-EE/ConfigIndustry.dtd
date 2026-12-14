@@ -1,0 +1,23 @@
+﻿<!ENTITY  2 "Põllumajandus">
+<!ENTITY  3 "Humanitaaralad">
+<!ENTITY  4 "Ehitus">
+<!ENTITY  5 "Tarbekaubad">
+<!ENTITY  6 "Ettevõtlusteenused">
+<!ENTITY  7 "Haridus">
+<!ENTITY  8 "Rahandus">
+<!ENTITY  9 "Valitsus">
+<!ENTITY  10 "Kõrgtehnoloogia">
+<!ENTITY  11 "Juriidiline">
+<!ENTITY  12 "Tootmine">
+<!ENTITY  13 "Massiteabevahendid">
+<!ENTITY  14 "Meditsiiniline &amp; Tervishoid">
+<!ENTITY  15 "Mittetulundusorganisatsiooni juhtimine">
+<!ENTITY  16 "Rekreatsioon, reisimine & meelelahutus">
+<!ENTITY  17 "Teenindus">
+<!ENTITY  18 "Transport">
+<!ENTITY  19 "Muu">				
+<!ENTITY  0 " Ei ole loetletud">					
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

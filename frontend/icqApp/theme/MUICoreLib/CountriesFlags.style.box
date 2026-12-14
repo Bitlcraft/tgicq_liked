@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: CountriesFlags.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+    <!-- Countries flags bitmaps -->
+    <bitmap id="i.F_0"  src="../images/Common/IcqCountriesFlags/flag_0.gif"/>
+	
+    <bitmap id="i.F_1"  src="../images/Common/IcqCountriesFlags/flag_7702.gif"/>
+
+    <bitmap id="i.F_7"  src="../images/Common/IcqCountriesFlags/flag_7703.gif"/>
+
+    <bitmap id="i.F_20" src="../images/Common/IcqCountriesFlags/flag_7704.gif"/>
+
+    <bitmap id="i.F_27" src="../images/Common/IcqCountriesFlags/flag_7705.gif"/>
+
+    <bitmap id="i.F_30" src="../images/Common/IcqCountriesFlags/flag_7706.gif"/>
+
+    <bitmap id="i.F_31" src="../images/Common/IcqCountriesFlags/flag_7707.gif"/>
+
+    <bitmap id="i.F_32" src="../images/Common/IcqCountriesFlags/flag_7708.gif"/>
+
+    <bitmap id="i.F_33" src="../images/Common/IcqCountriesFlags/flag_7709.gif"/>
+
+    <bitmap id="i.F_34" src="../images/Common/IcqCountriesFlags/flag_7710.gif"/>
+
+    <bitmap id="i.F_36" src="../images/Common/IcqCountriesFlags/flag_7711.gif"/>
+
+    <bitmap id="i.F_39" src="../images/Common/IcqCountriesFlags/flag_7712.gif"/>
+
+    <bitmap id="i.F_40" src="../images/Common/IcqCountriesFlags/flag_7713.gif"/>
+
+    <bitmap id="i.F_41" src="../images/Common/IcqCountriesFlags/flag_7714.gif"/>
+
+    <bitmap id="i.F_42" src="../images/Common/IcqCountriesFlags/flag_7715.gif"/>
+
+    <bitmap id="i.F_43" src="../images/Common/IcqCountriesFlags/flag_7716.gif"/>
+
+    <bitmap id="i.F_44" src="../images/Common/IcqCountriesFlags/flag_7717.gif"/>
+
+    <bitmap id="i.F_45" src="../images/Common/IcqCountriesFlags/flag_7718.gif"/>
+
+    <bitmap id="i.F_46" src="../images/Common/IcqCountriesFlags/flag_7719.gif"/>
+
+    <bitmap id="i.F_47" src="../images/Common/IcqCountriesFlags/flag_7720.gif"/>
+
+    <bitmap id="i.F_48" src="../images/Common/IcqCountriesFlags/flag_7721.gif"/>
+
+    <bitmap id="i.F_49" src="../images/Common/IcqCountriesFlags/flag_7722.gif"/>
+
+    <bitmap id="i.F_51" src="../images/Common/IcqCountriesFlags/flag_7723.gif"/>
+
+    <bitmap id="i.F_52" src="../images/Common/IcqCountriesFlags/flag_7724.gif"/>
+
+    <bitmap id="i.F_53" src="../images/Common/IcqCountriesFlags/flag_7725.gif"/>
+
+    <bitmap id="i.F_54" src="../images/Common/IcqCountriesFlags/flag_7726.gif"/>
+
+    <bitmap id="i.F_55" src="../images/Common/IcqCountriesFlags/flag_7727.gif"/>
+
+    <bitmap id="i.F_56" src="../images/Common/IcqCountriesFlags/flag_7728.gif"/>
+
+    <bitmap id="i.F_57" src="../images/Common/IcqCountriesFlags/flag_7729.gif"/>
+
+    <bitmap id="i.F_58" src="../images/Common/IcqCountriesFlags/flag_7730.gif"/>
+
+    <bitmap id="i.F_60" src="../images/Common/IcqCountriesFlags/flag_7731.gif"/>
+
+    <bitmap id="i.F_61" src="../images/Common/IcqCountriesFlags/flag_7732.gif"/>
+
+    <bitmap id="i.F_62" src="../images/Common/IcqCountriesFlags/flag_7733.gif"/>
+
+    <bitmap id="i.F_63" src="../images/Common/IcqCountriesFlags/flag_7734.gif"/>
+
+    <bitmap id="i.F_64" src="../images/Common/IcqCountriesFlags/flag_7735.gif"/>
+
+    <bitmap id="i.F_65" src="../images/Common/IcqCountriesFlags/flag_7736.gif"/>
+
+    <bitmap id="i.F_66" src="../images/Common/IcqCountriesFlags/flag_7737.gif"/>
+
+    <bitmap id="i.F_81" src="../images/Common/IcqCountriesFlags/flag_7738.gif"/>
+
+    <bitmap id="i.F_82" src="../images/Common/IcqCountriesFlags/flag_7739.gif"/>
+
+    <bitmap id="i.F_84" src="../images/Common/IcqCountriesFlags/flag_7740.gif"/>
+
+    <bitmap id="i.F_86" src="../images/Common/IcqCountriesFlags/flag_7741.gif"/>
+
+    <bitmap id="i.F_90" src="../images/Common/IcqCountriesFlags/flag_7742.gif"/>
+
+    <bitmap id="i.F_91" src="../images/Common/IcqCountriesFlags/flag_7743.gif"/>
+
+    <bitmap id="i.F_92" src="../images/Common/IcqCountriesFlags/flag_7744.gif"/>
+
+    <bitmap id="i.F_93" src="../images/Common/IcqCountriesFlags/flag_7745.gif"/>
+
+    <bitmap id="i.F_94" src="../images/Common/IcqCountriesFlags/flag_7746.gif"/>
+
+    <bitmap id="i.F_95" src="../images/Common/IcqCountriesFlags/flag_7747.gif"/>
+
+    <bitmap id="i.F_98" src="../images/Common/IcqCountriesFlags/flag_7748.gif"/>
+
+    <bitmap id="i.F_101" src="../images/Common/IcqCountriesFlags/flag_7749.gif"/>
+
+    <bitmap id="i.F_102" src="../images/Common/IcqCountriesFlags/flag_7750.gif"/>
+
+    <bitmap id="i.F_103" src="../images/Common/IcqCountriesFlags/flag_7751.gif"/>
+
+    <bitmap id="i.F_104" src="../images/Common/IcqCountriesFlags/flag_7752.gif"/>
+
+    <bitmap id="i.F_105" src="../images/Common/IcqCountriesFlags/flag_7753.gif"/>
+
+    <bitmap id="i.F_106" src="../images/Common/IcqCountriesFlags/flag_7754.gif"/>
+
+    <bitmap id="i.F_107" src="../images/Common/IcqCountriesFlags/flag_7755.gif"/>
+
+    <bitmap id="i.F_108" src="../images/Common/IcqCountriesFlags/flag_7756.gif"/>
+
+    <bitmap id="i.F_109" src="../images/Common/IcqCountriesFlags/flag_7757.gif"/>
+
+    <bitmap id="i.F_110" src="../images/Common/IcqCountriesFlags/flag_7758.gif"/>
+
+    <bitmap id="i.F_111" src="../images/Common/IcqCountriesFlags/flag_7759.gif"/>
+
+    <bitmap id="i.F_112" src="../images/Common/IcqCountriesFlags/flag_7760.gif"/>
+
+    <bitmap id="i.F_113" src="../images/Common/IcqCountriesFlags/flag_7761.gif"/>
+
+    <bitmap id="i.F_114" src="../images/Common/IcqCountriesFlags/flag_7762.gif"/>
+
+    <bitmap id="i.F_115" src="../images/Common/IcqCountriesFlags/flag_7763.gif"/>
+
+    <bitmap id="i.F_116" src="../images/Common/IcqCountriesFlags/flag_7764.gif"/>
+
+    <bitmap id="i.F_117" src="../images/Common/IcqCountriesFlags/flag_7765.gif"/>
+
+    <bitmap id="i.F_118" src="../images/Common/IcqCountriesFlags/flag_7766.gif"/>
+
+    <bitmap id="i.F_120" src="../images/Common/IcqCountriesFlags/flag_7767.gif"/>
+
+    <bitmap id="i.F_121" src="../images/Common/IcqCountriesFlags/flag_7768.gif"/>
+
+    <bitmap id="i.F_122" src="../images/Common/IcqCountriesFlags/flag_7769.gif"/>
+
+    <bitmap id="i.F_123" src="../images/Common/IcqCountriesFlags/flag_7770.gif"/>
+
+    <bitmap id="i.F_212" src="../images/Common/IcqCountriesFlags/flag_7771.gif"/>
+
+    <bitmap id="i.F_213" src="../images/Common/IcqCountriesFlags/flag_7772.gif"/>
+
+    <bitmap id="i.F_216" src="../images/Common/IcqCountriesFlags/flag_7773.gif"/>
+
+    <bitmap id="i.F_218" src="../images/Common/IcqCountriesFlags/flag_7774.gif"/>
+
+    <bitmap id="i.F_220" src="../images/Common/IcqCountriesFlags/flag_7775.gif"/>
+
+    <bitmap id="i.F_221" src="../images/Common/IcqCountriesFlags/flag_7776.gif"/>
+
+    <bitmap id="i.F_222" src="../images/Common/IcqCountriesFlags/flag_7777.gif"/>
+
+    <bitmap id="i.F_223" src="../images/Common/IcqCountriesFlags/flag_7778.gif"/>
+
+    <bitmap id="i.F_224" src="../images/Common/IcqCountriesFlags/flag_7779.gif"/>
+
+    <bitmap id="i.F_225" src="../images/Common/IcqCountriesFlags/flag_7780.gif"/>
+
+    <bitmap id="i.F_226" src="../images/Common/IcqCountriesFlags/flag_7781.gif"/>
+
+    <bitmap id="i.F_227" src="../images/Common/IcqCountriesFlags/flag_7782.gif"/>
+
+    <bitmap id="i.F_228" src="../images/Common/IcqCountriesFlags/flag_7783.gif"/>
+
+    <bitmap id="i.F_229" src="../images/Common/IcqCountriesFlags/flag_7784.gif"/>
+
+    <bitmap id="i.F_230" src="../images/Common/IcqCountriesFlags/flag_7785.gif"/>
+
+    <bitmap id="i.F_231" src="../images/Common/IcqCountriesFlags/flag_7786.gif"/>
+
+    <bitmap id="i.F_232" src="../images/Common/IcqCountriesFlags/flag_7787.gif"/>
+
+    <bitmap id="i.F_233" src="../images/Common/IcqCountriesFlags/flag_7788.gif"/>
+
+    <bitmap id="i.F_234" src="../images/Common/IcqCountriesFlags/flag_7789.gif"/>
+
+    <bitmap id="i.F_235" src="../images/Common/IcqCountriesFlags/flag_7790.gif"/>
+
+    <bitmap id="i.F_236" src="../images/Common/IcqCountriesFlags/flag_7791.gif"/>
+
+    <bitmap id="i.F_237" src="../images/Common/IcqCountriesFlags/flag_7792.gif"/>
+
+    <bitmap id="i.F_238" src="../images/Common/IcqCountriesFlags/flag_7793.gif"/>
+
+    <bitmap id="i.F_239" src="../images/Common/IcqCountriesFlags/flag_7794.gif"/>
+
+    <bitmap id="i.F_240" src="../images/Common/IcqCountriesFlags/flag_7795.gif"/>
+
+    <bitmap id="i.F_241" src="../images/Common/IcqCountriesFlags/flag_7796.gif"/>
+
+    <bitmap id="i.F_242" src="../images/Common/IcqCountriesFlags/flag_7797.gif"/>
+
+    <bitmap id="i.F_243" src="../images/Common/IcqCountriesFlags/flag_7798.gif"/>
+
+    <bitmap id="i.F_244" src="../images/Common/IcqCountriesFlags/flag_7799.gif"/>
+
+    <bitmap id="i.F_245" src="../images/Common/IcqCountriesFlags/flag_7800.gif"/>
+
+    <bitmap id="i.F_246" src="../images/Common/IcqCountriesFlags/flag_7801.gif"/>
+
+    <bitmap id="i.F_247" src="../images/Common/IcqCountriesFlags/flag_7802.gif"/>
+
+    <bitmap id="i.F_248" src="../images/Common/IcqCountriesFlags/flag_7803.gif"/>
+
+    <bitmap id="i.F_249" src="../images/Common/IcqCountriesFlags/flag_7804.gif"/>
+
+    <bitmap id="i.F_250" src="../images/Common/IcqCountriesFlags/flag_7805.gif"/>
+
+    <bitmap id="i.F_251" src="../images/Common/IcqCountriesFlags/flag_7806.gif"/>
+
+    <bitmap id="i.F_252" src="../images/Common/IcqCountriesFlags/flag_7807.gif"/>
+
+    <bitmap id="i.F_253" src="../images/Common/IcqCountriesFlags/flag_7808.gif"/>
+
+    <bitmap id="i.F_254" src="../images/Common/IcqCountriesFlags/flag_7809.gif"/>
+
+    <bitmap id="i.F_255" src="../images/Common/IcqCountriesFlags/flag_7810.gif"/>
+
+    <bitmap id="i.F_256" src="../images/Common/IcqCountriesFlags/flag_7811.gif"/>
+
+    <bitmap id="i.F_257" src="../images/Common/IcqCountriesFlags/flag_7812.gif"/>
+
+    <bitmap id="i.F_258" src="../images/Common/IcqCountriesFlags/flag_7813.gif"/>
+
+    <bitmap id="i.F_260" src="../images/Common/IcqCountriesFlags/flag_7814.gif"/>
+
+    <bitmap id="i.F_261" src="../images/Common/IcqCountriesFlags/flag_7815.gif"/>
+
+    <bitmap id="i.F_262" src="../images/Common/IcqCountriesFlags/flag_7816.gif"/>
+
+    <bitmap id="i.F_263" src="../images/Common/IcqCountriesFlags/flag_7817.gif"/>
+
+    <bitmap id="i.F_264" src="../images/Common/IcqCountriesFlags/flag_7818.gif"/>
+
+    <bitmap id="i.F_265" src="../images/Common/IcqCountriesFlags/flag_7819.gif"/>
+
+    <bitmap id="i.F_266" src="../images/Common/IcqCountriesFlags/flag_7820.gif"/>
+
+    <bitmap id="i.F_267" src="../images/Common/IcqCountriesFlags/flag_7821.gif"/>
+
+    <bitmap id="i.F_268" src="../images/Common/IcqCountriesFlags/flag_7822.gif"/>
+
+    <bitmap id="i.F_269" src="../images/Common/IcqCountriesFlags/flag_7823.gif"/>
+
+    <bitmap id="i.F_290" src="../images/Common/IcqCountriesFlags/flag_7824.gif"/>
+
+    <bitmap id="i.F_291" src="../images/Common/IcqCountriesFlags/flag_7825.gif"/>
+
+    <bitmap id="i.F_297" src="../images/Common/IcqCountriesFlags/flag_7826.gif"/>
+
+    <bitmap id="i.F_298" src="../images/Common/IcqCountriesFlags/flag_7827.gif"/>
+
+    <bitmap id="i.F_299" src="../images/Common/IcqCountriesFlags/flag_7828.gif"/>
+
+    <bitmap id="i.F_350" src="../images/Common/IcqCountriesFlags/flag_7829.gif"/>
+
+    <bitmap id="i.F_351" src="../images/Common/IcqCountriesFlags/flag_7830.gif"/>
+
+    <bitmap id="i.F_352" src="../images/Common/IcqCountriesFlags/flag_7831.gif"/>
+
+    <bitmap id="i.F_354" src="../images/Common/IcqCountriesFlags/flag_7832.gif"/>
+
+    <bitmap id="i.F_355" src="../images/Common/IcqCountriesFlags/flag_7833.gif"/>
+
+    <bitmap id="i.F_356" src="../images/Common/IcqCountriesFlags/flag_7834.gif"/>
+
+    <bitmap id="i.F_357" src="../images/Common/IcqCountriesFlags/flag_7835.gif"/>
+
+    <bitmap id="i.F_358" src="../images/Common/IcqCountriesFlags/flag_7836.gif"/>
+
+    <bitmap id="i.F_359" src="../images/Common/IcqCountriesFlags/flag_7837.gif"/>
+
+    <bitmap id="i.F_370" src="../images/Common/IcqCountriesFlags/flag_7979.gif"/>
+
+    <bitmap id="i.F_371" src="../images/Common/IcqCountriesFlags/flag_7839.gif"/>
+
+    <bitmap id="i.F_372" src="../images/Common/IcqCountriesFlags/flag_7840.gif"/>
+
+    <bitmap id="i.F_373" src="../images/Common/IcqCountriesFlags/flag_7841.gif"/>
+
+    <bitmap id="i.F_374" src="../images/Common/IcqCountriesFlags/flag_7842.gif"/>
+
+    <bitmap id="i.F_375" src="../images/Common/IcqCountriesFlags/flag_7843.gif"/>
+
+    <bitmap id="i.F_377" src="../images/Common/IcqCountriesFlags/flag_7844.gif"/>
+
+    <bitmap id="i.F_378" src="../images/Common/IcqCountriesFlags/flag_7845.gif"/>
+
+    <bitmap id="i.F_379" src="../images/Common/IcqCountriesFlags/flag_7846.gif"/>
+
+    <bitmap id="i.F_380" src="../images/Common/IcqCountriesFlags/flag_7847.gif"/>
+
+    <bitmap id="i.F_381" src="../images/Common/IcqCountriesFlags/flag_7848.gif"/>
+
+    <bitmap id="i.F_385" src="../images/Common/IcqCountriesFlags/flag_7849.gif"/>
+
+    <bitmap id="i.F_386" src="../images/Common/IcqCountriesFlags/flag_7850.gif"/>
+
+    <bitmap id="i.F_387" src="../images/Common/IcqCountriesFlags/flag_7851.gif"/>
+
+    <bitmap id="i.F_389" src="../images/Common/IcqCountriesFlags/flag_7852.gif"/>
+
+    <bitmap id="i.F_500" src="../images/Common/IcqCountriesFlags/flag_7853.gif"/>
+
+    <bitmap id="i.F_501" src="../images/Common/IcqCountriesFlags/flag_7854.gif"/>
+
+    <bitmap id="i.F_502" src="../images/Common/IcqCountriesFlags/flag_7855.gif"/>
+
+    <bitmap id="i.F_503" src="../images/Common/IcqCountriesFlags/flag_7856.gif"/>
+
+    <bitmap id="i.F_504" src="../images/Common/IcqCountriesFlags/flag_7857.gif"/>
+
+    <bitmap id="i.F_505" src="../images/Common/IcqCountriesFlags/flag_7858.gif"/>
+
+    <bitmap id="i.F_506" src="../images/Common/IcqCountriesFlags/flag_7859.gif"/>
+
+    <bitmap id="i.F_507" src="../images/Common/IcqCountriesFlags/flag_7860.gif"/>
+
+    <bitmap id="i.F_508" src="../images/Common/IcqCountriesFlags/flag_7861.gif"/>
+
+    <bitmap id="i.F_509" src="../images/Common/IcqCountriesFlags/flag_7862.gif"/>
+
+    <bitmap id="i.F_590" src="../images/Common/IcqCountriesFlags/flag_7863.gif"/>
+
+    <bitmap id="i.F_591" src="../images/Common/IcqCountriesFlags/flag_7864.gif"/>
+
+    <bitmap id="i.F_592" src="../images/Common/IcqCountriesFlags/flag_7865.gif"/>
+
+    <bitmap id="i.F_593" src="../images/Common/IcqCountriesFlags/flag_7866.gif"/>
+
+    <bitmap id="i.F_594" src="../images/Common/IcqCountriesFlags/flag_7867.gif"/>
+
+    <bitmap id="i.F_595" src="../images/Common/IcqCountriesFlags/flag_7868.gif"/>
+
+    <bitmap id="i.F_596" src="../images/Common/IcqCountriesFlags/flag_7869.gif"/>
+
+    <bitmap id="i.F_597" src="../images/Common/IcqCountriesFlags/flag_7870.gif"/>
+
+    <bitmap id="i.F_598" src="../images/Common/IcqCountriesFlags/flag_7871.gif"/>
+
+    <bitmap id="i.F_599" src="../images/Common/IcqCountriesFlags/flag_7872.gif"/>
+
+    <bitmap id="i.F_670" src="../images/Common/IcqCountriesFlags/flag_7873.gif"/>
+
+    <bitmap id="i.F_671" src="../images/Common/IcqCountriesFlags/flag_7874.gif"/>
+
+    <bitmap id="i.F_672" src="../images/Common/IcqCountriesFlags/flag_7875.gif"/>
+
+    <bitmap id="i.F_673" src="../images/Common/IcqCountriesFlags/flag_7876.gif"/>
+
+    <bitmap id="i.F_674" src="../images/Common/IcqCountriesFlags/flag_7877.gif"/>
+
+    <bitmap id="i.F_675" src="../images/Common/IcqCountriesFlags/flag_7878.gif"/>
+
+    <bitmap id="i.F_676" src="../images/Common/IcqCountriesFlags/flag_7879.gif"/>
+
+    <bitmap id="i.F_677" src="../images/Common/IcqCountriesFlags/flag_7880.gif"/>
+
+    <bitmap id="i.F_678" src="../images/Common/IcqCountriesFlags/flag_7881.gif"/>
+
+    <bitmap id="i.F_679" src="../images/Common/IcqCountriesFlags/flag_7882.gif"/>
+
+    <bitmap id="i.F_680" src="../images/Common/IcqCountriesFlags/flag_7883.gif"/>
+
+    <bitmap id="i.F_681" src="../images/Common/IcqCountriesFlags/flag_7884.gif"/>
+
+    <bitmap id="i.F_682" src="../images/Common/IcqCountriesFlags/flag_7885.gif"/>
+
+    <bitmap id="i.F_683" src="../images/Common/IcqCountriesFlags/flag_7886.gif"/>
+
+    <bitmap id="i.F_684" src="../images/Common/IcqCountriesFlags/flag_7887.gif"/>
+
+    <bitmap id="i.F_685" src="../images/Common/IcqCountriesFlags/flag_7888.gif"/>
+
+    <bitmap id="i.F_686" src="../images/Common/IcqCountriesFlags/flag_7889.gif"/>
+
+    <bitmap id="i.F_687" src="../images/Common/IcqCountriesFlags/flag_7890.gif"/>
+
+    <bitmap id="i.F_688" src="../images/Common/IcqCountriesFlags/flag_7891.gif"/>
+
+    <bitmap id="i.F_689" src="../images/Common/IcqCountriesFlags/flag_7892.gif"/>
+
+    <bitmap id="i.F_690" src="../images/Common/IcqCountriesFlags/flag_7893.gif"/>
+
+    <bitmap id="i.F_691" src="../images/Common/IcqCountriesFlags/flag_7894.gif"/>
+
+    <bitmap id="i.F_692" src="../images/Common/IcqCountriesFlags/flag_7895.gif"/>
+
+    <bitmap id="i.F_705" src="../images/Common/IcqCountriesFlags/flag_7896.gif"/>
+
+    <bitmap id="i.F_706" src="../images/Common/IcqCountriesFlags/flag_7897.gif"/>
+
+    <bitmap id="i.F_708" src="../images/Common/IcqCountriesFlags/flag_7898.gif"/>
+
+    <bitmap id="i.F_709" src="../images/Common/IcqCountriesFlags/flag_7899.gif"/>
+
+    <bitmap id="i.F_711" src="../images/Common/IcqCountriesFlags/flag_7900.gif"/>
+
+    <bitmap id="i.F_850" src="../images/Common/IcqCountriesFlags/flag_7901.gif"/>
+
+    <bitmap id="i.F_852" src="../images/Common/IcqCountriesFlags/flag_7902.gif"/>
+
+    <bitmap id="i.F_853" src="../images/Common/IcqCountriesFlags/flag_7903.gif"/>
+
+    <bitmap id="i.F_855" src="../images/Common/IcqCountriesFlags/flag_7904.gif"/>
+
+    <bitmap id="i.F_856" src="../images/Common/IcqCountriesFlags/flag_7905.gif"/>
+
+    <bitmap id="i.F_880" src="../images/Common/IcqCountriesFlags/flag_7906.gif"/>
+
+    <bitmap id="i.F_886" src="../images/Common/IcqCountriesFlags/flag_7907.gif"/>
+
+    <bitmap id="i.F_960" src="../images/Common/IcqCountriesFlags/flag_7908.gif"/>
+
+    <bitmap id="i.F_961" src="../images/Common/IcqCountriesFlags/flag_7909.gif"/>
+
+    <bitmap id="i.F_962" src="../images/Common/IcqCountriesFlags/flag_7910.gif"/>
+
+    <bitmap id="i.F_963" src="../images/Common/IcqCountriesFlags/flag_7911.gif"/>
+
+    <bitmap id="i.F_964" src="../images/Common/IcqCountriesFlags/flag_7912.gif"/>
+
+    <bitmap id="i.F_965" src="../images/Common/IcqCountriesFlags/flag_7913.gif"/>
+
+    <bitmap id="i.F_966" src="../images/Common/IcqCountriesFlags/flag_7914.gif"/>
+
+    <bitmap id="i.F_967" src="../images/Common/IcqCountriesFlags/flag_7915.gif"/>
+
+    <bitmap id="i.F_968" src="../images/Common/IcqCountriesFlags/flag_7916.gif"/>
+
+    <bitmap id="i.F_971" src="../images/Common/IcqCountriesFlags/flag_7917.gif"/>
+
+    <bitmap id="i.F_972" src="../images/Common/IcqCountriesFlags/flag_7918.gif"/>
+
+    <bitmap id="i.F_973" src="../images/Common/IcqCountriesFlags/flag_7919.gif"/>
+
+    <bitmap id="i.F_974" src="../images/Common/IcqCountriesFlags/flag_7920.gif"/>
+
+    <bitmap id="i.F_975" src="../images/Common/IcqCountriesFlags/flag_7921.gif"/>
+
+    <bitmap id="i.F_976" src="../images/Common/IcqCountriesFlags/flag_7922.gif"/>
+
+    <bitmap id="i.F_977" src="../images/Common/IcqCountriesFlags/flag_7923.gif"/>
+
+    <bitmap id="i.F_994" src="../images/Common/IcqCountriesFlags/flag_7924.gif"/>
+
+    <bitmap id="i.F_995" src="../images/Common/IcqCountriesFlags/flag_7925.gif"/>
+
+    <bitmap id="i.F_1021" src="../images/Common/IcqCountriesFlags/flag_7937.gif"/>
+
+    <bitmap id="i.F_1141" src="../images/Common/IcqCountriesFlags/flag_7938.gif"/>
+
+    <bitmap id="i.F_2691" src="../images/Common/IcqCountriesFlags/flag_7939.gif"/>
+
+    <bitmap id="i.F_353" src="../images/Common/IcqCountriesFlags/flag_7940.gif"/>
+
+    <bitmap id="i.F_376" src="../images/Common/IcqCountriesFlags/flag_7941.gif"/>
+
+    <bitmap id="i.F_4101" src="../images/Common/IcqCountriesFlags/flag_7942.gif"/>
+
+    <bitmap id="i.F_4201" src="../images/Common/IcqCountriesFlags/flag_7943.gif"/> 
+
+    <bitmap id="i.F_441" src="../images/Common/IcqCountriesFlags/flag_7944.gif"/>
+
+    <bitmap id="i.F_442" src="../images/Common/IcqCountriesFlags/flag_7945.gif"/>
+
+    <bitmap id="i.F_5902" src="../images/Common/IcqCountriesFlags/flag_7946.gif"/>
+
+	<imageBrush id="brush.common.rollover-menu-phone-pr" fill="../images/Common/rollover-menu-press.png" fillSlice="10 4 10 4"/>
+	<imageBrush id="brush.common.rollover-menu-phone-po" fill="../images/Common/rollover-menu-press.png" fillSlice="10 4 10 4"/>
+	<imageBrush id="brush.common.rollover-menu-phone-ov" fill="../images/Common/rollover-menu-over.png" fillSlice="10 4 10 4"/>
+	<imageBrush id="brush.common.rollover-menu-phone-foc" fill="../images/Common/rollover-menu-focus.png" fillSlice="10 4 10 4"/>
+
+
+	<style style="aolCombobox_flag" id="aolCombobox_flag">	
+        <part name="icon" margin="3 0 0 3"/>
+		<part name="label" margin="0 0 0 5"/>
+    </style>
+	
+	<style name="PopupDefaultWidth" maxWidth="135"/>
+    
+    <style id="aolCombobox_phone" width="53" maxHeight="20"  fill="none"  stroke="none" strokeWidth="0" strokeCornerRadius="0" fillCornerRadius="0" marginBottom="8">
+		<part name="icon" margin="2 0 0 3"/>
+		<part name="label" stroke="none" fill="none" minWidth="5" crop="none" paddingRight="2"/>
+        <part name="dropdown" height="19" width="4" fill="url(#brush.icq_combo_arrow)" marginTop="5" marginRight="4">
+			<attribute name="ButtonPressed" value="true" fill="none"/>
+            <attribute name="ButtonFocused" value="true" fill="none"/>			
+            <attribute name="ButtonPopped" value="true" fill="none"/>
+            <attribute name="ButtonDisabled" value="true" fill="none"/>
+            <attribute name="ButtonHovered" value="true" fill="none">
+				<attribute name="ButtonPressed" value="true" fill="none"/>
+                <attribute name="ButtonPopped" value="true" fill="none"/>
+            </attribute>			       
+        </part>
+		<part name="menuArea" width="8" fill="none" marginRight="4"/>
+		
+		<state name="focused" fill="url(#brush.common.rollover-menu-phone-foc)"/>
+		<state name="hovered" fill="url(#brush.common.rollover-menu-phone-ov)">
+			<state name="pressed" fill="url(#brush.common.rollover-menu-phone-pr)"/>
+			<state name="popped" fill="url(#brush.common.rollover-menu-phone-po)"/>
+		</state>
+
+
+	</style>
+  
+
+</library>

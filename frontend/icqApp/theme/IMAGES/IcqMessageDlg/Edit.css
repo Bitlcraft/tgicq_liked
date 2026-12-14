@@ -1,0 +1,4 @@
+BODY {SCROLLBAR-FACE-COLOR:#CBF3D1; SCROLLBAR-HIGHLIGHT-COLOR:#ffffff;SCROLLBAR-SHADOW-COLOR:#A7D5B8; SCROLLBAR-3DLIGHT-COLOR:#A7D5B8; SCROLLBAR-ARROW-COLOR:#0D5880; SCROLLBAR-TRACK-COLOR:#F4FDFC; SCROLLBAR-DARKSHADOW-COLOR:#97CCAC;border:0px; padding:0px; margin:0px; overflow-y:auto; height: 100%; max-height: 100%; word-wrap:break-word;}
+/* Zlango related styles */
+.cZlangoTable { display:inline; position:relative; direction:ltr; top:7}
+.cZlangoTd { font-weight:bold; width:100%; color:#939598; font-size:10px; font-family:arial; }

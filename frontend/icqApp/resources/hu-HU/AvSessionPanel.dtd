@@ -1,0 +1,57 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Hívás kezdeményezése (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "G">
+<!ENTITY AvSessionPanel.Redial_tooltip "Újratárcsázás (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Hívás várakoztatása (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Hívás folytatása (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Vonal bontása (Alt+V)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "V">
+<!ENTITY AvSessionPanel.Accept_tooltip "Hívás fogadása (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Hívás elutasítása (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Váltás a várakozó hívásra (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Hívás megszakítása (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Mikrofon némítása (Alt+M)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "M">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Hangszórók némítása (Alt+H)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "H">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Mikrofon bekapcsolása (Alt+B)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Hangszórók bekapcsolása (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Hangero állítása (Alt+A)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "a">
+<!ENTITY AvSessionPanel.VideoError_tooltip "A videokamera nincs csatlakoztatva vagy nem muködik">
+
+<!ENTITY AvSessionPanel.Record "Felvétel">
+<!ENTITY AvSessionPanel.MuteMic "Némítás">
+<!ENTITY AvSessionPanel.MuteSpeaker "Némítás">
+
+<!ENTITY AvSessionPanel.CallInitiated "Hívás...">
+<!ENTITY AvSessionPanel.CallReceived "Bejövo hívás">
+<!ENTITY AvSessionPanel.CallWaiting "Várakozó hívás">
+<!ENTITY AvSessionPanel.CallConnecting "Kapcsolás...">
+<!ENTITY AvSessionPanel.CallRejected "Hívás elutasítva">
+<!ENTITY AvSessionPanel.CallCanceled "Hívás megszakítva">
+<!ENTITY AvSessionPanel.CallTimeout "A hívásra nem válaszoltak">
+<!ENTITY AvSessionPanel.CallBusy "A felhasználó nem ér rá">
+<!ENTITY AvSessionPanel.CallMissed "A hívás elszalasztva">
+<!ENTITY AvSessionPanel.CallFailed "A hívás nem sikerült">
+<!ENTITY AvSessionPanel.CallConnected "Kapcsolatban">
+<!ENTITY AvSessionPanel.CallDisconnected "A hívásnak vége">
+<!ENTITY AvSessionPanel.CallPaused "A hívás várakoztatva">
+
+<!ENTITY AvSessionPanel.CallDuration "Beszélgetés: &#37;Hh:&#37;Mm:&#37;Ss">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s hosszú ideje várakozik. Befejezed ezt a hívást?">
+<!ENTITY AvSessionPanel.VideoDevices "Kamera kiválasztása">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Profil megtekintése">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "P">
+<!ENTITY AvSessionPartyMenu.Mute "Némítás">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "N">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Képkocka rögzítése">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Videobeállítások">
+<!ENTITY AvSessionPartyMenu.FullScreen "Teljes képernyo">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

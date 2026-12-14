@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "Otwórz ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "O">
+<!ENTITY trayPopupMenu.minimize "Minimalizuj">
+  <!ENTITY trayPopupMenu.minimize_accessKey "z">
+<!ENTITY trayPopupMenu.signIn "Zaloguj">
+  <!ENTITY trayPopupMenu.signIn_accessKey "u">
+<!ENTITY trayPopupMenu.signOut "Wyloguj">
+  <!ENTITY trayPopupMenu.signOut_accessKey "W">
+<!ENTITY trayPopupMenu.exit "Zakończ">
+<!ENTITY trayPopupMenu.open "Otwórz">
+<!ENTITY trayPopupMenu.accept "Akceptuj">
+<!ENTITY trayPopupMenu.decline "Odmów">
+<!ENTITY trayPopupMenu.openAll "Otwórz wszystkie">
+<!ENTITY trayPopupMenu.discard "Odrzuć">
+<!ENTITY trayPopupMenu.discardAll "Odrzuć wszystkie">
+<!ENTITY TrayIcon.OpenMessage "Otwórz wiadomość">
+<!ENTITY TrayIcon.DiscardMessage "Odrzuć wiadomości">
+<!ENTITY trayPopupMenu.statusMenu "Zmień mój status">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "s">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Wiadomość nieprzeczytana">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "Liczba nieprzeczytanych: &#37;d">
+
+<!ENTITY TrayIcon.LoginTooltip "Zaloguj do ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - Online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Zaraz wracam">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Zajęty">
+<!ENTITY TrayIcon.NaTooltip "ICQ - Niedostępny">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Prześlij do mnie">
+
+<!ENTITY TrayIcon.MsgTooltip "Przesyłka od użytkownika &#37;s">
+<!ENTITY TrayIcon.ConnectingTooltip "Logowanie...">
+<!ENTITY TrayIcon.StandbyTooltip "Gotowość......">
+<!ENTITY TrayIcon.WaitingTooltip "Łączenie...">
+<!ENTITY TrayIcon.BirthdayTooltip "Użytkownik &#37;s ma dzisiaj urodziny">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Niewidoczny">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

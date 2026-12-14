@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Filename: HistorySearchDlg.style.box -->
+<!-- This file contains resources and styles which are used solely within the Login Dialog screen -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+		 
+	<bitmap id="image.HistorySearch.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-history.png"/>
+   	<bitmap id="image.HistorySearchDlg.win-icon-search" src="../images/UserSearchDlg/win-icon-search.png"/>	
+	<bitmap id="image.HistorySearchDlg.calender" src="../images/History/calender.png"/>
+	<bitmap id="image.HistorySearchDlg.calender-ov" src="../images/History/calender-over.png"/>
+	<bitmap id="image.HistorySearchDlg.calender-fo" src="../images/History/calender-focus.png"/>
+	<bitmap id="image.HistorySearchDlg.emptyCombos" src="../images/History/empty-combos.png"/>
+	<bitmap id="image.HistorySearchDlg.outgoing" src="../images/Common/IcqIcons/SpecificIcons/History/outgoing.png"/>
+	<bitmap id="image.HistorySearchDlg.incoming" src="../images/Common/IcqIcons/SpecificIcons/History/incoming.png"/>
+	<bitmap id="image.HistorySearchDlg.outgoingChat" src="../images/Common/IcqIcons/SpecificIcons/History/outgoingChat.png"/>
+	<bitmap id="image.HistorySearchDlg.incomingChat" src="../images/Common/IcqIcons/SpecificIcons/History/incomingChat.png"/>
+	<bitmap id="image.HistorySearchDlg.drag" src="../images/Common/drag.png"/>
+	
+	<imageBrush id="image.HistorySearchDlg.preview" fill="../images/History/preview.png" fillSlice="3" fillRepeatOriginX="0" fillRepeatOriginY="0"/>	
+	<imageBrush id="image.HistorySearchDlg.grid-bg" fill="../images/History/grid-bg.png" fillSlice="19 19 0 19" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="image.HistorySearchDlg.his-search-bottom" fill="../images/History/his-search-bottom.png" fillSlice="10 10" fillRepeatOriginX="0" fillRepeatOriginY="0" />
+
+	<!-- datagrid -->		
+	<bitmap id="image.HistorySearchDlg.sort-up-ic" src="../images/Common/IcqOverWriteElem/sort-up-ic.png"/>	
+	<bitmap id="image.HistorySearchDlg.sort-down-ic" src="../images/Common/IcqOverWriteElem/sort-down-ic.png"/>						
+	<imageBrush id="image.HistorySearchDlg.sort-header" fill="../images/Common/menu-press.png" fillSlice="3" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="image.HistorySearchDlg.sort-header-ov" fill="../images/Common/menu-over.png" fillSlice="3" fillRepeatOriginX="0" fillRepeatOriginY="0"/>		
+    
+    <style id="icqHistoryCalendarCombo" tag="icqHistoryCalendarCombo">
+		<part name="idPushButton" margin="-7 0 0 3">
+			<part name="icon" fill="url(#image.HistorySearchDlg.calender)"/>
+		</part>
+    </style>
+	<style id="sHistorySearchDlg" height="auto" width="565" minWidth="565" top="center" left="center">
+		<attribute name="showGridScope" value="true" minHeight="500"/>
+		<attribute name="showGridScope" value="false" minHeight="310" height="310">
+			<attribute name="advancedSearch" value="false" minHeight="240" height="240" />
+		</attribute>
+	</style>
+	<style id="idAdvancedSearch-1" height="7" />
+    <style id="topHeaderStyle" fontSize="20" textColor="#ffffff" fontFamily="Tahoma" fontWeight="bold"/>	
+    <style id="headerStyle" inherits="#sGlbTitleBlue"/>
+	<style id="sSearchTitleLabelText" inherits="#sGlbTitleBlue" maxWidth="510" crop="right" height="35" maxHeight="35" />
+   		
+    <style id="searchBtnStyle1" width="80"  />
+    <style id="closeBtnStyle" width="80" />
+	<style id="sTitle" inherits="#sGlbTitleBlue" />
+    <style id="sLbl11" inherits="#sGlbLabel11Black" />
+    <style id="keywordExStyle" width="140" fontSize="8" fill="none" />
+    <style id="resultsStyle" height="230" width="auto" hAlign="center" />
+    <style id="pagingStyle" width="auto" hAlign="center" />
+    		
+	<!-- style for global search box -->		
+	<style id="sSearchTitleLabel" width="320" paddingBottom="5 0 10 0" />	
+	<style id="sSearchExtBox" flex="1" padding="0 15 0 15"></style>
+	
+	<style id="sSearchExtBox_1" padding="3 5 0 0"></style>
+	<style id="sAolAreaTitleRow_1" padding="3 5 0 0"></style>
+		
+	<!-- style for basic search -->	
+	<style id="sBasicImg" margin="0 5 0 0" />
+	<style id="sBasicLabel" margin="2 0 0 0" wordwrap="true" />
+	<style id="sBasicBtn" vAlign="center" hAlign="end" flex="1" padding="20 0 0 0" margin="0 50 0 0" />
+	<style id="sSearchSpLine" flex="1" marginTop="10" />	
+	<style id="sSearchLblOptions" hAlign="end" height="20" paddingLeft="7" />	
+	<style id="sSearchBaseOrAdv" marginBottom="10"/>		
+	<style id="sBasicInput" width="200" marginLeft="10"></style>
+	
+	<!-- style for advance search -->
+	<style id="sHisSearchCombo" width="110"/>
+	<style id="sHisFromToSearchInput" minWidth="106" maxWidth="106"/>
+	
+	<style id="sAdvSpacer" width="10"/>
+	<style id="sAdvSpacerShow" width="92"  />
+	<style id="sAdvRow" height="25"  />	
+	<style id="sAdvRowLast" height="30" flex="1" margin="0"/>	
+	<style id="sAdvFirstColShow" paddingTop="10" />	
+	
+	<style id="sHisCalender" margin="-7 0 0 3">
+		<part name="icon" fill="url(#image.HistorySearchDlg.calender)"/>
+	</style>
+	
+	<style id="sAdvFirstCol" width="80" maxWidth="80" paddingTop="2" />
+	<style id="sAdvFirstColLbl" inherits="#sGlbLabel11Black" crop="right" flex="1"></style>			
+	<style id="sAdvSecondCol" width="130"  />	
+	<style id="sAdvThirdCol" width="60" maxWidth="60" paddingTop="4" />	
+	<style id="sAdvThirdColLbl" inherits="#sGlbLabel11Black" crop="right" flex="1" maxWidth="auto"></style>			
+	<style id="sAdvFourthCol" vAlign="center" />	
+
+	<style id="sAdvFirstColLast" width="80" maxWidth="80" paddingTop="5" />
+	<style id="sAdvMiddleCol" flex="1" marginRight="10" marginTop="3" />	
+					
+	<style id="sAdvSearchBtn" maxWidth="80" width="80" hAlign="end" margin="0 6 0 0"/>	
+	<style id="sAdvCombo" minWidth="95" maxWidth="98" width="98" ></style>
+					
+	<style id="sAdvInp"
+		height="17"
+		width="80">
+	</style>
+	
+	<style id="sBtnDelete" margin="-7 0 0 3">
+		<part name="icon" fill="url(#image.HistorySearchDlg.calender)"/>
+	</style>	
+	
+	<style id="sBtnExport" margin="-7 0 0 3">
+		<part name="icon" fill="url(#image.HistorySearchDlg.calender)"/>
+	</style>		
+	
+	<style id="sBottomBtn" hAlign="end" paddingTop="5" />	
+	
+	<style id="sBottomHBox" paddingTop="5" width="auto" maxWidth="auto" flex="1" vAlign="center" />
+	<style id="sBottomVBox" paddingTop="5"/>
+	<style id="sCloseButtonHBox" width="auto" maxWidth="auto" hAlign="end" flex="1" />
+
+	<!-- style for no results label -->
+	<style id="sHistoryBoldLabel" inherits="#sGlbLabel11BoldBlue"  maxWidth="400" crop="right"/>
+	
+	<!-- datagrid style-->
+	<style id="sGridSplitter" fill="none" zIndex="3" marginBottom="-12" height="10" minHeight="10" maxHeight="10">
+        <part name="icon">
+            <attribute name="axis" value="y" left="center" width="6*" flex="1" top="center" icon="url(#bmp.splitter.gripper.vert1)"/>
+            <attribute name="axis" value="x" left="right"  height="6*" icon="url(#bmp.splitter.gripper.horiz1)"/>
+        </part>
+        <attribute name="axis" value="y" hAlign="center" fill="none" fillSize="both" width="6"/>
+        <attribute name="axis" value="x" vAlign="center" fill="none" fillSize="both" height="6"/>        
+        <state name="hovered" opacity="100" animateExit="none"/>
+	</style>
+	
+	<style id="sResultGridBox" overflow="hidden" margin="0" padding="0" flex="1" paddingRight="2" inherits="#sGlbWindowBgColor"/>
+	<style id="sResultGrid" flex="3" 
+			 minHeight="50"	
+			 margin="0"
+	         padding="0 0 0 0"
+	         stroke="none" >
+	</style>
+
+	<style id="sIdResultsSelectContainer" fill="white" flex="1"/>
+	<style id="sListBox" flex="1" fill="url(#image.HistorySearchDlg.grid-bg)" padding="0 1 0 2" />
+
+	<style name="rowContainer" fill="#ffffff" stroke="none none #e6f3f3 none" strokeWidth="1" width="auto" height="20" vAlign="center" >
+	       <state name="focused" fill="url(#Brush.historyRowColor)"/>	
+	       <state name="hovered" fill="#ffffff"/>
+	       <state name="pressed" fill="url(#Brush.historyRowColor)"/>
+	       <state name="selected" fill="url(#Brush.historyRowColor)">
+	           <state name="hovered" fill=""/>
+	       </state>
+	</style>			
+		
+	<style id="sSearchSp" height="1" fill="#A8D6D9" />	
+	<style id="sSearchBtnCol" flex="1" vAlign="center" hAlign="end" padding="0 7" />	
+	<style id="sSearchNavCol" paddingLeft="5" vAlign="center" />		
+	<style id="sSearchNavCol-1" minWidth="20" width="20" maxWidth="20"/>	
+	<style id="sSearchMainBox" flex="1"></style>
+	<style id="sMsgPreviewBox" fill="url(#image.HistorySearchDlg.his-search-bottom)" flex="1" width="auto" height="75" minHeight="50" />
+	<style id="sMsgPreviewBoxIn" fill="url(#Brush.historyPreviewColor)" flex="1" margin="2 7 7 7" padding="2 10 0 10" />
+	<style id="sDragMainBox" minHeight="7" maxHeight="7" hAlign="center"/>
+	<style id="sDragBox" fill="url(#image.HistorySearchDlg.drag)" minHeight="7" maxHeight="7" padding="0 1" hAlign="center" margin="-1 0 0 -90"/>
+	<style id="sDhtmlHistoryPreviewBorder" flex="1"  fill="url(#image.HistorySearchDlg.preview)"/>
+	<style id="sDhtmlHistoryPreview" overflow="scroll" flex="1" margin="2"/>
+	<style id="sFreeTextFilter2" flex="1" maxWidth="230" minWidth="230" height="16" margin="0 0 2 0"/>		
+    <style tag="scrollbar" id="scrollbarStyle" cursor="arrow">
+        <part name="buttonUp" width="17" zIndex="1" marginTop="2">
+            <attribute name="axis" value="x" fill="url(#scrollbar.but-left)">
+                <state name="disabled" fill="url(#scrollbar.but-left)"/>
+                <state name="hovered" fill="url(#scrollbar.but-left-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-left-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-left-presss)"/>
+            </attribute>
+
+            <attribute name="axis" value="y" fill="url(#scrollbar.but-up)">
+                <state name="disabled" fill="url(#scrollbar.but-up-dis)"/>
+                <state name="hovered" fill="url(#scrollbar.but-up-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+            </attribute>
+        </part>
+	</style>
+			    			
+	<style id="icqVerticalTwistyStyle" inherits="#aolTwistyBoxStyle" fill="url(#image.common.arrow-up)" margin="5 3 0 3" cursor="pointer">
+        <state name="toggled" fill="url(#image.common.arrow-down)"/>
+	</style>
+  	<style id="searchTypeStyle"/>
+  	
+	<style id="showOnlineOnlyLabelStyle" cursor="pointer">
+        <part name="text" padding="0" margin="0" inherits="#sGlbLabel11Black" fontUnderline="false">
+            <state name="hovered" inherits="#sGlbLabel11Black" fontUnderline="false"/>
+            <state name="pressed" fontUnderline="false">
+                <state name="hovered" inherits="#sGlbLabel11Black" fontUnderline="false"/>
+            </state>
+            <state name="focused" fontUnderline="false"/>
+            <state name="disabled" fontUnderline="false"/>
+        </part>
+    </style>
+  	
+	<style tag="icqTextAndTwistyButton" id="icqSearchTwistyStyle" orient="vertical" vAlign="center" margin="0" cursor="pointer" maxWidth="120" crop="right">
+        <part name="lbl1" padding="0" margin="0" inherits="#sGlbLink" cursor="pointer" maxWidth="100" crop="right">
+            <state name="hovered" inherits="#sGlbLinkOver"/>
+            <state name="pressed">
+                <state name="hovered" inherits="#sGlbLinkPress"/>
+            </state>
+            <state name="focused" inherits="#sGlbTabsBorder" width="auto"/>
+            <state name="disabled" />
+        </part>
+        <part name="lbl2" padding="0" margin="0" inherits="#sGlbLink" cursor="pointer" maxWidth="100" crop="right">
+            <state name="hovered" inherits="#sGlbLinkOver"/>
+            <state name="pressed">
+                <state name="hovered" inherits="#sGlbLinkPress"/>
+            </state>
+            <state name="focused" inherits="#sGlbTabsBorder" width="auto"/>
+            <state name="disabled" />
+        </part>
+		<part name="img1" margin="5 3 0 3" padding="0" />
+		<part name="img2" margin="5 3 0 3" padding="0" />
+	</style>
+		
+    <style id="sHisGridColumn" minWidth="40">
+        <part name="name" flex="1" maxWidth="auto" margin="0 -1" hAlign="start" minWidth="5" maxHeight="19" minHeight="19" padding="0 10 0 5" fill="none" strokeWidth="0" >
+            <attribute name="toggled" value="true" fill="url(#image.HistorySearchDlg.sort-header)" />
+            <state name="pressed" fill="url(#image.HistorySearchDlg.sort-header)"/>
+            <state name="popped" fill="none"/>
+            <state name="hovered" fill="url(#image.HistorySearchDlg.sort-header-ov)">
+                <attribute name="toggled" value="true" fill="url(#image.HistorySearchDlg.sort-header-ov)"/>
+                <state name="pressed" fill="url(#image.HistorySearchDlg.sort-header)"/>
+            	<state name="popped" fill="url(#image.HistorySearchDlg.sort-header)"/>
+            </state>
+            <state name="disabled" fill="none"/>
+            <part name="label" hAlign="start" flex="1" minWidth="0" inherits="#sGlbTableHeader">
+                <state name="disabled" textColor="black" textShadowColor="white" textShadowOffsetX="1" textShadowOffsetY="1"/>
+            </part>
+        </part>
+        <part name="image" icon="">
+            <attribute name="sortIcon" value="ascending" icon="url(#image.HistorySearchDlg.sort-up-ic)"/>
+            <attribute name="sortIcon" value="descending" icon="url(#image.HistorySearchDlg.sort-down-ic)"/>
+        </part> 
+        <part name="splitter" maxHeight="15" >
+            <part name="icon" width="2" padding="3 0"/>
+            <attribute name="axis" value="y" hAlign="center" fillSize="both" width="2" inherits="#sGlbWindowBgColor"/>
+        </part>
+    </style>
+
+  <style id="sHisGridFromTo" inherits="#sGlbHistoryLink" flex="1" paddingLeft="4" cursor="pointer">
+    <state name="pressed">
+        <state name="hovered" textColor="#000000"/>
+    </state>
+	<state name="hovered" inherits="#sGlbHistoryLinkOver"/>
+    <state name="focused" stroke="#336a6a6a" strokeWidth="1" animate="url(#checkRadioStrokeFadeIn)" animateExit="url(#checkRadioStrokeFadeOut)"/>
+    <state name="disabled" textColor="#6a6a6a" fontUnderline="true" animate="url(#controlTextDisable)" animateExit="url(#controlTextEnable)"/>
+  </style>
+  <style id="sHisGridDateTime" inherits="#sGlbLabel11Blue" flex="1" paddingLeft="3"/>
+  <style id="sHisImageCol" vAlign="center" hAlign="center" />
+  <style id="sHisGridMsgPreview" paddingLeft="4"/>
+  <style tag="imageCell" vAlign="center" hAlign="center" flex="1"></style>
+</library>

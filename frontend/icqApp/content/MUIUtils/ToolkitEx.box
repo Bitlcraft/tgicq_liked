@@ -1,0 +1,745 @@
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/tabPack/tabGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<!DOCTYPE window SYSTEM "box://boxelyToolkit/resources/localization.dtd">
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+
+<!-- ****************************************************************************
+		A divided Button with an arrow for a popup menu.
+****************************************************************************  -->
+
+	<gadget id="icqImageCheckMenuButton">
+		<parts inherits="toolTip">
+			<box:hbox id="idOuterHbox">
+				<box:binding elementSource="gadget:idDropMark" targetProperty="dropMarkPressed" path="pressed" method="oneWay" />
+				<box:binding elementSource="gadget:idDropMark" targetProperty="dropMarkPopped" path="popped" method="oneWay" />
+				<box:binding elementSource="gadget:idImageButton" targetProperty="ImageButtonPressed" path="pressed" method="oneWay" />
+				<box:binding elementSource="gadget:idImageButton" targetProperty="ImageButtonFocused" path="focused" method="oneWay" />
+				<box:binding elementSource="gadget:idImageButton" targetProperty="btnSelected" path="selected" method="oneWay" />
+				<box:hbox id="idImageHbox">
+					<box:icqImageCheckButton id="idImageButton">
+						<box:binding elementSource="_gadget" targetProperty="command" path="command" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="icon" path="icon" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="tooltip" path="tooltip" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="accessKey" path="btnAccessKey" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="buttonId" path="buttonId" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="selected" path="selected" method="twoWay" />
+					</box:icqImageCheckButton>
+				</box:hbox>
+				<box:hbox id="idArrowHbox">
+					<box:icqImageButton inherits="toolTip" id="idDropMark" selectableMode="block" focusMode="ignore" popup="_child">
+						<box:content/>
+					</box:icqImageButton>
+				</box:hbox>
+			</box:hbox>
+		</parts>
+	</gadget>
+	
+	<!-- ****************************************************************************
+		Content anchor gadget
+
+		Used for implementing embeddable content in containers
+	****************************************************************************  -->
+    <gadget id="icqContentAnchor" type="box" language="nativeObject" code="MNObjFactory.createInstance"/>
+    
+   
+	<!-- ****************************************************************************
+		Tab Control gadget: implemented in MUiUtils\ToolkitEx\MCTabBoxImpl.cpp	  
+		Implements tab strip. Panels are associated via "panels" attributes
+									  
+		attributes:
+			tabStyle: style of tab buttons
+			panels	: directs the control to panel box
+	****************************************************************************  -->
+		
+	<gadget id="icqTabs" type="select" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" cursorMode="wrap" focusMode="ignore" axis="x" tabStyle="aolTabStyle"/>
+		<parts>
+			<box:icqTabScrollerJS id="scroller" inherits="axis,chevronLeft,chevronRight,blinkLeft,blinkLeftSrc,blinkRight,blinkRightSrc,prevTooltip,nextTooltip" enableMouseScrolling="false" s:flex="1" s:maxHeight="auto">
+				<box:content/>
+				<box:binding elementSource="_gadget" targetProperty="overflowed" path="tabsOverflowed" method="twoWay" />
+			</box:icqTabScrollerJS>
+			
+			<box:vbox id="templates" collapsed="true"/>
+		</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="cursorIndex" action="gadget:OnSelectionChanged();" />
+		</behavior>
+	</gadget>
+	
+
+    <!-- ****************************************************************************
+		Icq Tab
+	****************************************************************************  -->    
+    <gadget id="icqTab" type="control" inherits="#icqImageCheckButton">
+        <attributes selectableMode="item" focusMode="defer" accRole="pageTab" hideIcon="false"/>
+    </gadget>
+
+
+	<!-- ****************************************************************************
+		Icq Tab Scroller gadget: implemented in MUIUtils/icqTabScroller.js 
+		The chevrons (images) are set within the javascript file.
+        So modifications have been brought in order to set them dynamically.
+									  
+		attributes:
+			chevronUp/chevronDown/chevronLeft/chevronRight: images of the scroller buttons
+			blinkLeft/blinkRight/blinkUp/blinkDown: booleans to set the chevrons to an other image (in msg win blinking animated gif)
+	****************************************************************************  -->    
+    <gadget id="icqTabScrollerJS" language="jscript"  code="box://icqApp/content/MUIUtils/icqTabScroller.js">
+        <attributes axis="y" chevronUp="#chevron.up" chevronDown="#chevron.down" chevronLeft="#chevron.left" chevronRight="#chevron.right"
+                    blinkLeft="false" blinkRight="false" blinkUp="false" blinkDown="false" enableMouseScrolling="true" 
+                    alwaysDisplayPageButtons="false" prevTooltip="" nextTooltip="" accRole="ignore"/>
+        <parts>
+            <box:binding elementSource="gadget:contentArea" path="overflowed" targetProperty="contentChildOverflowed" method="twoWay"/>
+
+            <box:hbox id="mainContainer" inherits="axis" accRole="ignore">
+                <box:icqImageButton id="upButton" on:command="gadget:onPageUp();" inherits="tooltip=prevTooltip" accRole="ignore"/>
+                <box:box id="contentArea" inherits="axis" on:mouseMove="gadget:mouseOver();" accRole="ignore">
+                    <box:box id="contentBox" inherits="axis" accRole="ignore">
+                        <box:content/>
+                    </box:box>
+                    <box:reaction event="attributeSet" attributeName="overflowed" action="gadget:onOverflowUpdate();"/>
+                </box:box>
+                <box:icqImageButton id="downButton" on:command="gadget:onPageDown();" inherits="tooltip=nextTooltip" accRole="ignore"/>
+            </box:hbox>
+        </parts>
+        <behavior>
+            <reaction event="layout" action="gadget:onLayout();"/>
+            <reaction event="boxCreated" action="gadget:boxCreated();"/>
+            <reaction event="boxDestroyed" action="gadget:boxDestroyed();"/>
+            <reaction event="attributeSet" attributeName="axis" action="gadget:setAxis();"/>
+            <reaction event="attributeSet" attributeName="alwaysDisplayPageButtons" action="gadget:updateOverflow();"/>
+            <reaction event="attributeSet"  attributeName="blinkLeft" action="gadget:updateUpLeftStyle();" />
+            <reaction event="attributeSet"  attributeName="blinkUp" action="gadget:updateUpLeftStyle();" />
+            <reaction event="attributeSet" attributeName="blinkRight" action="gadget:updateDownRightStyle();" />
+            <reaction event="attributeSet" attributeName="blinkDown" action="gadget:updateDownRightStyle();" />
+        </behavior>
+    </gadget>
+		
+		
+	<!-- ****************************************************************************
+		Toggler gadget: implemented in MUiUtils\ToolkitEx\MCTogglerImpl.cpp	  
+		Collapses/expands associated content when clicked
+									  
+		attributes
+			axis			: determines toggler orientation (x or y)
+			contentid		: id of associated content rootbox
+			contentHidden	: shows/hides the associated content (true/false)
+			contentPosition : (left/top/right/bottom) defines position of content relative to toggler
+			
+		The gadget fires a "toggle" event when content is hidden/shown.
+		Examine contentHidden property after receiving this event.
+	****************************************************************************  -->
+	
+	<gadget id="icqToggler" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes toggleMode="two" focusMode="ignore" axis="y" contentHidden="false" contentPosition="right"/>
+		<parts>
+			<box:binding elementSource="_self" targetProperty="toggled" path="contentHidden" method="twoWay"/>
+			<box:image id="icon"/>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="attributeSet" attributeName="contentHidden" action="gadget:OnContentHiddenChanged();" />
+		</behavior>
+	</gadget>
+		
+
+	<!-- ****************************************************************************
+		Splitter gadget (developed by Neal Rosen)
+	****************************************************************************  -->
+	
+    <gadget id="icqSplitter" type="handle">
+        <attributes transform="split" focusMode="ignore" target="_prevSibling"
+                    next="_nextSibling" axis="x" blockEvents="true" accRole="grip"/>
+    </gadget>
+    
+    
+	<!-- ****************************************************************************
+		Bordered box grouping controls
+	****************************************************************************  -->
+	
+	<gadget id="icqGroupBox" type="box">
+		<attributes blockEvents="false" focusMode="ignore" />
+		<parts>
+			<box:vbox id="main" s:flex="1" layer="stack">
+				<box:box id="border" inherits="$stroke=stroke" focusMode="ignore" >
+					<box:box id="hiddenPanel" />
+					<box:box id="textbox">
+						<box:aolLabel id="text" inherits="value=title" focusMode="ignore" >
+							<box:binding sourceElement="text" targetProperty="scale" path="scale" method="twoWay" />
+						</box:aolLabel>
+					</box:box>
+   					<box:content/>
+				</box:box>
+			</box:vbox>
+		</parts>
+	</gadget>
+
+
+	<!-- ****************************************************************************
+		Hyperlink gadget
+	****************************************************************************  -->
+    <gadget id="icqHyperlink" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+        <attributes accRole="pushButton" autoToolTip="text" url="about:blank"
+					visited="0" openInNewBrowser="true" setVisitedAfterOpen="true"
+        />
+        <parts>
+           <box:aolLabel id="label" inherits="disabled,plainText">
+                <box:binding elementSource="_gadget" targetProperty="$flex" path="$flex"/>
+                <box:binding elementSource="_gadget" targetProperty="$crop" path="$crop"/>
+            </box:aolLabel>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+            <reaction event="attributeSet" attributeName="url" action="gadget:OnSetLabel();"/>
+			<reaction event="attributeSet" attributeName="text" action="gadget:OnSetLabel();"/>
+			<reaction event="command" action="gadget:OnCommand();"/>
+        </behavior>
+    </gadget>
+
+
+	<!-- ****************************************************************************
+		Search input gadget
+		
+		Input field with auto-suggest and history support				
+	****************************************************************************  -->
+	
+    <gadget id="icqSearchInput" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false"/>		
+		<parts>
+			<box:baseSearchInput id="control" inherits="tooltip,icon,value=label,useAutoSuggest,listHeight,maxlength" hideHistoryPopup="false" hideCriteriaMenu="true">
+				<box:binding elementSource="_gadget" targetProperty="$minWidth" path="$minWidth" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="$maxWidth" path="$maxWidth" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="value" path="label" method="twoWay" />
+			</box:baseSearchInput>
+		</parts>
+		<behavior>
+			<reaction event="focus" action="gadget:OnFocus();" />
+            <reaction event="keyPress" keyCode="DOWN" action="gadget:OnPressDown();"/>
+            <reaction event="keyDown" keyCode="ENTER" action="gadget:OnPressEnter();"/>
+		</behavior>
+	</gadget>
+
+	
+    <gadget id="baseSearchInput" type="control" language="jscript" code="box://boxelyToolkit/content/inputPack/aolSearchInput.js" >
+        <attributes icon="#bmp.searchInputIcon" hintText="" defaultIconSrc="#bmp.searchInputIcon"
+                    hideCriteriaMenu="false" hideHistoryPopup="true" hideClearButton="false" goButtonFocusable="false" hideGoButton="true" goButtonLabel="&searchInput.goButtonLabel;" useAutoSuggest="false"
+                    useIconsFromMenu="true" blockEvents="false" focusMode="defer" find="true"/>
+        <parts>
+            <box:box id="searchIcon">
+                <box:image ornament="true" inherits="src=icon"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideCriteriaMenu" sourceTransformer="toolkit:not" method="twoWay"/>
+            </box:box>
+            <box:_menuBox id="searchCriteria" focusMode="ignore" on:command="gadget:criteriaMenuItemSelected();" inherits="tooltip,instantTooltip">
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideCriteriaMenu" method="twoWay"/>
+                <box:image id="icon2" ornament="true" inherits="src=icon"/>
+                <box:image id="dropdown" ornament="true" src="#bmp.searchInputDropDown"/>
+                <box:menuPopup id="criteriaPopup" on:popping="gadget:onCriteriaPopping();" on:shutting="gadget:onCriteriaPopupClosed();">
+                    <box:content/>
+                </box:menuPopup>
+            </box:_menuBox>
+            <box:hbox id="inputContainer">
+                <box:aolPromptInput id="inputField" focusMode="normal" on:modified="gadget:inputLabelChanged();"
+                                    on:focus="gadget:inputFocused();" on:blur="gadget:inputBlurred();" inherits="accName,accUseLabel,tooltip,instantTooltip,tabIndex">
+                    <box:binding elementSource="_gadget" targetProperty="value" path="value" method="twoWay"/>
+                    <box:binding elementSource="_gadget" targetProperty="maxlength" path="maxlength" method="twoWay"/>
+                    <box:reaction event="attributeSet" attributeName="value" action="gadget:inputAttributeSet();"/>
+                </box:aolPromptInput>
+                <box:aolInput id="unfocusedTextDisplay" readonly="true" ornament="true" disabled="true" s:position="fixed">
+                    <box:binding elementSource="_gadget" targetProperty="value" path="hintText" method="twoWay"/>
+                </box:aolInput>
+            </box:hbox>
+            <box:aolImageButton id="clearTextButton" focusMode="ignore" icon="#bmp.searchInputClear" on:command="gadget:clearText();" tooltip="&searchInput.clearButtonLabel;">
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="find" sourceTransformer="toolkit:not" method="twoWay"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideClearButton" method="twoWay"/>
+            </box:aolImageButton>
+            <box:box id="separator">
+                <box:binding elementSource="_gadget" targetProperty="$fill" path="$stroke" method="twoWay"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideHistoryPopup" method="oneWay"/>
+            </box:box>
+            <box:box focusMode="defer" id="searchResults" popup="_child" inherits="disabled">
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideHistoryPopup" method="oneWay"/>
+                <box:binding elementSource="_gadget" targetProperty="ornament" path="disabled" method="oneWay"/>
+                <box:box id="searchResultsDropdown" ornament="true"/>
+                <box:comboPopup id="searchResultsPopup" inherits="listHeight" popupAlign="none" showNoActivate="true"
+                    on:popping="gadget:onSearchResultsPopping();" on:shutting="gadget:onSearchResultsPopupClosed();"
+                    on:command="gadget:onSearchResultSelected();" on:popped="gadget:onSearchResultsPopped();">					
+                    <box:reaction event="keyPress" keyCode="UP" alt="false" action="gadget:updateInputToSelection();"/>
+                    <box:reaction event="keyPress" keyCode="DOWN" alt="false" action="gadget:updateInputToSelection();"/>
+                </box:comboPopup>
+            </box:box>
+            <box:box id="separator2">
+                <box:binding elementSource="_gadget" targetProperty="$fill" path="$stroke" method="twoWay"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideGoButton" method="oneWay"/>
+            </box:box>
+            <box:aolButton id="goButton" popup="_child" defaultButton="true" inherits="tooltip,instantTooltip,disabled" on:command="gadget:onGoCommanded();">
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideGoButton" method="oneWay"/>
+                <box:binding elementSource="_gadget" targetProperty="ornament" path="disabled" method="oneWay"/>
+                <box:binding elementSource="_gadget" targetProperty="label" path="goButtonLabel" method="oneWay"/>
+                <box:binding elementSource="_gadget" targetProperty="focusMode" path="goButtonFocusable" sourceTransformer="gadget:transformFocusModeBinding();" method="oneWay"/>
+                <box:image id="goButtonArrow" ornament="true"/>
+            </box:aolButton>
+            <box:box id="preLightLayer" ornament="true" hitMode="none" inherits="search">
+                <box:binding elementSource="gadget:inputField" targetProperty="focused" path="focused" method="twoWay"/>
+            </box:box>
+        </parts>
+        <behavior>
+            <reaction event="keyPress" keyCode="DOWN" alt="true" ctrl="false" action="gadget:showSearchPopup(true);"/>
+            <reaction event="keyPress" keyCode="UP" alt="true" ctrl="false" action="gadget:showSearchPopup(true);"/>
+            <reaction event="keyPress" keyCode="DOWN" alt="false" ctrl="true" action="gadget:showCriteriaPopup();"/>
+            <reaction event="keyPress" keyCode="ESCAPE" action="gadget:clearText();"/>
+            <!-- reaction event="keyPress" keyCode="ENTER" action="gadget:onGoCommanded();"/ -->
+        </behavior>
+    </gadget>	
+
+
+	<!-- ****************************************************************************
+		In-place edit box gadget
+		
+		Implements in-place editing behaviour for input fields
+		
+		Simple example:
+			<icqInPlaceEditBox>
+				<aolLabel value="my value"/>		// display part
+				<aolInput value="edit my value"/>	// edit part
+			</icqInPlaceEditBox>
+			
+		attributes:
+			
+			autoEdit	: specifies whether editing is initiated automatically when field is clicked
+						  editing can still be initiated programmatically by using "editMode" attribute
+			
+			editMode	: boolean set to begin/cancel editing of field
+						  also reflects current state of the gadget
+						  
+			focusChild	: specifies id of box in edit area which receives focus when editing is activated
+						  if omitted, focus is set to root box of edit part
+			
+		The gadget issues EditRequested when gadget is clicked, EditCommited event if ENTER is pressed 
+		or input area loses focus and EditCanceled event is issued if ESCAPE is pressed. 
+		Container can cancel further default processing by setting event result to 0.
+		
+	****************************************************************************  -->
+	
+    <gadget id="icqInPlaceEditBox" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes focusMode="ignore" blockEvents="false" autoEdit="true" editMode="false"/>
+		<parts>
+			<box:content/>		
+		</parts>
+		<behavior>
+            <reaction event="click" action="gadget:OnClicked();" />
+            <reaction event="blur" action="gadget:OnLoseFocus();" />
+            <reaction event="keyPress" keyCode="ENTER" action="gadget:OnEditCommited();"/>
+            <reaction event="keyPress" keyCode="ESCAPE" action="gadget:OnEditCanceled();"/>
+            <reaction event="attributeSet" attributeName="editMode" action="gadget:OnEditModeChanged();" />
+		</behavior>
+    </gadget>
+
+    
+	<!-- ****************************************************************************
+		Editable label gadget
+		
+		attributes:
+			editable	: changes state of gadget from editable to simple label display
+		
+		The gadget issues the same events as icqInPlaceEditBox
+		
+	****************************************************************************  -->	
+    <gadget id="icqEditableLabel" type="control">
+		<attributes blockEvents="false" editable="false" autoEdit="false"/>		
+		<parts>		
+			<box:icqInPlaceEditBox id="inPlaceEdit" inherits="autoEdit" focusChild="input" s:flex="1" style="sIcqInPlaceEditBox">
+				<box:binding elementSource="_gadget" targetProperty="editMode" path="editable" method="twoWay"/>
+				<box:aolLabel id="label" inherits="value,plaintext,style=labelStyle,$width=labelWidth" s:flex="1" style="sIcqInPlaceEditBoxLabel" s:maxWidth="350" s:crop="right"/>
+				<box:hbox collapsed="true" s:flex="1">
+					<box:aolInput id="input" inherits="maxlength,filter,hscrollable,style=inputStyle,$width=inputWidth" s:flex="1" style="sIcqInPlaceEditBoxInput">
+						<box:binding elementSource="_gadget" targetProperty="value" path="value" method="twoWay"/>
+					</box:aolInput>
+				</box:hbox>
+			</box:icqInPlaceEditBox>
+		</parts>
+    </gadget>
+
+
+	<!-- ****************************************************************************
+		IEBrowser - 
+	****************************************************************************  -->
+	
+	<gadget id="icqIEBrowser" type="object" language="nativeObject" code="ee://aol/icqApp/	MNativeObject">
+		<attributes progid="Shell.Explorer" blockEvents="false"/>
+		<parts/>		
+	</gadget>	
+
+
+	<!-- ****************************************************************************
+		Flash player gadget
+		
+		attributes:
+			movie:	path to movie file which will be loaded and played
+			
+		Embeds flash player ActiveX and provides easy access to its parameters
+		through gadget attributes
+	****************************************************************************  -->
+    <gadget id="icqFlashPlayer" type="object" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes progid="ShockwaveFlash.ShockwaveFlash" windowless="true" blockEvents="false" focusMode="ignore"/>
+		<parts>		
+    	    <box:param name="Quality" value="High"/>
+    	    <box:param name="Scale" value="NoBorder"/>
+    	</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="movie" action="gadget:OnMovieChanged();" />
+		</behavior>
+	</gadget>
+			
+			
+	<!-- ****************************************************************************
+		Flash player gadget (transparent)
+		
+		attributes:
+			movie:	path to movie file which will be loaded and played
+			
+		Embeds transparent flash player ActiveX and provides easy access to its parameters
+		through gadget attributes
+	****************************************************************************  -->
+    <gadget id="icqFlashPlayerTransparent" type="object" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes progid="ShockwaveFlash.ShockwaveFlash" windowless="true" blockEvents="false" focusMode="ignore"/>
+		<parts>		
+    	    <box:param name="Quality" value="High"/>
+    	    <box:param name="Scale" value="NoBorder"/>
+			<box:param name="WMode" value="transparent"/>
+    	</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="movie" action="gadget:OnMovieChanged();" />
+		</behavior>
+	</gadget>
+			
+			
+	<!-- ****************************************************************************
+		Icq separator line gadget
+	****************************************************************************  -->
+	
+    <gadget id="icqSeparator" type="box" >
+        <parts>
+			<box:hbox s:height="2" s:vAlign="center" s:flex="1" inherits="padding">
+				<box:hbox id="icqSepLeft" inherits="collapsed=col_left"/>
+				<box:hbox id="icqSepMiddle"/>
+				<box:hbox id="icqSepRight" inherits="collapsed=col_right"/>				
+			</box:hbox>		
+        </parts>
+    </gadget>
+
+   
+    <!-- **************************************************************************
+    Icq Image Button
+	****************************************************************************  -->
+    <gadget id="icqImageButton" type="control">
+        <attributes accRole="pushButton"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+	
+	<!-- ****************************************************************************
+		Icq push button
+	****************************************************************************  -->
+
+    <gadget id="icqPushButton" type="control" >
+        <attributes accRole="pushButton" hideLabel="false" hideIcon="true" hideContentArea="false" autoToolTip="label"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon,collapsed=hideIcon" ornament="true"/>
+            <!-- the spacing in a button is only there both an icon and a label are set. User can adjust the internal padding through markup -->
+            <box:text id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText,$width=width"  ornament="true"/>
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+            <!-- had to place preLightLayer *after* label defn due to it sometimes covering the label -->
+            <box:box id="preLightLayer" inherits="focused,defaultButton" ornament="true"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+
+    <!-- ****************************************************************************
+    Icq Check Image Button
+	****************************************************************************  -->
+    <gadget id="icqImageCheckButton" type="control">
+		<attributes toggleMode="two" accRole="checkButton" accDefaultAction="Check" hideIcon="false" hideLabel="true"/>
+        <parts>
+            <box:image id="iconbox" inherits="src=iconbox,collapsed=hideBg"/>
+            <box:image id="icon" inherits="src=icon,collapsed=hideIcon"/>
+            <box:text id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText,$width=width"  ornament="true"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="SPACE" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+		
+	<!-- ****************************************************************************
+		Icq Window gadget
+	****************************************************************************  -->
+	
+    <gadget id="icqTitleBarCloseButton" inherits="#imageButton" type="control">
+        <attributes accRole="pushButton" accName="Close" focusMode="ignore" cancelButton="true" tooltip="&windowControl.close;"/>
+        <behavior>
+            <reaction event="command" action="toolkit:Close"/>
+        </behavior>
+    </gadget>
+
+    <gadget id="icqTitleBarMaxButton" inherits="#imageButton" type="control">
+        <attributes accRole="pushButton" accName="Maximize" focusMode="ignore" tooltip="&windowControl.maximize;"/>
+    </gadget>
+
+    <gadget id="icqTitleBarMinButton" inherits="#imageButton" type="control">
+        <attributes accRole="pushButton" accName="Minimize" focusMode="ignore" tooltip="&windowControl.minimize;"/>
+    </gadget>
+
+    <gadget id="icqTitleBarRestoreButton" inherits="#imageButton" type="control">
+        <attributes accRole="pushButton" accName="Restore" focusMode="ignore" tooltip="&windowControl.restore;"/>
+    </gadget>
+		
+	<gadget id="icqWindow" type="window" language="jscript" code="box://boxelyToolkit/content/windowingPack/aolDialog.js">
+        <attributes focusMode="defer" 
+					resizable="true" 
+					accRole="window" 
+					icon="#bmp.icon.default" 
+					iconBefore="#bmp.icon.default"
+					minimizable="true" 
+					maximizable="true" 
+					fullScreen="false"
+					closable="true" 
+					iconAfterHide="true" 
+					eventBlinkIcon="" 
+					hideTitleSeparator="false" 
+					titleWidthPct="60%" 
+					closeOnEscape="true"
+		/>
+        <parts>
+			<box:binding elementSource="_gadget" targetProperty="hideTitleSeparator" path="fullScreen" method="oneWay"/>
+			
+            <box:hbox s:vAlign="center" id="titleBarIconBox">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" method="oneWay"/>
+				<box:image id="titleBarIcon" dragMode="window" inherits="src=icon,active,eventBlinkIcon,iconBeforeHide"/>	
+            </box:hbox>						
+            <box:hbox id="titleGroup" s:zIndex="3" inherits="active" on:mouseDown="gadget:onClickTitleBar();" on:doubleClick="gadget:onDoubleClickTitlebar();" >
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" method="oneWay"/>
+				
+                <box:hbox id="titleBarBox" inherits="$width=titleWidthPct">
+	                <box:hbox s:marginBottom="13" s:minWidth="22" id="idCustomTitleImageContainer" inherits="collapsed=iconAfterHide"/>
+                    <box:aolLabel dragMode="window" id="titleBarLabel" inherits="value=title,active" autoTooltip="none"/>
+                </box:hbox>
+				<box:hbox collapsed="true" id="titleLeftCorner" dragMode="window" inherits="active"/>
+				<box:vbox s:flex="1" id="windowBar" inherits="active,fullScreen"> 
+                    <box:aolTitleBar id="titleBar"  s:flex="0" inherits="active" >					
+		                <box:hbox s:flex="1"/>							
+                        <box:hbox id="windowControls">
+                            <box:icqTitleBarMinButton id="titleBarMin" message="minimize" inherits="active,flash,isFlashing">
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="minimizable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                            </box:icqTitleBarMinButton>
+                            <box:box> 
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximizable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                <box:icqTitleBarMaxButton id="titleBarMax" message="maximize" inherits="active,flash,isFlashing">
+                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized" method="twoWay"/>
+                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized" method="twoWay"/>
+                                </box:icqTitleBarMaxButton>
+                                <box:icqTitleBarRestoreButton id="titleBarRestore" message="restore" inherits="active,flash,isFlashing">
+                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized"
+                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized"
+                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                </box:icqTitleBarRestoreButton>
+                            </box:box>
+                            <box:icqTitleBarCloseButton id="titleBarClose" inherits="active,flash,isFlashing">
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="closable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                <box:binding elementSource="_gadget" targetProperty="cancelButton" path="closeOnEscape"
+                                            method="oneWay"/>
+                            </box:icqTitleBarCloseButton>
+                        </box:hbox>
+                    </box:aolTitleBar>
+                </box:vbox>
+				<box:vbox collapsed="true" id="titleRightCorner" inherits="active"/>
+            </box:hbox>
+			
+            <box:box id="windowGripTop" inherits="active">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" method="oneWay"/>            
+            </box:box>
+
+			<box:hbox s:flex="1">
+                <box:vbox id="aolWindowContent" inherits="fullScreen,$overflow=overflow,$padding=internalPadding">
+                    <box:content/>
+                </box:vbox>
+            </box:hbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#dialog">
+            <reaction event="doubleclick" action="gadget:onDoubleClickWindow();"/>
+            <reaction event="attributeSet" attributeName="accTheme" action="gadget:onAccThemeChange();"/>
+        </behavior>
+    </gadget>  
+    
+	
+	<!-- *********************************************************************************
+	 icqTranspWindow gadget
+	 ****************************************************************************************************************** -->
+	<gadget id="icqTranspWindow" type="window" language="jscript" code="box://boxelyToolkit/content/windowingPack/aolDialog.js">
+        <attributes focusMode="defer" 
+					accRole="window"
+					icon="#bmp.icon.default"
+		/>
+        <parts>
+             <box:content/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#dialog">
+            <reaction event="attributeSet" attributeName="accTheme" action="gadget:onAccThemeChange();"/>
+        </behavior>
+    </gadget>
+
+    
+    <!-- ******************************************************
+    	Tri-state check button gadget 
+    	Attributes:
+    		checkState - 0 unchecked, 1 checked, 2 mixed
+    *********************************************************** -->
+    <gadget id="icqTriStateCheckButton" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+        <attributes autoToolTip="label" accAcceleratorAt="contentContainer" checkState="0" axis="x" accRole="checkButton" autoHighlight="default" hideLabel="false" hideContentArea="false"/>
+        <parts>
+            <box:checkmark id="checkmark"/>
+            <box:text id="label" s:flex="1" inherits="value=label,icon,collapsed=hideLabel,accelChar=accessKey"/>
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+        </parts>
+        <behavior>
+			<reaction event="click" action="gadget:OnClick();" />
+			<reaction event="keyDown" keyCode="SPACE" action="gadget:OnClick();" />
+        </behavior>
+    </gadget> 
+
+	
+	<!-- ******************************************************
+		Replaces aolMenuBarItem 
+    *********************************************************** -->
+	<gadget id="icqMenuBarItem" type="menu">
+        <attributes popup="_child" focusMode="normal" autoToolTip="topMenuLabel" topLevelMenu="true" selectablePopupChild="true" blockEvents="true" accRole="menuItem" accNameAt="topMenuLabel"/>
+	        <parts>
+				<box:hbox id="idMenuScope">
+					<box:aolLabel id="topMenuLabel" inherits="accelChar=accessKey,value=label,icon" />
+				</box:hbox>
+	        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#menu"/>
+    </gadget>
+
+
+    <!-- ******************************************************
+		Replaces aolCheckMenuItem (For radio button Icon)
+		Added by SAM: 03.20.2007
+    *********************************************************** -->
+	    
+  <gadget id="icqRadioMenuItem" type="control">
+		<attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true"
+					accRole="menuItem" accNameAt="menuLabel" accAcceleratorAt="acceleratorText"/>
+		<parts>
+			<box:box id="leftGutter">
+			<box:box id="radio" ornament="true"/>
+			</box:box>
+		    
+			<box:hbox id="mainIcon">
+			<box:image id="rightIcon" inherits="src=icon"/>
+			</box:hbox>
+
+			<box:text id="menuLabel" s:flex="1" inherits="plaintext,value=label,$fontFamily=fontFamily,accelChar=accessKey"/>
+			<box:text id="acceleratorText" inherits="value=acceltext,$fontFamily=fontFamily"/>
+
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+  </gadget>
+
+
+  <!-- ******************************************************
+		Replaces aolMenuItem (For popup menus)
+		Added by Dany: 04.12.2007
+    *********************************************************** -->
+
+  <gadget id="icqMenuItem" type="control">
+	<attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true"
+			autoToolTip="menuLabel" accRole="menuItem" accNameAt="menuLabel" accAcceleratorAt="acceleratorText"/>
+	<parts>
+		<box:hbox s:width="16" s:height="16">
+			<box:icqUserStatus id="userStatus" hideName="true"/>
+		</box:hbox>
+
+		<box:text id="menuLabel" s:flex="1" inherits="plaintext,value=label,$fontFamily=fontFamily,accelChar=accessKey"/>
+		<box:text id="acceleratorText" inherits="value=acceltext,$fontFamily=fontFamily"/>
+	</parts>
+	<behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+  </gadget>
+
+
+  <!-- ******************************************************
+		Replaces aolMenu (For popup menus)
+		Added by Dany: 04.12.2007
+    *********************************************************** -->
+  
+  <gadget id="icqMenu" type="menu">
+	<attributes label="" icon="" popup="_child" focusMode="ignore" topLevelMenu="true" selectablePopupChild="true" blockEvents="true"
+	accRole="menuItem" accNameAt="topMenuLabel"/>
+	<parts>
+		<box:box id="leftGutter" >
+		<box:binding elementSource="_gadget" targetProperty="collapsed" path="topLevelMenu" method="twoWay"/>
+		<box:image id="icon" inherits="src=icon"/>
+		</box:box>
+		<box:text id="topMenuLabel" s:flex="1" inherits="accelChar=accessKey,value=label,icon"/>
+		<box:box id="dropmark" ornament="true">
+		<box:binding elementSource="_gadget" targetProperty="collapsed" path="topLevelMenu" method="twoWay"/>
+		</box:box>
+	</parts>
+	<behavior inherits="box://boxelyToolkit/content/behaviors.box#menu"/>
+  </gadget>
+
+
+  <!-- ******************************************************
+		Next and Previous arrows for Toaster and User Search.
+		Added by Dany: 04.26.2007
+    *********************************************************** -->
+
+  <gadget id="summaryPrevBut" type="control">
+    <attributes accRole="pushButton" focusMode="ignore"/>
+    <parts>
+      <box:image id="iconbox" inherits="src=iconbox"/>
+      <box:image id="icon" inherits="src=icon"/>
+    </parts>
+    <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+      <reaction event="keyPress" ctrl="false" shift="false" keyCode="SPACE" action="toolkit:Command" />
+    </behavior>
+  </gadget>
+
+  <gadget id="summaryNextBut" type="control">
+    <attributes accRole="pushButton" focusMode="ignore"/>
+    <parts>
+      <box:image id="iconbox" inherits="src=iconbox"/>
+      <box:image id="icon" inherits="src=icon"/>
+    </parts>
+    <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+      <reaction event="keyPress" ctrl="false" shift="false" keyCode="SPACE" action="toolkit:Command" />
+    </behavior>
+  </gadget>
+  
+</library>
+

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DOCUMENT>
+<RESSET TYPE="SMILEYSET" ID="yelloanim">
+  <NAME LANG="EN" TEXT="ICQ5.0" /> 
+  <PALETTE_ICON /> 
+	
+	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley1.gif">
+		<KEY TEXT=":-)" /> 
+		<KEY TEXT=":)" /> 
+		<NAME LANG="EN" TEXT="Smile" /> 
+	</RESREC>
+	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley2.gif">
+		<KEY TEXT=":-{}" /> 
+		<KEY TEXT=":-*" /> 
+		<NAME LANG="EN" TEXT="Kiss" /> 
+	</RESREC>
+ 	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley3.gif">
+		<KEY TEXT=":-$" /> 
+		<KEY TEXT=":-|" /> 
+		<NAME LANG="EN" TEXT="Nothing to say" /> 
+	</RESREC>
+ 	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley4.gif">
+		<KEY TEXT="*KISSING*" /> 
+		<NAME LANG="EN" TEXT="Kissing" /> 
+	</RESREC>
+ 	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley5.gif">
+		<KEY TEXT=":-(" /> 
+		<KEY TEXT=":(" /> 
+		<NAME LANG="EN" TEXT="Sad" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley6.gif">
+		<KEY TEXT=":-[" /> 
+		<KEY TEXT=":-&lt;" /> 
+	<NAME LANG="EN" TEXT="Blushing" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley7.gif">
+		<KEY TEXT="=-O" /> 
+		<KEY TEXT=":-O" /> 
+		<NAME LANG="EN" TEXT="Surprised" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley8.gif">
+		<KEY TEXT="]:->" /> 
+		<NAME LANG="EN" TEXT="Devil" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley9.gif">
+		<KEY TEXT=";-)" /> 
+		<KEY TEXT=";)" /> 
+		<NAME LANG="EN" TEXT="Blinking" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley10.gif">
+		<KEY TEXT="O:-)" /> 
+		<KEY TEXT="O-)" /> 
+		<NAME LANG="EN" TEXT="Angel" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley11.gif">
+		<KEY TEXT="8-)" /> 
+		<KEY TEXT="8)" /> 
+		<NAME LANG="EN" TEXT="Cool" /> 
+	</RESREC>
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley12.gif">
+		<KEY TEXT="@}->--" /> 
+		<NAME LANG="EN" TEXT="Thank you" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley13.gif">
+		<KEY TEXT=":-P" /> 
+		<KEY TEXT=":P" /> 
+		<NAME LANG="EN" TEXT="Tongue out" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley14.gif">
+		<KEY TEXT=":-X" /> 
+		<KEY TEXT=":X" /> 
+		<NAME LANG="EN" TEXT="Can't say / Shut up" /> 
+	</RESREC>
+  </RESSET>
+  </DOCUMENT>

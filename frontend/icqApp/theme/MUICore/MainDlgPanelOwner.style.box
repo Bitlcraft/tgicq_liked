@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ***** MainDlgPanelOwner.style.box - Theme File ***** -->
+
+<!-- <!DOCTYPE window SYSTEM "box://icqApp/resources/MainDlg.dtd"> -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+  <bitmap id="image.icqCL.im-ic" src="../images/Common/IcqIcons/SpecificIcons/ContactList/im-ic.png" />
+  <bitmap id="image.icqCL.sms-ic" src="../images/Common/IcqIcons/SpecificIcons/ContactList/sms-ic.png" />
+  <bitmap id="image.icqCL.voice-ic" src="../images/Common/IcqIcons/SpecificIcons/ContactList/voice-ic.png" />
+  <bitmap id="image.icqCL.video-ic" src="../images/Common/IcqIcons/SpecificIcons/ContactList/video-ic.png" />
+
+  <bitmap id="image.contact.devil-tmp" src="../images/ContactList/devil-tmp.png" />
+
+  <!-- icqPhoneButton images -->
+  <bitmap id="image.phone_btn-focus" src="../images/icqPhone/button_focus.png"/>
+  <bitmap id="image.phone_btn-over" src="../images/icqPhone/button_over.png"/>
+  <bitmap id="image.phone_btn-press" src="../images/icqPhone/button_down.png"/>
+  <bitmap id="image.phone_btn-dis" src="../images/icqPhone/button_dis.png"/>
+  <bitmap id="image.phone_btn-up" src="../images/icqPhone/button_up.png"/>
+
+  <!-- icqCallButton images -->
+  <bitmap id="image.phone_cell-button" src="../images/icqPhone/cell-button.png"/>
+  <bitmap id="image.phone_cell-button-over" src="../images/icqPhone/cell-button-over.png"/>
+  <bitmap id="image.phone_cell-button-down" src="../images/icqPhone/cell-button-down.png"/>
+  <bitmap id="image.phone_cell-button-focus" src="../images/icqPhone/cell-button-focus.png"/>
+  <bitmap id="image.phone_call-button" src="../images/icqPhone/call-button.png"/>
+  <bitmap id="image.phone_call-button-over" src="../images/icqPhone/call-button-over.png"/>
+  <bitmap id="image.phone_call-button-down" src="../images/icqPhone/call-button-down.png"/>
+  <bitmap id="image.phone_call-button-focus" src="../images/icqPhone/call-button-focus.png"/>
+
+  <bitmap id="image.icqBanner.bg" src="../images/ContactList/Banner/banner_bg.png" />
+
+  <bitmap id="image.xtrazTab.firstTab.normal"   	src="../images/ContactList/BottomTabs/firstXtraz-Tab.png"/>
+  <bitmap id="image.xtrazTab.firstTab.hovered"  	src="../images/ContactList/BottomTabs/firstXtraz-Tab-over.png"/>
+  <bitmap id="image.xtrazTab.firstTab.pressed"  	src="../images/ContactList/BottomTabs/firstXtraz-Tab-press.png"/>
+  <bitmap id="image.xtrazTab.firstTab.toggled"  	src="../images/ContactList/BottomTabs/firstXtraz-Tab-toggle.png"/>
+  <bitmap id="image.xtrazTab.firstTab.disabled" 	src="../images/ContactList/BottomTabs/firstXtraz-Tab-dis.png"/>
+  <bitmap id="image.xtrazTab.normal" 	 			src="../images/ContactList/BottomTabs/xtraz-Tab.png"/>
+  <bitmap id="image.xtrazTab.hovered"  			src="../images/ContactList/BottomTabs/xtraz-Tab-over.png"/>
+  <bitmap id="image.xtrazTab.pressed"  			src="../images/ContactList/BottomTabs/xtraz-Tab-press.png"/>
+  <bitmap id="image.xtrazTab.toggled"  			src="../images/ContactList/BottomTabs/xtraz-Tab-toggle.png"/>
+  <bitmap id="image.xtrazTab.disabled" 			src="../images/ContactList/BottomTabs/xtraz-Tab-dis.png"/>
+  <bitmap id="image.xtrazTab.more.normal"   		src="../images/ContactList/BottomTabs/xtraz-Tab-More.png"/>
+  <bitmap id="image.xtrazTab.more.hovered"  		src="../images/ContactList/BottomTabs/xtraz-Tab-More-over.png"/>
+  <bitmap id="image.xtrazTab.more.pressed"  		src="../images/ContactList/BottomTabs/xtraz-Tab-More-press.png"/>
+  <bitmap id="image.xtrazTab.more.disabled" 		src="../images/ContactList/BottomTabs/xtraz-Tab-More-dis.png"/>
+  <bitmap id="image.xtrazTab.placeHolder.leftBorder" src="../images/ContactList/BottomTabs/placeHolderBorder.png"/>
+  <bitmap id="image.xtrazTab.placeHolder" 		src="../images/ContactList/BottomTabs/placeHolder.png"/>
+
+  <bitmap id="image.statusMsg.current" src="../images/common/Icq-menu-radio-mark-on.png"/>
+  <imageBrush id="stsMsgField"  fill="../images/Common/IcqOverWriteElem/icq-input-trans.png" fillSlice="8 4 8 4"/>
+
+  <imageBrush id="image.cl-border-frame" 	fill="../images/ContactList/cl-border-frame.png" fillSlice="8 4 3 6"/>
+  <imageBrush id="image.xtraz-bg" 	fill="../images/ContactList/Xtra/extras-bg.png" fillSlice="16"/>
+
+  <imageBrush id="brush.common.rollover-menu-pr-moods" fill="../images/Common/menu-press.png" fillSlice="17 4 0 4"/>
+  <imageBrush id="brush.common.rollover-menu-ov-moods" fill="../images/Common/menu-over.png" fillSlice="17 4 0 4"/>
+  
+  <animation id="animateBanner">
+    <animate name="opacity" type="style" from="0%" to="100%" begin="0ms" end="4000ms" dynamics="smooth"/>
+  </animation>
+  <animation id="animateOutBanner">
+    <animate name="opacity" type="style" from="100%" to="0%" begin="0ms" end="2000ms" dynamics="smooth"/>
+  </animation>
+  <animation id="animateImage">
+    <animate name="height" type="style" from="0" to="90" begin="0ms" end="4000ms" dynamics="smooth"/>
+  </animation>
+  <animation id="animateOutImage">
+    <animate name="height" type="style" from="90" to="0" begin="0ms" end="2000ms" dynamics="smooth"/>
+  </animation>
+
+	<animation id="xtraGlow" repeatCount="indefinite"><!-- The repeat count should be changed in the C++ to: repeatCount="indefinite" -->
+		<animate name="colorSaturation" type="style" from="100" to="150" begin="0ms" end="200ms" dynamics="none"/>
+		<animate name="colorScaleR" type="style" from="100" to="230" begin="0ms" end="200ms" dynamics="none"/>
+		<animate name="colorScaleG" type="style" from="100" to="130" begin="0ms" end="200ms" dynamics="none"/>
+		<animate name="colorScaleB" type="style" from="100" to="120" begin="0ms" end="200ms" dynamics="none"/>
+		<!-- The next lines reverse the glowing effect -->
+		<animate name="colorSaturation" type="style" from="150" to="100" begin="200ms" end="400ms" dynamics="none"/>
+		<animate name="colorScaleR" type="style" from="230" to="100" begin="200ms" end="400ms" dynamics="none"/>
+		<animate name="colorScaleG" type="style" from="130" to="100" begin="200ms" end="400ms" dynamics="none"/>
+		<animate name="colorScaleB" type="style" from="120" to="100" begin="200ms" end="400ms" dynamics="none"/>
+	</animation>
+
+	<animation id="xtraGlowExit" repeatCount="1">
+		<!-- The repeat count should be changed in the C++ to: repeatCount="indefinite" -->
+		<animate name="colorSaturation" type="style" from="100" to="100" begin="0ms" end="1ms" dynamics="none"/>
+		<animate name="colorScaleR" type="style" from="100" to="100" begin="0ms" end="1ms" dynamics="none"/>
+		<animate name="colorScaleG" type="style" from="100" to="100" begin="0ms" end="1ms" dynamics="none"/>
+		<animate name="colorScaleB" type="style" from="100" to="100" begin="0ms" end="1ms" dynamics="none"/>
+	</animation>
+
+	<style id="GlowingXtraMenuItemStyle" inherits="#controlNoFocus" margin="0" padding="0 3 0 4" vAlign="center" fill="green" animate="url(#xtraGlow)" animateExit="url(#xtraGlowExit)" />
+	
+	<!-- icqPhone style-->
+	<style id="sMainDlgPOwner_2" padding="-1 0 0 3" marginTop="-5"/>
+		<style id="sMainDlgPOwner_3" vAlign="center" hAlign="center" />
+		<style id="icqPhoneButtons_1" vspace="1"/>
+		<style id="icqPhoneButtons_2" hspace="1"/>
+		<style id="mainDlgBoxOwnerTop" maxHeight="1" marginTop="-7"/>
+		<style id="mainDlgBoxOwnerTopCompact" marginTop="5"/>
+		
+		<style id="icqPhonePanel" stroke="#9ed1d5" Width="1" strokeCornerRadius="2" fillCornerRadius="7" fill="#ECFEF2" width="116" height="90" padding="0" margin="0" marginTop="3"/>
+		<style tag="aolInput" id="icqPhoneInput" margin="2 0 1 3" width="107" fill="url(#brush.icq_input_normal)" padding="2 4 1 4" minWidth="50" cursor="text" fontFamily="tahoma" fontSize="11px" hAlign="center" vAlign="center" crop="right" textColor="#000000" overflow="scroll" >
+		<state name="disabled" textColor="#a5a5a5" fill="url(#brush.icq_input_normal.disabled)" />
+	</style>
+	<style id="icqPhonePanel_1" width="120" height="90"/>
+	<style id="icqPhoneButtons" padding="0 0 0 3"/>
+	<style id="icqButtons1" vspace="3"/>
+	<style id="icqCallButtons" vspace="5"/>
+	
+	<style tag="icqConnectionStatus" id="icqConnectionStatus">
+		<part name="middleBox" fill="none" padding="4 5 2 1" margin="5 0 -2 -2" minHeight="18" maxHeight="21" height="21">
+			<state name="hovered" fill="url(#brush.common.rollover-menu-ov)"/>
+			<state name="focused" fill="url(#brush.common.rollover-menu-ov)"/>
+			<state name="pressed" fill="url(#brush.common.rollover-menu-pr)"/>
+			<state name="popped" fill="url(#brush.common.rollover-menu-pr)"/>
+		</part>
+		<part name="middleBoxContainer" width="16" height="16" margin="0 0 0 -2"/>
+		<part name="dropmark" width="8" height="8" margin="4 0 0 0" fill="url(#image.dropDownArrow)" />
+		<part name="idConnectionStatusText" minWidth="35" maxWidth="56" flex="1" crop="right" margin="1 3"/>
+		<part name="leftSpace" width="5" />
+		<part name="boxStatusIcon" width="16" minWidth="16" position="fixed" zIndex="10"/>
+		<part name="boxVisibilityIcon" width="16" minWidth="16" position="fixed" zIndex="15" top="4" left="4"/>
+	</style>
+
+	<style id="icqMooodStatus" tag="icqMooodStatus" maxWidth="150">
+		<part name="middleBox" padding="1 5 1 1" margin="6 0 0 -1" minWidth="auto" width="auto" maxWidth="auto" flex="1" crop="right">
+			<state name="hovered" fill="url(#brush.common.rollover-menu-ov-moods)"/>
+			<state name="pressed" fill="url(#brush.common.rollover-menu-pr-moods)"/>
+		</part>
+		<part name="idMoodText" inherits="#sGlbLabel11Black" crop="right" flex="1" maxWidth="auto" margin="1 3"/>
+	</style>
+  
+  <style name="sCompactOwner" margin="0 10 0 8"/>
+  <style tag="icqOwnerBar" stroke="green">
+    <part name="sDevilBox" minWidth="48"/>
+    <part name="idDevil" height="49" width="38" marginLeft="8" marginTop="3"/>
+    <part name="idOwnerDisplayName" margin="0 2 0 5" padding="0" crop="right" width="68" maxWidth="auto" flex="1" overflow="hidden" inherits="#sOwnerDisplayName"/>
+    <part name="idOwnerBarDetails" marginLeft="0" padding="0"/>
+    <part name="idOwnerStatus" margin="0" padding="0"/>
+  </style>
+
+  <style id="sMyLine" name="sMyLine" padding="0">
+    <part name="label" padding="0" maxWidth="110" crop="right" overflow="hidden" textColor="#40a3b4" fontFamily="Tahoma" fontSize="11"/>
+    <part name="input" maxWidth="110" fontSize="10"/>
+  </style>
+
+  <style id="icqXtrazBar" tag="icqXtrazBar" height="31" maxWidth="auto" padding="-1 0 0 2" margin="2 5" fill="url(#image.xtraz-bg)"/>
+
+  <style id="sTopSeperator" margin="0 20"/>
+
+  <!-- style for the full owner panel -->
+  <style id="icqOwnerPanel" tag="icqOwnerPanel" layer="above" flex="1" padding="0" maxWidth="auto" maxHeight="auto" margin="0">
+    <part name="mainBox" flex="1" vAlign="begin" padding="0" margin="0" maxWidth="auto" maxHeight="auto"/>
+    <part name="idOwnerBar" marginTop="0" hAlign="center" vAlign="center" />
+    <part name="topSeperator"  width="auto" />
+  </style>
+
+  <!-- Entertainment Box -->
+  <style id="mainEntertainmentBox" padding="0" overflow="hidden"/>
+  <style id="bannerBox" position="fixed" top="1" width="100%" height="0" hAlign="center" overflow="hidden"/>
+
+  <style id="bannerBoxAdv" width="126" height="105" margin="0" padding="0">
+    <attribute name="anima" value="true" animate="url(#animateImage)"/>
+    <attribute name="anima2" value="false" animate="url(#animateOutImage)"/>
+  </style>
+  <style id="entertainmentTabs" flex="1" height="27" margin="0 7 6 6" fill="#ADDFCE" minWidth="auto" maxWidth="auto"/>
+  <style id="bannerAdvLabel" fontSize="9" marginTop="-5" textColor="#4592a2" fontFamily="tahoma"  />
+  <style id="adContainerBoxStyle" marginLeft="2" marginTop="-7" width="138" height="105" hAlign="center" vAlign="center" fill="url(#image.icqBanner.bg)" />
+  <style id="adBoxStyle" width="120" height="90" />
+  <!-- style for phone -->
+  <style id="icqPhone" tag="icqPhone" layer="top" marginTop="0" />
+
+  <!-- style for internal border frame -->
+  <style id="icqCLborder" tag="icqCLborder" fill="url(#image.cl-border-frame)" flex="1" margin="1 4 2 4" maxWidth="auto" maxHeight="auto">
+    <part name="sCL" flex="1" margin="0" maxWidth="auto" maxHeight="auto" width="auto"/>
+    <part name="sCL-1" height="1"/>
+    <part name="sCL-2" flex="1" />
+    <part name="sCL-2-1" width="5"/>
+    <part name="sCL-2-2" fill="#ffffff" flex="1" margin="0 -3 0 -3"/>
+    <part name="sCL-2-3" width="5"/>
+    <part name="sCL-3" height="1" />
+  </style>
+
+  <style id="icqCLSearchInput2" tag="icqCLSearchInput2" fill="url(#image.icqCL.search-input)" fillCornerRadius__="2" padding="1 2 1 4">
+    <part name="searchIcon" vAlign="center" hAlign="start" />
+    <part name="searchCriteria" vAlign="center" hAlign="start" />
+    <part name="inputContainer" flex="1" overflow="hidden" maxWidth="auto"/>
+    <part name="unfocusedTextDisplay" fill="none" layer="above" top="0" left="0" padding="3 2 1 2" margin="0" minWidth="10"/>
+    <part name="inputField" flex="1" padding="2" fill="none" minWidth="10" margin="0" textColor="#000000"/>
+    <part name="clearTextButton" padding="0" marginLeft="2" opacity="100%" >
+      <state name="disabled" opacity="0%"/>
+    </part>
+    <part name="separator__" minWidth="1" fill="black"/>
+    <part name="searchResults" vAlign="center" hAlign="center" width="20" cursor="arrow" fill="url(#image.icqCL.search-btn)" marginTop="3">
+      <state name="pressed" />
+      <state name="popped" />
+    </part>
+    <part name="separator2__" minWidth="1" fill="black"/>
+    <part name="goButton" inherits="#aolButtonLook" stroke="none" minWidth="30" strokeWidth="0" strokeCornerRadius="0" fillCornerRadius="0"
+                        bevelRadius="0" bevelOpacity="0%" bevelColor="none" padding="0 2 0 2" margin="0">
+      <attribute name="hovered" value="true" animate="url(#buttonHover)">
+        <attribute name="boxCaptured" value="true">
+          <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+        </attribute>
+        <attribute name="boxCaptured" value="false">
+          <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+          <attribute name="pressed" value="false" fill="url(#aolDefaultButtonHoverGradient)"  padding="0 2 0 2"/>
+        </attribute>
+      </attribute>
+
+      <attribute name="hovered" value="false" animate="url(#buttonDehover)">
+        <attribute name="boxCaptured" value="true">
+          <attribute name="pressed" value="true" fill="url(#aolDefaultButtonHoverGradient)"  padding="0 2 0 2"/>
+        </attribute>
+        <attribute name="boxCaptured" value="false">
+          <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+          <attribute name="pressed" value="false" fill="url(#aolDefaultButtonGradient)"  padding="0 2 0 2"/>
+        </attribute>
+      </attribute>
+      <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.green)">
+        <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)"/>
+      </part>
+    </part>
+    <part name="searchResultsDropdown" width="8" height="4" fill="sysColorButtonText" mask="url(#mask.comboDropArrow)"/>
+    <state name="focused" fill__="url(#brush.input_search.focused)"/>
+  </style>
+  <!-- style for icqPhoneButton -->
+  <style id="idPhoneButtonStyle" tag="icqPhoneButton" >
+    <part name="phoneButton" fill="url(#image.phone_btn-up)" width="25" height="16" vAlign="center" hAlign="center">
+      <state name="hovered" fill="url(#image.phone_btn-over)" />
+      <state name="pressed" fill="url(#image.phone_btn-press)" />
+      <state name="disabled" fill="url(#image.phone_btn-dis)"  />
+    </part>
+    <part name="phoneNumber"  textColor="#12586c" fontBold="true" fontFamily="Tahoma" fontSize="9">
+      <state name="hovered" textColor="#00745d" />
+      <state name="pressed" textColor="#00416c" />
+      <state name="disabled" textColor="#85aeba" />
+    </part>
+  </style>
+  <!-- style for icqCellButton -->
+  <style id="icqCellButton" >
+    <part name="icon" icon="url(#image.phone_cell-button)">
+      <state name="hovered" icon="url(#image.phone_cell-button-over)"/>
+      <state name="pressed" icon="url(#image.phone_cell-button-down)"/>
+      <state name="disabled" fill="url(#image.phone_cell-button-focus)"/>
+    </part>
+  </style>
+  <style id="icqCallButton" >
+    <part name="icon" icon="url(#image.phone_call-button)">
+      <state name="hovered" icon="url(#image.phone_call-button-over)"/>
+      <state name="pressed" icon="url(#image.phone_call-button-down)"/>
+      <state name="disabled" fill="url(#image.phone_call-button-focus)"/>
+    </part>
+  </style>
+
+  <style id="CLSuggestStyle.searchKeyword" minWidth="155" maxWidth="155" />
+
+  <style id="icqSuggestHeader" bold="true" inherits="#sGlbSuggestHeader" valign="center" fontSize="11" />
+
+  <style id="idMoodBarStyle" padding="0 1 1 2" marginTop="-7" />
+
+  <style id="idClearHistoryStyle" textColor="#222222" name="idClearHistoryStyle" hAlign="right" cursor="pointer"/>
+
+  <style id="mainDlgBoxPhone" margin="0"/>
+  <style id="clXtraContainerStyle" fill="url(#sGlbMenuGradientClPhone)" flex="1" minHeight="110" maxHeight="auto" hAlign="center" vAlign="center" padding="2 0 -2 0" margin="-3 8 0 8"/>
+  <style id="xtraContainerBoxStyle" minWidth="120" maxHeight="90" marginTop="5" flex="1"/>
+
+  <style id="firstXtrazTab" width="41" height="27">
+	<attribute name="glowing" animate="url(#xtraGlow)" animateExit="url(#xtraGlowExit)"/>
+	<part name="tab" flex="1" height="27" width="41" fill="url(#image.xtrazTab.firstTab.normal)" vAlign="center" hAlign="center" cursor="pointer" colorSaturation="100" colorScaleR="100" colorScaleG="100" colorScaleB="100" colorScaleA="100"><!-- For this tab to glow, the following changes have to occur: colorSaturation="150" colorScaleR="230" colorScaleG="130" colorScaleB="120"-->
+	  <state name="hovered" fill="url(#image.xtrazTab.firstTab.hovered)"/>
+	  <state name="pressed" fill="url(#image.xtrazTab.firstTab.pressed)"/>
+	  <state name="selected" fill="url(#image.xtrazTab.firstTab.toggled)"/>
+	  <state name="disabled" fill="url(#image.xtrazTab.firstTab.disabled)"/>
+	</part>
+    <part name="tab_icon" maxWidth="25" maxHeight="25"	 />
+  </style>
+
+  <style id="normalXtrazTab" width="41" height="27">
+	 <attribute name="glowing" animate="url(#xtraGlow)"/>
+	<part name="tab" flex="1" height="27" width="41" fill="url(#image.xtrazTab.normal)" vAlign="center" hAlign="center" cursor="pointer" colorSaturation="100" colorScaleR="100" colorScaleG="100" colorScaleB="100" colorScaleA="100"><!-- For this tab to glow, the following changes have to occur: colorSaturation="150" colorScaleR="230" colorScaleG="130" colorScaleB="120"-->
+	  <state name="hovered" fill="url(#image.xtrazTab.hovered)"/>
+      <state name="pressed" fill="url(#image.xtrazTab.pressed)"/>
+      <state name="selected" fill="url(#image.xtrazTab.toggled)"/>
+      <state name="disabled" fill="url(#image.xtrazTab.disabled)"/>
+    </part>
+    <part name="tab_icon" maxWidth="25" maxHeight="25" />
+  </style>
+
+  <style id="idXtrazTabsPlaceHolderStyle" flex="1" fill="url(#image.xtrazTab.placeHolder)" fillrepeat="x" margin="0"/>
+  <style id="idXtrazTabsPlaceHolderBorderStyle" fill="url(#image.xtrazTab.placeHolder.leftBorder)" width="4" height="27" margin="0" />
+
+  <style id="icqMoreXtrazButton" fill="url(#image.xtrazTab.more.normal)" width="16" height="27" margin="0">
+	<attribute name="glowing" animate="url(#xtraGlow)"/>
+	<part name="tab" width="4" fill="url(#image.xtrazTab.more.normal)" >
+      <state name="hovered" fill="url(#image.xtrazTab.more.hovered)"/>
+      <state name="pressed" fill="url(#image.xtrazTab.more.pressed)"/>
+      <state name="toggled" fill="url(#image.xtrazTab.more.pressed)"/>
+      <state name="disabled" fill="url(#image.xtrazTab.more.disabled)"/>
+    </part>
+  </style>
+  
+  <style id="icqMoreXtrazMenu">
+	<attribute name="glowing" animate="url(#icqMoreXtrazMenuGlow)"/>	
+  </style>
+
+	<style id="icqMoreXtrazMenuGlow">
+		<part name="container" inherits="#sGlbMenuPopup" animate="url(#xtraGlow)" animateExit="url(#xtraGlowExit)"/>		
+	</style>
+
+  <!--Status Message Input Line Style When Hovering-->
+  <style id="icqOwnerMoodBarStyle" tag="icqOwnerMoodBar" flex="1" maxWidth="auto">
+    <part name="idMsgTitle" width="80" marginRight="0" paddingLeft="1">
+      <state name="normal" fill="url(#stsMsgField)" paddingLeft="1"  strokeCornerRadius="2" fillCornerRadius="2"/>
+      <state name="hovered" fill="url(#stsMsgField)" paddingLeft="1"  strokeCornerRadius="2" fillCornerRadius="2"/>
+      <state name="pressed" strokeCornerRadius="2" paddingLeft="1" fillCornerRadius="2" /> <!--Not really necessary-->
+    </part>
+	<part name="idMoodButton" flex="1" maxWidth="auto"/>
+  </style>
+
+  <!--Status Message Input Line Style When Pressing-->
+  <style tag="icqEditableLabel" id="StsMsgBarFocused" flex="1" maxWidth="auto">
+    <part name="input" fill="url(#stsMsgField)" paddingLeft="3" inherits="#sGlbLabel10Black,#sGlbInputBorder"/>
+  </style>
+
+
+  <style id="icqOwnerStatusEditListItemStyle" tag="icqOwnerStatusEditListItem"
+			inherits="box://icqApp/theme/MUITOOLKIT/listGadgetStyles.box#aolListItem">
+    <part name="idItem">
+      <attribute name="heading" value="true" height="20" stroke="none none #C0C0C0 none" strokeWidth="1" strokePattern="dotted" width="195" minWidth="195" maxWidth="195"/>
+    </part>
+    <part name="dotImageOutterBorder" width="10" maxWidth="10" minWidth="10" marginLeft="-3"/>
+    <part name="preDefBitmapBox" vAlign="center"/>
+    <part name="idIconCurrent" marginRight="5"/>
+    <part name="preDefMessageLine" maxWidth="170" crop="right"/>
+  </style>
+
+  <!--Style for CL and xTraz bar box-->
+  <style id="sContactListMargin" margin="0 10"/>
+
+  <!-- style for internal border frame -->
+  <style id="sCLzIndex" zIndex="1"/>
+
+</library>

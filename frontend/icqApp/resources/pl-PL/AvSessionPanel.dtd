@@ -1,0 +1,57 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Połącz (Alt+P)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "P">
+<!ENTITY AvSessionPanel.Redial_tooltip "Wybierz ponownie (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Wstrzymaj połączenie (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Aktywuj połączenie (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Zakończ (Alt+Z)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "Z">
+<!ENTITY AvSessionPanel.Accept_tooltip "Odbierz (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Odrzuć (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Przełącz na połączenie oczekujące (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Anuluj połączenie (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Wycisz mikrofon (Alt+M)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "m">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Wycisz głośniki (Alt+G)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "g">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Anuluj wyciszenie mikrofonu (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Cofnij wyciszenie głośników (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Reguluj głośność (Alt+R)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "R">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Kamera wideo nie jest podłączona lub nie działa prawidłowo">
+
+<!ENTITY AvSessionPanel.Record "Nagraj">
+<!ENTITY AvSessionPanel.MuteMic "Wycisz">
+<!ENTITY AvSessionPanel.MuteSpeaker "Wycisz">
+
+<!ENTITY AvSessionPanel.CallInitiated "Dzwoni...">
+<!ENTITY AvSessionPanel.CallReceived "Połączenie przychodzące">
+<!ENTITY AvSessionPanel.CallWaiting "Połączenie oczekujące">
+<!ENTITY AvSessionPanel.CallConnecting "Łączenie...">
+<!ENTITY AvSessionPanel.CallRejected "Połączenie odrzucone">
+<!ENTITY AvSessionPanel.CallCanceled "Połączenie anulowane">
+<!ENTITY AvSessionPanel.CallTimeout "Połączenie nieodebrane">
+<!ENTITY AvSessionPanel.CallBusy "Użytkownik jest zajęty">
+<!ENTITY AvSessionPanel.CallMissed "Nieodebrane połączenia">
+<!ENTITY AvSessionPanel.CallFailed "Połączenie zakończone niepowodzeniem">
+<!ENTITY AvSessionPanel.CallConnected "Połączono">
+<!ENTITY AvSessionPanel.CallDisconnected "Połączenie zakończone">
+<!ENTITY AvSessionPanel.CallPaused "Połączenie wstrzymane">
+
+<!ENTITY AvSessionPanel.CallDuration "Rozmowa: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "Połączenie z &#37;s zostało już dawno wstrzymane. Czy chcesz zakończyć to połączenie?">
+<!ENTITY AvSessionPanel.VideoDevices "Wybierz kamerę">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Pokaż profil">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "k">
+<!ENTITY AvSessionPartyMenu.Mute "Wycisz">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "z">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Rejestracja klatki">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Ustawienia video">
+<!ENTITY AvSessionPartyMenu.FullScreen "Pełny ekran">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

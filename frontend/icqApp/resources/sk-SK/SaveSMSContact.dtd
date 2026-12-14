@@ -1,0 +1,13 @@
+<!ENTITY SaveSMSContactDlg.windowTitle "Uložiť SMS kontakt">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Chcete uložiť tohto používateľa do zoznamu kontaktov?">
+<!ENTITY SaveSMSContact.Nickname "Meno:">
+<!ENTITY SaveSMSContact.Group "Skupina:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Nabudúce sa nepýtať na uloženie SMS kontaktov">
+<!ENTITY SaveSMSContact.Yes "Áno">
+<!ENTITY SaveSMSContact.No "Nie">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

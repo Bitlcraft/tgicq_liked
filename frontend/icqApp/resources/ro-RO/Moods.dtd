@@ -1,0 +1,27 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Scrieţi anunţul&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Textul anunţului este prea lung.">
+<!ENTITY MoodEditDlg.UnknownError "Eroare internă.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Faceţi clic pe &#34;&#37;s&#34; pentru a continua editarea &#10;sau pe &#34;&#37;s&#34; pentru a renunţa la modificări.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Sunteţi sigur că doriţi să ştergeţi această stare personală?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Creaţi o stare personală pe care să o vadă toată lumea!&lt;br&gt; Alegeţi pictograma care vă descrie cel mai bine dispoziţia&lt;br&gt;şi/sau introduceţi un anunţ pe care doriţi să îl vadă toată lumea">
+<!ENTITY MoodEditDlg.title "Administrator Stare Personală">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Selectaţi o pictogramă de stare">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "Pictograma standard ICQ">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ Standard">
+<!ENTITY Moods.EmptyMoodMenuItem "Niciun anunţ">
+<!ENTITY Moods.EmptyMoodButtonTitle "Scrie un anunţ...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Descarcă alte pictograme...">
+<!ENTITY MoodsGallery.LSPTitle "Stările de spirit pentru &#37;s">
+<!ENTITY MoodsGallery.SponsoredTitle "Sponsor: &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

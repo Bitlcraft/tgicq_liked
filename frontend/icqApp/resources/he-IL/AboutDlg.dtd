@@ -1,0 +1,36 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "אודות ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "עבור לאתר ICQ">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "תנאי השירות">
+<!ENTITY AboutDlg.icqLegal_toolTip "תנאי השירות">
+
+
+<!ENTITY AboutDlg.Label " גירסת :ICQ">
+
+<!ENTITY AboutDlg.TextLineFirst ",ICQ הלוגו של ,ICQ  סמל הפרח וכן סימנים אחרים (ראה תנאי השירות של&lt;br&gt; ICQ בכתובת  http://www.icq.com/legal/ ) הם סימני מסחר של .ICQ Inc.&lt;br&gt;&lt;br&gt;שמות של חברות, מותגים, מוצרים ושירותים אחרים הם סימני מסחר או סימני מסחר רשומים או שמות מסחריים של בעליהם השונים.&lt;br&gt;אזכורים של סימני מסחר של חברות אחרות בתוכנה זו לא נועדו לרמז על תמיכה של חברות אלה בתוכנה זו או ב-ICQ או על התקשרות כלשהי עמם.">
+
+<!ENTITY AboutDlg.TextLineSecond "גירסה זו של ICQ מכילה את תוכנת הנגן Adobe&#174; Flash&#174; של Adobe Systems .Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC כל הזכויות שמורות Adobe. ו-Flash הם סימני מסחר של Adobe Systems .Incorporated">
+
+<!ENTITY AboutDlg.TextLineThird "הצלילים של גירסה זו חוברו ובוצעו על ידי .Infected Mushroom">
+
+<!ENTITY AboutDlg.TextLineFourth "* הקפד תמיד לבדוק עדכונים של תנאי השירות, בכתובת או דרך ">
+
+
+<!ENTITY AboutDlg.TextBuild "גירסה: ">
+<!ENTITY AboutDlg.TextLicenseVer "גירסת רישיון: אוגוסט 2006*">
+<!ENTITY AboutDlg.TextRights "כל הזכויות שמורות">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "תוכנה זו מעוגנת בפטנט מספר 6,449,344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "אישור">
+<!ENTITY AboutDlg.OK_toolTip "אישור">
+<!ENTITY AboutDlg.OK_accessKey "א">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,19 @@
+<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Prenesenie súborov histórie">
+<!ENTITY HistoryMigrationDlg.Header						"Máte k dispozícii históriu z predchádzajúcich verzií. Kliknutím na položku Štart prenesiete históriu do novej verzie aplikácie ICQ:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Meno: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Kontakt: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Zvyšný čas: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Mesiac: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Tento proces môže trvať niekoľko minút">
+<!ENTITY HistoryMigrationDlg.Start						"Štart">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Toto dialógové okno nabudúce nezobrazovať">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d kontaktov bolo prenesených.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d kontaktov bolo prenesených. Niektoré súbory nie je mo￿né prenies￿.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Naozaj chcete ukončiť aplikáciu?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" V prenesení histórie nebude možné pokračovať neskôr. Naozaj chcete ukončiť aplikáciu?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

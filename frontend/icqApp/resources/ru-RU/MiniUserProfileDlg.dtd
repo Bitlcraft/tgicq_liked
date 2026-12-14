@@ -1,0 +1,20 @@
+<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "AOL s/n:">
+
+<!ENTITY miniUserDetails.idleLogin "Бездействует: ">
+
+<!ENTITY miniUserDetails.lastLogin "В сети: ">
+
+<!ENTITY miniUserDetails.moodTitle "Личный статус:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Посмотреть все данные">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Добавить к номеру ICQ">
+
+<!ENTITY miniUserDetails.autoSmsLine "Все сообщения переправляются в SMS">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

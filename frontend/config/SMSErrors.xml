@@ -1,0 +1,25 @@
+<r>
+	<fs>
+		<f name="ServerErrorID"			type="int"		alias="i"	index="true" />
+		<f name="ClientError"			type="string"	alias="c"	default="0x80040214" /> <!-- M_CORE_E_SERVER_ERROR -->
+		<f name="NotifyBalanceChanged"	type="int"		alias="n"	default="0" />
+	</fs>
+	<is>
+		<i i="1"	c="0x00000000" n="1" /> <!-- S_OK									-->
+		<i i="550"	c="0x80040953" n="1" /> <!-- M_CORE_E_SMS_RATE_LIMIT				-->
+		<i i="560"	c="0x80040954" n="1" /> <!-- M_CORE_E_SMS_USER_NOT_ACTIVATED		-->
+		<i i="570"	c="0x80040959" n="1" /> <!-- M_CORE_E_SMS_MAX_ACTIVATIONS			-->
+		<i i="1070"	c="0x80040951"		 /> <!-- M_CORE_E_SMS_ILLEGAL					-->
+		<i i="1100"	c="0x80040951"		 /> <!-- M_CORE_E_SMS_ILLEGAL					-->
+		<i i="1110" c="0x80040951"		 /> <!-- M_CORE_E_SMS_ILLEGAL					-->
+		<i i="1140" c="0x80040952"		 /> <!-- M_CORE_E_SMS_CARRIER_NOT_FOUND			-->
+		<i i="1500" c="0x80040955" n="1" /> <!-- M_CORE_E_SMS_NO_BALANCE				-->
+		<i i="1510" c="0x80040956" n="1" /> <!-- M_CORE_E_SMS_NOT_REGISTERED			-->
+		<i i="1520" c="0x00040950" n="1" /> <!-- M_CORE_E_SMS_LOW_BALANCE				-->
+		<i i="1530" c="0x80040958" n="1" /> <!-- M_CORE_E_SMS_ACCOUNT_BLOCKED			-->
+		<i i="1540" c="0x80040957" n="1" /> <!-- M_CORE_E_SMS_PAY_AS_YOU_GO				-->
+		<i i="1550" c="0x80040960" n="1" /> <!-- M_CORE_E_SMS_ENTER_PASS				-->
+		<i i="1560" c="0x80040961" n="1" /> <!-- M_CORE_E_SMS_ACCOUNT_LIMIT				-->
+		<i i="1570" c="0x00040951" n="1" /> <!-- M_CORE_S_SMS_PAY_AS_YOU_GO_NO_BALANCE	-->
+	</is>
+</r>

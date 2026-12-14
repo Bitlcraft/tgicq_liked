@@ -1,0 +1,64 @@
+<!-- ICQ6 User Details dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % cpDlg SYSTEM "box://icqApp/resources/InstallPackages.dtd">
+  %common;
+  %cpDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/content/MUICore/UnInstallPackagesDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/UnInstallPackagesDlg.style.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" 
+	translucent="false"
+	chromeless="true"
+	minimizable="false" 
+	resizable="false" 
+	maximizable="false"
+	name="dialog"
+	defaultButton="idOK" 
+	title="&InstallPackageOptionsDlg.title;" 
+	style="sInstallPackageDlg" 
+	icon="#image.icqWindow.win-default-icon">
+	
+<keyGroup>
+	<key key="ENTER" command="cmdOK" />
+</keyGroup>
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+
+
+<vbox style="sMainInstallWindow">
+	<hbox style="sMainInstallTitleBox">
+		<aolLabel id="idTitle" style="sMainInstallTitle" value="&UnInstallPackageDlg.Wintitle;"/>
+	</hbox>			
+	<box style="sMainInstallWindowGridBox">
+		<icqInstalledPackagesGrid id="idInstalledPackagesGrid"/>
+	</box>
+	
+	<box style="sMainInstallWindowGridBoxFooter"/>
+	
+	<hbox style="instPkgBoxLabel">
+		 <aolLabel id="idTitle" style="sMainInstallChanges" value="&UnInstallPackageDlg.changeDoneWhenRestart;"/>
+	</hbox>
+	
+	<hbox style="instPkgBoxSeparator">
+		 <icqSeparator inherits="#icqSeparator" style="sMainInstallWindowSep"/>
+	</hbox>
+	
+</vbox>		
+
+<hbox style="pkgOptionsButtonSpace">		
+	<icqPushButton id="idOK" label="&common.dialog.ok;" accessKey=""/>
+	<icqPushButton id="idRestart" label="&UnInstallPackageDlg.RestartBtnText;" command="cmdRestartICQ" tooltip="" accessKey="" style="instPkgCancelButton"/>
+</hbox>
+</icqWindow>

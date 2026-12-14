@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelSMS.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OwnerPrefsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+
+    <style id="icqOPrefsPanelSMS" tag="icqOPrefsPanelSMS" >
+		<part name="sOPrefsPanelSmsMainContainer" flex="1" maxWidth="380" />
+		<part name="signatureInputHBox" paddingBottom="10" vAlign="center" />
+		<part name="idChangeSignature" minWidth="80" width="80" maxWidth="80" paddingRight="20" />
+		<part name="idSignature" minWidth="100" maxWidth="100" width="100" marginLeft="-20" marginRight="10" maxlength="32"/>
+		<part name="idDefaultSignatureLink" />
+		<part name="idSignaturePreview" minWidth="80" width="80" maxWidth="80" paddingRight="20" />
+		<part name="pc2phoneAccountBar" marginTop="5"/>
+	</style>
+	
+	<style id="forwardMsgSetPerContactStyle" marginLeft="5" maxWidth="80" crop="right"/>
+	<style id="idSignatureOutputStyle" marginLeft="-20" maxWidth="268" width="268" crop="right"/>
+	<style id="idSignatureLabelStyle" maxWidth="150" width="100" minWidth="100"  crop="right"/>
+
+</library>

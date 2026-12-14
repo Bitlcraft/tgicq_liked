@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Poprosiłeś/-aś użytkownika &#37;s o rozpoczęcie czatu z użytkownikiem &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"Dodałeś/-aś &#37;s do tego czatu">
+<!ENTITY Chat.IncomingMsgFormat			"Otrzymałeś/-aś zaproszenie do czatu od użytkownika &#37;s">
+<!ENTITY Chat.JoinChatFormat			"Użytkownik &#37;s dodał Cię do czatu">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"Użytkownik &#37;s odrzucił Twoje zaproszenie do czatu">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Odrzuciłeś/-aś zaproszenie do czatu od użytkownika &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"Użytkownik &#37;s przyjął Twoje zaproszenie do czatu">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Dołączyłeś/-aś się do czatu z użytkownikiem &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Anulowałeś/-aś swoje zaproszenie do czatu dla użytkownika &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"Użytkownik &#37;s anulował swoje zaproszenie do czatu">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Połączenie z pokojem czatu &lt;br&gt;&#37;s nie powiodło się, spróbuj ponownie.">
+
+
+<!ENTITY Chat.ActionAccept				"Akceptuj">
+<!ENTITY Chat.ActionReject				"Odrzuć">
+<!ENTITY Chat.ActionCancel				"Anuluj">
+<!ENTITY Chat.ActionDontWait			"Rozpocznij czat">
+<!ENTITY Chat.ActionOpenChat			"Kliknij tutaj, aby wejść do czatu">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Rozpocznij czat">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Czat">
+<!ENTITY Chat.SessionEnded				"Sesja czatu zakończyła się">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

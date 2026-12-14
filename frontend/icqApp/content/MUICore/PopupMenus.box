@@ -1,0 +1,190 @@
+<!-- ICQ6 Popup Menus related gadgets content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/PopupMenus.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/menuItems.box"?>
+<?import href="box://icqApp/content/MUICoreLib/xtrazMenu.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/theme/MUICore/PopupMenus.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd" >
+
+  <!-- ************************************************************
+	     *************** Show / Hide popup menu gadget ************	
+	     ************************************************************ -->
+  <gadget id="icqShowHidePopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="false" topLevel="true" groupExists="true" offline="false" focusMode="ignore" />
+    <parts>
+      <box:menuPopup id="idPopup" style="sGlbMainMenuPopupWidth" collapsed="true" on:shutting="gadget:OnShutting()" on:popping="gadget:OnPopping()">
+        <box:aolCheckMenuItem id="idItemCheckShowGroups" label="&contacts.showHide.ShowGroups;" command="cmdCheckShowGroups" accessKey="&contacts.showHide.ShowGroups_accessKey;"/>
+        <box:aolCheckMenuItem id="idItemCheckShowOffline" label="&contacts.showHide.ShowOffline;" command="cmdCheckShowOffline" accessKey="&contacts.showHide.ShowOffline_accessKey;"/>
+        <box:aolCheckMenuItem id="idItemCheckShowContactLine" label="&contacts.showHide.ShowContactLine;" command="cmdCheckShowContactLine" accessKey="&contacts.showHide.ShowContactLine_accessKey;"/>
+        <box:aolCheckMenuItem id="idItemCheckShowContactDevil" label="&contacts.showHide.ShowContactDevil;" command="cmdCheckShowContactDevil" accessKey="&contacts.showHide.ShowContactDevil_accessKey;"/>
+      </box:menuPopup>
+    </parts>
+  </gadget>
+
+  <!-- ************************************************************
+	     *************** Sort contacts popup menu gadget ************	
+	     ************************************************************ -->
+  <gadget id="icqSortContactsPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="false" topLevel="true" groupExists="true" offline="false" focusMode="ignore" />
+    <parts>
+      <box:menuPopup id="idPopup" style="sGlbMainMenuPopupWidth" collapsed="true" on:shutting="gadget:OnShutting()" on:popping="gadget:OnPopping()">
+        <box:icqRadioMenuItem id="idItemSortContactsByName" label="&contacts.sortContacts.ByName;" command="cmdCheckSortContactsByName" accessKey="&contacts.sortContacts.ByName_accessKey;"/>
+        <box:icqRadioMenuItem id="idItemSortContactsByStatus" label="&contacts.sortContacts.ByStatus;" command="cmdCheckSortContactsByStatus" accessKey="&contacts.sortContacts.ByStatus_accessKey;"/>
+        <box:icqRadioMenuItem id="idItemSortContactsByPopularity" label="&contacts.sortContacts.ByPopularity;" command="cmdCheckSortContactsByPopularity" accessKey="&contacts.sortContacts.ByPopularity_accessKey;"/>
+        <box:icqRadioMenuItem id="idItemSortContactsByLastOnline" label="&contacts.sortContacts.ByLastOnline;" command="cmdCheckSortContactsByLastOnline" accessKey="&contacts.sortContacts.ByLastOnline_accessKey;"/>
+      </box:menuPopup>
+    </parts>
+  </gadget>
+
+  <!-- ************************************************************
+	     *************** Change status popup menu gadget ************	
+	     ************************************************************ -->
+  <gadget id="icqChangeStatusPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="false" topLevel="true" groupExists="true" offline="false" focusMode="ignore" />
+    <parts>
+      <box:menuPopup id="idPopup" style="sGlbMainMenuPopupWidth" collapsed="true" on:shutting="gadget:OnShutting();" on:popping="gadget:OnPopping();" on:command="gadget:OnCommand();">
+      </box:menuPopup>
+    </parts>
+  </gadget>
+
+  <!-- ************************************************************
+	     ******************** Groups popup menu gadget **************	
+	     ************************************************************ -->
+  <gadget id="icqGroupPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="false" topLevel="true" groupExists="true" offline="false" focusMode="ignore" />
+    <parts>
+      <box:menuPopup id="idPopup" style="sGlbMainMenuPopupWidth" collapsed="true" showNoActivate="true" on:shutting="gadget:OnShutting()" on:popping="gadget:OnPopping()">
+        <box:aolMenuItem id="idGroupNew" label="&groups.NewGroup;" on:command="gadget:OnCmdGroupCreateNew()" icon="#image.groupMenu.New" accessKey="&groups.NewGroup_accessKey;">
+          <box:binding elementSource="_gadget" targetProperty="disabled" path="offline" method="oneWay" />
+        </box:aolMenuItem>
+        <box:aolMenuItem label="&groups.Rename;" on:command="gadget:OnCmdGroupRename()" icon="#image.groupMenu.Rename" accessKey="&groups.Rename_accessKey;">
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="groupExists" sourceTransformer="toolkit:not" method="oneWay" />
+          <box:binding elementSource="_gadget" targetProperty="disabled" path="offline" method="oneWay" />
+        </box:aolMenuItem>
+        <box:aolMenuItem id="idGroupDelete" label="&groups.Delete;" on:command="gadget:OnCmdGroupDelete()" icon="#image.groupMenu.Delete" accessKey="&groups.Delete_accessKey;">
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="groupExists" sourceTransformer="toolkit:not" method="oneWay" />
+          <box:binding elementSource="_gadget" targetProperty="disabled" path="offline" method="oneWay" />
+        </box:aolMenuItem>
+        <box:aolMenuItem label="&groups.CloseAll;" on:command="gadget:OnCmdGroupCloseAll()" icon="#image.groupMenu.CloseAll" accessKey="&groups.CloseAll_accessKey;"/>
+        <box:aolMenuItem label="&groups.OpenAll;" on:command="gadget:OnCmdGroupOpenAll()" icon="#image.groupMenu.OpenAll" accessKey="&groups.OpenAll_accessKey;"/>
+        <box:vbox>
+          <box:aolMenuSeparator />
+          <box:aolMenu id="idItemShowHidePopup" label="&popup.ShowOrHide;" topLevelMenu="false" icon="#image.mainMenu.ShowHide" accessKey="&popup.ShowOrHide_accessKey;">
+            <box:icqShowHidePopupMenu id="idShowHidePopup" />
+          </box:aolMenu>
+          <box:aolMenu id="idItemSortContactsPopup" label="&popup.SortContacts;" topLevelMenu="false" icon="#image.popup.SortContacts" accessKey="&popup.SortContacts_accessKey;">
+            <box:icqSortContactsPopupMenu id="idSortContactsPopup" />
+          </box:aolMenu>
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="groupExists" sourceTransformer="toolkit:not" method="oneWay" />
+        </box:vbox>
+      </box:menuPopup>
+    </parts>
+  </gadget>
+
+  <!-- ************************************************************
+	     ******************** User popup menu gadget ****************	
+	     ************************************************************ -->
+  <gadget id="icqUserPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="false" topLevel="true" showGroups="true" offline="false" pendingEvent="false" focusMode="ignore" />
+    <parts>
+      <box:menuPopup id="idPopup" style="sGlbMainMenuPopupWidth" showNoActivate="true" collapsed="true" on:shutting="gadget:OnShutting()" on:popping="gadget:OnPopping()">
+        <box:aolMenuItem id="idUserAcceptEvent" on:command="gadget:OnCmdUserAcceptEvent()" collapsed="true" icon="#image.message.Accept">
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="pendingEvent" sourceTransformer="toolkit:not" method="oneWay" />
+        </box:aolMenuItem>
+        <box:aolMenuItem id="idUserIgnoreEvent" on:command="gadget:OnCmdUserIgnoreEvent()" collapsed="true" icon="#image.message.Ignore">
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="pendingEvent" sourceTransformer="toolkit:not" method="oneWay" />
+        </box:aolMenuItem>
+        <box:aolMenuSeparator collapsed="true">
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="pendingEvent" sourceTransformer="toolkit:not" method="oneWay" />
+        </box:aolMenuSeparator>
+        <box:icqMenu label="&popup.CommTools;" topLevelMenu="false" icon="#image.popup.CommTools" accessKey="&popup.CommTools_accessKey;">
+          <box:menuPopup style="sGlbMainMenuPopupWidth">
+            <box:aolMenuItem id="idCommIM" label="&user.commTools.IM;" on:command="gadget:OnCmdUserIM()" icon="#image.commTools.IM" accessKey="&user.commTools.IM_accessKey;"/>
+            <box:aolMenuItem id="idCommSendSMS" label="&user.commTools.SMS;" on:command="gadget:OnCmdUserSendSMS()" icon="#image.commTools.SMS" accessKey="&user.commTools.SMS_accessKey;"/>
+            <box:aolMenuItem id="idCommVoiceCall" label="&user.commTools.VoiceCall;" on:command="gadget:OnCmdUserVoiceCall()" icon="#image.commTools.VoiceCall" accessKey="&user.commTools.VoiceCall_accessKey;"/>
+            <box:aolMenuItem id="idCommVideoCall" label="&user.commTools.VideoCall;" on:command="gadget:OnCmdUserVideoCall()" icon="#image.commTools.VideoCall" accessKey="&user.commTools.VideoCall_accessKey;"/>
+            <box:aolMenuItem id="idCommPhoneCall" label="&user.commTools.PhoneCall;" on:command="gadget:OnCmdUserPhoneCall()" icon="#image.commTools.PhoneCall" accessKey="&user.commTools.PhoneCall_accessKey;"/>
+            <box:aolMenuItem id="idCommFileTransfer" label="&user.commTools.FileTransfter;" on:command="gadget:OnCmdUserFileTransfer()" icon="#image.commTools.FileTransfer" accessKey="&user.commTools.FileTransfter_accessKey;"/>
+            <box:aolMenuSeparator>
+				<box:binding elementSource="gadget:idXtrazMenu" targetProperty="collapsed" path="collapsed" method="oneWay" />
+            </box:aolMenuSeparator>
+            <box:icqXtrazMenu id="idXtrazMenu" />
+          </box:menuPopup>
+        </box:icqMenu>
+        <box:aolMenuSeparator />
+        <box:icqViewProfileMenuItem id="idViewProfile" />
+        <box:icqContactHistoryMenuItem id="idContactHistory" />
+        <box:icqContactFilesMenuItem id="idContactFiles" />
+        <box:aolMenuItem id="idContactUserDelete" label="&user.contact.Delete;" on:command="gadget:OnCmdUserDelete()" icon="#image.contact.Delete" accessKey="&user.contact.Delete_accessKey;"/>
+        <box:icqMenuItem id="idContactUserRename" label="&user.contact.Rename;" on:command="gadget:OnCmdUserRename()" icon="#image.contact.Rename" accessKey="&user.contact.Rename_accessKey;"/>
+        <box:aolMenuItem id="idContactAddNotInListUser" label="&user.contact.AddNotInListUser;" on:command="gadget:OnCmdAddNotInListUser()" icon="#image.contact.NotInListUser" accessKey="&user.contact.AddNotInListUser_accessKey;"/>
+        <box:aolMenuItem id="idContactAddNotInListToIgnore" label="&contacts.privacyLists.AddToIgnore;" on:command="gadget:OnCmdAddToIgnoreList()" icon="#image.contact.AddToIgnore" />
+        <box:aolMenuItem id="idContactReportAsSpam" label="&user.contact.ReportAsSpam;" on:command="gadget:OnCmdReportAsSpam()" icon="#image.contact.reportAsSpam" accessKey="&user.contact.ReportAsSpam_accessKey;"/>
+        <box:icqMenuItem id="idContactUserRequestAuth" label="&user.contact.RequestAuthorization;" on:command="gadget:OnCmdUserRequestAuth()" icon="#image.contact.RequestAuthorization" accessKey="&user.contact.RequestAuthorization_accessKey;"/>
+        <box:icqMenu id="idContactUserMoveToGroupMenu" topLevelMenu="false" label="&user.contact.MoveToGroup;" icon="#image.contact.MoveToGroup" accessKey="&user.contact.MoveToGroup_accessKey;">
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="showGroups" sourceTransformer="toolkit:not" method="oneWay" />
+          <box:menuPopup id="idUserMoveToGroup" style="sGlbMainMenuPopupWidth" collapsed="true"/>
+        </box:icqMenu>
+        <box:aolMenuSeparator>
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="showGroups" sourceTransformer="toolkit:not" method="oneWay" />
+        </box:aolMenuSeparator>
+        <box:icqMenu id="isUserPrivacyListsMenu" topLevelMenu="false" label="&popup.PrivacyLists;" icon="#image.contact.privacyLists" accessKey="&popup.PrivacyLists_accessKey;">
+          <box:menuPopup id="idUserPrivacyListsPopup" style="sGlbMainMenuPopupWidth" collapsed="true">
+            <box:aolMenuItem id="idContactAddToVisible" label="&contacts.privacyLists.AddToVisible;" on:command="gadget:OnCmdAddToVisibleList()" icon="#image.contact.AddToVisible" accessKey="&contacts.privacyLists.AddToVisible_accessKey;"/>
+            <box:aolMenuItem id="idContactRemoveFromVisible" label="&contacts.privacyLists.RemoveFromVisible;" on:command="gadget:OnCmdRemoveFromVisibleList()" icon="#image.contact.AddToVisible" accessKey="&contacts.privacyLists.RemoveFromVisible_accessKey;"/>
+            <box:aolMenuItem id="idContactAddToInvisible" label="&contacts.privacyLists.AddToInvisible;" on:command="gadget:OnCmdAddToInvisibleList()" icon="#image.contact.AddToInvisible" accessKey="&contacts.privacyLists.AddToInvisible_accessKey;"/>
+            <box:aolMenuItem id="idContactRemoveFromInvisible" label="&contacts.privacyLists.RemoveFromInvisible;" on:command="gadget:OnCmdRemoveFromInvisibleList()" icon="#image.contact.AddToInvisible" accessKey="&contacts.privacyLists.RemoveFromInvisible;"/>
+            <box:aolMenuItem id="idContactAddToIgnore" label="&contacts.privacyLists.AddToIgnore;" on:command="gadget:OnCmdAddToIgnoreList()" icon="#image.contact.AddToIgnore" accessKey="&contacts.privacyLists.AddToIgnore_accessKey;"/>
+            <box:aolMenuItem id="idContactRemoveFromIgnore" label="&contacts.privacyLists.RemoveFromIgnore;" on:command="gadget:OnCmdRemoveFromIgnoreList()" icon="#image.contact.AddToIgnore" accessKey="&contacts.privacyLists.RemoveFromIgnore_accessKey;"/>
+          </box:menuPopup>
+        </box:icqMenu>
+        <box:icqMenu label="&popup.Groups;" topLevelMenu="false" icon="#image.popup.Groups" accessKey="&popup.Groups_accessKey;">
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="showGroups" sourceTransformer="toolkit:not" method="oneWay" />
+          <box:icqGroupPopupMenu id="idGroupPopup" topLevel="false" groupExists="false" />
+        </box:icqMenu>
+        <box:aolMenuSeparator />
+        <box:aolMenu id="idItemShowHidePopup" label="&popup.ShowOrHide;" topLevelMenu="false" icon="#image.mainMenu.ShowHide">
+          <box:icqShowHidePopupMenu id="idShowHidePopup" />
+        </box:aolMenu>
+        <box:aolMenu id="idItemSortContactsPopup" label="&popup.SortContacts;" topLevelMenu="false" icon="#image.popup.SortContacts">
+          <box:icqSortContactsPopupMenu id="idSortContactsPopup" />
+        </box:aolMenu>
+      </box:menuPopup>
+    </parts>
+  </gadget>
+
+  <!-- ************************************************************
+	     ******************** Groups popup menu gadget **************	
+	     ************************************************************ -->
+  <gadget id="icqContactListPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="false" topLevel="true" groupExists="true" offline="false" focusMode="ignore" />
+    <parts>
+      <box:menuPopup id="idPopup" style="sGlbMainMenuPopupWidth" collapsed="true" showNoActivate="true" on:shutting="gadget:OnShutting()" on:popping="gadget:OnPopping()">
+        <box:vbox>
+          <box:aolMenuItem id="idGroupNew" label="&groups.NewGroup;" on:command="gadget:OnCmdGroupCreateNew()" icon="#image.groupMenu.New"
+							inherits="disabled=offline" />
+          <box:aolMenuItem label="&groups.CloseAll;" on:command="gadget:OnCmdGroupCloseAll()" icon="#image.groupMenu.CloseAll" />
+          <box:aolMenuItem label="&groups.OpenAll;" on:command="gadget:OnCmdGroupOpenAll()" icon="#image.groupMenu.OpenAll" />
+          <box:binding elementSource="_gadget" targetProperty="collapsed" path="groupExists" sourceTransformer="toolkit:not" method="oneWay" />
+          <box:aolMenuSeparator />
+        </box:vbox>
+        <box:aolMenu id="idItemShowHidePopup" label="&popup.ShowOrHide;" topLevelMenu="false" icon="#image.popup.ShowOrHide" >
+          <box:icqShowHidePopupMenu id="idShowHidePopup" />
+        </box:aolMenu>
+        <box:aolMenu id="idItemSortContactsPopup" label="&popup.SortContacts;" topLevelMenu="false" icon="#image.popup.SortContacts">
+          <box:icqSortContactsPopupMenu id="idSortContactsPopup" />
+        </box:aolMenu>
+      </box:menuPopup>
+    </parts>
+  </gadget>
+</library>

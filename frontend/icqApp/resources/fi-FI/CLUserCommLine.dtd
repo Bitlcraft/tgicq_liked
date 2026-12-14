@@ -1,0 +1,12 @@
+<!ENTITY UserCommLine.tooltip.im "Lähetä pikaviesti">
+<!ENTITY UserCommLine.tooltip.sms "Lähetä tekstiviesti">
+<!ENTITY UserCommLine.tooltip.voice "Aloita äänipuhelu">
+<!ENTITY UserCommLine.tooltip.video "Aloita videopuhelu">
+<!ENTITY UserCommLine.tooltip.phone "Aloita puhelu">
+<!ENTITY UserCommLine.tooltip.filetransfer "Lähetä tiedosto ">
+<!ENTITY UserCommLine.tooltip.moreTools "Lisää &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Aloita kirjoittaminen ja lähetä QuickIM">
+<!ENTITY UserCommLine.tooltip.feed "Näytä tämän kontaktin uudet syötteet">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

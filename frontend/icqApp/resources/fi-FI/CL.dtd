@@ -1,0 +1,34 @@
+<!ENTITY CLItemGroup.OpenGroup "Laajenna ryhmä">
+<!ENTITY CLItemGroup.CloseGroup "Tiivistä ryhmä">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Syöttämäsi ryhmän nimi on virheellinen.">
+<!ENTITY GroupNameError.TooLong "Syöttämäsi ryhmän nimi on liian pitkä.">
+<!ENTITY GroupNameError.Exists "Tämän niminen ryhmä on jo olemassa.">
+<!ENTITY Group.InitialNewName "Uusi ryhmä">
+<!ENTITY Group.InitialNewNameNextTemplate "Uusi ryhmä &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Syöttämäsi näytettävä nimi on virheellinen.">
+<!ENTITY UserDisplayNameError.TooLong "Syöttämäsi näytettävä nimi on liian pitkä.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Napsauta tästä, kun haluat hakea ja lisätä kontakteja">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Sinulla on offline kontakteja, napsauta tästä näyttääksesi ne">
+<!ENTITY EmptyCLBox.GoOnline				"Et ole kirjautunut ICQ:hun, napsauta tästä kirjautuaksesi sisään.">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s lisättiin sulkulistalle">
+<!ENTITY IgnoreList.AddUserFailed "Henkilön &#37;s lisääminen sulkulistalle ei onnistunut">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s poistettiin sulkulistalta">
+<!ENTITY IgnoreList.RemoveUserFailed "Henkilön &#37;sa poistaminen sulkulistalta ei onnistunut">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s lisättiin näkymättömään luetteloosi">
+<!ENTITY InvisibleList.AddUserFailed "Henkilön &#37;s lisääminen näkymättömään luetteloon ei onnistunut">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s poistettiin näkymättömästä luettelostasi">
+<!ENTITY InvisibleList.RemoveUserFailed "Henkilön &#37;s poistaminen näkymättömästä luettelostasi ei onnistunut">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s lisättiin näkyvään luetteloosi">
+<!ENTITY VisibleList.AddUserFailed "Henkilön &#37;s lisääminen näkyvään luetteloon ei onnistunut">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s poistettiin näkyvästä luettelostasi">
+<!ENTITY VisibleList.RemoveUserFailed "Henkilön &#37;s poistaminen näkyvästä luettelostasi ei onnistunut">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

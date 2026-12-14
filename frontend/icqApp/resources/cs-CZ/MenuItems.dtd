@@ -1,0 +1,16 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "Zobrazit profil">
+  <!ENTITY user.contact.UserDetails_accessKey "p">
+<!ENTITY user.contact.History "Zobrazit historii">
+  <!ENTITY user.contact.History_accessKey "h">
+<!ENTITY user.contact.Files "Zobrazit soubory">
+  <!ENTITY user.contact.Files_accessKey "s">
+<!ENTITY user.contact.moreXtraz "Další...">
+  <!ENTITY user.contact.moreXtraz_accessKey "D">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

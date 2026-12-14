@@ -1,0 +1,55 @@
+﻿<!ENTITY   137  "50-ndad" >
+<!ENTITY   134  "60-ndad" >
+<!ENTITY   135  "70-ndad" >
+<!ENTITY   136  "80-ndad" >
+<!ENTITY   100  "Humanitaaralad" >
+<!ENTITY   128  "Astronoomia" >
+<!ENTITY   147  "Audio ja visuaalne" >
+<!ENTITY   125  "Ettevõtlus" >
+<!ENTITY   146  "Äriteenused" >
+<!ENTITY   101  "Autod" >
+<!ENTITY   102  "Kuulsate isikute fänn" >
+<!ENTITY   130  "Riided" >
+<!ENTITY   103  "Erinevate asjade kogumine" >
+<!ENTITY   104  "Arvutid" >
+<!ENTITY   105  "Kultuur" >
+<!ENTITY   122  "Ökoloogia" >
+<!ENTITY   139  "Meelelahutus" >
+<!ENTITY   138  "Rahandus ja korporatiivne" >
+<!ENTITY   106  "Kehakultuur" >
+<!ENTITY   142  "Tervis ja ilu " >
+<!ENTITY   108  "Hobid" >
+<!ENTITY   150  "Koduautomaatika" >
+<!ENTITY   144  "Majapidamistooted" >
+<!ENTITY   107  "Mängud" >
+<!ENTITY   124  "Valitsus" >
+<!ENTITY   109  "ICQ - Spikker" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Eluviis" >
+<!ENTITY   145  "Postimüügikataloog" >
+<!ENTITY   143  "Massiteabevahendid" >
+<!ENTITY   112  "Filmid ja TV" >
+<!ENTITY   113  "Muusika" >
+<!ENTITY   126  "Müstika" >
+<!ENTITY   123  "Uudised ja massiteabevahendid" >
+<!ENTITY   114  "Vabaõhuüritused" >
+<!ENTITY   115  "Lastekasvatus" >
+<!ENTITY   131  "Peod" >
+<!ENTITY   116  "Lemmikloomad ja loomad" >
+<!ENTITY   149  "Kirjastamine" >
+<!ENTITY   117  "Usk" >
+<!ENTITY   141  "Jaekauplused" >
+<!ENTITY   118  "Teadus" >
+<!ENTITY   119  "Oskused" >
+<!ENTITY   133  "Sotsioloogia" >
+<!ENTITY   129  "Kosmos" >
+<!ENTITY   148  "Sportimine ja atleetika" >
+<!ENTITY   120  "Sport" >
+<!ENTITY   127  "Reisimine" >
+<!ENTITY   121  "Veebikujundus" >
+<!ENTITY   132  "Naised" >
+<!ENTITY   0  	" Ei ole loetletud" >
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

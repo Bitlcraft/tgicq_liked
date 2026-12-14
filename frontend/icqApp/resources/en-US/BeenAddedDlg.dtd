@@ -1,0 +1,40 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "You have been added">
+<!ENTITY BeenAddedDlg.Header "&#37;s has added you to his Contact List.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profile">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Send a Message">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "M">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "What should I do?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Add to my Contact List">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Add to my Contact List">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Share my status">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Block">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Block and remove from my Contact List">
+
+<!ENTITY BeenAddedDlg.Discard "Discard">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Report Spam">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s was added to your Contact List">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s was added to your block list">
+
+<!ENTITY AuthorizationController.ReceivedTitle "You've been added">
+<!ENTITY AuthorizationController.SelfAddedTitle "You've been added">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) has added you">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) has added you">
+
+<!ENTITY AuthorizationController.AcceptedToaster "You added &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "You blocked &#37;s">
+<!ENTITY AuthorizationController.DiscardToaster "You discarded &#37;s">
+
+<!ENTITY AuthorizationController.Add "Add">
+<!ENTITY AuthorizationController.Share "Share">
+<!ENTITY AuthorizationController.Accept "Add">
+<!ENTITY AuthorizationController.Ignore "Block">
+<!ENTITY AuthorizationController.Discard "Discard">

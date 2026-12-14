@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/content/editorPack/editorGadgets.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   editorGadgets.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+<?boxely version="1.0"?>
+
+<!DOCTYPE window SYSTEM "box://boxelyToolkit/resources/localization.dtd">
+
+
+
+<?import href="box://boxelyToolkit/content/tabPack/tabGadgets.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+
+<?import href="box://boxelyToolkit/content/styles.box"?>
+<?import href="box://boxelyToolkit/content/behaviors.box"?>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+
+
+    <gadget id="editor" type="dhtml" language="jscript" code="box://boxelyToolkit/content/editorPack/aolEditor.js">
+        <attributes editable="true" minEditorHeight="0" maxEditorHeight="0" defaultFontName="&aolFontbar.fontDefualt;" defaultFontSizeIndex="2"
+        smileyKeySupportingBar="" liveResize="true" constrainProportions="true" accRole="dhtml"/>
+
+        <behavior>
+            <reaction event="contextChanged" action="gadget:onEditorSelectionChanged();" />
+            <reaction event="message" action="gadget:onEditorMessage();"/>
+            <reaction event="boxCreated" action="gadget:onOnEditorCreated();"/>
+            <reaction event="firstFrame" action="gadget:onEditorLastFrame();" />
+
+            <reaction event="keyPress" ctrl="true" keyCode="A" action="gadget:onCommand('selectAll');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="C" action="gadget:onCommand('copy');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="&editor.keyCode.Bold;" action="gadget:onCommand('bold');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="&editor.keyCode.Italic;" action="gadget:onCommand('italic');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="&editor.keyCode.Underline;" action="gadget:onCommand('underline');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="&editor.keyCode.Font;" action="gadget:onOpenFontDialogKey();"/>
+            <reaction event="keyPress" ctrl="true" keyCode="V" action="gadget:onCommand('paste');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="X" action="gadget:onCommand('cut');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="Y" action="gadget:onCommand('redo');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="Z" action="gadget:onCommand('undo');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="DELETE" action="gadget:onCommand('cut');"/>
+            <reaction event="keyPress" ctrl="true" keyCode="INSERT" action="gadget:onCommand('copy');"/>
+            <reaction event="keyPress" shift="true" keyCode="INSERT" action="gadget:onCommand('paste');"/>
+
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="1" action="gadget:onInsertSmiley(1);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="2" action="gadget:onInsertSmiley(2);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="3" action="gadget:onInsertSmiley(3);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="4" action="gadget:onInsertSmiley(4);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="5" action="gadget:onInsertSmiley(5);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="6" action="gadget:onInsertSmiley(6);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="7" action="gadget:onInsertSmiley(7);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="false" keyCode="8" action="gadget:onInsertSmiley(8);"/>
+
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="1" action="gadget:onInsertSmiley(9);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="2" action="gadget:onInsertSmiley(10);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="3" action="gadget:onInsertSmiley(11);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="4" action="gadget:onInsertSmiley(12);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="5" action="gadget:onInsertSmiley(13);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="6" action="gadget:onInsertSmiley(14);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="7" action="gadget:onInsertSmiley(15);"/>
+            <reaction event="keyPress" ctrl="true" alt="false" shift="true" keyCode="8" action="gadget:onInsertSmiley(16);"/>
+
+        </behavior>
+    </gadget>
+
+
+
+    <gadget id="aolToolbarButtonLookDrop" type="control">
+        <attributes cursorMode="wrap" blockEvents="true"
+                    popup="_child"
+                    noLabelsSupport="true" noIconsSupport="true"
+                    accRole="buttonMenu" accNameAt="menuBoxLabel"
+                    showHover="true" buttonGreyFill="false" buttonAndDropLook="false"/>
+        <parts>
+            <box:box id="leftGutter">
+                <box:image id="icon" inherits="src=icon,collapsed=noIcons"/>
+            </box:box>
+            <box:text id="menuBoxLabel" s:flex="1" inherits="value=title,collapsed=noLabels,$fontBold=fontBold,$fontSize=fontSize,$textColor=textColor,$textShadowColor=textShadowColor,$textShadowOffsetY=textShadowOffsetY,$textShadowOffsetX=textShadowOffsetX,accelChar=accessKey"/>
+            <box:dropmark id="dropmark">
+            </box:dropmark>
+        </parts>
+        <behavior>
+             <reaction event="keyPress" keyCode="SPACE" action="toolkit:Pop"/>
+        </behavior>
+    </gadget>
+
+    <gadget id="aolToolbarFontMenuBox" type="select">
+        <attributes cursorMode="wrap" blockEvents="true"
+                    popup="_child"
+                    noLabelsSupport="true" noIcons="true"
+                    accRole="buttonMenu" accNameAt="menuBoxLabel"/>
+        <parts>
+            <box:hbox id="container">
+                <box:text id="menuBoxLabel" s:flex="1" inherits="value=label,collapsed=noLabels,accelChar=accessKey"/>
+                <box:box id="dropdown" ornament="true"/>
+            </box:hbox>
+        </parts>
+
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#selectable"/>
+    </gadget>
+
+    <gadget id="aolFontFamilyMenuBox" type="select">
+        <attributes cursorMode="wrap" blockEvents="true"
+                    accRole="buttonMenu" accNameAt="menuBoxLabel"
+                    popup="_child" noLabelsSupport="true"
+                    displayFont="&aolFontbar.fontDefualt;"/>
+        <parts>
+            <box:hbox id="container">
+                <box:text id="menuBoxLabel" justify="right" inherits="value=label,$fontFamily=displayFont,collapsed=noLabels,accelChar=accessKey">
+                    <box:binding elementSource="_gadget" targetProperty="value" path="fontFaceName" method="twoWay"/>
+                </box:text>
+                <box:box id="dropdown" ornament="true" s:vAlign="end"/>
+            </box:hbox>
+        </parts>
+    </gadget>
+
+    <gadget id="aolComboDropMark" type="control">
+        <attributes cursorMode="wrap" blockEvents="false" popup="_child" dropIcon="small"/>
+        <parts>
+            <box:dropmark id="dropmark" inherits="dropIcon"/>
+        </parts>
+    </gadget>
+
+
+    <gadget id="aolTextToolbarButton" type="control">
+        <attributes accRole="pushButton"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+    <gadget id="aolTextToolbarPushButton" type="control" inherits="#aolCheckButton">
+        <attributes selectableMode="item" focusMode="defer" accRole="pushButton"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon"/>
+        </parts>
+    </gadget>
+
+
+    <gadget id="aolTextToolbarButtonWithDropmark" type="control">
+        <attributes popup="_child"
+            accRole="buttonMenu" accNameAt="menuBoxIcon"/>
+        <parts>
+            <box:hbox id="container">
+                <box:image id="menuBoxIcon" inherits="src=icon"/>
+                <box:box id="dropdown" ornament="true" inherits="collapsed=hideDropmark"/>
+            </box:hbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+    <gadget id="aolButtonAndDropMenu" type="box" language="jscript" code="box://boxelyToolkit/content/editorPack/aolButtonAndDrop.js">
+        <attributes focusMode="normal" selectableMode="item" noLabelsSupport="true" noIconsSupport="true"
+                    buttonGreyFill="true" buttonAndDropLook="true"/>
+        <parts>
+            <box:vbox>
+                <box:hbox id="container" inherits="buttonGreyFill">
+                    <box:box id="button" inherits="icon,label" noLabelsSupport="false" noIconsSupport="false" showHover="false" buttonGreyFill="false">
+                        <box:binding elementSource="_gadget" targetProperty="noIcons" path="noIcons" method="twoWay" />
+                        <box:binding elementSource="_gadget" targetProperty="noLabels" path="noIcons" sourceTransformer="toolkit:not"
+                                     targetTransformer="toolkit:not" method="twoWay" />
+                    </box:box>
+                    <box:hbox id="separatorSpacingBox" inherits="collapsed=hideBorder">
+                        <box:aolToolbarSeparator id="separator"/>
+                    </box:hbox>
+                    <box:vbox id="dropFraming">
+                        <box:aolComboDropMark id="dropMenu" dropIcon="small" focusMode="ignore">
+                            <box:content/>
+                        </box:aolComboDropMark>
+                    </box:vbox>
+                    <box:box id="buttonPreLightLayer" ornament="true" inherits="focused,defaultButton"/>
+
+                </box:hbox>
+                <box:hbox id="labelFraming">
+                    <box:aolLabel id="text" inherits="value=label,collapsed=noLabels,collapsed=noIcons"/>
+                </box:hbox>
+            </box:vbox>
+        </parts>
+        <behavior>
+            <reaction event="mouseOver" action="gadget:onHover();"/>
+            <reaction event="mouseOut" action="gadget:onEndHover();"/>
+            <reaction event="command" action="gadget:onFilterCommand();"/>
+            <reaction event="attributeSet" attributeName="noIcons" action="gadget:onNoIcons();"/>
+        </behavior>
+    </gadget>
+
+    <gadget id="aolTextJustifyToolbarButton" type="control">
+        <attributes toggleMode="three"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+    <gadget id="aolToolbarSeparator" type="box">
+        <attributes sepOrient="vertical" />
+    </gadget>
+
+    <gadget id="aolColorSelectBox" type="control">
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+        </behavior>
+    </gadget>
+
+    <gadget id="aolColorPanel" type="select" language="jscript" code="box://boxelyToolkit/content/editorPack/aolColorSelector.js">
+        <attributes destColor="fgColor" accRole="menuPopup" hideClearButton="true"/>
+        <parts>
+            <box:vbox>
+                <box:vbox>
+                    <box:aolMenuItem id="customWindowColor" label="&aolColorPanel.clear;" on:command="gadget:onClearColor();"/>
+                    <box:aolMenuSeparator/>
+                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideClearButton" method="oneWay" />
+                </box:vbox>
+                <box:separator s:height="3"/>
+                <box:hbox><box:separator s:width="3"/><box:aolColorSelectBox s:fill="aqua" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();" editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="black" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="blue" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="fuchsia" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:separator s:width="3"/></box:hbox>
+                <box:hbox><box:separator s:width="3"/><box:aolColorSelectBox s:fill="gray" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="green" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="lime" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="maroon" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:separator s:width="3"/></box:hbox>
+                <box:hbox><box:separator s:width="3"/><box:aolColorSelectBox s:fill="navy" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="olive" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="purple" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="red" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:separator s:width="3"/></box:hbox>
+                <box:hbox><box:separator s:width="3"/><box:aolColorSelectBox s:fill="silver" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="teal" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="white" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:aolColorSelectBox s:fill="yellow" on:mouseUp="gadget:onSetColor(true);" on:command="gadget:onSetColor();"  editCommandType="setFocusOnly"/><box:separator s:width="3"/></box:hbox>
+                <box:separator s:height="3"/>
+            </box:vbox>
+        </parts>
+
+    </gadget>
+
+    <gadget id="aolTextColorButton" type="control" language="jscript" code="box://boxelyToolkit/content/editorPack/aolTextColorButton.js">
+        <attributes focusMode="normal" accRole="pushButton" accDefaultAction="Press" selectableMode="block" blockEvents="true"
+                    editCommandType="none" color="none" solidFill="false" forceStrokeWidth="0"/>
+        <parts>
+            <box:box id="textSampleArea">
+                <box:image id="textSample" inherits="src=icon,editCommandType"/>
+                <box:box id="colorSampleLayered" inherits="solidFill,$strokeWidth=forceStrokeWidth">
+                    <box:binding elementSource="_gadget" targetProperty="$fill" path="color" method="oneWay"/>
+                    <box:binding elementSource="_gadget" targetProperty="$stroke" path="color" method="oneWay"/>
+                </box:box>
+            </box:box>
+            <box:hbox id="textColorDropBox" inherits="collapsed=solidFill">
+                <box:spacer id="divider"/>
+                <box:box id="dropdown" ornament="true"/>
+            </box:hbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="mouseDown" action="gadget:onMouseDown();"/>
+        </behavior>
+    </gadget>
+
+    <gadget id="aolSmileyButtonMenu" type="select">
+        <attributes selectableMode="item" focusMode="defer"
+                    accRole="buttonMenu"
+                    fixedImage="none"
+                    smiley=""
+                    cursorMode="wrap" blockEvents="true"
+                    noLabelsSupport="true"
+                    popup="_child"/>
+        <parts>
+            <box:hbox id="container">
+                <box:image id="image" inherits="src=fixedImage">
+                    <box:binding elementSource="_gadget" targetProperty="label" path="smiley" method="twoWay"/>
+                    <box:binding elementSource="_parent" targetProperty="label" path="label" method="twoWay"/>
+                </box:image>
+                <box:box id="dropdown" ornament="true"/>
+            </box:hbox>
+            <box:content/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#selectable"/>
+    </gadget>
+
+    <gadget id="aolFontColorSelector" type="select">
+        <attributes color="black"
+                    cursorMode="wrap" blockEvents="true"
+                    popup="_child" noLabelsSupport="true"/>
+        <parts>
+            <box:box s:flex="0">
+                <box:box id="colorBox">
+                    <box:binding elementSource="_gadget" targetProperty="$fill" path="color" method="twoWay"/>
+                </box:box>
+                <box:aolTextToolbarButton inherits="style=buttonStyle"/>
+            </box:box>
+            <box:aolControlContainingPopup>
+                <box:aolColorPanel>
+                </box:aolColorPanel>
+            </box:aolControlContainingPopup>
+        </parts>
+    </gadget>
+
+    <gadget id="aolTextToolbarSpacer" type="spacer" inherits="#spacer"/>
+
+    <gadget id="aolFontToolbar" type="box" language="jscript" code="box://boxelyToolkit/content/editorPack/aolFontToolbar.js">
+        <attributes popContextMenu="false" hideParts="" showParts="" relatedEditor="" fgColor="black" bkColor="none" fillColor="white"
+                textJustify="0" fontName="&aolFontbar.fontDefualt;" fontDefault="&aolFontbar.fontDefualt;" fontSizeIndex="2"
+                bold="false" italic="false" underline="false" fontList="&aolFontbar.fontList;" showFullFontList="false"
+                focusMode="ignore" useEditURLSheet="false"/>
+        <parts>
+            <box:vbox s:flex="1">
+                <box:aolToolbarSeparator id="topSeparator"
+                    sepOrient="horizontal"/>
+                <box:hbox id="insideSeparators" s:flex="1">
+                    <box:aolTabScroller axis="x" id="container">
+                        <box:aolFontFamilyMenuBox id="fontFamily" focusMode="ignore" inherits="fontList" tooltip="&aolFontbar.fontName.toolTip;">
+                            <box:menuPopup id="fontFamilyMenu"  on:popping="gadget:onFontMenuPopping();">
+                                <box:aolMenu id="allFontsSubMenu" label="&aolFontbar.moreFonts;" topLevelMenu="false" >
+                                    <box:menuPopup id="allFontsPopup"/>
+                                </box:aolMenu>
+                                <box:aolMenuSeparator id="systemTextToolsSeparator" />
+                                <box:aolMenuItem id="systemTextTools" collapsed="true" label="&aolFontbar.selectFont;" editCommandType="systemFontDialog"/>
+                            </box:menuPopup>
+                            <box:binding elementSource="_gadget" targetProperty="fontFaceName" path="fontName" method="oneWay"/>
+                            <box:binding elementSource="_gadget" targetProperty="displayFont" path="fontName" method="oneWay" sourceTransformer="gadget:displayWellKnownFontsInTheirFace();"/>
+                        </box:aolFontFamilyMenuBox>
+                        <box:aolTextToolbarSpacer id="spacer1"/>
+                        <box:aolToolbarFontMenuBox id="fontSize" focusMode="ignore" tooltip="&aolFontbar.fontSize.toolTip;">
+                            <box:menuPopup s:width="50" s:minWidth="50">
+                                <box:aolMenuItem label="8"  value="1" editCommandType="font"/>
+                                <box:aolMenuItem label="10" value="2" editCommandType="font" selected="true"/>
+                                <box:aolMenuItem label="12" value="3" editCommandType="font"/>
+                                <box:aolMenuItem label="14" value="4" editCommandType="font"/>
+                                <box:aolMenuItem label="18" value="5" editCommandType="font"/>
+                                <box:aolMenuItem label="24" value="6" editCommandType="font"/>
+                                <box:aolMenuItem label="36" value="7" editCommandType="font"/>
+                            </box:menuPopup>
+                            <box:binding elementSource="_gadget" targetProperty="value" path="fontSizeIndex" method="twoWay"/>
+                        </box:aolToolbarFontMenuBox>
+                        <box:aolTextToolbarSpacer id="spacer2"/>
+                        <box:aolTextToolbarPushButton id="bold" icon="#bmp.text.toolbarbutton.bold" focusMode="ignore" editCommandType="setFocusOnly" tooltip="&aolFontbar.bold.toolTip;">
+                            <box:binding elementSource="_gadget" targetProperty="toggled" path="bold" method="twoWay"/>
+                        </box:aolTextToolbarPushButton>
+                        <box:aolTextToolbarPushButton id="italic" icon="#bmp.text.toolbarbutton.italic" focusMode="ignore" editCommandType="setFocusOnly" tooltip="&aolFontbar.italic.toolTip;">
+                            <box:binding elementSource="_gadget" targetProperty="toggled" path="italic" method="twoWay"/>
+                        </box:aolTextToolbarPushButton>
+                        <box:aolTextToolbarPushButton id="underline" icon="#bmp.text.toolbarbutton.underline" focusMode="ignore" editCommandType="setFocusOnly" tooltip="&aolFontbar.underline.toolTip;">
+                            <box:binding elementSource="_gadget" targetProperty="toggled" path="underline" method="twoWay"/>
+                        </box:aolTextToolbarPushButton>
+                        <box:aolTextToolbarSpacer id="spacer3"/>
+                        <box:aolTextToolbarButtonWithDropmark icon="#bmp.text.toolbarbutton.justifyLeft.normal" id="ctrlJustify" focusMode="ignore" tooltip="&aolFontbar.paragraphFormat.toolTip;">
+                            <box:menuPopup id="justifyPopup">
+                                <box:aolMenuItem hideShowId="groupJustifyMenu" label="&aolFontbar.justifyLeft;"  icon="#bmp.text.toolbarbutton.justifyLeft.normal" value="0"  editCommandType="justify" selected="true"/>
+                                <box:aolMenuItem hideShowId="groupJustifyMenu" label="&aolFontbar.justifyCenter;" icon="#bmp.text.toolbarbutton.justifyCenter.normal" value="1" editCommandType="justify"/>
+                                <box:aolMenuItem hideShowId="groupJustifyMenu" label="&aolFontbar.justifyRight;" icon="#bmp.text.toolbarbutton.justifyRight.normal" value="2" editCommandType="justify"/>
+                            </box:menuPopup>
+                        </box:aolTextToolbarButtonWithDropmark>
+                        <box:aolTextToolbarButtonWithDropmark icon="#bmp.text.toolbarbutton.bullets" id="ctrlListFormat" focusMode="ignore" tooltip="&aolFontbar.listFormat.toolTip;">
+                            <box:menuPopup id="paragraphPopup">
+                                <box:aolMenuItem hideShowId="groupListsMenu" label="&aolFontbar.bulletSelection;" icon="#bmp.text.toolbarbutton.bullets" editCommandType="execCmd" execCmd="unorderedList"/>
+                                <box:aolMenuItem hideShowId="groupListsMenu" label="&aolFontbar.numberSelection;" icon="#bmp.text.toolbarbutton.numbering" editCommandType="execCmd" execCmd="orderedList"/>
+                                <box:aolMenuSeparator hideShowId="groupIndentMenu"/>
+                                <box:aolMenuItem hideShowId="groupIndentMenu" label="&aolFontbar.increaseIndent;" icon="#bmp.text.toolbarbutton.increaseIndent" editCommandType="execCmd" execCmd="indent"/>
+                                <box:aolMenuItem hideShowId="groupIndentMenu" label="&aolFontbar.decreaseIndent;" icon="#bmp.text.toolbarbutton.decreaseIndent" editCommandType="execCmd" execCmd="outdent"/>
+                                <box:aolMenuSeparator hideShowId="groupHorizontalMenu"/>
+                                <box:aolMenuItem hideShowId="groupHorizontalMenu" label="&aolFontbar.horizontalRule;" icon="#bmp.text.toolbarbutton.horizontalRule" editCommandType="execCmd" execCmd="insertHR"/>
+                            </box:menuPopup>
+                        </box:aolTextToolbarButtonWithDropmark>
+                        <box:aolTextToolbarSpacer id="spacer4"/>
+                        <box:aolTextColorButton id="textColor" icon="#bmp.text.toolbarbutton.textSample" focusMode="ignore" editCommandType="fgColor" forceStrokeWidth="2" tooltip="&aolFontbar.textColor.toolTip;">
+                            <box:aolControlContainingPopup id="popupTextColor"  s:maxWidth="auto">
+                                <box:aolColorPanel destColor="fgColor"/>
+                                <box:vbox id="groupCustomTextColor">
+                                    <box:aolMenuSeparator/>
+                                    <box:aolMenuItem id="customTextColor" label="&aolFontbar.setCustomColor;" editCommandType="customColor"/>
+                                </box:vbox>
+                            </box:aolControlContainingPopup>
+                            <box:binding elementSource="_gadget" targetProperty="color" path="fgColor" method="twoWay"/>
+                        </box:aolTextColorButton>
+                        <box:aolTextColorButton id="backgroundColor" icon="#bmp.text.toolbarbutton.highliteSample" focusMode="ignore" editCommandType="bkColor" forceStrokeWidth="2" tooltip="&aolFontbar.textHighlightColor.toolTip;">
+                            <box:aolControlContainingPopup id="popupBkColor"  s:maxWidth="auto">
+                                <box:aolColorPanel destColor="bkColor" hideClearButton="false"/>
+                                <box:vbox id="groupCustomBackgroundColor">
+                                    <box:aolMenuSeparator/>
+                                    <box:aolMenuItem id="customBackgroundColor" label="&aolFontbar.setCustomColor;" editCommandType="customColor"/>
+                                </box:vbox>
+                            </box:aolControlContainingPopup>
+                            <box:binding elementSource="_gadget" targetProperty="color" path="bkColor" method="twoWay"/>
+                        </box:aolTextColorButton>
+                        <box:aolTextColorButton id="windowColor"  icon="#bmp.text.toolbarbutton.windowSample" solidFill="true" focusMode="ignore" editCommandType="fillColor" tooltip="&aolFontbar.backgroundColor.toolTip;">
+                            <box:aolControlContainingPopup id="popupFillColor">
+                                <box:aolColorPanel destColor="fillColor"/>
+                                <box:vbox id="groupCustomWindowColor">
+                                    <box:aolMenuSeparator/>
+                                    <box:aolMenuItem id="customWindowColor" label="&aolFontbar.setCustomColor;" editCommandType="customColor"/>
+                                </box:vbox>
+                            </box:aolControlContainingPopup>
+                            <box:binding elementSource="_gadget" targetProperty="color" path="fillColor" method="twoWay"/>
+                        </box:aolTextColorButton>
+                        <box:aolTextToolbarSpacer id="spacer5"/>
+                        <box:aolTextToolbarButtonWithDropmark id="favorites" icon="#bmp.text.toolbarbutton.hyperlink" focusMode="ignore" tooltip="&aolFontbar.favorites.toolTip;">
+                            <box:menuPopup id="hyperlinkPopup" on:popping="gadget:_gadget.onHyperlinkMenuPopping();">
+                                <box:aolMenuItem id="hlMenuItem" hideShowId="favoritesInsertHyperlink" editCommandType="addHyperlink"/>
+                            </box:menuPopup>
+                        </box:aolTextToolbarButtonWithDropmark>
+                        <box:aolSmileyButtonMenu fixedImage="#bmp.text.toolbarbutton.smiley" id="smileys" focusMode="ignore" tooltip="&menu.smiley.ToolTip;">
+                            <box:menuPopup>
+                                <box:aolMenuItem id="smiley1" icon="box://boxelyToolkit/resources/smiley_yellow_01.gif" label="&menu.smiley.standard.label.Smile;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Smile.acceltext;"/>
+                                <box:aolMenuItem id="smiley2" icon="box://boxelyToolkit/resources/smiley_yellow_02.gif" label="&menu.smiley.standard.label.Wink;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Wink.acceltext;"/>
+                                <box:aolMenuItem id="smiley3" icon="box://boxelyToolkit/resources/smiley_yellow_03.gif" label="&menu.smiley.standard.label.Frown;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Frown.acceltext;"/>
+                                <box:aolMenuItem id="smiley4" icon="box://boxelyToolkit/resources/smiley_yellow_04.gif" label="&menu.smiley.standard.label.Tongue;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Tongue.acceltext;"/>
+                                <box:aolMenuItem id="smiley5" icon="box://boxelyToolkit/resources/smiley_yellow_05.gif" label="&menu.smiley.standard.label.UhOh;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.UhOh.acceltext;"/>
+                                <box:aolMenuItem id="smiley6" icon="box://boxelyToolkit/resources/smiley_yellow_06.gif" label="&menu.smiley.standard.label.Kiss;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Kiss.acceltext;"/>
+                                <box:aolMenuItem id="smiley7" icon="box://boxelyToolkit/resources/smiley_yellow_07.gif" label="&menu.smiley.standard.label.Yell;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Yell.acceltext;"/>
+                                <box:aolMenuItem id="smiley8" icon="box://boxelyToolkit/resources/smiley_yellow_08.gif" label="&menu.smiley.standard.label.Grin;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Grin.acceltext;"/>
+                                <box:aolMenuItem id="smiley9" icon="box://boxelyToolkit/resources/smiley_yellow_09.gif" label="&menu.smiley.standard.label.MoneyWhereMouth;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.MoneyWhereMouth.acceltext;"/>
+                                <box:aolMenuItem id="smiley10" icon="box://boxelyToolkit/resources/smiley_yellow_10.gif" label="&menu.smiley.standard.label.FootInMouth;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.FootInMouth.acceltext;"/>
+                                <box:aolMenuItem id="smiley11" icon="box://boxelyToolkit/resources/smiley_yellow_11.gif" label="&menu.smiley.standard.label.Blush;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Blush.acceltext;"/>
+                                <box:aolMenuItem id="smiley12" icon="box://boxelyToolkit/resources/smiley_yellow_12.gif" label="&menu.smiley.standard.label.Angel;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Angel.acceltext;"/>
+                                <box:aolMenuItem id="smiley13" icon="box://boxelyToolkit/resources/smiley_yellow_13.gif" label="&menu.smiley.standard.label.Hmmmm;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Hmmmm.acceltext;"/>
+                                <box:aolMenuItem id="smiley14" icon="box://boxelyToolkit/resources/smiley_yellow_14.gif" label="&menu.smiley.standard.label.Cry;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.Cry.acceltext;"/>
+                                <box:aolMenuItem id="smiley15" icon="box://boxelyToolkit/resources/smiley_yellow_15.gif" label="&menu.smiley.standard.label.LipsSealed;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.LipsSealed.acceltext;"/>
+                                <box:aolMenuItem id="smiley16" icon="box://boxelyToolkit/resources/smiley_yellow_16.gif" label="&menu.smiley.standard.label.JoeCool;" editCommandType="smiley" acceltext="&menu.smiley.standard.label.JoeCool.acceltext;"/>
+                                <box:aolMenuSeparator id="changeSmileysSeparator" collapsed="true"/>
+                                <box:aolMenuItem id="changeSmileys"  collapsed="true" label="&aolFontbar.changeSmileys;" editCommandType="expressions"/>
+                            </box:menuPopup>
+                        </box:aolSmileyButtonMenu>
+                        <box:content/>  
+                </box:aolTabScroller>
+                <box:aolImageButton collapsed="true" id="btnHideFontTools" icon="#bmp.text.close" focusMode="ignore" on:command="gadget:_gadget.collapsed = true;" buttonGreyFill="false"/>
+            </box:hbox>
+            <box:aolToolbarSeparator id="bottomSeparator"
+                    sepOrient="horizontal"/>
+            </box:vbox>
+        </parts>
+        <behavior>
+            <reaction event="boxCreated" action="gadget:onFontbarCreated();" />
+            <reaction event="presented" action="gadget:onFontbarPresented();" />
+            <reaction event="attributeSet" attributeName="showParts" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="hideParts" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fontSizeIndex" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fgColor" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="bkColor" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fillColor" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="textJustify" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fontName" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fontDefault" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="bold" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="italic" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="underline" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="buttonSize" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="mouseDown" button="1" action="gadget:onMouseDown();"/>
+            <reaction event="click" button="1" action="gadget:onFontbarClick();"/>
+            <reaction event="command" action="gadget:onFontbarCommand();"/>
+        </behavior>
+    </gadget>
+
+    <gadget id="aolEditTools" type="box" language="jscript" code="box://boxelyToolkit/content/editorPack/aolFontToolbar.js">
+        <attributes popContextMenu="false" hideParts="" showParts="" relatedEditor="" fgColor="black" bkColor="white" textJustify="0"
+                fontName="&aolFontbar.fontDefualt;" fontSizeIndex="2" bold="false" italic="false" underline="false" focusMode="ignore"
+                requestHide="false"/>
+        <parts>
+            <box:aolEditorDropDownPopup on:popping="gadget:onPopping();">
+                <box:aolImageButton id="btnHideEditTools" icon="#bmp.editTools.close" focusMode="ignore" on:command="gadget:_gadget.setAttribute('requestHide', 'true');" buttonGreyFill="false"/>
+                <box:hbox id="smileysFrame">
+                    <box:hbox s:flex="1"/>
+                <box:vbox id="smileys">
+                    <box:hbox>
+                        <box:aolImageButton id="smiley1" icon="box://boxelyToolkit/resources/smiley_yellow_01.gif" label="&menu.smiley.standard.label.Smile;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley2" icon="box://boxelyToolkit/resources/smiley_yellow_02.gif" label="&menu.smiley.standard.label.Wink;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley3" icon="box://boxelyToolkit/resources/smiley_yellow_03.gif" label="&menu.smiley.standard.label.Frown;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley4" icon="box://boxelyToolkit/resources/smiley_yellow_04.gif" label="&menu.smiley.standard.label.Tongue;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley5" icon="box://boxelyToolkit/resources/smiley_yellow_05.gif" label="&menu.smiley.standard.label.UhOh;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley6" icon="box://boxelyToolkit/resources/smiley_yellow_06.gif" label="&menu.smiley.standard.label.Kiss;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley7" icon="box://boxelyToolkit/resources/smiley_yellow_07.gif" label="&menu.smiley.standard.label.Yell;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley8" icon="box://boxelyToolkit/resources/smiley_yellow_08.gif" label="&menu.smiley.standard.label.Grin;" editCommandType="smiley"/>
+                    </box:hbox>
+                    <box:hbox>
+                        <box:aolImageButton id="smiley9" icon="box://boxelyToolkit/resources/smiley_yellow_09.gif" label="&menu.smiley.standard.label.MoneyWhereMouth;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley10" icon="box://boxelyToolkit/resources/smiley_yellow_10.gif" label="&menu.smiley.standard.label.FootInMouth;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley11" icon="box://boxelyToolkit/resources/smiley_yellow_11.gif" label="&menu.smiley.standard.label.Blush;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley12" icon="box://boxelyToolkit/resources/smiley_yellow_12.gif" label="&menu.smiley.standard.label.Angel;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley13" icon="box://boxelyToolkit/resources/smiley_yellow_13.gif" label="&menu.smiley.standard.label.Hmmmm;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley14" icon="box://boxelyToolkit/resources/smiley_yellow_14.gif" label="&menu.smiley.standard.label.Cry;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley15" icon="box://boxelyToolkit/resources/smiley_yellow_15.gif" label="&menu.smiley.standard.label.LipsSealed;" editCommandType="smiley"/>
+                        <box:aolImageButton id="smiley16" icon="box://boxelyToolkit/resources/smiley_yellow_16.gif" label="&menu.smiley.standard.label.JoeCool;" editCommandType="smiley"/>
+                    </box:hbox>
+                </box:vbox>
+                    <box:hbox s:flex="1"/>
+                </box:hbox>
+                <box:hbox>
+                    <box:aolToolbarSeparator sepOrient="horizontal" id="horizontalRule1"/>
+                </box:hbox>
+                <box:hbox id="fontButtons" s:vAlign="center">
+                    <box:hbox s:flex="1"/>
+                    <box:aolTextToolbarPushButton id="bold" icon="#bmp.text.toolbarbutton.bold" focusMode="ignore" editCommandType="setFocusOnly" tooltip="&aolFontbar.bold.toolTip;">
+                        <box:binding elementSource="_gadget" targetProperty="toggled" path="bold" method="twoWay"/>
+                    </box:aolTextToolbarPushButton>
+                    <box:aolTextToolbarPushButton id="italic" icon="#bmp.text.toolbarbutton.italic" focusMode="ignore" editCommandType="setFocusOnly" tooltip="&aolFontbar.italic.toolTip;">
+                        <box:binding elementSource="_gadget" targetProperty="toggled" path="italic" method="twoWay"/>
+                    </box:aolTextToolbarPushButton>
+                    <box:aolTextToolbarPushButton id="underline" icon="#bmp.text.toolbarbutton.underline" focusMode="ignore" editCommandType="setFocusOnly" tooltip="&aolFontbar.underline.toolTip;">
+                        <box:binding elementSource="_gadget" targetProperty="toggled" path="underline" method="twoWay"/>
+                    </box:aolTextToolbarPushButton>
+                    <box:aolTextToolbarSpacer id="spacer1"/>
+                    <box:hbox id="textColors">
+                        <box:aolColorSelectBox id="textColorBlack" style="aolColorSelectBoxSmall" s:fill="black" on:click="gadget:onSetColor('fgColor');"/>
+                        <box:aolColorSelectBox id="textColorGray" style="aolColorSelectBoxSmall" s:fill="gray" on:click="gadget:onSetColor('fgColor');"/>
+                        <box:aolColorSelectBox id="textColorBlue" style="aolColorSelectBoxSmall" s:fill="blue" on:click="gadget:onSetColor('fgColor');"/>
+                        <box:aolColorSelectBox id="textColorRed" style="aolColorSelectBoxSmall" s:fill="red" on:click="gadget:onSetColor('fgColor');"/>
+                        <box:aolColorSelectBox id="textColorGreen" style="aolColorSelectBoxSmall" s:fill="green" on:click="gadget:onSetColor('fgColor');"/>
+                    </box:hbox>
+                    <box:aolTextToolbarSpacer id="spacer2"/>
+                    <box:aolTextButton id="systemTextTools" label="&aolIMEditTools.textTools;" editCommandType="systemFontDialog"/>
+                    <box:hbox s:flex="1"/>
+                </box:hbox>
+                <box:hbox>
+                    <box:aolToolbarSeparator sepOrient="horizontal" id="horizontalRule2"/>
+                </box:hbox>
+                <box:hbox id="otherButtons">
+                    <box:box label="&aolIMEditTools.warnUser;"/>
+                    <box:box label="&aolIMEditTools.blockUser;"/>
+                </box:hbox>
+            </box:aolEditorDropDownPopup>
+        </parts>
+        <behavior>
+            <reaction event="boxCreated" action="gadget:onFontbarCreated();" />
+            <reaction event="attributeSet" attributeName="showParts" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="hideParts" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fontSizeIndex" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fgColor" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="bkColor" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fillColor" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="textJustify" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fontName" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="fontDefault" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="bold" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="italic" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="underline" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="attributeSet" attributeName="buttonSize" action="gadget:onFontbarAttributeSet();" />
+            <reaction event="command"  action="gadget:onFontbarCommand();"/>
+        </behavior>
+    </gadget>
+
+    <gadget id="aolEditorDropDown" type="box" language="jscript"  code="box://boxelyToolkit/content/editorPack/aolEditorDropDown.js">
+        <attributes cursorMode="wrap" blockEvents="false" popup="_child" noLabel="false" hideEditTools="false"/>
+        <parts>
+            <box:vbox id="container">
+                <box:box id="image">
+                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="hideEditTools" method="twoWay" />
+                </box:box>
+            </box:vbox>
+        </parts>
+        <behavior>
+            <reaction event="mouseDown" action="gadget:OnMouseDown();"/>
+        </behavior>
+    </gadget>
+
+    <gadget id="aolEditorDropDownPopup" type="popup">
+        <attributes translucent="true"/>
+        <parts>
+            <box:vbox id="container">
+                <box:content/>
+            </box:vbox>
+        </parts>
+    </gadget>
+
+    <gadget id="aolControlContainingPopup" type="popup">
+    </gadget>
+
+</library>

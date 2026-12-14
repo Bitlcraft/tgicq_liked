@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!-- ICQ6 About dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/AboutDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/extrasPack/extraGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/AboutDlg.style.box"?>
+
+<icqWindow 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd"
+		xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		id="window" chromeless="true" translucent="false" maximizable="false" resizable="false" minimizable="false"
+		title="&AboutDlg.Title;" style="sHelpWindow" icon="#image.icqWindow.win-default-icon">
+		
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+<keyGroup>
+	<key key="I" ctrl="true" alt="true" command="cmdIcqDevils"/>
+</keyGroup>
+
+<!-- Input data box -->
+
+<vbox style="AboutIcq" s:paddingLeft="10">
+		<vbox>
+			<image src="box://icqApp/theme/images/Common/HelpFlower.png" s:paddingLeft="190"/>
+			<vbox  s:paddingTop="-230">
+				<hbox style="AboutIcq1_1">
+					<aolLabel value="&AboutDlg.Label;" style="sGlbLabel11BlueNormal" inherits="#sGlbMaxWidth_300"/>
+					<aolLabel id="idVersion" value="6.0" style="sGlbLabel11BlueNormal"/>
+				</hbox>
+				<hbox >
+					<aolLabel value="&AboutDlg.TextBuild;" style="sGlbMaxWidth_300"/>
+					<aolLabel id="idBuild" value="5050"/>
+				</hbox>
+				<aolLabel value="&AboutDlg.TextLicenseVer;" style="sGlbMaxWidth_350"/>
+				<aolLabel value="&AboutDlg.TextCopyRights;" style="sGlbMaxWidth_350"/>
+				<aolLabel value="&AboutDlg.TextCover;" style="sGlbMaxWidth_350"/>
+	    	</vbox>
+			<hbox style="AboutIcq1_2" >	
+					<hbox  style="AboutIcq1_2_1" >			
+			 			  
+						  <aolTextButton id="goICQSite" label="&AboutDlg.icqSite_URL;" tooltip="&AboutDlg.icqSite_toolTip;" style="aolTextButtonICQLink"/>
+					</hbox>
+					<hbox  style="AboutIcq1_2_1" >
+						 
+						 <aolTextButton id="goICQLicenseSite" label="&AboutDlg.icqLegal;" tooltip="&AboutDlg.icqLegal_toolTip;" style="aolTextButton"/>
+					</hbox>
+	 	    </hbox>
+		   <icqSeparator style="icqSeparator"/>
+		</vbox>
+
+       <aolMultilineStatic style="AboutIcq1_3" value="&AboutDlg.TextLineFirst;"/>
+       <icqSeparator style="icqSeparator2"/>
+       <aolMultilineStatic style="AboutIcq1_3" value="&AboutDlg.TextLineSecond;"/>
+       <icqSeparator style="icqSeparator2"/>
+       <aolMultilineStatic style="AboutIcq1_3" value="&AboutDlg.TextLineThird;"/>
+	   <icqSeparator style="icqSeparator2"/>
+       <aolMultilineStatic style="AboutIcq1_3" value="&AboutDlg.TextLineFourth;"/>
+       
+		 <aolTextButton id="goICQLegal" style="aolTextButton" label="&AboutDlg.icqSite_Legal;"/>
+		 <icqSeparator  style="icqSeparator1"/>
+		 <icqPushButton id="OKButton" label="&AboutDlg.OK;" tooltip="&AboutDlg.OK_toolTip;" accessKey="&AboutDlg.OK_accessKey;" style="icqPushButton" name="OK"/> 
+		 
+</vbox>
+
+</icqWindow>

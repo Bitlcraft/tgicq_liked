@@ -1,0 +1,20 @@
+<!-- Toaster -->
+<!ENTITY  ToasterDialog.UserOnlineEvent "&#37;s je online">
+<!ENTITY  ToasterDialog.UserOfflineEvent "&#37;s je offline">
+<!ENTITY  ToasterDialog.OnlineNotification "Kontakt je online">
+<!ENTITY  ToasterDialog.OfflineNotification "Kontakt je offline">
+
+<!ENTITY ToasterDlg.ReplyToText "Odpovedať používateľovi &#37;s hneď">
+<!ENTITY ToasterDlg.ReplyToChatRoom "Odpovedať do diskusnej skupiny hneď">
+<!ENTITY ToasterDlg.Next_toolTip "Ďalšia správa">
+<!ENTITY ToasterDlg.Prev_toolTip "Predchádzajúca správa">
+<!ENTITY ToasterDlg.Send_toolTip "Odoslať">
+	
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ToasterDlg.dtd">
+%englishFallbackDTD;

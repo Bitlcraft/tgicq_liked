@@ -1,0 +1,43 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Du wurdest hinzugefügt">
+<!ENTITY BeenAddedDlg.Header "&#37;s hat Dich in seine Kontaktliste aufgenommen.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Eine Nachricht senden">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "S">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Was soll ich machen?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Zu meiner Kontaktliste hinzufügen">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Zu meiner Kontaktliste hinzufügen">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Meinen Status freigeben">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Sperren">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Sperren und aus meiner Kontaktliste entfernen">
+
+<!ENTITY BeenAddedDlg.Discard "Verwerfen">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Spam melden">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s wurde Deiner Kontaktliste hinzugefügt">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s wurde Deiner Liste &quot;Gesperrt&quot; hinzugefügt">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Du wurdest hinzugefügt">
+<!ENTITY AuthorizationController.SelfAddedTitle "Du wurdest hinzugefügt">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) hat Dich hinzugefügt">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) hat Dich hinzugefügt">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Du hast &#37;s hinzugefügt ">
+<!ENTITY AuthorizationController.IgnoredToaster "Du hast &#37;s gesperrt">
+<!ENTITY AuthorizationController.DiscardToaster "Du hast &#37;s verworfen">
+
+<!ENTITY AuthorizationController.Add "Hinzufügen">
+<!ENTITY AuthorizationController.Share "Freigeben">
+<!ENTITY AuthorizationController.Accept "Hinzufügen">
+<!ENTITY AuthorizationController.Ignore "Sperren">
+<!ENTITY AuthorizationController.Discard "Verwerfen">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

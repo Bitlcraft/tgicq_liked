@@ -1,0 +1,16 @@
+<!-- Color picker strings -->
+<!ENTITY pickers.Color.MenuItemText "Configurar cor personalizada...">
+<!ENTITY pickers.Color.tooltip "Mudar a cor da fonte">
+<!ENTITY pickers.Color.defaultColor "#000000">
+
+<!-- Font Face picker strings -->
+<!ENTITY pickers.FontFace.tooltip "Mudar sua fonte">
+<!ENTITY pickers.FontFace.BaseFonts "Arial,Arial Black,Comic Sans MS,Courier New,Lucida Console,Tahoma,Times New Roman,Verdana">
+<!ENTITY pickers.FontFace.DefaultFont "Arial">
+<!ENTITY pickers.FontFace.MoreFonts "Mais fontes">
+
+<!-- Font Size picker strings -->
+<!ENTITY pickers.FontSize.tooltip "Mudar o tamanho da fonte">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Pickers.dtd">
+%englishFallbackDTD;

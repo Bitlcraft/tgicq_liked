@@ -1,0 +1,82 @@
+<!-- ICQ6 Popup Menus related gadgets content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MenuItems.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd" >
+
+  <!-- ************************************************************
+	     *************** Show / Hide popup menu gadget ************	
+	     ************************************************************ -->
+	     
+  <!-- Basic style and behavior for icq menu item -->	          
+  <style id="icqMenuItemEx">
+	<part name="idBox" flex="1" />
+	<part name="idItem" flex="1" />
+  </style>
+  
+  <behavior id="icqMenuItemExBehavior">
+	<reaction event="command" action="gadget:OnCommand();" />
+  </behavior>
+  
+  
+  <style tag="icqViewProfileMenuItem" inherits="#icqMenuItemEx" />
+  
+  <gadget id="icqViewProfileMenuItem" type="control" language="nativeObject" code="MNObjFactory.createInstance" >
+    <attributes blockEvents="true" focusMode="defer" selectableMode="item" selectablePopupChild="true" />
+    <parts>
+		<box:hbox id="idBox">
+			<box:aolMenuItem id="idItem" label="&user.contact.UserDetails;" icon="#image.mainMenu.MyDetails" accessKey="&user.contact.UserDetails_accessKey;"/>
+		</box:hbox>
+    </parts>
+    <behavior inherits="#icqMenuItemExBehavior" />
+  </gadget>
+  
+  <style tag="icqContactHistoryMenuItem" inherits="#icqMenuItemEx" />
+  
+  <gadget id="icqContactHistoryMenuItem" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="true" focusMode="defer" selectableMode="item" selectablePopupChild="true" />
+    <parts>
+		<box:hbox id="idBox">
+			<box:aolMenuItem id="idItem" label="&user.contact.History;" icon="#image.contact.History" accessKey="&user.contact.History_accessKey;"/>
+		</box:hbox>
+    </parts>
+    
+    <behavior inherits="#icqMenuItemExBehavior" />
+  </gadget>
+  
+  <style tag="icqContactFilesMenuItem" inherits="#icqMenuItemEx" />
+  
+  <gadget id="icqContactFilesMenuItem" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="true" focusMode="defer" selectableMode="item" selectablePopupChild="true" />
+    <parts>
+		<box:hbox id="idBox">
+			<box:aolMenuItem id="idItem" label="&user.contact.Files;" icon="#image.contact.OpenFiles" accessKey="&user.contact.Files_accessKey;"/>
+		</box:hbox>
+    </parts>
+    
+    <behavior inherits="#icqMenuItemExBehavior" />
+  </gadget>
+  
+  <style tag="icqContactXtraMenuItem" inherits="#icqMenuItemEx" />
+  
+  <gadget id="icqContactXtraMenuItem" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+    <attributes blockEvents="true" focusMode="defer" selectableMode="item" selectablePopupChild="true" />
+    <parts>
+		<box:hbox id="idBox">
+			<box:aolMenuItem id="idItem" inherits="icon,label,xtraId"/>
+		</box:hbox>
+    </parts>
+    
+    <behavior inherits="#icqMenuItemExBehavior" />
+  </gadget>  
+
+</library>

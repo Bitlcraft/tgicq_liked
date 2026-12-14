@@ -1,0 +1,62 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK   ">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Annuleren">
+  <!ENTITY common.dialog.cancel_accessKey "A">
+
+<!ENTITY common.dialog.yes "Ja">
+  <!ENTITY common.dialog.yes_accessKey "J">
+
+<!ENTITY common.dialog.no "Nee">
+  <!ENTITY common.dialog.no_accessKey "N">
+
+<!ENTITY common.dialog.set "Instellen">
+  <!ENTITY common.dialog.set_accessKey "I">
+
+<!ENTITY common.dialog.apply "Toepassen">
+<!ENTITY common.dialog.apply_accessKey "T">
+
+<!ENTITY ConnectAs.OnLine "Online">
+<!ENTITY ConnectAs.Away "Weg">
+<!ENTITY ConnectAs.NotAvailable "N/A">
+<!ENTITY ConnectAs.Busy "Bezig">
+<!ENTITY ConnectAs.OffLine "Verbinding verbreken">
+<!ENTITY ConnectAs.Waiting "Wachten">
+<!ENTITY ConnectAs.Standby "Stand-by">
+<!ENTITY ConnectAs.NoConnection "Verbinding verbreken">
+<!ENTITY ConnectAs.Connecting "Verbinding wordt gemaakt">
+<!ENTITY ConnectAs.AutoSMS "Volg mij">
+<!ENTITY ConnectAs.AutoSmsPrompt "Alle berichten zullen naar het volgende mobiele nummer doorgestuurd worden:">
+
+<!ENTITY ConnectInvisibility.NotActive "Niet actief">
+<!ENTITY ConnectInvisibility.Active "Actief">
+
+<!ENTITY ConnectMood.Standard "ICQ standaard">
+<!ENTITY ConnectMenu.MoodsMenu "Persoonlijke status">
+<!ENTITY ConnectMenu.VisibilityMenu "Onzichtbare modus">
+<!ENTITY ConnectMenu.MoodsManager "Persoonlijke status beheren">
+
+<!ENTITY Error.PhoneDisabled "In ICQ 6 bèta zijn geen telefoonoproepen beschikbaar">
+
+<!ENTITY Authorization.ReRequestSent "Een statusverzoek is verzonden aan &#37;s">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "U kunt geen bestanden naar dit contact. Het contact is offline of gebruikt een versie die geen bestandsoverdracht ondersteunt">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Voer een geldig telefoonnummer in:">
+
+<!ENTITY Time.OneMinute "1 minuut ">
+<!ENTITY Time.Minutes "Minuten">
+<!ENTITY Time.OneHour "1 uur">
+<!ENTITY Time.Hours "uren">
+<!ENTITY Time.OneDay "1 dag">
+<!ENTITY Time.Days "Dagen">
+
+<!ENTITY ExternalCommand.OfflineUser "Bewerking kan niet voltooid worden. U moet aanmelden op ICQ">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

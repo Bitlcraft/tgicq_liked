@@ -1,0 +1,303 @@
+﻿<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Opties">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"minuten">
+<!ENTITY ownerPrefsDlg.setPerContact						"Instellen per contact">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"Uw specifieke contactinstellingen zullen teruggezet worden. Weet u zeker dat u wilt verder gaan?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"ICQ moet opnieuw gestart worden om de wijzigingen toe te passen. Wilt u ICQ nu opnieuw starten?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"ICQ moet opnieuw gestart worden om de wijzigingen toe te passen. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"U moet nummer invoeren.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"Het nummer &#37;d is niet geldig.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Algemeen">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"ICQ openen tijdens het starten">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"o">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Welkomstscherm tonen wanneer ICQ start">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"s">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"ICQ altijd zichtbaar">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"i">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Lijst van contactpersonen">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"c">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Het miniprofiel van mijn contacten tonen">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"m">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Mijn opzoekingen op het web onthouden">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"p">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"Wanneer ik dubbelklik op mijn lijst van contactpersonen">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"d">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Een bericht openen">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"b">
+<!ENTITY ownerPrefsDlg.general.startACall					"Een oproep starten">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"t">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Statusopties">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"u">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"Mij als 'Weg' tonen na een inactiviteit van">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"W">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"Mij als 'N/A' tonen na een inactiviteit van">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"N">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"Mij als 'Bezig' tonen wanneer  ik toepassingen op volledig scherm gebruik">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"z">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Meldingen in de taakbalk blokkeren en automatisch uitnodigingen weigeren bij 'Bezig'">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"k">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Berichten doorsturen naar mijn mobiele telefoon wanneer ik 'N/A' of offline ben">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "h">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Nummer wijzigen">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Boss Mode inschakelen met ">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"l">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Skins">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Skin selecteren:">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"Meer skins">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"Meer skins (Alt+S)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"s">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Talen">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"T">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Taal selecteren:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"Meer talen">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"Meer talen (Alt+E)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"e">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Geluiden">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"G">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Geluidsmodus selecteren">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Geluiden selecteren:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"Meer geluiden">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"Meer geluiden (Alt+D)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"d">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Standaard skin">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"k">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Meldingen">
+<!ENTITY ownerPrefsDlg.notifications.show					"Melding tonen wanneer:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"Wanneer het berichtvenster niet open is">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"Het berichtvenster open maar niet zichtbaar is">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"s">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"Ik een bericht krijg">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"b">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"Ik een bericht krijg van gebruikers die niet in mijn lijst voorkomen">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"n">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"Iemand mij belt">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"t">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"Iemand mij toevoegt">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"g">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"Ik bestanden ontvang">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"d">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"Ik uitgenodigd word voor Xtraz">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"Ik info-alarmen krijg">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"j">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Melding tonen wanneer een contact:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"Online komt">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"k">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"Offline gaat">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"f">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Ongelezen overzicht">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Ongelezen overzicht tonen:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Indicaties contactlijst">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Indicatie tonen wanneer ik contact-updates krijg">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"Wanneer ik aanmeld op ICQ">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"W">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"Wanneer ik terugkeer van 'Weg', 'N/A', 'Bezig'">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"A">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Herinner mij om de">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"H">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Berichtweergave">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Emoticons tonen">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"E">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Aangepaste emoticons tonen">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"A">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"tZers automatisch afspelen">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Instellingen voor bericht van contact vervangen">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"I">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Tijd van elk bericht weergeven">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"T">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Berichten die tegelijkertijd verzonden of ontvangen werden groeperen">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"B">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Algemeen">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Gesprekken tonen:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"In hetzelfde venster">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"v">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"In verschillende vensters">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"s">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Bestanden">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Bestanden van mijn contacten automatisch aanvaarden">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"j">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Bestandsoverdracht verder zetten wanneer ik het gesprek afsluit">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"h">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Bestanden opslaan in:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Bestanden opslaan in de map van een specifiek contact">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"o">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Aangepaste map">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "g">
+<!ENTITY ownerPrefsDlg.message.browse						"Bladeren">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Bladeren (Alt+L)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"l">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"Geschiedenis">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Onderhoud geschiedenis">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Geschiedenis opslaan">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "G">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"Contacten die niet op mijn lijst voorkomen">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"C">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Geschiedenis opslaan voor:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Tekstberichten (IM, SMS &amp; tZers)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"T">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Oproepen">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"O">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Uitnodigingen voor Xtra">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"X">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Bestanden">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"B">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Info-alarmen">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"I">
+<!ENTITY ownerPrefsDlg.history.other						"Andere">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"A">
+<!ENTITY ownerPrefsDlg.history.chat							"Chat">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"h">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Geschiedenis opslaan voor:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 week">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 maand">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 maanden">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 maanden">
+<!ENTITY ownerPrefsDlg.history.Forever						"Altijd">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Nu onderhoud geschiedenis uitvoeren!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Nu onderhoud geschiedenis uitvoeren! (Alt+N)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"N">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Herinner mij om onderhoud uit te voeren">
+<!ENTITY ownerPrefsDlg.history.every						"Elke">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"E">
+<!ENTITY ownerPrefsDlg.history.months						"maanden">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Privacy-opties">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Alleen berichten van contacten aanvaarden">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"A">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Geen berichten van webgebruikers aanvaarden">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"G">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Alleen oproepen van contacten aanvaarden">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"o">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Toelaten dat anderen zien hoe lang ik inactief geweest ben">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"T">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Anderen waarschuwen wanneer ik een gesprek verlaat">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"w">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Mijn status met ICQ en webgebruikers delen">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"M">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Mijn privacyprofiel">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Laag">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- Mijn details met iedereen delen">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Medium">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- Mijn telefoonnummer en e-mailadres met mijn contacten delen">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- Mijn andere details met iedereen delen">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Hoog">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Mijn details alleen met mijn contacten delen">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Spambestrijding">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Mij vragen voor berichten van mensen die ik niet ken weergegeven worden">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"v">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"ICQ Anti-Spam spamberichten laten wegfilteren">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"Q">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Wachtwoord">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Mijn wachtwoord wijzigen">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Mijn wachtwoord wijzigen (Alt+H)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"h">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"SMS-handtekening">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"PC-2-Phone">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Handtekening wijzigen:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Standaard handtekening">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Standaard handtekening (Alt+H)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"h">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Voorbeeld handtekening:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Verbindingsinstellingen">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Automatische verbindingsinstellingen">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"A">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Manuele instellingen">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"M">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"ICQ Server:">
+<!ENTITY ownerPrefsDlg.connection.host						"Host:">
+<!ENTITY ownerPrefsDlg.connection.port						"Poort:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Uw proxy-server definiëren:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Geen">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Authentisering vereist:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"u">
+<!ENTITY ownerPrefsDlg.connection.userName					"Gebruikersnaam:">
+<!ENTITY ownerPrefsDlg.connection.password					"Wachtwoord:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Standaardinstellingen herstellen">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Standaardinstellingen herstellen (Alt+S)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"S">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Voer een geldig serveradres in.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Voer een geldig poortnummer in.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Privacylijsten">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Mijn contacten:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Blokkeren">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Onzichtbaar">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Zichtbaar">
+<!ENTITY ownerPrefsDlg.lists.notInList				"Contacten die niet op mijn lijst voorkomen:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Contact toevoegen">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Klik hier om een contact dat niet op uw lijst voorkomt toe te voegen aan een van de privacy-lijsten (Alt+K)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"K">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"Dit contact staat al in uw lijst van contactpersonen.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Geavanceerde berichtopties">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Weblinks automatisch als hyperlinks weergeven">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"W">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Alleen de laatste tonen">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"l">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"berichten van een gesprek">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Het gesprek sluiten na het verzenden van een bericht">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"s">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Ontvangen berichten openen en minimaliseren">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"O">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Een bericht verzenden door op Enter te drukken">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"E">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Text automatisch omzetten in Zlango">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"Top Searches-service inschakelen">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"T">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Pakketten">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Pakketten verwijderen">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"v">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Pakketten verwijderen (Alt+V)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"ICQ moet opnieuw gestart worden om de wijzigingen toe te passen. Wilt u ICQ nu opnieuw starten? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Toetsenbord">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Sneltoetsen activeren">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"n">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Algemeen">
+<!ENTITY OwnerPrefsDlg.Skin				"Mijn ICQ tweaken">
+<!ENTITY OwnerPrefsDlg.Notifications	"Meldingen">
+<!ENTITY OwnerPrefsDlg.Message			"Berichten &amp; Bestanden">
+<!ENTITY OwnerPrefsDlg.History			"Geschiedenis">
+<!ENTITY OwnerPrefsDlg.Privacy			"Privacy">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS &amp; Telefoon">
+<!ENTITY OwnerPrefsDlg.Connection		"Verbinding">
+<!ENTITY OwnerPrefsDlg.Lists			"Privacylijsten">
+<!ENTITY OwnerPrefsDlg.Advanced			"Geavanceerd">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Aangepast">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Privacy &amp; Beveiliging">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Geavanceerd">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

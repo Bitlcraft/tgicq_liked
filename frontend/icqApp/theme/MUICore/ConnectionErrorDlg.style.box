@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!-- ***** ConnectionErrorDlg.style.box - Theme File ***** -->
+
+<!-- <!DOCTYPE window SYSTEM "box://icqApp/resources/MainDlg.dtd"> -->
+
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/extraGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+	<style id="sConnectionErrorDlg" width="300" height="200">
+		<part name="label" fontSize="10px" width="170"/>
+	</style>
+</library>
+

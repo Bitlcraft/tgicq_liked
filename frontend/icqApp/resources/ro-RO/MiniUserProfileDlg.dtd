@@ -1,0 +1,20 @@
+﻿<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "Nr. AOL:">
+
+<!ENTITY miniUserDetails.idleLogin "Inactiv: ">
+
+<!ENTITY miniUserDetails.lastLogin "Online: ">
+
+<!ENTITY miniUserDetails.moodTitle "Stare personală:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Vizualizare profil complet">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Ataşează la numărul ICQ">
+
+<!ENTITY miniUserDetails.autoSmsLine "Toate mesajele sunt trimise mai departe prin SMS">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

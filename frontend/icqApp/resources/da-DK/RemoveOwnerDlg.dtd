@@ -1,0 +1,24 @@
+﻿<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Fjern en konto">
+
+<!ENTITY removeOwnerDlg.basicRemove "Simpel fjernelse:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Fjern kontoen fra login-konto-listen.">
+<!ENTITY removeOwnerDlg.fullRemove "Fuld fjernelse:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Fjern alt vedrørende kontoen fra computeren.">
+<!ENTITY removeOwnerDlg.passwordLabel "Konto-adgangskode:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Skriv konto-adgangskoden">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Annuller (Alt+A)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "A">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Kontrollerer adgangskoden...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Kontoen kunne ikke fjernes">
+<!ENTITY RemoveOwnerDlg.Header	  "Fjern">
+<!ENTITY RemoveOwnerDlg.Header_2  "fra computeren:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Skriv en adgangskode">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Ugyldig adgangskode">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

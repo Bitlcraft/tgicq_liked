@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Sobre o ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Vá para o site do ICQ">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Termos de serviço">
+<!ENTITY AboutDlg.icqLegal_toolTip "Termos de serviço">
+
+<!ENTITY AboutDlg.Label "Versão do ICQ:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, o logotipo do ICQ, o dispositivo da flor, assim como outras marcas (ver Termos de serviço do ICQ em http://www.icq.com/legal/) são marcas registradas da ICQ Inc.&lt;br&gt;&lt;br&gt;Outros nomes de empresas, marcas, produtos e serviços são marcas registradas ou nomes comerciais de seus respectivos proprietários.&lt;br&gt;Referências a marcas registradas de outras empresas neste software não têm a intenção de denotar qualquer endosso ou afiliação com este software ou com o ICQ.">
+
+<!ENTITY AboutDlg.TextLineSecond "&quot;Esta versão do ICQ contém o software Adobe&#174; Flash&#174; Player da Adobe Systems Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC.&quot; Todos os direitos reservados. Adobe e Flash são marcas registradas da Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Os sons desta versão são fornecidos e executados pela Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Sempre verificar a existência de atualizações nos termos de serviço em ou através de ">
+
+
+<!ENTITY AboutDlg.TextBuild "Build: ">
+<!ENTITY AboutDlg.TextLicenseVer "Versão da licença: Abril de 2006*">
+<!ENTITY AboutDlg.TextRights "Todos os direitos reservados">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Este software está coberto pela Patente dos EUA nº 6.449.344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

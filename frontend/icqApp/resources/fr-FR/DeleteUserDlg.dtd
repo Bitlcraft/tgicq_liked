@@ -1,0 +1,10 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Supprimer un contact">
+<!ENTITY DeleteUserDlg.Message "Etes-vous sûr(e) de vouloir supprimer &#37;s ?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Déplacer &#37;s de votre liste d'exclusion">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "D">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Déplacer dans votre liste à ignorer (Alt+D)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

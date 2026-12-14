@@ -1,0 +1,11 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"התקנת חבילת ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"מה ברצונך להתקין עם החבילה &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"הפוך את &#37;s לחיפוש ברירת המחדל שלי">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"הפוך את &#37;s לדף הבית שלי כברירת מחדל">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"התקן את סרגל הכלים של &#37;s">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

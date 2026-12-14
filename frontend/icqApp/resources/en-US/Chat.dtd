@@ -1,0 +1,28 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"You asked &#37;s to start a chat with &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"You added &#37;s to this chat">
+<!ENTITY Chat.IncomingMsgFormat			"You received a chat invitation from &#37;s">
+<!ENTITY Chat.JoinChatFormat			"You have been added to a chat by &#37;s">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s has rejected your chat invitation">
+<!ENTITY Chat.IncomingMsgRejectFormat	"You have rejected a chat invitation from &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s has accepted your chat invitation">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"You have joined a chat with &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"You have cancelled your chat invitation to &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s has cancelled his chat invitation">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Connection to chat room has failed.&lt;br&gt;&#37;s, please try again.">
+
+
+<!ENTITY Chat.ActionAccept				"Accept">
+<!ENTITY Chat.ActionReject				"Reject">
+<!ENTITY Chat.ActionCancel				"Cancel">
+<!ENTITY Chat.ActionDontWait			"Start chat now">
+<!ENTITY Chat.ActionOpenChat			"Click here to enter the chat">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Start chat now">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Chat">
+<!ENTITY Chat.SessionEnded				"The chat session has ended">

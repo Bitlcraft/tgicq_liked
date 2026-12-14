@@ -1,0 +1,9 @@
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Ak zatvoríte toto okno, prebiehajúce volanie sa zavesí.. Naozaj chcete pokraeova??">
+<!ENTITY AvSessionDlg.Attach_tooltip "Skupina (Alt+S)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "S">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

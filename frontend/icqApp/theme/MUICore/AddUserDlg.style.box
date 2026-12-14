@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: AddUserDlg.style.box -->
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+		 
+	<bitmap id="image.AddUserDlg.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-add-user.png"/>
+	<bitmap id="image.addUserDlg.statusImage.unknown" src="../images/status/status_unk.png"/>
+	<bitmap id="image.addUserDlg.statusImage.offline" src="../images/status/status_off.png"/>
+	<bitmap id="image.addUserDlg.statusImage.online" src="../images/status/status_avail.png"/>
+   
+   	<style id="sAddUserDlg" width="375" height="270" separator_width="280"/>
+	<style id="mainBox"  paddingleft="20" margintop="0" s:fill="none" s:layer="stack" /> 
+	<style id="mainBox_1" hSpace="5"  margintop="10"  /> 
+	<style id="mainBox_2" padding="5 10 5 0" hSpace="5" vAlign="center" flex="1"/>
+	<style id="mainBox_3" flex="1" margin="10 10 15 -6" vAlign="center"/>
+	<style id="mainBox_3_1"  flex="1" hAlign="end"/>
+	<style id="mainBox_3_1_1" vAlign="center" />
+	<style id="mainBox_3_1_2" width="100" maxWidth="100"/>
+	<style id="mainBox_4" flex="1" height="15" vAlign="center" marginLeft="12"/>
+	<style id="addUserDlgStyle" />
+	<style id="headerStyle" hAlign="left" marginleft="10" margintop="10" />
+	<style id="nickAreaStyle" hAlign="left" maxWidth="250" paddingLeft="0" width="250" margin="0 0 4 0" vAlign="center"/>
+	<style id="uinAreaStyle" width="100" marginLeft="160" vAlign="center" position="fixed"/>
+	<style id="btnAreaStyle" hAlign="end" hSpace="10" marginRight="10"/>
+	<style id="btnAreaStyle" hAlign="end" hSpace="10" marginRight="15"/>
+	<style id="msgInputStyle" height="45" width="243" paddingBottom="0"/>
+	<style id="imgDevil" height="65" width="55"/>
+	<style id="imgDevilHbox" marginRight="10"/>
+	<style id="msgInputHboxStyle" paddingBottom="0"/>
+	<style id="sGlbTitleBluePaddingL" paddingLeft="9" inherits="#sGlbTitleBlue" height="10" crop="right" maxWidth="330"/>
+	<style id="idUinTitleStyle" maxWidth="1" crop="right"/>
+</library>

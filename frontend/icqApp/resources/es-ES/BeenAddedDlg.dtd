@@ -1,0 +1,43 @@
+﻿<!ENTITY BeenAddedMsgDlg.windowTitle "Has sido añadido">
+<!ENTITY BeenAddedDlg.Header "&#37;s te ha añadido a su Lista de contactos.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Perfil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Enviar un mensaje">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "m">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "¿Qué debo hacer?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Añadir a mi Lista de contactos">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Añadir a mi Lista de contactos">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Compartir mi estado">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Bloquear">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Bloquear y quitar de mi Lista de contactos">
+
+<!ENTITY BeenAddedDlg.Discard "Desechar">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Informar spam">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s ha sido añadido/a a tu Lista de contactos.">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s ha sido añadido/a a tu lista de bloqueados. ">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Has sido añadido/a">
+<!ENTITY AuthorizationController.SelfAddedTitle "Has sido añadido/a">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) te ha añadido">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) te ha añadido">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Has añadido a &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Has bloqueado a &#37;s">
+<!ENTITY AuthorizationController.DiscardToaster "Has desechado a &#37;s">
+
+<!ENTITY AuthorizationController.Add "Añadir ">
+<!ENTITY AuthorizationController.Share "Compartir">
+<!ENTITY AuthorizationController.Accept "Añadir ">
+<!ENTITY AuthorizationController.Ignore "Bloquear">
+<!ENTITY AuthorizationController.Discard "Desechar">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

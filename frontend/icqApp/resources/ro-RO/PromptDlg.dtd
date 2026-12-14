@@ -1,0 +1,7 @@
+<!ENTITY PromptDlg.SuppressNotification "Nu mai arăta acest mesaj">
+<!ENTITY PromptDlg.SuppressQuestion "Nu mai pune întrebarea aceasta">
+<!ENTITY PromptDlg.SuppressWarning "Nu mai arăta acest avertisment">
+<!ENTITY PromptDlg.Suppress_accessKey "u">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

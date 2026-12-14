@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+<!-- =================================== IMAGES ======================================== -->
+    
+    <!-- common images -->
+    <bitmap id="image.Dialog.background" src="../images/Common/dialogBackground.png"/>
+<!-- ================================================================================= -->
+	    
+    <!-- style for default ICQ dialog -->
+	<style id="icqDialog" tag="icqDialog" inherits="#aolDialog">
+		<part name="aolWindowContent" fill="url(#image.Dialog.background)" fillSize="both" s:colorScaleA="10" />
+	</style>
+
+</library>

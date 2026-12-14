@@ -1,0 +1,17 @@
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Downloader ny version">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Er du sikker på, at du ønsker at standse download af den nye version?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Igang">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s-pakken er allerede installeret. Ønsker du at geninstallere?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ kører aktuelt under &#37;s LSP. Hvis du vælger at fortsætte, vil ICQ afinstallere &#37;s. Ønsker du at fortsætte?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Downloader opdateringer...">
+<!ENTITY InstallPackage.DownloadToolBar		"Downloader værktøjslinje...">
+<!ENTITY InstallPackage.Completed			"Installation fuldført">
+<!ENTITY InstallPackage.RestartNeededMessage "For at anvende ændringerne skal ICQ genstartes. Ønsker du at genstarte ICQ nu? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Installationspakken registrerede en fejl. Pakken fjernes.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

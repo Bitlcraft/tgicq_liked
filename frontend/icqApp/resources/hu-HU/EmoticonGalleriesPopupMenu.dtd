@@ -1,0 +1,34 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Hangulatjelek kezelése...">
+	<!ENTITY emoticons.OpenManager_accessKey "H">
+<!ENTITY emoticons.Download "Hangulatjelek letöltése...">
+	<!ENTITY emoticons.Download_accessKey "l">
+<!ENTITY emoticons.ShowCustomEmoticons "Egyéni hangulatjelek megjelenítése">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "m">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Hangulatjelek kezelése">
+<!ENTITY emoticonsManager.mainTitle "Hangulatjelek kezelése">
+<!ENTITY emoticonsManager.download "További hangulatjelek szerzése...">
+	<!ENTITY emoticonsManager.download_accessKey "b">
+<!ENTITY emoticonsManager.browse "Hangulatjelek keresése...">
+	<!ENTITY emoticonsManager.browse_accessKey "j">
+<!ENTITY emoticonsManager.emoticonTitle "Hangulatjel neve:">
+<!ENTITY emoticonsManager.emoticonShortcut "Gyorsbillentyu:">
+<!ENTITY emoticonsManager.addEmoticon "Hangulatjel hozzáadása">
+<!ENTITY emoticonsManager.deleteEmoticon "Hangulatjel törlése">
+<!ENTITY EmoticonsManager.browseDialogTitle "Kép kiválasztása">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Minden fájl (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Adja meg a hangulatjel parancsikonját.">
+<!ENTITY EmoticonsManager.emptyTitle "Adja meg a hangulatjel nevét.">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Jelenleg nincs hangulatjeled.">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "A hangulatjelek letöltéséhez, kereséséhez vagy hozzáadásához kattints jobb gombbal az üzenetpanelre." >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Ez a hangulatjelcsomag a program része, nem lehet törölni.">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

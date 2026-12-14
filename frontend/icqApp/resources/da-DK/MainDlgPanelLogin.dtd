@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Konto:">
+<!ENTITY loginDlg.passwordLabel "Adgangskode:">
+
+<!ENTITY loginDlg.savePassword "Gem min adgangskode">
+<!ENTITY loginDlg.savePassword_toolTip "Husk min adgangskode næste gang ICQ starter">
+<!ENTITY loginDlg.savePassword_accessKey "a">
+<!ENTITY loginDlg.autoLogin "Automatisk login">
+<!ENTITY loginDlg.autoLogin_toolTip "Log på mig automatisk på, næste gang ICQ starter">
+<!ENTITY loginDlg.autoLogin_accessKey "u">
+<!ENTITY loginDlg.guest "Husk mig ikke">
+<!ENTITY loginDlg.guest_toolTip "Husker ikke nogen af mine detaljer eller min historik">
+<!ENTITY loginDlg.guest_accessKey "H">
+<!ENTITY loginDlg.startICQ "Åbn ved opstart">
+<!ENTITY loginDlg.startICQ_toolTip "Åbn ICQ, når jeg starter Windows">
+<!ENTITY loginDlg.startICQ_accessKey "b">
+<!ENTITY loginDlg.connectAs "Log på">
+<!ENTITY loginDlg.connectAs_toolTip "Log på ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "L">
+<!ENTITY loginDlg.cancel "Annuller">
+<!ENTITY loginDlg.cancel_toolTip "Annuller">
+<!ENTITY loginDlg.cancel_accessKey "n">
+
+<!ENTITY loginDlg.newAccount "Opret en ny konto">
+<!ENTITY loginDlg.newAccount_toolTip "Hvis du ikke har en ICQ-konto, skal du klikke her for at logge på.">
+<!ENTITY loginDlg.removeAccount_toolTip "Fjern konto">
+<!ENTITY loginDlg.retrievePassword "Jeg har glemt min adgangskode">
+<!ENTITY loginDlg.retrievePassword_toolTip "Klik her, hvis du har glemt dine kontooplysninger eller din adgangskode.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s er slettet fra din computer">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Vælg en ICQ-konto">
+<!ENTITY loginDlg.password_toolTip "Skriv din ICQ-adgangskode">
+<!ENTITY loginDlg.loginStatus_toolTip "Vælg status">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Der er en ny version tilgængelig. Du skal installere den, før du kan logge på ICQ. Ønsker du at installere den nu?">
+<!ENTITY LoginDlgError.EmptyPassword		"Skriv en adgangskode.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Vælg eller skriv en konto.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Vælg eller skriv en gyldig konto.">
+<!ENTITY LoginDlgError.InvalidPassword		"Din konto eller adgangskode er forkert.">
+<!ENTITY LoginDlgError.SignInFailed			"Ups, der var et eller andet, der gik galt. Forsøg at logge på igen.">
+
+<!ENTITY ConnectionStatus.Connecting		"Tilslutter...">
+<!ENTITY ConnectionStatus.Challenging		"Tilslutter...">
+<!ENTITY ConnectionStatus.Discovering		"Tilslutter...">
+<!ENTITY ConnectionStatus.Validating		"Godkender...">
+<!ENTITY ConnectionStatus.Transferring		"Starter...">
+<!ENTITY ConnectionStatus.Negotiating		"Starter...">
+<!ENTITY ConnectionStatus.Starting			"Starter...">
+<!ENTITY ConnectionStatus.Online			"Indlæser kontakter...">
+<!ENTITY ConnectionStatus.Disconnected		"Afbrudt">
+<!ENTITY ConnectionStatus.Standby			"Standby">
+<!ENTITY ConnectionStatus.Waiting			"Venter...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Tilslutter igen i &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Tilslutter igen i &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Opdaterer data &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

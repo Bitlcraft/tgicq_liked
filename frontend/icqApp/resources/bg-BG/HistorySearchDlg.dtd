@@ -1,0 +1,71 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Хронология">
+
+<!ENTITY HistorySearchDlg.title "Търсене на съобщения, обаждания, файлове и други събития:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Търси">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "Т">
+<!ENTITY HistorySearchDlg.advancedTxt "Разширено търсене">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "Р">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Превключване на търсенето (Alt+Р)">
+<!ENTITY HistorySearchDlg.basicTxt "Базово търсене">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Няма намерена хронология. Ограничете обхвата на търсенето и опитайте отново.">
+<!ENTITY HistorySearchDlg.lblFromTo "Контакт:"> 
+<!ENTITY HistorySearchDlg.lblType "Тип:">
+<!ENTITY HistorySearchDlg.lblDirection "Търси в:">
+<!ENTITY HistorySearchDlg.lblFrom "От дата:">
+<!ENTITY HistorySearchDlg.lblUntil "До дата:">
+<!ENTITY HistorySearchDlg.lblFreeText "Търси:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Всички потребители">
+
+<!ENTITY HistorySearchDlg.direction.From "От">
+<!ENTITY HistorySearchDlg.direction.To "До">
+<!ENTITY HistorySearchDlg.direction.Both "Всички">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Всички">
+<!ENTITY HistorySearchDlg.msgType.IM "Съобщения">
+<!ENTITY HistorySearchDlg.msgType.SMS "SMS съобщения">
+<!ENTITY HistorySearchDlg.msgType.Call "Обаждания">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Добавяне на съобщения">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Добавяне на съобщения">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Файлове">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Xtra покани">
+<!ENTITY HistorySearchDlg.msgType.Alert "Информационни известявания">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Незабавно съобщение (IM)">
+<!ENTITY HistorySearchDlg.SMS_tooltip "SMS съобщение">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL адрес">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "tZer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Покана_за_чат">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Напомняне за рожден ден">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Прехвърляне на файлове">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Телефонен разговор">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Гласов разговор">
+<!ENTITY HistorySearchDlg.Video_tooltip "Видео разговор">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Известяване">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Контактът е добавен">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Контактът е изпратен">
+   
+<!ENTITY HistorySearchDlg.closeBtn "Затвори">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "З">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Тип">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Входящи/Изходящи">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Контакт">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Дата и час">
+<!ENTITY HistorySearchDlg.Columns.Preview "Визуализация на съобщението">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Наистина ли искате да изтриете всички избрани елементи от хронологията?">
+<!ENTITY HistorySearchDlg.resultsFormat "Намерени са &#37;d елемента от хронологията">
+<!ENTITY HistorySearchDlg.singleResult "Намерен е 1 елемент от хронологията">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Преглед на вашата чат хронология и тази на &#37;s">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

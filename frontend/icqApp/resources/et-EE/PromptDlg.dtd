@@ -1,0 +1,8 @@
+﻿<!ENTITY PromptDlg.SuppressNotification "Ära seda sõnumit edaspidi näita">
+<!ENTITY PromptDlg.SuppressQuestion "Ära seda küsimust edaspidi küsi ">
+<!ENTITY PromptDlg.SuppressWarning "Ära seda hoiatust edaspidi näita">
+<!ENTITY PromptDlg.Suppress_accessKey "d">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

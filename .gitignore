@@ -1,0 +1,35 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build & Packaging artifacts
+td/
+tdlib/
+build/
+dist/
+out/
+*.spec
+bin/
+obj/
+.vs/
+src/web/node_modules/
+src/web/dist/
+src/ICQ6Telegram/wwwroot/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Runtime data, ICQ installer dump, Telegram sessions & Python cache
+data/
+icq/
+*.log
+*.session
+*.session-journal
+__pycache__/
+*.py[cod]
+.pytest_cache/

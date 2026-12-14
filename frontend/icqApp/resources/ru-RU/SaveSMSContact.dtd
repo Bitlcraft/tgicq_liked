@@ -1,0 +1,12 @@
+<!ENTITY SaveSMSContactDlg.windowTitle "Сохранить отправителя SMS в списке контактов">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Хотите сохранить этого пользователя в списке контактов?">
+<!ENTITY SaveSMSContact.Nickname "Имя:">
+<!ENTITY SaveSMSContact.Group "Группа:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Никогда не предлагайте мне сохранить отправителя SMS в списке контактов">
+<!ENTITY SaveSMSContact.Yes "Да">
+<!ENTITY SaveSMSContact.No "Нет">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

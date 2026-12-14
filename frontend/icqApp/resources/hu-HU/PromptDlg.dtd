@@ -1,0 +1,7 @@
+<!ENTITY PromptDlg.SuppressNotification "Ne jelenjen meg többet ez az üzenet">
+<!ENTITY PromptDlg.SuppressQuestion "Ne jelenjen meg többet ez a kérdés">
+<!ENTITY PromptDlg.SuppressWarning "Ne jelenjen meg többet ez a figyelmeztetés">
+<!ENTITY PromptDlg.Suppress_accessKey "N">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

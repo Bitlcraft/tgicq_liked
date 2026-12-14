@@ -1,0 +1,12 @@
+<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Gruppe löschen">
+<!ENTITY DeleteGroupDlg.Message "Möchtest Du die Gruppe '&#37;s' wirklich löschen?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Kontakte verschieben in:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Alle Kontakte in '&#37;s' löschen">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Kontakte in Deine Liste &quot;Ignorieren&quot; verschieben">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "V">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

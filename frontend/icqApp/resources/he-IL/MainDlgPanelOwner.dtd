@@ -1,0 +1,13 @@
+<!ENTITY CLSuggest.SearchICQFor "חפש את &#37;s ב-ICQ">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "התקשר אל &#37;s">
+<!ENTITY CLSuggest.SmsFormat "שלח SMS אל &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "חפש את &#37;s באינטרנט">
+<!ENTITY CLSuggest.SuggestHistoryHeader "היסטוריה">
+<!ENTITY CLSuggest.ClearHistory "נקה היסטוריה">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "שירותי Xtraz בקרוב - מרכז משחקים, אהבה, ידידות, נייד, ועוד.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

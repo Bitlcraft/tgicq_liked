@@ -1,0 +1,13 @@
+<!ENTITY UserCommLine.tooltip.im "Изпрати незабавно съобщение">
+<!ENTITY UserCommLine.tooltip.sms "Изпрати SMS съобщение">
+<!ENTITY UserCommLine.tooltip.voice "Стартирай гласов разговор">
+<!ENTITY UserCommLine.tooltip.video "Стартирай видео разговор">
+<!ENTITY UserCommLine.tooltip.phone "Стартирай телефонен разговор">
+<!ENTITY UserCommLine.tooltip.filetransfer "Изпращане на файл">
+<!ENTITY UserCommLine.tooltip.moreTools "Още &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Започнете да въвеждате, за да изпратите бързо незабавно съобщение">
+<!ENTITY UserCommLine.tooltip.feed "Покажи новите канали от този контакт">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

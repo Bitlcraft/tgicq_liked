@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- ***** MainDlg.style.box - Theme File ***** -->
+
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<!-- <!DOCTYPE window SYSTEM "box://icqApp/resources/MainDlg.dtd"> -->
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+		 xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	
+	<bitmap id="image.icqMainDialog.win-default-icon" src="../images/Common/IcqIcons/WindowsIcons/win-login-cl-defaut-icon.png" />
+
+	
+	<bitmap id="image.icqWindow.win-min" src="../images/Common/IcqGeneralWindows/win-min.png" />
+	<bitmap id="image.icqWindow.win-min-ov" src="../images/Common/IcqGeneralWindows/win-min-over.png" />
+	<bitmap id="image.icqWindow.win-close" src="../images/Common/IcqGeneralWindows/win-close.png" />
+	<bitmap id="image.icqWindow.win-close-ov" src="../images/Common/IcqGeneralWindows/win-close-over.png" />
+	<bitmap id="image.icqLoginWindow.menu-separetor" src="../images/Common/icqLoginWindow/menu-separator.png" />
+	
+	<!--open/close devil buttons-->
+	<bitmap id="image.Avatar.devil-close-button" src="../images/ContactList/devil-close-button.png" />
+	<bitmap id="image.Avatar.devil-close-button-over" src="../images/ContactList/devil-close-button-over.png" />
+	<bitmap id="image.Avatar.devil-close-button-down" src="../images/ContactList/devil-close-button-press.png" />
+	<bitmap id="image.Avatar.devil-open-button" src="../images/ContactList/devil-open-button.png" />
+	<bitmap id="image.Avatar.devil-open-button-over" src="../images/ContactList/devil-open-button-over.png" />
+	<bitmap id="image.Avatar.devil-open-button-down" src="../images/ContactList/devil-open-button-press.png" />
+	
+	<bitmap id="image.icqMainDialog.menu-separ" src="../images/Common/menu-separator.png"/>
+	
+	<style id="sMainDlg" width="195" height="515" minWidth="165" minHeight="515" inherits="#sGlbWindowBgColorContactL"/>
+	
+	<style id="styleOuterBar" padding="2" strokePattern="solid" strokeWidth="2" strokeCornerRadius="2"
+		stroke="#FF808080" fill="#80CDE2F1" fillCornerRadius="0" layer="stack">
+	</style>
+	<style id="menu_separetor" marginTop="3" fill="url(#image.icqMainDialog.menu-separ)"/>
+		
+	<style tag="icqMainDialog"  position="fixed" layer="stack" orient="vertical" top="center" strokeCornerRadius="5" fillCornerRadius="1" stroke="none" strokeWidth="1"
+		left="center" padding="0" margin="0" overflow="none" translucent="false" chromeless="true">
+		
+		<attribute name="active" value="false" stroke="#D5DBE3" />
+		<attribute name="active" value="false" bevelRadius="0" />
+		<attribute name="active" value="false" />
+				
+		<part name="titleBar" padding="1 0 1 0" vAlign="center" orient="horizontal" overflow="hidden">
+			<attribute name="active" value="false"/>
+		</part>
+
+		<part name="titleBarIconBox" position="fixed" top="12" left="12" zIndex="5" />	   
+        <part name="titleBarIconBefore" padding="0">
+            <attribute name="active" value="false" opacity="50%" />
+        </part>
+        <part name="titleBarIcon" padding="0">
+			<attribute name="active" value="false" opacity="50%" />
+        </part>
+		<part name="titleBarIconTxt">
+			<attribute name="active" value="false" opacity="50%" />		
+		</part>
+		
+		<part name="windowBar" fillrepeat="x" height="55" minHeight="55" minWidth="160" fill="url(#image.top-img-sign-in-cl)">
+			<attribute name="active" value="false" fill="url(#image.top-img-dis-sign-in-cl)" />			
+		</part>
+		
+		<part name="titleGroup" >
+			<attribute name="active" value="false" />
+		</part>
+		<part name="titleBarBox" zIndex="2"></part>
+		<part name="titleBarLabel" position="fixed" left="65" top="20" padding="0" fontFamily="Tahoma"
+			fontSize="14" fontBold="true" textColor="#ffffff"></part>
+
+		<part name="titleLeftCorner" zIndex="1" vAlign="center" width="106" height="42" fill="url(#image.icqMainDialog.tlc)">
+			<attribute name="active" value="false" fill="url(#image.icqMainDialog.tlc-dis)" />					
+		</part>
+		<part name="titleRightCorner" vAlign="center" width="10" height="42" fill="url(#image.icqMainDialog.trc)">
+			<attribute name="active" value="false" fill="url(#image.icqMainDialog.trc-dis)" />					
+		</part>
+
+		<part name="windowControls" fill="none" vAlign="center" hSpace="1" padding="8 8 0 0" />
+		<part name="titleBarMin" top="center" padding="0">
+			<attribute name="active" value="false" opacity="30%" />
+		</part>
+		<part name="titleBarMax" top="center" padding="0">
+			<attribute name="active" value="false" opacity="30%" />
+		</part>
+		<part name="titleBarRestore" top="center" padding="0">
+			<attribute name="active" value="false" opacity="30%" />
+		</part>
+		<part name="titleBarClose" top="center" padding="0">
+			<attribute name="active" value="false" opacity="30%" />
+		</part>
+		<part name="aolTitleBarSpacer" fill="#DCDCDC" height="1" left="0" right="0" />
+
+		<part name="aolWindowContent" flex="1" fill="url(#image.main-img-sign-in-cl)" inherits="#sGlbWindowBgColor" padding="0" margin="0" zIndex="2" maxHeight="auto" maxWidth="auto" overflow="hidden"/>
+		<part name="aolWindowStatusBar" height="52" />
+		<part name="windowGripLeftTop" height="15"/>
+		<part name="windowGripLeft" width="10" margin="0" top="0" bottom="0" fill="url(#image.contacts.lc)" fillrepeat="y" />
+		<part name="windowGripRightTop" height="15"/>
+		<part name="windowGripRight" width="10" margin="0" top="0" bottom="0" fill="url(#image.contacts.rc)" fillrepeat="y" />
+		<part name="windowGripBottom" height="6" fill="url(#image.contacts.b-all)"/>
+		<attribute name="translucent" value="true" />
+	</style>
+	<style tag="icqTitleBarCloseButton" inherits="#control" fill="url(#image.icqWindow.win-close)"
+		height="17" width="17" maxHeight="17" maxWidth="17" fillSize="both" padding="0" margin="0">
+		<state name="hovered" fill="url(#image.icqWindow.win-close-ov)" />
+		<state name="pressed">
+			<state name="hovered" fill="url(#image.icqWindow.win-close)" />
+		</state>
+		<state name="disabled" fill="url(#image.icqWindow.win-close)" />
+	</style>
+	<style tag="icqTitleBarMaxButton" inherits="#control" fill="url(#bmp.title.max)" height="16"
+		width="16" maxHeight="16" maxWidth="16" fillSize="both" padding="0" margin="0">
+		<state name="hovered" fill="url(#bmp.title.max.hover)" />
+		<state name="pressed">
+			<state name="hovered" fill="url(#bmp.title.max.press)" />
+		</state>
+		<state name="disabled" fill="url(#bmp.title.max.disable)" />
+	</style>
+	<style tag="icqTitleBarMinButton" inherits="#control" fill="url(#image.icqWindow.win-min)"
+		height="17" width="17" maxHeight="17" maxWidth="17" fillSize="both" padding="0" margin="0">
+		<state name="hovered" fill="url(#image.icqWindow.win-min-ov)" />
+		<state name="pressed">
+			<state name="hovered" fill="url(#image.icqWindow.win-min)" />
+		</state>
+		<state name="disabled" fill="url(#image.icqWindow.win-min)" />
+	</style>
+	<style tag="icqTitleBarRestoreButton" id="aolTitleBarRestoreButtonStyle" inherits="#control"
+		fill="url(#bmp.title.restore)" height="16" width="16" maxHeight="16" maxWidth="16"
+		fillSize="both" padding="0" margin="0">
+		<state name="hovered" fill="url(#bmp.title.restore.hover)" />
+		<state name="pressed">
+			<state name="hovered" fill="url(#bmp.title.restore.press)" />
+		</state>
+		<state name="disabled" fill="url(#bmp.title.restore.disable)" />
+	</style>
+	
+	<style tag="mainDlgBox" flex="1">
+		<part name="main_box" flex="1" margin="0"/>
+		<part name="space_between" height="14" margin="0" fill="url(#image.space-between)"/>
+	</style>
+	 
+	<style id="mainDlgBoxUp"/>
+	<style id="mainDlgBoxMid" margin="0" padding="-3 8 0 8" />
+	<style id="mainDlgBoxLogin" padding="-3 8 0 8" />
+	<style id="mainDlgBoxOwnerTop" margin="-3 0 0 0" padding="0" />
+	<style id="mainDlgBoxContacts" padding="0"/>
+	<style id="mainDlgBoxPhone" padding="0" margin="0"/>
+	
+	<style id="ShowOwnerbarStyle"  hAlign="right">
+		<part name="icon" left="center" top="center" icon="url(#image.Avatar.devil-open-button)">
+			<state name="hovered" icon="url(#image.Avatar.devil-open-button-over)" />
+			<state name="pressed" icon="url(#image.Avatar.devil-open-button-down)" />
+		</part>
+	</style>
+	<style id="HideOwnerbarStyle" hAlign="right">
+		<part name="icon" left="center" top="center" icon="url(#image.Avatar.devil-close-button)">
+			<state name="hovered" icon="url(#image.Avatar.devil-close-button-over)" />
+			<state name="pressed" icon="url(#image.Avatar.devil-close-button-down)" />
+		</part>
+	</style>
+	
+	<style id="menuRowBox" margin="-15 6 0 6" height="17" maxHeight="17" />	
+	<style id="menuRow" height="14" margin="0" padding="0" layer="stack" flex="1" fillrepeat="x">
+		<attribute name="mainWinActive" value="false"/>	
+	</style>
+	<style id="menuRow_1" width="5"/>	
+	<style id="menuRow_2" fill="none" paddingTop="-3" flex="1"/>	
+	<style id="menuRow_2_1" inherits="#sGlbMainMenuPopupWidth"/>	
+	<style id="panelArea_1" flex="1" layer="above" maxWidth="auto" maxHeight="auto"/>	
+	<style id="sMyDetailsBtnBox" flex="1" hAlign="end" paddingRight="5"></style>
+	<style id="menuRowLeft" width="2"/>
+	<style id="menuRowRight" width="2"></style>
+	
+	<style id="sUserMiniInfoDlg_1" padding="0"/>
+	<style id="sUserMiniInfoDlg_2" maxWidth="130" padding="0 0 0 5" color="white" />
+
+  <style id="sMainWinAndScrollSeparator" marginBottom="0" inherits="#sGlbTickerSeparator" height="1" strokeWidth="1" opacity="100%"/><!--Line Separator between the main window and the HBOX with the scrolling text-->
+
+  <style id="sScrollLabelOutterBox" vAlign="middle" padding="0 5 0 5" marginTop="-12" fill="url(#Brush.sGlbTickerScrollBoxFillBg)" stroke="url(#Brush.sGlbTickerScrollBoxFill.Stroke)" height="14" strokeWidth="1" opacity="100%"/><!--When hidden, this HBOX should have a marginTop of -12 and when shown, a value of -1-->
+  <style id="sScrollGadget" fill="url(#Brush.sGlbTickerScrollBoxFillBg)" stroke="url(#Brush.sGlbTickerScrollBoxFill.Stroke)"  strokeWidth="0" opacity="100%"/><!--When hidden, this HBOX should have a marginTop of -12 and when shown, a value of -1-->	
+  <style id="sMainWinAndScrollSeparator" marginBottom="0" height="1" inherits="#sGlbTickerSeparator" opacity="100%"/><!--Line Separator between the main window and the HBOX with the scrolling text-->
+  <style id="sScrollOnePixelBorderTop" height="1" margin="0 -4 0 -4" maxHeight="1" flex="1" width="auto" stroke="#C6F2DE" strokeWidth="1"/>
+	
+  <style id="sFooterScrollingText" width="auto" maxWidth="auto" paddingTop="-2" inherits="#sGlbTickerScrollText" cursor="pointer"/>
+
+  <style id="sMarqueeContainer" position="fixed" top="0" left="0"/>
+  <style id="sFooterScrollingIcon" marginTop="1" paddingRight="10" cursor="pointer"/>
+
+</library>

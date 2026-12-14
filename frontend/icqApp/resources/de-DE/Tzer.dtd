@@ -1,0 +1,9 @@
+<!ENTITY Tzer.PreviewLabel "Vorschau">
+<!ENTITY MessageController.TzerToaster "Du wurdest ge-tZed: &#37;s">
+<!ENTITY MessageController.TzerInHistory "Du wurdest ge-tZed: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.TzerOutHistory "Du hast ge-tZed: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.FirstTzerMsg "Wenn tZers nicht automatisch abgespielt werden sollen, ändere dies bitte in Deinen &lt;a href=&quot;http://tzersPrefs&quot;&gt;Nachrichteneinstellungen&lt;/a&gt;">
+<!ENTITY MessageController.NoFlashInstalled "Um tZers auszuführen, muss Flash auf Deinem Computer installiert sein. Lade Flash von der a&lt;a href=&quot;http://www.macromedia.com/&quot;&gt;Macromedia&lt;/a&gt; Website herunter">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Tzer.dtd">
+%englishFallbackDTD;

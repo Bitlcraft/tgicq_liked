@@ -1,0 +1,99 @@
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MsgSessionPanel.dtd">
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIMessage/CommToolbar.style.box"?>
+         
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		Toolbar for communication session dialog/panel
+		
+		attributes:
+			smallIcons: switches to small icon mode for detached sessions
+			im, sms, voice, video, phone: toggles mode buttons
+			*Disabled: enables/disables specified feature
+			
+	****************************************************************************  -->
+	<gadget id="icqCommToolbar" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes 
+				blockEvents="false" 
+				smallIcons="false"
+				addUserBlocked="false"
+				imBlocked="false"
+				smsBlocked="false"
+				voiceBlocked="false"
+				videoBlocked="false"
+				phoneBlocked="false"
+				xferBlocked="false"
+				addUserDisabled="false"
+				imDisabled="false"
+				smsDisabled="false"
+				voiceDisabled="false"
+				videoDisabled="false"
+				phoneDisabled="false"
+				xferDisabled="false"
+		/>
+		<parts>
+			<box:hbox id="idContainer">
+			
+				<box:icqImageButton id="btnAddUser" focusMode="ignore" inherits="smallIcons" command="cmdAddChatUsers" tooltip="&CommToolbar.AddUser_tooltip;" accessKey="&CommToolbar.AddUser_tooltip_accessKey;">
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="addUserDisabled" method="twoWay"/>
+				</box:icqImageButton >
+				
+				<box:hbox id="AddUserSpacer"/>
+				
+				<box:radioBox id="messageModeGroup" on:select="gadget:OnMessageModeSelected();">
+					<box:icqImageCheckButton id="btnIM" focusMode="ignore" inherits="smallIcons" selectableMode="item" command="cmdIM" tooltip="&CommToolbar.IM_tooltip;" accessKey="&CommToolbar.IM_tooltip_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="imDisabled" method="twoWay"/>
+					</box:icqImageCheckButton>
+					
+					<box:icqImageCheckButton id="btnSMS" focusMode="ignore" inherits="smallIcons" selectableMode="item" command="cmdSMS" tooltip="&CommToolbar.SMS_tooltip;" disabled="true" accessKey="&CommToolbar.SMS_tooltip_accessKey;"> <!--style="disabledImg" has been removed, since the style doesn't exist-->
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="smsDisabled" method="twoWay"/>
+					</box:icqImageCheckButton>
+				</box:radioBox>
+				
+				<box:spacer id="idVSpacer1" inherits="smallIcons"/>
+			    
+				<box:radioBox id="avModeGroup" on:select="gadget:OnAvModeSelected();">
+					<box:icqImageCheckButton id="btnVoice" focusMode="ignore" inherits="smallIcons" selectableMode="item" command="cmdVoice" tooltip="&CommToolbar.Voice_tooltip;" accessKey="&CommToolbar.Voice_tooltip_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="voiceDisabled" method="twoWay"/>
+					</box:icqImageCheckButton>
+					
+					<box:icqImageCheckButton id="btnVideo" focusMode="ignore" inherits="smallIcons" selectableMode="item" command="cmdVideo" tooltip="&CommToolbar.Video_tooltip;" accessKey="&CommToolbar.Video_tooltip_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="videoDisabled" method="twoWay"/>
+					</box:icqImageCheckButton>
+					
+					<box:icqImageCheckButton id="btnPhone"  focusMode="ignore" inherits="smallIcons" selectableMode="item" command="cmdPhone" tooltip="&CommToolbar.Phone_tooltip;" accessKey="&CommToolbar.Phone_tooltip_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="phoneDisabled" method="twoWay"/>
+					</box:icqImageCheckButton>
+				</box:radioBox>
+			    
+				<box:spacer id="idVSpacer2" inherits="smallIcons"/>
+				
+				<box:icqImageButton id="btnFileTransfer" focusMode="ignore" inherits="smallIcons" command="cmdFileTransfer" tooltip="&CommToolbar.FileTransfer_tooltip;" accessKey="&CommToolbar.FileTransfer_tooltip_accessKey;">
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="xferDisabled" method="twoWay"/>
+				</box:icqImageButton>
+
+				<!-- new buttons can be added to toolbar -->
+				<box:content/>
+				
+			</box:hbox>
+		</parts>
+        <behavior>
+            <reaction event="attributeSet" attributeName="messageMode" action="gadget:OnMessageModeChanged();"/>
+            <reaction event="attributeSet" attributeName="avMode" action="gadget:OnAvModeChanged();"/>
+			<reaction event="attributeSet" attributeName="addUserBlocked" action="gadget:OnBlockedChanged();"/>
+			<reaction event="attributeSet" attributeName="imBlocked" action="gadget:OnBlockedChanged();"/>
+			<reaction event="attributeSet" attributeName="smsBlocked" action="gadget:OnBlockedChanged();"/>
+			<reaction event="attributeSet" attributeName="voiceBlocked" action="gadget:OnBlockedChanged();"/>
+			<reaction event="attributeSet" attributeName="videoBlocked" action="gadget:OnBlockedChanged();"/>
+			<reaction event="attributeSet" attributeName="phoneBlocked" action="gadget:OnBlockedChanged();"/>
+			<reaction event="attributeSet" attributeName="xferBlocked" action="gadget:OnBlockedChanged();"/>
+        </behavior>
+	</gadget>
+
+</library>

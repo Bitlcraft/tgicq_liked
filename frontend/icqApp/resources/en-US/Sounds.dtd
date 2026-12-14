@@ -1,0 +1,49 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Default">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"All Sounds">
+  <!ENTITY SoundMode.All_accessKey						"A">
+<!ENTITY SoundMode.Standard					"Standard">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Silent">
+  <!ENTITY SoundMode.Silent_accessKey					"l">
+<!ENTITY SoundMode.Custom					"Custom">
+  <!ENTITY SoundMode.Custom_accessKey					"C">
+<!ENTITY SoundMode.None						"None">
+<!ENTITY SoundMode.None_accessKey						"N">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Online notification">
+<!ENTITY SoundAlias.ContactSignOut			"Offline notification">
+<!ENTITY SoundAlias.ContactAdded			"Adding a contact">
+<!ENTITY SoundAlias.AddedByContact			"You have been added">
+<!ENTITY SoundAlias.IncomingIM				"Receiving message">
+<!ENTITY SoundAlias.IncomingSMS				"Receiving SMS message">
+<!ENTITY SoundAlias.IncomingChat			"Invitation to Chat">
+<!ENTITY SoundAlias.IncomingTzer			"Receiving tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Invitation to Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Receiving file">
+<!ENTITY SoundAlias.IncomingMail			"Receiving mail message">
+<!ENTITY SoundAlias.IncomingAlert			"Receiving info alerts">
+<!ENTITY SoundAlias.OutgoingIM				"Sending message">
+<!ENTITY SoundAlias.TypingIM				"Typing">
+<!ENTITY SoundAlias.OutgoingSMS				"Sending SMS message">
+<!ENTITY SoundAlias.FileTransferDone		"Completed file transfer">
+<!ENTITY SoundAlias.FileTransferFailed		"Failed file transfer">
+<!ENTITY SoundAlias.UserSignIn				"Signing in">
+<!ENTITY SoundAlias.UserSignOut				"Signing out">
+<!ENTITY SoundAlias.IncomingCall			"Phone call">
+<!ENTITY SoundAlias.DigitsPressed			"Dial pad">
+<!ENTITY SoundAlias.CallRinging				"Calling...">
+<!ENTITY SoundAlias.CallBusy				"Call busy">
+<!ENTITY SoundAlias.CallWaiting				"Call waiting">
+<!ENTITY SoundAlias.CallOnHold				"Call paused">
+<!ENTITY SoundAlias.CallHangup				"Call ended">
+<!ENTITY SoundAlias.CallError				"Call error">
+<!ENTITY SoundAlias.System					"General error">
+<!ENTITY SoundAlias.BirthdayReminder		"Birthday Reminder">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Dial button pressed">
+<!ENTITY SoundAlias.CallConnected			"Call being connected">

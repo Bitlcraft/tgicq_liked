@@ -1,0 +1,20 @@
+﻿<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ nº">
+
+<!ENTITY miniUserDetails.aolTitle "AOL s/n:">
+
+<!ENTITY miniUserDetails.idleLogin "Ocioso: ">
+
+<!ENTITY miniUserDetails.lastLogin "On-line: ">
+
+<!ENTITY miniUserDetails.moodTitle "Status pessoal:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Exibir perfil completo">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Anexar ao Número do ICQ">
+
+<!ENTITY miniUserDetails.autoSmsLine "Todas as mensagens são encaminhadas ao SMS">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

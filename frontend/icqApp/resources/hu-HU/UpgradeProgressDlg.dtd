@@ -1,0 +1,9 @@
+<!-- Upgrade progress dialog strings -->
+
+<!ENTITY UpgradeProgressDlg.Title "Új verzió letöltése">
+<!ENTITY UpgradeProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY UpgradeProgressDlg.Cancel "Mégse">
+<!ENTITY UpgradeProgressDlg.AbortDownload "Biztosan le szeretnéd állítani az új verzió letöltését?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeProgressDlg.dtd">
+%englishFallbackDTD;

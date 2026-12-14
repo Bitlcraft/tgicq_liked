@@ -1,0 +1,48 @@
+<!-- ICQ6 User Mini Phone Contact Details dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICore/PhoneEntry.style.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/theme/MUICore/MiniUserPhoneContactDetailsDlg.style.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICore/userMiniInfoDlg.style.box"?>
+<?import href="box://icqApp/content/MUICore/userMiniInfoDlg.gadgets.box"?>
+<?import href="box://icqApp/content/MUICore/PhoneEntry.box"?>
+
+<userMiniInfoWindow 
+		  xmlns="http://www.aol.com/boxely/box.xsd"
+		  xmlns:s="http://www.aol.com/boxely/style.xsd"
+		  xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		  chromeless="true"  translucent="false" maximizable="false" minimizable="false" resizable="false"
+		  hidden="true" floating="true" alwaysOnTop="true"
+		  title="" id="userMiniInfoWindow" style="sMiniUPCDetailsDlg" icon="">
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+
+<vbox s:layer="stack">
+	<!-- Input data box -->
+	<vbox style="phoneContact">
+		<vbox style="phoneContact-1" s:fill="url(#image.userMiniInfo.mm)" s:fillrepeat="x"/>
+		<vbox style="Name" >									
+			<aolLabel id="DisplayName"  style="sGlbLabel11BlackBold"  />
+		</vbox>	
+		<vbox style="phoneContact-2">
+			<icqPhoneEntry id="PhoneEntry1" ReadOnly="true"/>
+			<icqPhoneEntry id="PhoneEntry2" ReadOnly="true"/>
+			<icqPhoneEntry id="PhoneEntry3" ReadOnly="true"/>
+			<icqPhoneEntry id="PhoneEntry4" ReadOnly="true"/>
+		</vbox>
+  </vbox>				
+  <vbox>
+		<vbox style="gradian" >
+			<hbox style="link" hidden="true">
+				<image style="imgMini" src="#image.userMiniInfo.icqMini"/>
+				<aolTextButton id="AttachNumberButton" style="InfoTextButtonStyle" label="Attach to ICQ Number"/>	
+			</hbox>
+	   </vbox>									
+	</vbox>										
+</vbox>
+</userMiniInfoWindow>

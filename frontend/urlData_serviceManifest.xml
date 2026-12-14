@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<package version="1.5.2.1" service="urlData">
+  <modules>
+    <module file="urlData.dll" context="inProc" >
+        <class clsName="controller"/>     
+        <class clsName="urlmonProvider"/>
+    </module>
+  </modules>
+  <urlDataProvider scheme="file" class="urlmonProvider"/>
+  <urlDataProvider scheme="http" class="urlmonProvider"/>
+  <urlDataProvider scheme="ftp" class="urlmonProvider"/>
+  <urlDataProvider scheme="aolbart" class="urlmonProvider"/>
+</package>

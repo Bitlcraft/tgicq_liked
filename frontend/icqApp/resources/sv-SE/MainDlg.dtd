@@ -1,0 +1,92 @@
+<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Huvudmeny">
+	<!ENTITY mainMenu.Main_accessKey "e">
+
+	<!ENTITY mainMenu.main.MyDetails "Redigera min profil">
+	<!ENTITY mainMenu.main.ViewMyDetails "Visa min profil">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "V">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Ändra min Devil">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "D">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Ändra min status">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "s">
+
+	<!ENTITY mainMenu.main.Options "Alternativ">
+    <!ENTITY mainMenu.main.Options_accessKey "l">
+
+<!ENTITY mainMenu.main.Customize "Justera min ICQ">
+  <!ENTITY mainMenu.main.Customize_accessKey "t">
+
+<!ENTITY mainMenu.main.Dock "Docka min ICQ">
+  <!ENTITY mainMenu.main.Dock_accessKey "Q">
+
+		<!ENTITY mainMenu.main.DockLeft "Vänster">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "n">
+
+		<!ENTITY mainMenu.main.DockRight "Höger">
+      <!ENTITY mainMenu.main.DockRight_accessKey "r">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Välkommen till ICQ">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "m">
+
+	<!ENTITY mainMenu.Help "Hjälp">
+		<!ENTITY mainMenu.Help_accessKey "H">
+		<!ENTITY mainMenu.help.IcqHelp "ICQ-hjälp">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "j">
+		<!ENTITY mainMenu.help.AboutIcq "Om ICQ">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "O">
+
+	<!ENTITY mainMenu.main.SwitchUser "Växla konto">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "a">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Avsluta">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "u">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Logga ut &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "g">
+
+	<!ENTITY mainMenu.Contacts "Kontakter">
+  	<!ENTITY mainMenu.Contacts_accessKey "K">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Lägg till kontakter">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Bjud in till ICQ">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "j">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Importera/exportera kontakter">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "p">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Importera från fil">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "f">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Exportera till fil">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "x">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Sortera grupper">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "g">
+
+	<!ENTITY mainMenu.contacts.History "Visa historik">
+    <!ENTITY mainMenu.contacts.History_accessKey "h">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "Loggar ut">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "u">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "Du måste ha minst en grupp i din kontaktlista. Tips - du kan välja att dölja grupper via menyn Kontakter.">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Dölj min information (Alt+D)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "D">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Visa min information (Alt+V)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "V">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

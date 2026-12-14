@@ -1,0 +1,58 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Anrufen (ALT + G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "G">
+<!ENTITY AvSessionPanel.Redial_tooltip "Wahlwiederholung (ALT + G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Anruf halten (ALT + G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Gehaltenen Anruf zurückholen (ALT + G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Auflegen (ALT + F)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "F">
+<!ENTITY AvSessionPanel.Accept_tooltip "Anruf annehmen (ALT + G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Anruf abweisen (ALT + F)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Zu wartendem Anruf wechseln (ALT + G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Anruf abbrechen (ALT + F)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Mikrofon stumm schalten (ALT + U)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "U">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Lautsprecher stumm schalten (ALT + L)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "L">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Mikrofon laut schalten (ALT + U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Lautsprecher laut schalten (ALT L)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Lautstärke regulieren (ALT + T)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "T">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Video-Kamera ist nicht angeschlossen oder funktioniert nicht ordnungsgemäß">
+
+<!ENTITY AvSessionPanel.Record "Aufnehmen">
+<!ENTITY AvSessionPanel.MuteMic "Ton aus">
+<!ENTITY AvSessionPanel.MuteSpeaker "Ton aus">
+
+<!ENTITY AvSessionPanel.CallInitiated "Anruf ...">
+<!ENTITY AvSessionPanel.CallReceived "Ankommender Anruf">
+<!ENTITY AvSessionPanel.CallWaiting "Wartender Anruf">
+<!ENTITY AvSessionPanel.CallConnecting "Verbinden...">
+<!ENTITY AvSessionPanel.CallRejected "Anruf abgewiesen">
+<!ENTITY AvSessionPanel.CallCanceled "Anruf abgebrochen">
+<!ENTITY AvSessionPanel.CallTimeout "Anruf nicht angenommen">
+<!ENTITY AvSessionPanel.CallBusy "Benutzer ist beschäftigt">
+
+<!ENTITY AvSessionPanel.CallMissed "Anruf verpasst">
+<!ENTITY AvSessionPanel.CallFailed "Anruf nicht erfolgreich">
+<!ENTITY AvSessionPanel.CallConnected "Verbunden">
+<!ENTITY AvSessionPanel.CallDisconnected "Anruf beendet">
+<!ENTITY AvSessionPanel.CallPaused "Anruf gehalten">
+
+<!ENTITY AvSessionPanel.CallDuration "Im Gespräch: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s wird schon lange gehalten. Möchtest Du das Gespräch beenden?">
+<!ENTITY AvSessionPanel.VideoDevices "Kamera auswählen">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Profil anzeigen">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "Z">
+<!ENTITY AvSessionPartyMenu.Mute "Ton aus">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "N">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Rahmen aufnehmen">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Video-Einstellungen">
+<!ENTITY AvSessionPartyMenu.FullScreen "Ganzer Bildschirm">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

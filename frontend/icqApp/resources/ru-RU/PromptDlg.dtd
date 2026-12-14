@@ -1,0 +1,7 @@
+<!ENTITY PromptDlg.SuppressNotification "Больше не показывать это сообщение">
+<!ENTITY PromptDlg.SuppressQuestion "Больше не задавать этот вопрос ">
+<!ENTITY PromptDlg.SuppressWarning "Не показывать это предупреждение">
+<!ENTITY PromptDlg.Suppress_accessKey "Р">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

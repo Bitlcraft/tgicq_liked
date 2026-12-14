@@ -1,0 +1,55 @@
+<!ENTITY   137  "50. roky" >
+<!ENTITY   134  "60. roky" >
+<!ENTITY   135  "70. roky" >
+<!ENTITY   136  "80. roky" >
+<!ENTITY   100  "Umenie" >
+<!ENTITY   128  "Astronómia" >
+<!ENTITY   147  "Zvuk a obraz" >
+<!ENTITY   125  "Obchod" >
+<!ENTITY   146  "Podnikové služby" >
+<!ENTITY   101  "Autá" >
+<!ENTITY   102  "Fanúšikovia celebrít" >
+<!ENTITY   130  "Oblečenie" >
+<!ENTITY   103  "Zbierky" >
+<!ENTITY   104  "Počítače" >
+<!ENTITY   105  "Kultúra" >
+<!ENTITY   122  "Ekológia" >
+<!ENTITY   139  "Zábava" >
+<!ENTITY   138  "Financie a podnikanie" >
+<!ENTITY   106  "Fitnes" >
+<!ENTITY   142  "Zdravie a krása" >
+<!ENTITY   108  "Koníčky" >
+<!ENTITY   150  "Automatizácia domácnosti" >
+<!ENTITY   144  "Výrobky pre domácnosť" >
+<!ENTITY   107  "Hry" >
+<!ENTITY   124  "Štátna správa" >
+<!ENTITY   109  "Pomocník k aplikácii ICQ" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Životný štýl" >
+<!ENTITY   145  "Katalóg zásielkového tovaru" >
+<!ENTITY   143  "Médiá" >
+<!ENTITY   112  "Filmy a televízia" >
+<!ENTITY   113  "Hudba" >
+<!ENTITY   126  "Mystika" >
+<!ENTITY   123  "Novinky a informácie" >
+<!ENTITY   114  "Príroda" >
+<!ENTITY   115  "Rodičovstvo" >
+<!ENTITY   131  "Párty" >
+<!ENTITY   116  "Zvieratá a domáci miláčikovia" >
+<!ENTITY   149  "Publikovanie" >
+<!ENTITY   117  "Náboženstvo" >
+<!ENTITY   141  "Maloobchod" >
+<!ENTITY   118  "Veda" >
+<!ENTITY   119  "Schopnosti" >
+<!ENTITY   133  "Sociálna veda" >
+<!ENTITY   129  "Vesmír" >
+<!ENTITY   148  "Šport a atletika" >
+<!ENTITY   120  "Šport" >
+<!ENTITY   127  "Cestovanie" >
+<!ENTITY   121  "Návrh webových stránok" >
+<!ENTITY   132  "Ženy" >
+<!ENTITY   0  	" (neurčené)" >
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

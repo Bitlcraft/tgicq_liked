@@ -1,0 +1,10 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Az ICQ üzenetelozményei">
+<!ENTITY HistoryMigration.MessageBody					"Kattints ide régi üzenetelozményeid megtekintéséhez az új ICQ-verzióban">
+<!ENTITY HistoryMigration.FinishPrompt					"Az elozmények áttelepítése kész. Szeretnéd törölni a régi elozményfájlokat?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Az elozmények áttelepítése kész, de néhány régi fájl áttelepítése nem sikerült. Szeretnéd törölni a régi elozményfájlokat?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Sajnos nem sikerült törölni a régi elozményfájlokat.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

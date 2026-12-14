@@ -1,0 +1,59 @@
+<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Cancel">
+  <!ENTITY common.dialog.cancel_accessKey "C">
+
+<!ENTITY common.dialog.yes "Yes">
+  <!ENTITY common.dialog.yes_accessKey "Y">
+
+<!ENTITY common.dialog.no "No">
+  <!ENTITY common.dialog.no_accessKey "N">
+
+<!ENTITY common.dialog.set "Set">
+  <!ENTITY common.dialog.set_accessKey "S">
+
+<!ENTITY common.dialog.apply "Apply">
+<!ENTITY common.dialog.apply_accessKey "A">
+
+<!ENTITY ConnectAs.OnLine "Online">
+<!ENTITY ConnectAs.Away "Away">
+<!ENTITY ConnectAs.NotAvailable "N/A">
+<!ENTITY ConnectAs.Busy "Occupied">
+<!ENTITY ConnectAs.OffLine "Disconnect">
+<!ENTITY ConnectAs.Waiting "Waiting">
+<!ENTITY ConnectAs.Standby "Standby">
+<!ENTITY ConnectAs.NoConnection "Disconnect">
+<!ENTITY ConnectAs.Connecting "Connecting">
+<!ENTITY ConnectAs.AutoSMS "Follow Me">
+<!ENTITY ConnectAs.AutoSmsPrompt "All messages will be forwarded to this mobile phone number:">
+
+<!ENTITY ConnectInvisibility.NotActive "Not Active">
+<!ENTITY ConnectInvisibility.Active "Active">
+
+<!ENTITY ConnectMood.Standard "ICQ Default">
+<!ENTITY ConnectMenu.MoodsMenu "Personal Statuses">
+<!ENTITY ConnectMenu.VisibilityMenu "Invisible Mode">
+<!ENTITY ConnectMenu.MoodsManager "Personal Status Manager">
+
+<!ENTITY Error.PhoneDisabled "Phone calls are not available in ICQ 6 Beta.">
+
+<!ENTITY Authorization.ReRequestSent "A status request was sent to &#37;s">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "You cannot send files to this contact. The contact is offline or using a version that does not support file transfer.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Please enter a valid phone number:">
+
+<!ENTITY Time.OneMinute "1 Minute">
+<!ENTITY Time.Minutes "Minutes">
+<!ENTITY Time.OneHour "1 Hour">
+<!ENTITY Time.Hours "Hours">
+<!ENTITY Time.OneDay "1 Day">
+<!ENTITY Time.Days "Days">
+
+<!ENTITY ExternalCommand.OfflineUser "Action cannot be completed. You must signed in to ICQ.">

@@ -1,0 +1,104 @@
+﻿<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Покажи/скрий">
+  <!ENTITY popup.ShowOrHide_accessKey "к">
+
+<!ENTITY contacts.showHide.ShowGroups "Групи">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "Г">
+<!ENTITY contacts.showHide.ShowOffline "Офлайн контакти">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "О">
+
+<!ENTITY contacts.showHide.ShowContactLine "Бърз достъп">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "Б">
+<!ENTITY contacts.showHide.ShowContactDevil "дяволче">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "П">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Сортирай по">
+    <!ENTITY popup.SortContacts_accessKey   "п">
+
+<!ENTITY contacts.sortContacts.ByName   "Име">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "И">
+<!ENTITY contacts.sortContacts.ByStatus   "Състояние">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "С">
+<!ENTITY contacts.sortContacts.ByPopularity   "Популярност">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "П">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Последно изп. контакт">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "з">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Поверителни списъци ">
+  <!ENTITY popup.PrivacyLists_accessKey   "П">
+<!ENTITY contacts.privacyLists.AddToVisible				"Добави в моя списък с видими">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"в">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Премахни от моя списък с видими">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"х">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Добави в моя списък с невидими">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"н">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Премахни от моя списък с невидим">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"р">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Добави в моя списък с блокирани">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"б">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Премахни от моя списък с блокирани">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"л">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Добави в моя списък с контакти">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Добави в моя списък с блокирани">
+<!ENTITY contacts.notInList.ReportAsSpam				"Докладвай като нежелано съобщение">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Промени моето състояние">
+  <!ENTITY status.ChangeStatus_accessKey   "с">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Стартиране...">
+  <!ENTITY popup.CommTools_accessKey  "С">
+<!ENTITY user.commTools.IM "Съобщение">
+  <!ENTITY user.commTools.IM_accessKey "ъ">
+<!ENTITY user.commTools.SMS "SMS съобщение">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Гласов разговор">
+  <!ENTITY user.commTools.VoiceCall_accessKey "Г">
+<!ENTITY user.commTools.VideoCall "Видео разговор">
+  <!ENTITY user.commTools.VideoCall_accessKey "В">
+<!ENTITY user.commTools.PhoneCall "Телефонен разговор">
+  <!ENTITY user.commTools.PhoneCall_accessKey "Т">
+<!ENTITY user.commTools.FileTransfter "Прехвърляне на файлове">
+  <!ENTITY user.commTools.FileTransfter_accessKey "ф">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Изтрий">
+  <!ENTITY user.contact.Delete_accessKey "И">
+<!ENTITY user.contact.Rename "Преименувай">
+  <!ENTITY user.contact.Rename_accessKey "П">
+<!ENTITY user.contact.MoveToGroup "Премести">
+  <!ENTITY user.contact.MoveToGroup_accessKey "м">
+<!ENTITY user.contact.RequestAuthorization "Получи състояние">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "с">
+<!ENTITY user.contact.AddNotInListUser "Добави към моя списък с контакти">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "Д">
+<!ENTITY user.contact.ReportAsSpam "Докладвай като нежелано съобщение">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "т">
+
+<!ENTITY user.receivePendingEvent "Отвори съобщенията">
+<!ENTITY user.ignorePendingEvent "Откажи съобщенията">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Групи">
+  <!ENTITY popup.Groups_accessKey "Г">
+ <!ENTITY groups.NewGroup "Създай нова група">
+  <!ENTITY groups.NewGroup_accessKey "н">
+<!ENTITY groups.CloseAll "Свий всички групи">
+  <!ENTITY groups.CloseAll_accessKey "С">
+<!ENTITY groups.OpenAll "Разгъни всички групи">
+  <!ENTITY groups.OpenAll_accessKey "Р">
+<!ENTITY groups.Rename "Преименувай">
+  <!ENTITY groups.Rename_accessKey "П">
+<!ENTITY groups.Delete "Изтрий">
+  <!ENTITY groups.Delete_accessKey "И">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,71 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d beszélgetés - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Másolás">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Kivágás">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Törlés">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Beillesztés">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Összes kijelölése">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "A(z) #PHRASE# kifejezés keresése az interneten">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Üzenetpanel csoportosításának bontása">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Üzenetpanel bezárása">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Vissza">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Tovább">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "További beszélgetések" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Fájlok kiválasztása">
+<!ENTITY MsgSessionDlg.FileXferFilter "Minden fájl (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Ez a partner olyan verziót használ, amely nem támogatja fájlok átvitelét">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Újraküldés">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Nem sikerült elküldeni az üzenetet">
+<!ENTITY MsgSessionDlg.SendErrorColor "piros" >
+
+<!ENTITY Error.EmptyMessage "Üres üzenetet nem küldhetsz.">
+<!ENTITY Error.MessageIsTooLong "Az üzeneted túl hosszú. Rövidítsd le.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Az ablak bezárásával minden aktuális beszélgetést bezársz">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Szeretnéd folytatni a fájlátvitelt az üzenetablak bezárása után is?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Biztosan le szeretnéd tiltani ezt a partnert? Ne feledd, hogy a letiltott partnerektol semmilyen eseményt nem fogsz megkapni.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Biztosan jelenteni szeretnéd ezt a felhasználót?">
+
+<!-- "Partner küldése/fogadása" (AKA "Barát megosztása") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Ennek a partnernek nem küldhetsz partnereket. Ez a barát nem kapcsolódik, vagy olyan verziót használ, amely nem támogatja partnerek átvitelét.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Egy adott személynek nem küldheted el saját kapcsolati adatait.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Ezt a partnert nem küldheted el a felhasználónak.">
+<!ENTITY SendContact.MsgSucceeded "Bemutattad &#37;s partnered &#37;s partnerednek">
+<!ENTITY SendContact.MsgFailed "Nem sikerült &#37;s bemutatása &#37;s számára">
+<!ENTITY SendContact.MsgFailedError "Nem sikerült">
+<!ENTITY ReceiveContact.Msg "&#37;s bemutatja neked &#37;s partnerét">
+<!ENTITY ReceiveContact.InContactList "&#37;s már szerepel a partnerlistádban">
+<!ENTITY ReceiveContact.InBlockList "&#37;s a letiltottak listájában van!">
+<!ENTITY ReceiveContact.ToasterTitle "Partner bemutatása">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s küldött neked egy partnert">
+
+<!ENTITY SendContactLinks.Resend "Partner újraküldése">
+
+<!ENTITY ReceiveContactLinks.AddUser "Felhasználó hozzáadása">
+<!ENTITY ReceiveContactLinks.ViewProfile "Profil megtekintése">
+<!ENTITY ReceiveContactLinks.SendMsg "Üzenet küldése">
+<!ENTITY ReceiveContactLinks.OpenMsg "Olvasás">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Születésnap ünneplése">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Ma van &#37;s születésnapja!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

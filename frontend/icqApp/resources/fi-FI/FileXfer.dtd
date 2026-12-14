@@ -1,0 +1,94 @@
+﻿
+<!ENTITY FileXfer.IncomingSingle "&#37;s lähetti sinulle tiedoston">
+<!ENTITY FileXfer.IncomingMulti "&#37;s lähetti sinulle &#37;d tiedostoa (&#37;d kt)">
+<!ENTITY FileXfer.OutgoingSingle "Lähetit tiedoston henkilölle &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "Lähetit &#37;d tiedostoa henkilölle &#37;s (&#37;d kt)">
+<!ENTITY FileXfer.ToasterTitle "Saapuva tiedosto">
+
+<!ENTITY FileXfer.Elapsed "Kulunut">
+<!ENTITY FileXfer.Remaining "Jäljellä">
+<!ENTITY FileXfer.BytesText " tavua">
+<!ENTITY FileXfer.KbText " kt">
+<!ENTITY FileXfer.MbText " Mt">
+<!ENTITY FileXfer.GbText " Gt">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Peruuta">
+<!ENTITY FileXfer.ActionAccept "Hyväksy">
+<!ENTITY FileXfer.ActionReject "Hylkää">
+<!ENTITY FileXfer.ActionSaveAs "Tallenna nimellä">
+<!ENTITY FileXfer.ActionResend "Lähetä uudelleen">
+<!ENTITY FileXfer.ActionOpenFile "Avaa">
+<!ENTITY FileXfer.ActionOpenFolder "Selaa">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Selaa">
+<!ENTITY FileXfer.ActionCopyTo "Tallenna nimellä">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Lähetetään tiedostoa">
+<!ENTITY FileXfer.BeforeSendTitleMulti "Lähetetään &#37;d tiedostoa">
+<!ENTITY FileXfer.BeforeSendTotal "Yhteensä">
+<!ENTITY FileXfer.BeforeSendStatus "Odottaa...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Tuleva tiedosto">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "Tulossa &#37;d tiedostoa">
+<!ENTITY FileXfer.BeforeRecvTotal "Yhteensä">
+<!ENTITY FileXfer.BeforeRecvStatus "Odottaa...">
+
+<!ENTITY FileXfer.NewFileSend "Lähetetään tiedostoa &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileRecv "Vastaanotetaan tiedostoa &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileTotal "Yhteensä">
+<!ENTITY FileXfer.NewFileStatusSend "Nopeus ">
+<!ENTITY FileXfer.NewFileStatusRecv "Nopeus ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d tiedosto lähetetty">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d tiedostoa lähetetty">
+<!ENTITY FileXfer.DoneSendTotal "Yhteensä">
+<!ENTITY FileXfer.DoneSendStatus "Valmis">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d tiedosto vastaanotettu">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d tiedostoa vastaanotettu">
+<!ENTITY FileXfer.DoneRecvTotal "Yhteensä">
+<!ENTITY FileXfer.DoneRecvStatus "Valmis">
+
+<!ENTITY FileXfer.CanceledSendTitle "Tiedoston siirto peruutettiin">
+<!ENTITY FileXfer.CanceledSendStatus "Peruutettu">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Tiedoston siirto peruutettiin">
+<!ENTITY FileXfer.CanceledRecvStatus "Peruutettu">
+
+<!ENTITY FileXfer.RejectedSendTitle "Tiedoston siirto hylätty">
+<!ENTITY FileXfer.RejectedSendStatus "Hylätty">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Tiedoston siirto hylätty">
+<!ENTITY FileXfer.RejectedRecvStatus "Hylätty">
+
+<!ENTITY FileXfer.FailedSendTitle "Viestien lähettäminen epäonnistui">
+<!ENTITY FileXfer.FailedSendStatus "Epäonnistui">
+
+<!ENTITY FileXfer.FailedRecvTitle "Tiedostojen vastaanottaminen epäonnistui">
+<!ENTITY FileXfer.FailedRecvStatus "Epäonnistui">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Viestien lähettämistä valmistellaan">
+<!ENTITY FileXfer.ConnectingSendStatus "Odottaa...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Tiedostojen vastaanottamista valmistellaan">
+<!ENTITY FileXfer.ConnectingRecvStatus "Odottaa...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Olet vastaanottanut tiedoston lähettäjältä &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "Olet vastaanottanut &#37;d tiedostoa lähettäjältä &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Olet lähettänyt tiedoston henkilölle &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "Olet lähettänyt &#37;d tiedostoa henkilölle &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "Saapuva tiedosto">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Polkua ei löydy">
+<!ENTITY FileXfer.AcceptedFileUnknown "Mitään tietokoneesi ohjelmaa ei ole liitetty tähän tiedostotyyppiin">
+<!ENTITY FileXfer.VirusWarning "Kuten tiedät, jotkut tiedostot saattavat vahingoittaa tietokonettasi.&lt;br&gt;Ennen kuin hyväksyt tiedoston, sinun tulee varmistaa, että lähettäjä on oikea henkilö.&lt;br&gt;Suosittelemme myös, että käytät virustorjuntaohjelmaa ennen tiedostojen avaamista.">
+
+<!ENTITY XferCollision.Skip "Ohita">
+<!ENTITY XferCollision.Replace "Korvaa">
+<!ENTITY XferCollision.Rename "Nimeä uudelleen">
+<!ENTITY XferCollision.ApplyToAllFiles "Käytä kaikkiin tiedostoihin">
+<!ENTITY XferCollision.Prompt "Tiedosto '&#37;s' on jo olemassa, mutta sillä on eri sisältö. Mitä haluat tehdä seuraavaksi?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

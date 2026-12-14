@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?> 
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+<bitmap id="tzerBtnHover" src="../images/IcqMessageDlg/tzerBtnHover.png" />
+
+<style tag="icqTzerBtn" width="66" height="61"/>
+<style id="tzer.btn" fill="none" width="66" height="61" padding="2 5 2 2" margin="2" >
+	<state name="hovered" fill="url(#tzerBtnHover)" />
+</style>
+
+<style tag="tzerImageButton" id="tzer.Image" inherits="#control" padding="0" margin="0">
+	<part name="icon" />
+</style>
+
+<style id="tzer.nameLabel" fill="none" hAlign="center" flex="1" padding="0" margin="0" stroke="0" fontFamily="tahoma" fontSize="11" crop="right"/>
+    
+<style id="tzer.previewBtn" cursor="pointer" padding="0" margin="0">
+	<part name="text" textColor="#105769" fontFamily="Tahoma" fontSize="10" fontUnderline="false" fontBold="false" stroke="black" strokeWidth="0" padding="0" margin="0">
+		<state name="hovered"  fontBold="true"/>
+		<state name="pressed" />
+		<state name="focused" />
+		<state name="disabled" />
+	</part>
+</style>
+
+<animation id="ani.tabScroll.easeToX">
+	<set name="scrolling" type="attribute" to="true"  begin="0ms"/>
+    <animate name="scrollOffsetX" type="attribute" from="before" to="newOffset" dur="300ms" dynamics="smoothSpline"/>
+    <set name="scrolling" type="attribute" to="false"  begin="300ms"/>
+</animation>
+
+</library>

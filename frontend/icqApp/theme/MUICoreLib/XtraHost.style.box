@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+	<!-- Xtra window images SAM-->
+	<imageBrush id="image.xtra-img" fill="../images/Common/IcqGeneralWindows/extras-window.png" fillSlice="50 20 20 20"  fillRepeat="both" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="image.xtra-img-dis"	fill="../images/Common/IcqGeneralWindows/extras-window-dis.png" fillSlice="50 20 20 20"  fillRepeat="both" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	
+	<!-- style for icqXtrazWindow -->		
+    <style id="icqXtrazWindowStyle" tag="icqXtrazWindow" position="fixed" layer="stack" orient="vertical" top="center" left="center" padding="0"
+         overflow="none" minWidth="130" strokeCornerRadius="5" fillCornerRadius="1" strokeWidth="0"
+          minHeight="52" translucent="false" chromeless="true" inherits="#sGlbWindowBgColor">
+
+        <attribute name="active" value="false" stroke="#D5DBE3"/>
+        <attribute name="active" value="false" bevelRadius="0"/>
+        <attribute name="active" value="false"/>
+
+        <part name="titleBar" padding="1 0 1 0" vAlign="center" orient="horizontal" overflow="hidden">
+            <attribute name="active" value="false"/>
+       </part>	   
+       
+		<part name="titleBarIconBox" position="fixed" top="12" left="20" zIndex="5" />	   
+        <part name="titleBarIconBefore" padding="0">
+            <attribute name="active" value="false" opacity="50%" />
+        </part>
+        <part name="titleBarIcon" padding="0">
+			<attribute name="active" value="false" opacity="50%" />
+        </part>
+		        
+        <part name="titleBarIconAfter" padding="0">
+            <attribute name="active" value="false" opacity="50%" />
+        </part>
+		<part name="windowBar" height="2" minHeight="2" minWidth="180" width="auto">		
+			<attribute name="active" value="false"/>				
+			<attribute name="fullScreen" value="true" fill="none" />
+		</part>	
+        <part name="titleGroup">
+            <attribute name="active" value="false"/>
+        </part>
+		<part name="titleBarBox" position="fixed" left="55" top="11" zIndex="2" />
+        <part name="titleBarLabel" inherits="#sGlbLabelXtraWindowTitle" crop="right" flex="1" width="50" maxWidth="auto"/>
+
+		<part name="titleLeftCorner" zIndex="1" height="53" minHeight="53" minWidth="180" width="auto" fill="url(#image.top-img)">
+			<attribute name="active" value="false" fill="url(#image.top-img-dis" />					
+		</part>
+	
+						
+        <part name="windowControls" vAlign="center" hSpace="1" padding="9 0 0 0" />
+        <part name="titleBarMin"  top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+
+        <part name="titleBarMax"  top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+
+        <part name="titleBarRestore" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="titleBarClose" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="spLine"	flex="1" zIndex="3" height="10" vAlign="center" position="fixed" left="60" top="45" />
+        <part name="spLineLeft" height="1" width="57" fill="url(#image.icqWindow.sp-line-left)" />
+        <part name="spLineCenter" height="1" flex="1" fill="url(#image.icqWindow.sp-line)" fillrepeat="x" />		
+        <part name="spLineRight" height="1" width="57" fill="url(#image.icqWindow.sp-line-right)" />		
+			
+        <part name="aolTitleBarSpacer" fill="#DCDCDC" height="1" left="0" right="0" />
+
+		<part name="aolWindowContent" flex="1" fill="url(#image.xtra-img)" inherits="#sGlbWindowBgColor" padding="0 9 8 9" margin="0" zIndex="2" maxHeight="auto" maxWidth="auto" overflow="hidden">
+			<attribute name="active" value="false" fill="url(#image.xtra-img-dis)" />				
+			<attribute name="fullScreen" value="true" fill="none" />
+		</part>
+		
+        <part name="aolWindowStatusBar" height="50"/>
+        <part name="windowGripLeft" width="13" margin="0" top="0" bottom="0" fill="url(#image.icqWindow.lc)" fillrepeat="y" />
+        <part name="windowGripRight" width="13" margin="0" top="0" bottom="0" fill="url(#image.icqWindow.rc)" fillrepeat="y" />
+		<part name="windowGripBottom" height="20" left="0" right="0" fill="url(#image.icqWindow.bm-all)" fillrepeat="x"/>		
+        <attribute name="translucent" value="true" />
+    </style>
+	
+</library>

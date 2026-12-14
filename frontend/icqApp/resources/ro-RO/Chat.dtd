@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Aţi solicitat utilizatorului &#37;s să înceapă o conversaţie cu &#37;s.">
+<!ENTITY Chat.OutgoingMsgFormat			"Aţi adăugat utilizatorul &#37;s la această conversaţie">
+<!ENTITY Chat.IncomingMsgFormat			"Aţi primit o invitaţie la conversaţie din partea utilizatorului &#37;s">
+<!ENTITY Chat.JoinChatFormat			"&#37;s v-a adăugat într-o conversaţie">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s a respins invitaţia dumneavoastră la conversaţie">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Aţi respins o invitaţie la conversaţie din partea utilizatorului &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s a acceptat invitaţia dumneavoastră la conversaţie">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"V-aţi alăturat unei conversaţii cu &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Aţi anulat invitaţia la conversaţie trimisă către &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s şi-a anulat invitaţia la conversaţie">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Conexiunea la camera de discuţii &lt;br&gt;&#37;s s-a întrerupt, vă rugăm încercaţi din nou.">
+
+
+<!ENTITY Chat.ActionAccept				"Acceptă">
+<!ENTITY Chat.ActionReject				"Respinge">
+<!ENTITY Chat.ActionCancel				"Revocare">
+<!ENTITY Chat.ActionDontWait			"Începeţi conversaţia acum">
+<!ENTITY Chat.ActionOpenChat			"Faceţi clic aici pentru a intra în conversaţie">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Începeţi conversaţia acum">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Conversaţie">
+<!ENTITY Chat.SessionEnded				"Sesiunea de conversaţie s-a încheiat.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

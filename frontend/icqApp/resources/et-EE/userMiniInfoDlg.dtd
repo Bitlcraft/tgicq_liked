@@ -1,0 +1,13 @@
+﻿<!ENTITY userMiniInfo.text   	"Head päeva teile kõigile">
+<!ENTITY userMiniInfo.text1   	"Mina hetkel ei ole...">
+<!ENTITY userMiniInfo.text2   	"Tühi sisselogimine:">
+<!ENTITY userMiniInfo.text3   	"Viimane sisselogimine:">
+<!ENTITY userMiniInfo.lable  	"Minust endast: ">
+<!ENTITY userMiniInfo.lable1  	"Märkus kasutaja kohta: ">
+<!ENTITY userMiniInfo.lable2  	"E-post puudub">
+<!ENTITY userMiniInfo.lable3  	"Telefoni pole lisatud">
+<!ENTITY userMiniInfo.link 		"Vaata täisprofiili"> 
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,303 @@
+﻿<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Параметры">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"минут">
+<!ENTITY ownerPrefsDlg.setPerContact						"Установить для каждого пользователя в списке &quot;Контакты&quot;">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"Ваши настройки для данного контакта будут сброшены. Вы действительно хотите продолжить?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"Чтобы увидеть изменения, необходимо перезапустить ICQ. Перезапустить ICQ?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"Чтобы увидеть изменения, необходимо перезапустить ICQ. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"Необходимо ввести номер.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"Номер &#37;d недействителен.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Общие">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"Запускать ICQ при включении компьютера">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"З">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Показывать окно приветствия при запуске ICQ">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"C">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"Окно программы ICQ всегда находится поверх всех окон">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"О">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Список контактов">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"С">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Показывать мой мини-профайл">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"м">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Запоминать историю поиска в интернете">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"А">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"При двойном щелчке по списку контактов">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"Д">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Открыть сообщение">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"е">
+<!ENTITY ownerPrefsDlg.general.startACall					"Начать вызов">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"в">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Параметры статуса">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"у">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"&quot;Нет на месте&quot; в случае неактивности в течение">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"Н">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"&quot;Недоступен&quot; в случае неактивности в течение">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"ч">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"Показывать &quot;Занят&quot; при запуске приложений на весь экран">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"я">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Блокировать уведомления в панели задач, когда я &quot;Занят&quot;">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"Н">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Переправлять сообщения на мой сотовый телефон, если я недоступен или нахожусь вне сети">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "Ф">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Изменить номер">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Активировать режим Босса, используя">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"к">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Схемы оформления">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Выбрать схему оформления:">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"Еще схемы">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"Еще схемы (Alt+C)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"С">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Языки">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"Ы">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Выбрать язык:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"Еще языки">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"Еще языки (Alt+х)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"х">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Звуки">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"к">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Выбрать режим звука">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Выбрать звуки:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"Еще звуки">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"Еще звуки (Alt+К)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"к">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Стандартная схема оформления">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"C">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Уведомления">
+<!ENTITY ownerPrefsDlg.notifications.show					"Показывать уведомления при:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"Закрытом окне сообщений">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"Окно сообщений открыто, но не поверх всех окон">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"г">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"Получении сообщения">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"м">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"Получении сообщения от пользователя не из списка контактов">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"я">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"Получении вызова">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"в">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"Меня добавил неизвестный пользователь">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"к">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"Получении файлов">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"п">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"Xtraz-приглашения">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"Получении информационных предупреждений">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"с">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Показывать уведомления, когда пользователь:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"Входит в сеть">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"т">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"Выходит из сети">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"и">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Непрочитанные сводные данные">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Показывать непрочитанные сводные данные, когда:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Индикаторы списка контактов">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Показывать индикатор при получении обновленных данных о пользователях из списка контактов">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"Я вхожу в ICQ">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"Д">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"Я возвращаюсь из режимов &#34;Нет на месте&#34;, &#34;Недоступен&#34;, &#34;Занят&#34;">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"р">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Напоминать мне каждые">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"ж">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Окно сообщений ">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Показывать смайлики">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"C">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Показывать нестандартные смайлики">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"в">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"Автоматически играть tZers">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Игнорировать настройки сообщений от пользователя">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"г">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Показывать отметку о времени на каждом сообщении">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"П">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Объединять сообщения, отправленные/полученные в одно время">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"С">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Общие">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Показывать переписку:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"В том же окне">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"т">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"В отдельных окнах">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"з">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Файлы">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Автоматически принимать файлы от пользователей из списка контактов">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"И">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Продолжать передачу файла после завершения переписки">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"п">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Сохранять файлы в:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Сохранять файлы в папке данного пользователя">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"х">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Специальная папка">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "у">
+<!ENTITY ownerPrefsDlg.message.browse						"Обзор">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Обзор (Alt+Н)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"Н">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"История">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Ведение истории">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Сохранять историю">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "C">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"Пользователи не находятся в списке контактов">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"я">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Сохранить историю:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Текстовые сообщения (IM, SMS и; tZers)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"Т">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Вызовы">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"С">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Приглашения в Xtra">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"Х">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Файлы">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"Ф">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Уведомления">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"В">
+<!ENTITY ownerPrefsDlg.history.other						"Другое">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"Т">
+<!ENTITY ownerPrefsDlg.history.chat							"Разговор">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"И">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Сохранить историю за:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 неделя">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 месяц">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 месяца">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 месяцев">
+<!ENTITY ownerPrefsDlg.history.Forever						"Неограниченный период времени">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Выполнить ведение истории!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Выполнить ведение истории! (Alt+P)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"В">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Напоминать о необходимости ведения данных">
+<!ENTITY ownerPrefsDlg.history.every						"Каждые">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"К">
+<!ENTITY ownerPrefsDlg.history.months						"месяцев">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Параметры конфиденциальности">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Принимать сообщения только от пользователей из списка контактов">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"И">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Не принимать сообщения от пользователей из интернета">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"Н">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Принимать вызовы только от пользователей из списка контактов">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"п">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Позволять другим пользователям видеть, как долго я неактивен">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"з">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Уведомлять других пользователей, когда я выхожу из переписки">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"У">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Показывать мой статус пользователям ICQ и интернета">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"C">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Уровень конфиденциальности">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Низкий уровень">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- Показывать мои данные всем">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Средний уровень">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- Показывать мой телефон и электронную почту пользователям из списка  контактов">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- Показывать остальные данные всем пользователям">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Высокий уровень">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Показывать мои данные только пользователям из списка  контактов">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Контроль спама">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Спрашивать, при получении сообщения от лиц не из списка контактов">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"ш">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"Включить ICQ Анти-Спам для фильтрации спама.">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"к">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Пароль">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Изменить пароль">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Изменить пароль (Alt+Щ)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"Щ">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"Подпись для SMS-сообщения">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"Телефон PC-2">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Изменить подпись:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Подпись по умолчанию">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Подпись по умолчанию (Alt+У)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"у">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Просмотр подписи:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Настройки соединения">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Автоматические настройки соединения">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"И">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Ручные настройки">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"Р">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"Сервер ICQ:">
+<!ENTITY ownerPrefsDlg.connection.host						"Узел:">
+<!ENTITY ownerPrefsDlg.connection.port						"Порт:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Задать прокси-сервер:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Нет">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Необходима идентификация:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"у">
+<!ENTITY ownerPrefsDlg.connection.userName					"Имя пользователя:">
+<!ENTITY ownerPrefsDlg.connection.password					"Пароль:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Вернуть настройки по умолчанию">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Вернуть настройки по умолчанию (Alt+м)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"м">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Введите действительный адрес сервера.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Введите действительный номер порта.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Приватные списки ">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Контакты:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Я игнорирую">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Я не виден">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Я виден">
+<!ENTITY ownerPrefsDlg.lists.notInList				"Пользователи не находятся в списке контактов:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Добавить в список контактов">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Чтобы добавить пользователя, не находящегося в списке контактов, в один из конфиденциальных списков, нажмите здесь (Alt+И)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"И">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"Этот пользователь уже находится в списке контактов.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Дополнительные параметры сообщений">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Автоматически показывать веб-ссылки как гиперссылки">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"И">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Показывать последние">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"C">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"сообщений переписки">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Завершить переписку после отправки сообщения">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"в">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Открывать и сворачивать полученные сообщения">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"к">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Отправлять сообщение нажатием Enter">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"я">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Автоматически преобразовать текст в Zlango">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"Включить службу поиска Top Searches">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"К">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Пакеты">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Деинсталлировать пакеты">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"п">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Деинсталлировать пакеты (Alt+П)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"Чтобы увидеть изменения, необходимо перезапустить ICQ. Хотите перезапустить ICQ сейчас? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Клавиатура">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Включить комбинации клавиш">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"К">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Общие">
+<!ENTITY OwnerPrefsDlg.Skin				"Оформление">
+<!ENTITY OwnerPrefsDlg.Notifications	"Уведомления">
+<!ENTITY OwnerPrefsDlg.Message			"Сообщения &amp; Файлы">
+<!ENTITY OwnerPrefsDlg.History			"История">
+<!ENTITY OwnerPrefsDlg.Privacy			"Конфиденциальность">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS &amp; Телефон">
+<!ENTITY OwnerPrefsDlg.Connection		"Соединение">
+<!ENTITY OwnerPrefsDlg.Lists			"Приватные списки">
+<!ENTITY OwnerPrefsDlg.Advanced			"Расширенные">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Личные настройки">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Защита данных &amp; Безопасность">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Расширенные">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

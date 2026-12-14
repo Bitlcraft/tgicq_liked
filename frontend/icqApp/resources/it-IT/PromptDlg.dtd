@@ -1,0 +1,8 @@
+<!ENTITY PromptDlg.SuppressNotification "Non visualizzare questo messaggio in futuro">
+<!ENTITY PromptDlg.SuppressQuestion "Non chiedermi questa domanda in futuro">
+<!ENTITY PromptDlg.SuppressWarning "Non visualizzare questo avviso in futuro">
+<!ENTITY PromptDlg.Suppress_accessKey "N">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

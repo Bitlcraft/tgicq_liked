@@ -1,0 +1,71 @@
+﻿<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Keskustelut - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopioi">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Leikkaa">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Tyhjennä">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Liitä">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Valitse kaikki">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Hae netistä #PHRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Pura viestipaneelin ryhmittely">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Sulje viestipaneeli">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Takaisin">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Seuraava">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Lisää keskusteluja" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Valitse tiedostot">
+<!ENTITY MsgSessionDlg.FileXferFilter "Kaikki tiedostot (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Tämä kontakti käyttää versiota, joka ei tue tiedoston siirtoa">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Lähetä uudelleen">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Viestin lähettäminen epäonnistui">
+<!ENTITY MsgSessionDlg.SendErrorColor "punainen" >
+
+<!ENTITY Error.EmptyMessage "Et voi lähettää tyhjää viestiä.">
+<!ENTITY Error.MessageIsTooLong "Viestisi on lian pitkä. Kirjoita lyhyempi viesti.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Tämän ikkunan sulkeminen sulkee kaikki nykyiset keskustelut">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Haluatko jatkaa tiedoston siirtoa, vaikka viesti-ikkuna suljetaan?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Oletko varma, että haluat blokata tämän kontaktin? Muista, että et saa mitään tapahtumia blokatuilta kontakteilta.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Oletko varma, että haluat raportoida tämän käyttäjän?">
+
+<!-- "Lähetä/vastaanota kontakti" (AKA "Kaverille siirto") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Et voi lähettää kontakteja tälle kaverille. Tämä kaveri on offline-tilassa tai käyttää versiota, joka ei tue kontaktien jakoa.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Et voi lähettää käyttäjän kontakteja hänelle itselleen.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Et voi lähettää käyttäjälle tätä kontaktia.">
+<!ENTITY SendContact.MsgSucceeded "olet esitellyt käyttäjän &#37;s käyttäjälle &#37;s">
+<!ENTITY SendContact.MsgFailed "Henkilön &#37;s esittely henkilölle &#37;s epäonnistui">
+<!ENTITY SendContact.MsgFailedError "Epäonnistui">
+<!ENTITY ReceiveContact.Msg "Käyttäjä &#37;s esitellään sinulle. Esittelijä: &#37;s">
+<!ENTITY ReceiveContact.InContactList "&#37;s on jo kontaktiluettelossasi">
+<!ENTITY ReceiveContact.InBlockList "&#37;s on sulkulistallasi!">
+<!ENTITY ReceiveContact.ToasterTitle "Kontaktin esittely">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s lähetti sinulle kontaktin">
+
+<!ENTITY SendContactLinks.Resend "Lähetä kontakti uudelleen">
+
+<!ENTITY ReceiveContactLinks.AddUser "Lisää käyttäjä">
+<!ENTITY ReceiveContactLinks.ViewProfile "Katso profiilia">
+<!ENTITY ReceiveContactLinks.SendMsg "Lähetä viesti">
+<!ENTITY ReceiveContactLinks.OpenMsg "Luettu">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Syntymäpäiväjuhla">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Nyt on henkilön &#37;s syntymäpäivä!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

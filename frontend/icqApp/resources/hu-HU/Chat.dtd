@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Megkérted &#37;s partnered, hogy csevegni kezdjen &#37;s partnereddel.">
+<!ENTITY Chat.OutgoingMsgFormat			"Hozzáadtad &#37;s partnered a csevegéshez.">
+<!ENTITY Chat.IncomingMsgFormat			"&#37;s meghívót küldött egy csevegésbe.">
+<!ENTITY Chat.JoinChatFormat			"&#37;s felvett egy csevegésbe.">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s elutasította a csevegési meghívásod.">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Elutasítottad &#37;s csevegési meghívását.">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s elfogadta a csevegési meghívásod.">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Csevegni kezdtél &#37;s partnereddel.">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Törölted a(z) &#37;s partnerednek küldött csevegési meghívót.">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s törölte a csevegési meghívását.">
+
+<!ENTITY Chat.FailToGetSessionFormat	"A(z) &lt;br&gt;&#37;s csevegoszobához való csatlakozás sikertelen. Próbálja újra.">
+
+
+<!ENTITY Chat.ActionAccept				"Rendben">
+<!ENTITY Chat.ActionReject				"Inkább nem">
+<!ENTITY Chat.ActionCancel				"Mégse">
+<!ENTITY Chat.ActionDontWait			"Csevegés megkezdése">
+<!ENTITY Chat.ActionOpenChat			"Kattints ide a csevegés megkezdéséhez">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Csevegés megkezdése">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Csevegés">
+<!ENTITY Chat.SessionEnded				"A csevegés véget ért.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

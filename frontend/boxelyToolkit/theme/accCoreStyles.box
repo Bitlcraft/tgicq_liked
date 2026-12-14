@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/theme/accCoreStyles.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   accCoreStyles.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+<?boxely version="1.0"?>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+
+
+<style
+    id="accBordered"
+    accStyleFor="bordered"
+    inherits="#basicBox"
+    margin="0"
+    padding="5"
+    fill="sysColorWindow"
+    stroke="sysColorWindowFrame"
+    strokeWidth="1"
+    strokeCornerRadius="2"
+    fillCornerRadius="3">
+</style>
+
+
+<style
+    id="accControl"
+    accStyleFor="control"
+    margin="2" opacity="100%">
+</style>
+
+
+<style
+    id="accControlText"
+    accStyleFor="controlText"
+    margin="2" fontFamily="Tahoma" fontSize="11px"
+    hAlign="center" vAlign="center" crop="right">
+
+    <state name="focused" textColor="sysColorWindowText"/>
+</style>
+
+
+<style
+    id="accWndPane"
+    accStyleFor="windowPane"
+    margin="0"
+    padding="1"
+    fill="sysColor3DFace"
+    stroke="sysColorWindowFrame" strokeWidth="1"
+    shadowColor="#5F6672" shadowRadius="2" shadowLeft="0"
+    shadowRight="0" shadowBottom="-23" shadowTop="5" shadowOpacity="100%"
+    strokeCornerRadius="2" fillCornerRadius="2">
+</style>
+
+
+<style
+    id="accBaseText"
+    accStyleFor="baseText"
+    margin="2" tag="text"
+    fontFamily="Tahoma" fontSize="11px"
+    textColor="sysColorWindowText">
+</style>
+
+
+<style
+    id="accAolLabelStyle"
+    accStyleFor="aolLabelStyle"
+    inherits="#accBaseText" margin="2 4" padding="0">
+
+    <attribute name="autoHighlight" value="on" textHighlight="none"/>
+    <attribute name="autoHighlight" value="off" textHighlight="none"/>
+    <state name="focused" stroke="sysColorWindowText" strokeWidth="2" strokeLayer="above" strokePattern="dotted"/>
+    <state name="disabled" textColor="sysColorGrayText" />
+</style>
+
+
+<style
+    id="accAolSplitterStyle"
+    accStyleFor="aolSplitterStyle"
+    opacity="0">
+
+    <part name="icon">
+        <attribute name="axis" value="y" left="center" width="6" flex="1" top="center" icon="url(#bmp.splitter.gripper.vert)"/>
+        <attribute name="axis" value="x" left="right"  height="6" icon="url(#bmp.splitter.gripper.horiz)"/>
+    </part>
+    <attribute name="axis" value="y" hAlign="center" fill="url(#splitterGradientVert)" fillSize="both" width="6"/>
+    <attribute name="axis" value="x" vAlign="center" fill="url(#splitterGradientHoriz)" fillSize="both" height="6"/>
+    <state name="hovered" opacity="100" animateExit="url(#opacityAnimate)"/>
+</style>
+
+
+<style
+    id="accAolButtonLook"
+    accStyleFor="aolButtonLook"
+    inherits="#accAolControl"
+    vAlign="center" hAlign="center"
+    padding="4 6 4 6" hSpace="5" vSpace="5"
+    fill="OSTheme(button,pushbutton,normal)" minWidth="30">
+
+    <part name="icon" />
+    <part name="label" inherits="#accControlText" textColor="sysColorButtonText" margin="0" padding="-1 0 0 0" flex="1">
+        <state name="disabled" textColor="sysColorGrayText" />
+        <state name="focused" stroke="sysColorWindowText" strokeWidth="2" strokePattern="dotted"/>
+    </part>
+
+    <attribute name="hovered" value="true">
+        <attribute name="boxCaptured" value="true">
+            <attribute name="pressed" value="true" fill="OSTheme(button,pushbutton,pressed)"  padding="5 5 3 7"/>
+        </attribute>
+        <attribute name="boxCaptured" value="false">
+            <attribute name="pressed" value="true" fill="OSTheme(button,pushbutton,pressed)"  padding="5 5 3 7"/>
+            <attribute name="pressed" value="false" fill="OSTheme(button,pushbutton,hot)"  padding="4 6 4 6"/>
+        </attribute>
+    </attribute>
+
+    <attribute name="hovered" value="false">
+        <attribute name="boxCaptured" value="true">
+            <attribute name="pressed" value="true" fill="OSTheme(button,pushbutton,pressed)"  padding="4 6 4 6"/>
+        </attribute>
+        <attribute name="boxCaptured" value="false">
+            <attribute name="pressed" value="true" fill="OSTheme(button,pushbutton,pressed)"  padding="5 5 3 7"/>
+            <attribute name="pressed" value="false" fill="OSTheme(button,pushbutton,normal)"  padding="4 6 4 6"/>
+        </attribute>
+    </attribute>
+
+    <state name="disabled" fill="OSTheme(button,pushbutton,disabled)"/>
+
+    <attribute name="label" value="" minWidth="0"/>
+
+    <attribute name="defaultStyle" value="true" fill="OSTheme(button,pushbutton,defaulted)">
+        <state name="hovered" fill="OSTheme(button,pushbutton,hot)"/>
+        <state name="pressed">
+            <state name="hovered" padding="5 5 3 7" fill="OSTheme(button,pushbutton,pressed)"/>
+        </state>
+    </attribute>
+</style>
+
+
+<style
+    id="accAolImageButtonStyle"
+    accStyleFor="aolImageButtonStyle"
+    inherits="#accAolControl"
+    vAlign="center" padding="0 3 0 3">
+
+    <part name="iconbox" />
+    <part name="icon" left="center" top="center"/>
+    <state name="disabled" colorSaturation="50%"/>
+    <state name="enabled"  opacity="100%" colorSaturation="100%"/>
+
+    <state name="hovered"
+        colorAdd="#00002233"/>
+
+    <state name="pressed">
+        <state name="hovered" padding="1 2 -1 4"/>
+    </state>
+
+    <state name="focused"
+        colorAdd="#00004455"/>
+</style>
+
+
+<style
+    id="accAolPushBtnStyle"
+    accStyleFor="aolPushButtonStyle"
+    inherits="#accAolButtonLook">
+
+    <part name="icon" />
+    <part name="label" inherits="#accControlText" textColor="sysColorButtonText" margin="2" flex="1">
+        <state name="disabled" textColor="sysColorGrayText" />
+    </part>
+
+    <state name="pressed">
+        <state name="hovered" padding="5 5 3 7" fill="OSTheme(button,pushbutton,hot)"/>
+    </state>
+    <state name="toggled" padding="5 5 3 7" fill="OSTheme(button,pushbutton,pressed)">
+    </state>
+
+    <attribute name="defaultButton" value="true" fill="OSTheme(button,pushbutton,defaulted)">
+        <part name="label" textColor="sysColorButtonText"/>
+        <state name="hovered" fill="OSTheme(button,pushbutton,hot)"/>
+        <state name="pressed">
+            <state name="hovered" padding="5 5 3 7" fill="OSTheme(button,pushbutton,pressed)"/>
+        </state>
+        <state name="toggled" padding="5 5 3 7" fill="OSTheme(button,pushbutton,pressed)"/>
+    </attribute>
+</style>
+
+
+<style
+    id="accAolCheckBtnStyle"
+    accStyleFor="aolCheckButtonStyle"
+    inherits="#accControl"
+    padding="2" hSpace="2" vSpace="2">
+
+    <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+    <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+    <state name="focused" stroke="sysColorWindowText" strokePattern="dotted" strokeWidth="1"/>
+    <part name="checkmark" fill="OSTheme(button,checkbox,unchecked)" width="14" height="14">
+        <state name="disabled" fill="OSTheme(button,checkbox,uncheckeddisabled)"/>
+        <state name="pressed" fill="OSTheme(button,checkbox,uncheckedpressed)"/>
+
+        <state name="toggled" fill="OSTheme(button,checkbox,checked)">
+            <state name="pressed" fill="OSTheme(button,checkbox,checkedpressed)"/>
+            <state name="disabled" fill="OSTheme(button,checkbox,checkeddisabled)"/>
+        </state>
+    </part>
+    <part name="label" inherits="#accControlText" hAlign="left">
+        <state name="disabled" textColor="sysColorGrayText"/>
+    </part>
+</style>
+
+
+<style
+    id="accAolRadioBtnStyle"
+    accStyleFor="aolRadioButtonStyle"
+    inherits="#accControl"
+    padding="2" hSpace="2" vSpace="2">
+
+    <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+    <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+    <state name="focused" stroke="sysColorWindowText" strokePattern="dotted" strokeWidth="1"/>
+    <part name="checkmark" fill="OSTheme(button,radiobutton,unchecked)" height="14" width="14">
+        <state name="selected" fill="OSTheme(button,radiobutton,checked)">
+           <state name="pressed" fill="OSTheme(button,radiobutton,checkedpressed)"/>
+        </state>
+        <state name="pressed" fill="OSTheme(button,radiobutton,uncheckedpressed)"/>
+    </part>
+    <part name="label" inherits="#accControlText" hAlign="left">
+        <state name="disabled" textColor="sysColorGrayText"/>
+    </part>
+</style>
+
+
+<style
+    id="accAolTextBtnStyle"
+    accStyleFor="aolTextButtonStyle"
+    cursor="pointer">
+
+    <part name="text" textColor="sysColorWindowText" fontUnderline="true">
+        <state name="focused" stroke="sysColorWindowText" strokeWidth="2"/>
+        <state name="disabled" textColor="sysColorGrayText"/>
+    </part>
+</style>
+
+
+<style
+    id="accAolInputStyle"
+    accStyleFor="aolInput"
+    fill="sysColorWindow" stroke="sysColorActiveBorder" strokeWidth="1"
+    padding="5 4 3 4" minWidth="120" cursor="text"
+    margin="2 4" fontFamily="Arial" fontSize="12px"
+    hAlign="center" vAlign="center" crop="right"
+    textColor="sysColorWindowText" overflow="scroll">
+
+    <part name="selection"
+        textColor="sysColorItemHighlightText"
+        fill="sysColorItemHighlight">
+    </part>
+
+    <state name="disabled" textColor="#a5a5a5" stroke="sysColorInactiveBorder" strokeWidth="1" fill="syColorWindow" />
+    <state name="focused" fill="sysColorWindow"/>
+
+    <attribute name="invalidInput" fill="sysColorWindow"/>
+    <attribute name="search" value="true" fill="sysColorWindow" >
+        <state name="disabled" textColor="#94C37F" fill="sysColorWindow" stroke="sysColorInactiveBorder" strokeWidth="1"/>
+        <state name="focused" fill="sysColorWindow"/>
+    </attribute>
+</style>
+
+
+<style
+    id="accAolPromptInputStyle"
+    accStyleFor="aolPromptInput"
+    fill="sysColorWindow" inherits="#accAolInputStyle">
+
+    <part name="selection" inherits="#accAolInputStyle"/>
+</style>
+
+
+<style
+    id="accPasswordInputStyle"
+    accStyleFor="passwordInput"
+    inherits="#accAolInputStyle"
+    cursor="auto">
+
+    <part name="selection" inherits="#accAolInputStyle"/>
+</style>
+
+
+
+<style
+    id="accAolMenuItemStyle"
+    accStyleFor="aolMenuItem"
+    inherits="#controlNoFocus"
+    margin="2 4 2 2" padding="0 5 0 0"
+    fill="sysColorMenu" vAlign="center">
+
+    <part name="leftGutter" width="12"/>
+    <part name="menuLabel" inherits="#controlTextNoFocus" fill="sysColorMenu" textColor="sysColorMenuText" hAlign="start" flex="1" crop="right" overflow="hidden" maxWidth="350">
+        <attribute name="current" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText" />
+    </part>
+
+    <part name="acceleratorText" fill="sysColorMenu" textColor="sysColorMenuText" inherits="#controlTextNoFocus">
+        <attribute name="current" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText" />
+    </part>
+    <attribute name="current" value="true" fill="sysColorItemHighlight" />
+</style>
+
+
+<style
+    id="accPopupLook"
+    accStyleFor="popupLook"
+    top="100%">
+
+    <attribute name="opened" value="true"/>
+    <part name="container" fill="sysColorWindow" padding="2 2 2 2" stroke="sysColorWindowText" strokeWidth="2"/>
+
+    <part name="scrollUp" margin="1 2 1 2" padding="2 1 1 1">
+        <state name="hovered" fill="#CCE2F1"/>
+    </part>
+
+    <part name="scrollDown" margin="1 2 1 2" padding="2 1 1 1">
+        <state name="hovered" fill="#CCE2F1"/>
+    </part>
+</style>
+
+
+<style
+    id="accTooltipPopupStyle"
+    accStyleFor="tooltipPopupStyle"
+    opacity="100%" fill="none" top="100%">
+
+    <attribute name="opened" value="true"/>
+    <part name="container" fill="sysColorTooltipBg" margin="0 4 4 0"
+          stroke="sysColorTooltipText" strokeWidth="1"/>
+    <part name="toolText" textColor="sysColorTooltipText"/>
+</style>
+
+
+<style
+    id="accAolSliderStyle"
+    accStyleFor="aolSliderStyle"
+    margin="2 4"
+    fill="OSTheme(trackbar,track,normal)">
+
+    <attribute name="axis" value="x" maxHeight="6" minHeight="6" orient="horizontal"/>
+    <attribute name="axis" value="y" maxWidth="6" minWidth="6" orient="vertical"/>
+    <part name="paging" fill="#55000000" />
+
+    <part name="thumb" layer="above" vAlign="center" hAlign="center">
+        <attribute name="axis" value="x" offsetTop="-3"/>
+        <attribute name="axis" value="y" offsetLeft="-8"/>
+        <part name="gripper" layer="above" fill="OSTheme(trackbar,thumb,normal)" fillSlice="2" fillSize="both" minWidth="20" minHeight="12">
+            <state name="pressed" fill="OSTheme(trackbar,thumb,pressed)"/>
+            <state name="hovered" fill="OSTheme(trackbar,thumb,hot)"/>
+        </part>
+    </part>
+</style>
+
+
+<style
+    id="accAolProgressBarStyle"
+    accStyleFor="aolProgressBarStyle"
+    padding="0" height="11" minHeight="11"
+    minWidth="100" fill="OSTheme(progress,bar,normal)" flex="1">
+
+    <part name="numeratorContainer"
+        position="fixed"
+        left="1"
+        top="1"
+        bottom="1"
+        />
+    <part name="numerator"
+        fill="OSTheme(progress,chunk,normal)"
+        fillSize="y"
+        fillRepeat="x"
+        fillRepeatOriginX="0"
+        fillRepeatOriginY="0"
+        position="fixed"
+        left="0"
+        top="0"
+        right="2"
+        bottom="0"
+        zIndex="1"
+        />
+    <part name="numeratorStroke"
+        fill="url(#progressGradientNumeratorStroke)"
+        fillCornerRadius="2"
+        position="fixed"
+        left="0"
+        top="0"
+        bottom="0"
+        zIndex="0"
+        />
+</style>
+
+
+<style
+    id="accBottomButtonGroupContainerStyle"
+    accStyleFor="bottomButtonGroupContainer"
+    height="29" padding="0 8 0 8" vAlign="center"
+    hAlign="center" fill="sysColorWindow">
+</style>
+
+
+<style
+    id="accSortHeaderStyle"
+    accStyleFor="sortHeaderStyle"
+    hAlign="start" fill="sysColor3dface"
+    stroke="sysColorWindowText" strokeWidth="2">
+
+    <state name="focused" fill="sysColor3dface" stroke="sysColorWindowText" strokeWidth="2"/>
+
+    <state name="pressed" >
+        <state name="hovered" fill="sysColor3dface" stroke="sysColorWindowText" strokeWidth="2"/>
+    </state>
+
+    <part name="preLightLayer" fill="none"/>
+    <part name="label" flex="0"/>
+    <attribute name="label" value="" hSpace="0" vSpace="0"/>
+</style>
+
+</library>

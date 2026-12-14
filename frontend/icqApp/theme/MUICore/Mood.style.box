@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: Mood.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIMessage/MsgSessionDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+	<bitmap id="image.windowIcon" src="../images/Common/IcqIcons/IcqStateIcons/Moods/status-manager.png"/>
+	<bitmap id="image.Mood.Remove" src="../images/Common/IcqIcons/IcqStateIcons/Moods/discard-mood.png"/>
+	<bitmap id="image.Mood.Undefined" src="../images/Common/IcqIcons/IcqStateIcons/Moods/undefined.png"/>
+	<bitmap id="image.Mood.Standard" src="../images/Common/IcqIcons/IcqStateIcons/Moods/standard.png"/>
+	<bitmap id="stsFlowerButtonBck.focus" src="../images/Common/IcqIcons/IcqStateIcons/Moods/message-extras-tab-focus.png" fillSlice="13 13"/>
+	<bitmap id="stsFlowerButtonBck.press" src="../images/Common/IcqIcons/IcqStateIcons/Moods/message-extras-tab-press.png" fillSlice="13 13"/>
+	<bitmap id="stsFlowerButtonBck.over" src="../images/Common/IcqIcons/IcqStateIcons/Moods/message-extras-tab-over.png" fillSlice="13 13"/>
+	<bitmap id="image.icqError" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/Information.png"/>
+	<bitmap id="MsgSessionPanel.FeaturedTabs.smiley2" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-smiley.png"/>
+	
+	<imageBrush id="image.Moods.grid-bg" fill="../images/History/grid-bg.png" fillSlice="12 230 12 230" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="image.stsMsg.his-search-bottom" fill="../images/History/his-search-bottom.png" fillSlice="8 207 8 207" minHeight="45" fillRepeatOriginX="0" fillRepeatOriginY="0" />
+	<bitmap id="standard.Icon" src="../images/Common/IcqIcons/IcqStateIcons/Moods/standard.png"/>
+	<bitmap id="button.press" src="../images/Moods/Button/msg-extras-gallery-tab-press.png"/>
+	<bitmap id="MsgSessionPanel.FeaturedTabs.smiley" src="../images/Moods/undefined.gif"/>
+	<bitmap id="button" src="../IMAGES/Moods/mood-icons/0.gif"/>
+
+	<style id="sMoodEditDlg" width="440" height="380"/>
+	<style id="MoodEdit" inherits="#sGlbTitleBlue" width="410" maxWidth="410" minWidth="410" height="42" maxHeight="42" minHeight="42" crop="right"/>
+	<style id="msgChoiceInnerBorder" paddingLeft="5" width="230" maxWidth="230" minWidth="230"/>
+	<style id="msgWinCheckBoxAndButtons" hAlign="end" width="535" margin="10 0 10 0"/>
+	<style id="msgEditEntMessageVbox" marginLeft="10"/>
+	<style id="msgEditFontChangeButtons" marginTop="10" fillCornerRadius="3" fill="url(#image.Moods.grid-bg)" strokeCornerRadius="2" maxWidth="400" width="400" height="155" maxHeight="155" inherits="#sGlbBorderColor"/>
+	<style id="msgEditDhtmlBorder" inherits="#sGlbBorderColor" padding="1"/>
+	<style id="msgWinButtonHbox" paddingLeft="200" marginLeft="30"/>
+	<style id="msgEditOKButton" minWidth="50" hAlign="right" fontBold="false" marginRight="8"/>
+	<style id="msgEditCancelButton" hAlign="right" minWidth="50"/>
+	<style id="icqSeparator" padding="10 0 0 0"/>	
+	<style id="ImageButton" width="16" height="16" icon="url(#button)" hAlign="center" margin="-1"/>
+
+	<style id="ItemGalleryImage" vAlign="center" hAlign="center">
+		<state name="pressed" inherits="#sGlbCellMenuBackgroundHover"/>
+		<state name="hovered" inherits="#sGlbCellMenuBackgroundHover"/>
+		<state name="focused" inherits="#sGlbCellMenuBackgroundHover">	
+			<state name="pressed" inherits="#sGlbCellMenuBackgroundHover"/>
+		</state>
+	</style>
+	
+	<style id="item" width="25" height="25"/>
+	<style id="galleryItem1" width="25" height="1" inherits="#sGlbVerticalBorderColor"/>
+	<style id="galleryItem" width="1" height="25" inherits="#sGlbVerticalBorderColor"/>
+	<style id="menuPopup" width="155"/>
+	<style id="topLine" width="25" height="1" inherits="#sGlbVerticalBorderColor"/>
+	<style id="boxSquare" width="25" height="25"/>
+	<style id="middelLine" width="1" height="25" inherits="#sGlbVerticalBorderColor"/>
+	<style id="ItemGalleryImage" vAlign="center" hAlign="center"/>
+	<style id="bottomLine" width="25" height="1" inherits="#sGlbVerticalBorderColor"/>
+	<style id="menuPopupGrid" width="177"/>
+	<style id="style1" vspace="20"/>
+	<style id="icqSeparatorLine" marginTop="10" width="400"/>
+	<style id="ToolbarBox" hAlign="middle" fill="none" hspace="10"/>
+	
+	<style id="MoodImageButton" minWidth="20" minHeight="20" vAlign="center" hAlign="center" hSpace="0" vSpace="0" marginTop="2">
+		<part name="iconbox" fill="url(#MsgSessionPanel.FeaturedTabs.tabUnactive.Sep)">
+			<attribute name="LastTab" value="true" icon="url(#MsgSessionPanel.FeaturedTabs.tabUnactive)"/>
+			<state name="hovered" icon="url(#MsgSessionPanel.FeaturedTabs.tabOver)">
+				<state name="pressed" icon="url(#MsgSessionPanel.FeaturedTabs.tabActive)"/>
+			</state>
+			<state name="focused" icon="url(#MsgSessionPanel.FeaturedTabs.tabActive)">
+				<state name="pressed" icon="url(#MsgSessionPanel.FeaturedTabs.tabActive)"/>
+			</state>
+			<state name="selected" icon="url(#MsgSessionPanel.FeaturedTabs.tabActive)"/>
+			<state name="disabled" opacity="35%"/>
+		</part>
+		<part name="icon" position="fixed" layer="above" zIndex="7" top="6" left="13" maxWidth="31" maxHeight="21"/>
+		<part name="label" inherits="#controlText" position="fixed" layer="above" zIndex="2" top="6" left="10"/>
+		<part name="idImageButton" inherits="#FeaturedTabStyleDany" src="" margin="0"/>
+	</style>
+
+	<style id="FeaturedTabStyleDany" minWidth="36" minHeight="20" vAlign="center" hAlign="center" hSpace="0" vSpace="0">
+		<part name="icon" position="fixed" marginRight="0" layer="above" zIndex="7" top="6" left="11" maxWidth="31" maxHeight="21"/>
+	</style>
+
+	<style id="galleryLastLine" tag="galleryLastLine">
+		<part name="remainingIcons" stroke="0 0 url(#Brush.sGlbVerticalBorderColor.Stroke) 0" strokeWidth="1"/>
+		<part name="previousAndForward" fill="url(#Brush.sGlbWindowBgColor)" height="25" width="50" halign="center" vAlign="center"/>
+	</style>
+
+	<style id="icqMoodsGalleriesPopupMenu" tag="icqMoodsGalleriesPopupMenu">
+		<part name="idDownloadIconsContainer" paddingLeft="5" vAlign="center" fill="url(#Brush.sGlbWindowBgColor)" height="25"/>
+	</style>
+	
+</library>
+

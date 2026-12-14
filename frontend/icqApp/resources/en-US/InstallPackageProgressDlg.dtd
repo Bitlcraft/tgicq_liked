@@ -1,0 +1,14 @@
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Downloading new version">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Are you sure you want to stop downloading the new version?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"In Progress">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s package is already installed. Would you like to reinstall?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ is currently running under &#37;s LSP. If you choose to continue ICQ will uninstall &#37;s. Would you like to continue?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Downloading updates...">
+<!ENTITY InstallPackage.DownloadToolBar		"Downloading ToolBar...">
+<!ENTITY InstallPackage.Completed			"Installation complete">
+<!ENTITY InstallPackage.RestartNeededMessage "To apply the changes ICQ must be restarted. Would you like ICQ to restart now? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Package installer detected an error. Package will be removed.">

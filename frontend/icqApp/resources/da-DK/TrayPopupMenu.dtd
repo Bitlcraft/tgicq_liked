@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "Åbn ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "b">
+<!ENTITY trayPopupMenu.minimize "Minimer">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Log på">
+  <!ENTITY trayPopupMenu.signIn_accessKey "o">
+<!ENTITY trayPopupMenu.signOut "Log af">
+  <!ENTITY trayPopupMenu.signOut_accessKey "a">
+<!ENTITY trayPopupMenu.exit "Exit">
+<!ENTITY trayPopupMenu.open "Åbn">
+<!ENTITY trayPopupMenu.accept "Accepter">
+<!ENTITY trayPopupMenu.decline "Afvis">
+<!ENTITY trayPopupMenu.openAll "Åbn alle">
+<!ENTITY trayPopupMenu.discard "Kasser">
+<!ENTITY trayPopupMenu.discardAll "Slet alle">
+<!ENTITY TrayIcon.OpenMessage "Åbn meddelelse">
+<!ENTITY TrayIcon.DiscardMessage "Slet meddelelse">
+<!ENTITY trayPopupMenu.statusMenu "Ændr Min status">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "d">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Ikke læst meddelelse">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d ikke læste meddelelser">
+
+<!ENTITY TrayIcon.LoginTooltip "Log på ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - Online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Ikke til stede">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Optaget">
+<!ENTITY TrayIcon.NaTooltip "ICQ - Intet svar">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Følg mig">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s har sendt noget til dig">
+<!ENTITY TrayIcon.ConnectingTooltip "Logger på...">
+<!ENTITY TrayIcon.StandbyTooltip "Standby......">
+<!ENTITY TrayIcon.WaitingTooltip "Tilslutter igen...">
+<!ENTITY TrayIcon.BirthdayTooltip "&#37;s har fødselsdag">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Usynlig">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,112 @@
+<!-- ICQ6 User Search Dialog gadgets box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/Moods.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/listGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/behaviors.box"?>
+<?import href="box://icqApp/theme/MUICore/UserSearchDlg.style.box"?>
+<?import href="box://icqApp/theme/MUIcore/StatusMsg.style.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIcore/Mood.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" 
+		 xmlns:box="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd" 
+		xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+>
+	<gadget id="galleryItem" type="control" language="" code="">
+		<attributes blockEvents="false" />
+		<parts>
+				<box:vbox>
+					<box:hbox style="topLine" inherits="collapsed=hideTop"/>
+					<box:hbox style="boxSquare" >
+						<box:hbox style="middelLine" inherits="collapsed=hideLeft"/>
+						<box:hbox s:flex="1" style="ItemGalleryImage">
+							<box:aolImageButton style="ImageButton" id="idImageButton" command="cmdSelectMoodIcon" inherits="icon=image,value,label=text"/>
+						</box:hbox>
+						<box:hbox style="middelLine" inherits="collapsed=hideRight"/>
+					</box:hbox>
+					<box:hbox style="bottomLine" inherits="collapsed=hideBottom"/>
+				</box:vbox>
+		</parts>           
+	</gadget>
+	
+	<gadget id="galleryLine" type="control" language="" code="">
+		<attributes blockEvents="false" />
+		<parts>
+			<box:hbox>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="true"/>
+			</box:hbox>
+		</parts>           
+	</gadget>
+	
+	<gadget id="galleryFirstLine" type="control" language="" code="">
+		<attributes blockEvents="false" />
+		<parts>
+			<box:hbox>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false" image="#image.Mood.Remove" value="remove"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false" image="#image.Mood.Standard" value="standard"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="true"/>
+			</box:hbox>
+		</parts>           
+	</gadget>
+	
+	<gadget id="galleryLastLine" type="control" language="" code="">
+		<attributes blockEvents="false" />
+		<parts>
+			<box:hbox id="remainingIcons">
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:galleryItem inherits="hideTop,hideBottom" hideLeft="true" hideRight="false"/>
+				<box:hbox id="previousAndForward">
+					<box:aolTextButton id="idPrevPackage" label="&lt;&lt;" />
+					<box:aolTextButton id="idCurrPackage" label="1/1" />
+					<box:aolTextButton id="idNextPackage" label="&gt;&gt;" />
+				</box:hbox>
+			</box:hbox>
+		</parts>           
+	</gadget>
+	
+	<gadget id="icqMoodsGalleriesPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" />
+		<parts>
+			<box:menuPopup id="idPopup" popupAlign="cursor_left_top"  style="menuPopupGrid"  on:shutting="gadget:OnShutting();" on:popping="gadget:OnPopping();">
+				<box:galleryFirstLine id="idLine0" hideTop="true" hideBottom="false" firstLine="true"/>
+				<box:galleryLine id="idLine1" hideTop="true" hideBottom="false"/>
+				<box:galleryLine id="idLine2" hideTop="true" hideBottom="false"/>
+				<box:galleryLastLine id="idLine3" hideTop="true" hideBottom="false" lastLine="true"/>
+
+				<box:vbox id="idSponsoredBox" collapsed="true">
+					<box:hbox s:fill="#D9EBEB" s:height="20">
+						<box:aolLabel id="idSponsoredLabel"/>
+					</box:hbox>
+					<box:galleryLine id="idSponsoredIcons" hideTop="false" hideBottom="false"/>
+				</box:vbox>
+				
+				<box:vbox id="idLspBox" collapsed="true">
+					<box:hbox s:fill="#D9EBEB" s:height="20">
+						<box:aolLabel id="idLspLabel"/>
+					</box:hbox>
+					<box:galleryLine id="idLspIcons" hideTop="false" hideBottom="false"/>
+				</box:vbox>
+
+				<box:hbox id="idDownloadIconsContainer">
+					<box:aolTextButton id="idDownloadIcons" label="&MoodsGallery.DownloadIcons;"/>
+				</box:hbox>
+			</box:menuPopup>
+		</parts>
+	</gadget>
+</library>

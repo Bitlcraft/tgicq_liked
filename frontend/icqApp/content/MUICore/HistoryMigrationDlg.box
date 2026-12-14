@@ -1,0 +1,69 @@
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % hisDlg SYSTEM "box://icqApp/resources/HistoryMigrationDlg.dtd">
+  %common;
+  %hisDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/HistoryMigrationDlg.style.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" translucent="false" chromeless="true"
+	minimizable="false" maximizable="false" resizable="true" name="dialog"
+	title="&HistoryMigrationDlg.Title;" style="sHistoryMDlg" icon="#image.icqWindow.win-default-icon">
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+
+	<vbox style="sHistoryMDlg_1">
+		<hbox style="sHistoryMDlg_HeaderHbox">
+			<aolLabel id="idHeader" style="sHistoryMDlg_Header" value="&HistoryMigrationDlg.Header;" multiline="true" wordwrap="true" />
+		</hbox>
+		<hbox style="sHistoryMDlgProg_1">
+			<aolProgressBar	id="idUserProgressBar" style="sProgress" min="0" max="100" value="50"/>
+		</hbox>
+		<hbox style="sHistoryFromTo">
+			<hbox style="sHistoryMDlg_UserProgressHbox" >
+				<aolLabel id="idUserProgressLabel" style="sHistoryMDlg_Label" value="from code" />
+			</hbox>		
+			<hbox style="sHistoryMDlg_UserHbox">
+				<aolLabel id="idUserLabel" style="sHistoryMDlg_Label" value="from code" />
+			</hbox>
+			<hbox style="sHistoryMDlg_EstimateHbox" hidden="true">
+				<aolLabel id="idEstimateLabel" style="sHistoryMDlg_Label" value="from code" />				
+			</hbox>
+		</hbox>
+		<hbox style="sHistoryMDlgProg_2">
+			<aolProgressBar	id="idXmlProgressBar" style="sProgress" min="0" max="100" value="9" />
+		</hbox>		
+		<hbox style="sHistoryFromTo">
+			<hbox>
+				<aolLabel id="idXmlLabel" style="sHistoryMDlg_Label" value="from code" />
+			</hbox>
+		</hbox>
+		<aolLabel id="idNote" style="sHistoryMDlg_Note" value="&HistoryMigrationDlg.Note;"/>
+		
+		<vbox style="sHistoryCheckButton">
+			<aolCheckButton id="idDontAskAgain" style="sHistoryDontAskAgain" label="&HistoryMigrationDlg.DontAskAgain;"/>
+		</vbox>
+		
+		<icqSeparator style="sSeparator"/>
+		
+		<vbox>
+			<hbox style="sButtons">
+				<icqPushButton id="idStart" command="cmdStart" label="&HistoryMigrationDlg.Start;" defaultButton="true"/>			
+				<icqPushButton id="idCancel" label="&common.dialog.cancel;" cancelButton="true"/>
+			</hbox>
+		</vbox>
+		
+	</vbox>	
+
+</icqWindow>

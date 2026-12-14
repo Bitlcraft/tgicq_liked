@@ -1,0 +1,23 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Saadaval on ICQ värskendus">
+<!ENTITY UpgradeController.DownloadingUpgrade "ICQ värskenduse allalaadimine...">
+<!ENTITY UpgradeController.UpgradeAvailable "Saadaval on ICQ uus versioon. Kas soovite selle installida praegu?">
+<!ENTITY UpgradeController.DownloadStarted "ICQ uut versiooni laaditakse alla. Klõpsake siia allalaadimise edenemise vaatamiseks.">
+<!ENTITY UpgradeController.DownloadFinished "ICQ uus versioon on allalaaditud. Klõpsake siia, et sulgeda ICQ ja installida see kohe.">
+<!ENTITY UpgradeController.DownloadFailed "ICQ uue versiooni allalaadimine ebaõnnestus.">
+<!ENTITY UpgradeController.ClosingICQ "ICQ väljalülitamine...">
+<!ENTITY UpgradeController.InstallationPrompt "ICQ uus versioon on allalaaditud. Kas soovite ICQ sulgeda ja selle kohe installida? ">
+<!ENTITY UpgradeController.InstallationFailed "ICQ uue versiooni installimine ebaõnnestus.">
+
+<!ENTITY UpdateController.MessageTitle "ICQ värskendus">
+<!ENTITY UpdateController.DownloadingFiles "ICQ värskenduste allalaadimine...">
+<!ENTITY UpdateController.DownloadFinished "ICQ värskendused on allalaaditud.">
+<!ENTITY UpdateController.DownloadFailed "ICQ värskenduste allalaadimine ebaõnnestus.">
+<!ENTITY UpdateController.VersionUpdated "ICQ on uuendatud.">
+<!ENTITY UpdateController.InstallationPrompt "ICQ värskendus on allalaaditud. Klõpsake siia, et sulgeda ICQ ja installida see kohe.">
+<!ENTITY UpdateController.ClosingICQ "ICQ väljalülitamine...">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

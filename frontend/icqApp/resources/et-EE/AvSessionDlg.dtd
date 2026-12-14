@@ -1,0 +1,10 @@
+﻿
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Selle akna sulgemine katkestab jooksva kõne. Kas olete kindel, et soovite jätkata?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Grupp (Alt+G)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "g">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

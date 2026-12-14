@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        >
+
+<gadget id="icqAd" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+	<attributes accRole="pushButton" blockEvents="false" focusMode="ignore" showImage="false" showLink="false" showDhtml="false"/>
+	<parts>
+		<box:aolImageButton inherits="$height,$width" id="idImg" focusMode="ignore" >
+			<box:binding elementSource="_gadget" targetProperty="collapsed" path="showImage" method="oneWay" sourceTransformer="toolkit:not"/>
+		</box:aolImageButton>
+		<box:aolTextButton id="idLink" inherits="label" focusMode="ignore" >
+			<box:binding elementSource="_gadget" targetProperty="collapsed" path="showLink" method="oneWay" sourceTransformer="toolkit:not"/>
+		</box:aolTextButton>
+	
+		<box:object id="idDhtml" clsid="{0D9FB2B9-4CEE-4C72-B2B1-2BF49F8648D2}" inherits="$height,$width" s:flex="1" blockEvents="false">
+			<box:binding elementSource="_gadget" targetProperty="collapsed" path="showDhtml" method="oneWay" sourceTransformer="toolkit:not"/>
+		</box:object> 
+
+<!--		<box:dhtml id="idDhtml" inherits="$height,$width" s:flex="1"  blockEvents="false" mshtmlExtensions="true" target="_blank">
+			<box:binding elementSource="_gadget" targetProperty="collapsed" path="showDhtml" method="oneWay" sourceTransformer="toolkit:not"/>
+		</box:dhtml> -->
+
+	</parts>
+	<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+	</behavior>
+</gadget>
+
+
+
+</library>

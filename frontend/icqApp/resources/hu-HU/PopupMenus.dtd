@@ -1,0 +1,103 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Megjelenítés/elrejtés">
+  <!ENTITY popup.ShowOrHide_accessKey "j">
+
+<!ENTITY contacts.showHide.ShowGroups "Csoportok">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "C">
+<!ENTITY contacts.showHide.ShowOffline "Nem csatlakozó partnerek">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "N">
+
+<!ENTITY contacts.showHide.ShowContactLine "Gyorshozzáférés">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "s">
+<!ENTITY contacts.showHide.ShowContactDevil "Avatarok">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "A">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Rendezési szempont">
+    <!ENTITY popup.SortContacts_accessKey   "R">
+
+<!ENTITY contacts.sortContacts.ByName   "Név">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "v">
+<!ENTITY contacts.sortContacts.ByStatus   "Állapot">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "o">
+<!ENTITY contacts.sortContacts.ByPopularity   "Népszeruség">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "p">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Új partner">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Új partner">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Adatvédelmi listák">
+  <!ENTITY popup.PrivacyLists_accessKey   "d">
+<!ENTITY contacts.privacyLists.AddToVisible				"Hozzáadás azok listájához, akik láthatnak">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"o">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Eltávolítás azok listájáról, akik láthatnak">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"k">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Hozzáadás azok listájához, akik nem láthatnak">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"z">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Eltávolítás azok listájáról, akik nem láthatnak">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"s">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Hozzáadás a letiltottak listájához">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"l">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Eltávolítás a letiltottak listájáról">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"j">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Felvétel a partnerlistára">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Hozzáadás a letiltottak listájához">
+<!ENTITY contacts.notInList.ReportAsSpam				"Spam jelentése">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Állapot módosítása">
+  <!ENTITY status.ChangeStatus_accessKey   "s">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Indítás...">
+  <!ENTITY popup.CommTools_accessKey  "I">
+<!ENTITY user.commTools.IM "Üzenet">
+  <!ENTITY user.commTools.IM_accessKey "z">
+<!ENTITY user.commTools.SMS "SMS">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Hangos hívás">
+  <!ENTITY user.commTools.VoiceCall_accessKey "H">
+<!ENTITY user.commTools.VideoCall "Videohívás">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Telefonálás">
+  <!ENTITY user.commTools.PhoneCall_accessKey "T">
+<!ENTITY user.commTools.FileTransfter "Fájlátvitel">
+  <!ENTITY user.commTools.FileTransfter_accessKey "F">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Törlés">
+  <!ENTITY user.contact.Delete_accessKey "r">
+<!ENTITY user.contact.Rename "Átnevezés">
+  <!ENTITY user.contact.Rename_accessKey "e">
+<!ENTITY user.contact.MoveToGroup "Áthelyezés">
+  <!ENTITY user.contact.MoveToGroup_accessKey "h">
+<!ENTITY user.contact.RequestAuthorization "Állapot lekérése">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "o">
+<!ENTITY user.contact.AddNotInListUser "Felvétel a partnerlistára">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "F">
+<!ENTITY user.contact.ReportAsSpam "Spam jelentése">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "j">
+
+<!ENTITY user.receivePendingEvent "Üzenetek megnyitása">
+<!ENTITY user.ignorePendingEvent "Üzenetek eldobása">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Csoportok">
+  <!ENTITY popup.Groups_accessKey "C">
+ <!ENTITY groups.NewGroup "Új csoport létrehozása">
+  <!ENTITY groups.NewGroup_accessKey "l">
+<!ENTITY groups.CloseAll "Minden csoport bezárása">
+  <!ENTITY groups.CloseAll_accessKey "i">
+<!ENTITY groups.OpenAll "Minden csoport kibontása">
+  <!ENTITY groups.OpenAll_accessKey "d">
+<!ENTITY groups.Rename "Átnevezés">
+  <!ENTITY groups.Rename_accessKey "e">
+<!ENTITY groups.Delete "Törlés">
+  <!ENTITY groups.Delete_accessKey "T">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,13 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "Vaata profiili">
+  <!ENTITY user.contact.UserDetails_accessKey "V">
+<!ENTITY user.contact.History "Vaata ajalugu">
+  <!ENTITY user.contact.History_accessKey "j">
+<!ENTITY user.contact.Files "Vaata faile">
+  <!ENTITY user.contact.Files_accessKey "f">
+<!ENTITY user.contact.moreXtraz "Veel...">
+  <!ENTITY user.contact.moreXtraz_accessKey "e">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

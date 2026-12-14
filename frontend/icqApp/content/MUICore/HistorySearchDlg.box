@@ -1,0 +1,181 @@
+<!-- Boxely gadget libraries !-->
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/content/MUICoreLib/CountryCombo.box"?>
+<?import href="box://icqApp/content/MUICoreLib/MSCalendar.box"?>
+<?import href="box://icqApp/content/MUICore/HistorySearchDlg.gadgets.box"?> 
+<?import href="box://icqApp/content/MUICore/PhoneEntry.box"?>
+<?import href="box://icqApp/theme/MUICore/HistorySearchDlg.style.box"?>
+<?import href="box://icqApp/theme/MUIMessage/MsgSessionDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Messages.style.box"?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/HistorySearchDlg.dtd">
+
+<icqWindow xmlns="http://www.aol.com/boxely/box.xsd" xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd" chromeless="true" translucent="false" hidden="true"
+	id="idHisWin" maximizable="true" resizable="true"
+	showGridScope="false" 
+	showNoResults="false"
+	advancedSearch="false"
+	title="&HistorySearchDlg.lblHeaderTitle;" style="sHistorySearchDlg" icon="#image.HistorySearch.Main.Icon">
+	
+	<keyGroup>
+		<key key="DELETE" command="cmdDeleteSelection"/>
+		<key key="ENTER" command="cmdSearch" />
+	</keyGroup>	
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+	
+	<binding elementSource="idSearchTypeBox" targetProperty="advancedSearch" path="advancedSearch" method="oneWay" />
+		
+	<vbox style="sSearchExtBox">
+		<vbox>
+			<hbox style="sSearchTitleLabel">
+				<aolLabel style="sSearchTitleLabelText"  wordwrap="true" value="&HistorySearchDlg.title;" multiline="true" />
+			</hbox>
+		</vbox>
+		<vbox id="idBasicSearchBox">
+			<hbox  style="sAdvRow">
+				<hbox>
+					<hbox style="sAdvFirstCol">
+						<aolLabel style="sAdvFirstColLbl" id="idLblFromTo" Tooltip="&HistorySearchDlg.lblFromTo;" value="&HistorySearchDlg.lblFromTo;"/>
+					</hbox>					
+					<hbox style="sAdvSecondCol">
+						<icqSearchInput id="idFromToInput" tabIndex="1" icon="" style="sHisFromToSearchInput" maxlength="40" listHeight="200" />
+					</hbox>	
+					<hbox style="sAdvThirdCol">
+						<aolLabel id="idFreeTextLbl" style="sAdvFirstColLbl" Tooltip="&HistorySearchDlg.lblFreeText;" value="&HistorySearchDlg.lblFreeText;" />					
+					</hbox>
+					<hbox style="sAdvFourthCol">
+						<aolInput id="idFreeTextInput" style="sFreeTextFilter2"/>
+					</hbox>								
+				</hbox>
+			</hbox>
+		</vbox>
+		
+		<vbox s:minHeight="25" maxHeight="25" padding="5 2 0 0" s:hAlign="end" margin="0 5 0 0" s:maxWidth="508">
+			<binding elementSource="idAdvancedSearchVBox" targetProperty="collapsed" path="collapsed"
+				method="twoWay" sourceTransformer="toolkit:not" />						
+			<icqPushButton id="idBasicSearch" label="&HistorySearchDlg.btnSearch;" defaultButton="true" accessKey="&HistorySearchDlg.btnSearch_accessKey;"/>
+		</vbox>
+		
+		<vbox id="idAdvancedSearchVBox">
+			<binding elementSource="idSearchTypeBox" targetProperty="collapsed" path="advancedSearch" sourceTransformer="toolkit:not" method="oneWay" />
+			<vbox style="sAdvContainer">
+				<hbox style="sAdvRow">
+					<hbox style="sAdvFirstCol">
+						<aolLabel id="idTypeLbl" style="sAdvFirstColLbl" Tooltip="&HistorySearchDlg.lblType;" value="&HistorySearchDlg.lblType;" />
+					</hbox>
+					<hbox style="sAdvSecondCol">
+						<aolCombobox id="idMsgTypeCombo" style="sHisSearchCombo" maxWidthLabel="80" listHeight="200">
+							<aolMenuItem id="idMsgTypeAll" label="&HistorySearchDlg.msgType.All;" />
+							<aolMenuItem id="idMsgTypeIM" label="&HistorySearchDlg.msgType.IM;" />
+							<aolMenuItem id="idMsgTypeSMS" label="&HistorySearchDlg.msgType.SMS;" />
+							<aolMenuItem id="idMsgTypeCall" label="&HistorySearchDlg.msgType.Call;" />							
+							<aolMenuItem id="idMsgTypeBeenAdded" label="&HistorySearchDlg.msgType.BeenAdded;" />
+							<aolMenuItem id="idMsgTypeFileTransfer" label="&HistorySearchDlg.msgType.FileTransfer;" />							
+							<aolMenuItem id="idMsgTypeXtrazInvitation" label="&HistorySearchDlg.msgType.XtrazInvitation;" />
+							<aolMenuItem id="idMsgTypeAlert" label="&HistorySearchDlg.msgType.Alert;" />
+						</aolCombobox>
+					</hbox>
+					<hbox style="sAdvThirdCol">
+						<aolLabel id="idFromLbl" style="sAdvThirdColLbl" Tooltip="&HistorySearchDlg.lblFrom;" value="&HistorySearchDlg.lblFrom;" />						
+					</hbox>
+					<hbox style="sAdvFourthCol">
+						<icqHistoryDateCombos id="idOpenFromCombos" />
+						<aolImageButton id="idEmptyFromCombos" icon="#image.HistorySearchDlg.emptyCombos" collapsed="true" />
+					</hbox>
+				</hbox>
+				<hbox style="sAdvRow">
+					<hbox style="sAdvFirstCol">
+						<aolLabel id="idDirectionLbl" style="sAdvFirstColLbl" Tooltip="&HistorySearchDlg.lblDirection;" value="&HistorySearchDlg.lblDirection;" />						
+					</hbox>
+					<hbox style="sAdvSecondCol">
+						<aolCombobox id="idDirectionCombo" style="sHisSearchCombo">
+							<aolMenuItem id="idDirMenuItemBoth" label="&HistorySearchDlg.direction.Both;" />
+							<aolMenuItem id="idDirMenuItemFrom" label="&HistorySearchDlg.direction.From;" icon="#image.HistorySearchDlg.outgoing" />
+							<aolMenuItem id="idDirMenuItemTo" label="&HistorySearchDlg.direction.To;" icon="#image.HistorySearchDlg.incoming" />
+						</aolCombobox>
+					</hbox>
+					<hbox style="sAdvThirdCol">
+						<aolLabel id="idUntilLbl" style="sAdvThirdColLbl" Tooltip="&HistorySearchDlg.lblUntil;" value="&HistorySearchDlg.lblUntil;" />
+					</hbox>
+					<hbox style="sAdvFourthCol">
+						<icqHistoryDateCombos id="idOpenUntilCombos" />
+						<aolImageButton id="idEmptyUntilCombos" icon="#image.HistorySearchDlg.emptyCombos" collapsed="true" />
+					</hbox>
+				</hbox>
+				<hbox style="sAdvRowLast" s:maxWidth="512">
+					<hbox style="sAdvFirstColLast"/>
+					<hbox style="sAdvMiddleCol"/>
+					<hbox style="sAdvSearchBtn">
+						<icqPushButton id="idAdvancedSearch" label="&HistorySearchDlg.btnSearch;" accessKey="&HistorySearchDlg.btnSearch_accessKey;"/>
+					</hbox>
+				</hbox>
+			</vbox>
+			<vbox style="idAdvancedSearch-1"></vbox>
+		</vbox>
+
+		<vbox>
+			<hbox id="idSearchTypeBox" style="sSearchBaseOrAdv" advancedSearch="true">
+				<icqSeparator style="sSearchSpLine" s:flex="1" col_left="false" col_right="true"/>
+				<hbox style="sSearchLblOptions" >
+					<icqTextAndTwistyButton id="idSearchTypeTwisty" label="&HistorySearchDlg.basicTxt;" toggledLabel="&HistorySearchDlg.advancedTxt;" toolTip="&HistorySearchDlg.advancedTxt_toolTip;" accessKey="&HistorySearchDlg.advancedTxt_accessKey;">
+						<binding elementSource="idSearchTypeBox" targetProperty="btnToggled" path="advancedSearch"
+							method="oneWay" sourceTransformer="toolkit:not" />
+					</icqTextAndTwistyButton>
+				</hbox>
+			</hbox>
+		</vbox>		
+		
+		<vbox id="idNoResultsBox">
+			<aolLabel id="idNoResultsLabel" value="&HistorySearchDlg.lblNoResults;" style="sHistoryBoldLabel">
+				<binding elementSource="idHisWin" targetProperty="collapsed" path="showNoResults" method="twoWay" sourceTransformer="toolkit:not" />
+			</aolLabel>
+		</vbox>	
+				
+		<vbox id="idSearchScope" s:flex="1">
+			<binding elementSource="idHisWin" targetProperty="collapsed" path="showGridScope" method="twoWay" sourceTransformer="toolkit:not" />
+			<vbox id="idSearchArea" s:flex="1">
+				<vbox id="idResultsBox" style="sSearchMainBox">
+					<hbox style="sButtonsLine" collapsed="true">
+						<aolImageButton id="idBtnDelete" style="sBtnDelete" command="cmdDeleteSelection" disabled="true" />
+						<aolImageButton id="idBtnExport" style="sBtnExport" command="cmdExportSelection" disabled="true" />
+					</hbox> 
+					<vbox style="sResultGridBox">
+						<icqHistoryGrid id="idResultsList" style="sResultGrid"/>
+						<aolSplitter axis="x" style="sGridSplitter"/>
+						<vbox style="sMsgPreviewBox">
+							<vbox style="sMsgPreviewBoxIn">
+								<vbox style="sDragMainBox">
+									<hbox style="sDragBox"/>
+								</vbox>
+								<vbox style="sDhtmlHistoryPreviewBorder">									
+									<dhtml id="idDhtmlHistory" readonly="true" wordwrap="1" hScrollable="0" vScrollable="0" mshtmlExtensions="true" style="sDhtmlHistoryPreview" />
+								</vbox>
+							</vbox>
+						</vbox>
+					</vbox>
+				</vbox>
+			</vbox>
+		</vbox>		
+		<vbox style="sBottomVBox">
+			<aolLabel id="idResultCountLabel" value="generated from code" style="sHistoryBoldLabel">
+				<binding elementSource="idSearchScope" targetProperty="collapsed" path="collapsed"
+					method="oneWay"/>
+			</aolLabel>
+			<icqSeparator style="sSearchSpLine" col_left="true" col_right="true">
+					<binding elementSource="idSearchScope" targetProperty="collapsed" path="collapsed"
+						method="oneWay"/>
+			</icqSeparator>
+			<hbox style="sBottomHBox">
+				<hbox style="sCloseButtonHBox">
+					<icqPushButton id="idOk" label="&HistorySearchDlg.closeBtn;" tooltip="&HistorySearchDlg.closeBtn;" accessKey="&HistorySearchDlg.closeBtn_accessKey;"/>
+				</hbox>
+			</hbox>			
+		</vbox>
+	</vbox>
+</icqWindow>

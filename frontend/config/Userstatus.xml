@@ -1,0 +1,14 @@
+<r>
+	<fs>
+		<f name="Code" type="int" alias="c" index="true" />
+		<f name="IconIndex" type="string" alias="x" />
+		<f name="Description" type="string" alias="n" />
+	</fs>
+	<is>
+		<i c="-1" x="UserUnknown" n="UserUnknown" />
+		<i c="1" x="UserPCOnLine" n="UserPCOnLine" />
+		<i c="5" x="UserPCBusy" n="UserPCBusy" />
+		<i c="2" x="UserPCAway" n="UserPCAway" />			
+		<i c="0" x="UserOffline" n="UserOffline" />
+	</is>
+</r>

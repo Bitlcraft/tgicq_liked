@@ -1,0 +1,44 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Du har lagts till">
+<!ENTITY BeenAddedDlg.Header "&#37;s har lagt till dig i sin kontaktlista.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Skicka ett meddelande">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "S">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Vad bör jag göra?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Lägg till i min kontaktlista">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Lägg till i min kontaktlista">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Dela min status">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Blockera">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Blockera och ta bort ur min kontaktlista">
+
+<!ENTITY BeenAddedDlg.Discard "Ignorera">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Anmäl spam">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s har lagts till i din kontaktlista">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s har lagts till i din blockeringslista">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Du har lagts till">
+<!ENTITY AuthorizationController.SelfAddedTitle "Du har lagts till">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) har lagt till dig">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) har lagt till dig">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Du har lagt till &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Du har blockerat &#37;s">
+<!ENTITY AuthorizationController.DiscardToaster "Du har ignorerat &#37;s">
+
+<!ENTITY AuthorizationController.Add "Lägg till">
+<!ENTITY AuthorizationController.Share "Dela">
+<!ENTITY AuthorizationController.Accept "Lägg till">
+<!ENTITY AuthorizationController.Ignore "Blockera">
+<!ENTITY AuthorizationController.Discard "Ignorera">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

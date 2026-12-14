@@ -1,0 +1,17 @@
+<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "AOL s/n:">
+
+<!ENTITY miniUserDetails.idleLogin "Idle: ">
+
+<!ENTITY miniUserDetails.lastLogin "Online: ">
+
+<!ENTITY miniUserDetails.moodTitle "Personal Status:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "View full Profile">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Attach to ICQ Number">
+
+<!ENTITY miniUserDetails.autoSmsLine "All messages are forwarded to SMS">

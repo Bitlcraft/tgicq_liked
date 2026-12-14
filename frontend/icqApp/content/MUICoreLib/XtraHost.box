@@ -1,0 +1,125 @@
+
+<?import href="box://icqApp/theme/MUICoreLib/XtraHost.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		XtraHost - host dhtml or flash Xtra 
+		
+		attributes:			
+		<box:dhtml id="Browser" s:flex="1" s:overflow="hidden"></box:dhtml>						 
+	****************************************************************************  -->
+
+    <gadget id="icqXtraHost" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" />		
+		<parts>	
+			<box:content s:flex="1" s:maxWidth="auto" s:height="auto" s:maxHeight="auto" />		
+		</parts>
+	</gadget>
+	
+		
+	<!-- *********************************************************************************
+	 icqXtrazWindow gadget
+	 ****************************************************************************************************************** -->
+	<gadget id="icqXtrazWindow" type="window" language="jscript" code="box://boxelyToolkit/content/windowingPack/aolDialog.js">
+        <attributes focusMode="defer" 
+					resizable="true" 
+					accRole="window" 
+					icon="#bmp.icon.default" 
+					iconBefore="#bmp.icon.default"
+					minimizable="true" 
+					maximizable="true" 
+					fullScreen="false"
+					closable="true" 
+					iconBeforeHide="true" 
+					iconAfterHide="true" 
+					eventBlinkIcon="" 
+					hideTitleSeparator="false" 
+					titleWidthPct="60%" 
+					closeOnEscape="true"
+		/>
+        <parts>
+			<box:binding elementSource="_gadget" targetProperty="hideTitleSeparator" path="fullScreen" method="oneWay"/>
+			
+            <box:hbox s:vAlign="center" id="titleBarIconBox">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" method="oneWay"/>
+            
+                <box:image id="titleBarIconBefore" dragMode="window" inherits="src=iconBefore,active,collapsed=iconBeforeHide"/>                              
+                <box:image id="titleBarIcon" dragMode="window" inherits="src=icon,active,eventBlinkIcon,iconBeforeHide"/>	
+                <box:image id="titleBarIconAfter" dragMode="window" inherits="src=iconAfter,active,collapsed=iconAfterHide" />
+            </box:hbox>						
+            <box:hbox id="titleGroup" s:zIndex="3" inherits="active" on:mouseDown="gadget:onClickTitleBar();" on:doubleClick="gadget:onDoubleClickTitlebar();" >
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" method="oneWay"/>
+				
+                <box:hbox id="titleBarBox" inherits="$width=titleWidthPct">
+                    <box:hbox s:width="18" s:height="20">
+                        <box:binding elementSource="_gadget" targetProperty="collapsed" path="iconBeforeHide" method="oneWay" targetTransformer="toolkit:not"/>
+                    </box:hbox>
+                    <box:hbox s:width="18" s:height="20">
+                        <box:binding elementSource="_gadget" targetProperty="collapsed" path="iconAfterHide" method="oneWay" targetTransformer="toolkit:not"/>
+                    </box:hbox>
+                	<box:aolLabel dragMode="window" id="titleBarLabel" inherits="value=title,active"/>
+                </box:hbox>
+				<box:hbox collapsed="true" id="titleLeftCorner" dragMode="window" inherits="active">
+                </box:hbox>
+							
+				<box:vbox collapsed="true" id="titleRightCorner" inherits="active"/>
+            </box:hbox>
+			
+            <box:box id="windowGripTop" inherits="active">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" method="oneWay"/>            
+            </box:box>
+
+			<box:hbox s:flex="1">
+                <box:vbox id="aolWindowContent" inherits="fullScreen,active,$overflow=overflow,$padding=internalPadding">
+					
+					<box:hbox s:height="30" s:minHeight="30" s:width="auto">
+						<box:vbox s:flex="1" id="windowBar" inherits="active,fullScreen"> 
+		                    <box:aolTitleBar id="titleBar"  s:flex="0" inherits="active" >					
+				                <box:hbox s:flex="1"/>							
+		                        <box:hbox id="windowControls">
+		                            <box:icqTitleBarMinButton id="titleBarMin" message="minimize" inherits="active,flash,isFlashing">
+		                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="minimizable"
+		                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+		                            </box:icqTitleBarMinButton>
+		                            <box:box> 
+		                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximizable"
+		                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+		                                <box:icqTitleBarMaxButton id="titleBarMax" message="maximize" inherits="active,flash,isFlashing">
+		                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized" method="twoWay"/>
+		                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized" method="twoWay"/>
+		                                </box:icqTitleBarMaxButton>
+		                                <box:icqTitleBarRestoreButton id="titleBarRestore" message="restore" inherits="active,flash,isFlashing">
+		                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized"
+		                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+		                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized"
+		                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+		                                </box:icqTitleBarRestoreButton>
+		                            </box:box>
+		                            <box:icqTitleBarCloseButton id="titleBarClose" inherits="active,flash,isFlashing">
+		                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="closable"
+		                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+		                                <box:binding elementSource="_gadget" targetProperty="cancelButton" path="closeOnEscape"
+		                                            method="oneWay"/>
+		                            </box:icqTitleBarCloseButton>
+		                        </box:hbox>
+		                    </box:aolTitleBar>
+		                </box:vbox>
+					</box:hbox>
+					
+                    <box:content/>
+                </box:vbox>
+            </box:hbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#dialog">
+            <reaction event="doubleclick" action="gadget:onDoubleClickWindow();"/>
+            <reaction event="attributeSet" attributeName="accTheme" action="gadget:onAccThemeChange();"/>
+        </behavior>
+    </gadget>
+    
+ </library>
+

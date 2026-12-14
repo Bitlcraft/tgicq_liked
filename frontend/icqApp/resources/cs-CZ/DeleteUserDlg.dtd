@@ -1,0 +1,14 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Odstranit kontakt">
+<!ENTITY DeleteUserDlg.Message "Opravdu chcete odstranit položku &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Přesunout uživatele &#37;s do seznamu ignorovaných">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "P">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Přesunout uživatele do seznamu ignorovaných (Alt+P)">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

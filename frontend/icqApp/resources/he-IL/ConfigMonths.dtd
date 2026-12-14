@@ -1,0 +1,16 @@
+<!ENTITY  0 " " >
+<!ENTITY  1 "ינואר" >
+<!ENTITY  2 "פברואר" >
+<!ENTITY  3 "מרץ" >
+<!ENTITY  4 "אפריל" >
+<!ENTITY  5 "מאי" >
+<!ENTITY  6 "יוני" >
+<!ENTITY  7 "יולי" >
+<!ENTITY  8 "אוגוסט" >
+<!ENTITY  9 "ספטמבר" >
+<!ENTITY  10 "אוקטובר" >
+<!ENTITY  11 "נובמבר" >
+<!ENTITY  12 "דצמבר" >		
+	
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigMonths.dtd">
+%englishFallbackDTD;

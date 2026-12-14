@@ -1,0 +1,103 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "הצג/הסתר">
+  <!ENTITY popup.ShowOrHide_accessKey "ס">
+
+<!ENTITY contacts.showHide.ShowGroups "קבוצות">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "ק">
+<!ENTITY contacts.showHide.ShowOffline "אנשי קשר לא מחוברים">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "ל">
+
+<!ENTITY contacts.showHide.ShowContactLine "גישה מהירה">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "ג">
+<!ENTITY contacts.showHide.ShowContactDevil "שדונים">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "ש">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "מיין לפי">
+    <!ENTITY popup.SortContacts_accessKey   "מ">
+
+<!ENTITY contacts.sortContacts.ByName   "שם">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "ש">
+<!ENTITY contacts.sortContacts.ByStatus   "סטטוס">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "ס">
+<!ENTITY contacts.sortContacts.ByPopularity   "פופולריות">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "פ">
+<!ENTITY contacts.sortContacts.ByLastOnline   "איש קשר מהזמן האחרון">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "איש קשר מהזמן האחרון">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "רשימות פרטיוּת">
+  <!ENTITY popup.PrivacyLists_accessKey   "ר">
+<!ENTITY contacts.privacyLists.AddToVisible				"הוסף לרשימת החשיפה">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"ח">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"הסר מרשימת החשיפה">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"ר">
+<!ENTITY contacts.privacyLists.AddToInvisible			"הוסף לרשימת אי-החשיפה שלי">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"א">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"הסר מרשימת אי-החשיפה שלי">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"ה">
+<!ENTITY contacts.privacyLists.AddToIgnore				"הוסף לרשימת ההתעלמות שלי">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"ל">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"הסר מרשימת ההתעלמות שלי">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"ת">
+
+<!-- 'לא ברשימה' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"הוסף לרשימת אנשי הקשר שלי">
+<!ENTITY contacts.notInList.AddToIgnoreList				"הוסף לרשימת ההתעלמות שלי">
+<!ENTITY contacts.notInList.ReportAsSpam				"דווח כ-spam">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "שנה את הסטטוס שלי">
+  <!ENTITY status.ChangeStatus_accessKey   "ש">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "התחל...">
+  <!ENTITY popup.CommTools_accessKey  "ה">
+<!ENTITY user.commTools.IM "הודעה">
+  <!ENTITY user.commTools.IM_accessKey "ו">
+<!ENTITY user.commTools.SMS "הודעת SMS">
+  <!ENTITY user.commTools.SMS_accessKey "ד">
+<!ENTITY user.commTools.VoiceCall "שיחה קולית">
+  <!ENTITY user.commTools.VoiceCall_accessKey "ק">
+<!ENTITY user.commTools.VideoCall "שיחת וידאו">
+  <!ENTITY user.commTools.VideoCall_accessKey "פ">
+<!ENTITY user.commTools.PhoneCall "שיחת טלפון">
+  <!ENTITY user.commTools.PhoneCall_accessKey "ט">
+<!ENTITY user.commTools.FileTransfter "העברת קבצים">
+  <!ENTITY user.commTools.FileTransfter_accessKey "ע">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "מחק">
+  <!ENTITY user.contact.Delete_accessKey "ק">
+<!ENTITY user.contact.Rename "שנה שם">
+  <!ENTITY user.contact.Rename_accessKey "נ">
+<!ENTITY user.contact.MoveToGroup "העבר">
+  <!ENTITY user.contact.MoveToGroup_accessKey "ה">
+<!ENTITY user.contact.RequestAuthorization "קבל סטטוס">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "ט">
+<!ENTITY user.contact.AddNotInListUser "הוסף לרשימת אנשי הקשר שלי">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "ס">
+<!ENTITY user.contact.ReportAsSpam "דווח כ-spam">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "ד">
+
+<!ENTITY user.receivePendingEvent "פתח הודעות">
+<!ENTITY user.ignorePendingEvent "השלך הודעות">
+
+<!-- group related -->
+<!ENTITY popup.Groups "קבוצות">
+  <!ENTITY popup.Groups_accessKey "ק">
+ <!ENTITY groups.NewGroup "צור קבוצה חדשה">
+  <!ENTITY groups.NewGroup_accessKey "צ">
+<!ENTITY groups.CloseAll "כווץ את כל הקבוצות">
+  <!ENTITY groups.CloseAll_accessKey "כ">
+<!ENTITY groups.OpenAll "הרחב את כל הקבוצות">
+  <!ENTITY groups.OpenAll_accessKey "ר">
+<!ENTITY groups.Rename "שנה שם">
+  <!ENTITY groups.Rename_accessKey "ש">
+<!ENTITY groups.Delete "מחק">
+  <!ENTITY groups.Delete_accessKey "מ">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

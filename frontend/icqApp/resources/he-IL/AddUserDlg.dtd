@@ -1,0 +1,33 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "הוסף  איש קשר">
+<!ENTITY AddUserDlg.Title "הוסף את &#37;s לרשימת אנשי הקשר שלי">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "כתוב הודעה ל&#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "מס' ICQ:">
+
+<!ENTITY addUserDlg.shareStatusCheck "שתף בסטטוס שלי">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "ש">
+<!ENTITY addUserDlg.groupLabel "הוסף לקבוצה:">
+
+<!ENTITY addUserDlg.cancelButton "ביטול">
+<!ENTITY addUserDlg.cancelButton_accessKey "ב">
+<!ENTITY addUserDlg.cancelButtonTooltip "ביטול">
+<!ENTITY addUserDlg.addButton "הוסף">
+<!ENTITY addUserDlg.addButton_accessKey "ה">
+<!ENTITY addUserDlg.addButtonTooltip "הוסף">
+
+<!ENTITY AddUserDlg.CantAddOwner "אינך יכול להוסיף את עצמך לרשימת אנשי הקשר שלך.">
+<!ENTITY AddUserDlg.FailedAddingUser "אופס, משהו השתבש. &#37;s לא התווסף לרשימת אנשי הקשר שלך.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "אין אפשרות להוסיף עוד משתמשים לרשימת אנשי הקשר שלך.">
+<!ENTITY AddUserBaseDlg.GroupError "אופס, משהו השתבש. &#37;s התווסף לרשימת אנשי הקשר שלך">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s כבר מופיע ברשימת אנשי הקשר שלך">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s התווסף לרשימת אנשי הקשר שלך">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

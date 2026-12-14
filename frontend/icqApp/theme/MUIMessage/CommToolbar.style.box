@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	
+	<!-- Background for communication buttons in Messgae window -->
+	<!-- Big Backgrounds -->
+	<bitmap id="image.common.bg.add-user" 		src="../images/IcqMessageDlg/Toolbar/add-user.png"/>
+	<bitmap id="image.common.bg.add-user.over" 	src="../images/IcqMessageDlg/Toolbar/add-user-over.png"/>
+	<bitmap id="image.common.bg.add-user.focus" src="../images/IcqMessageDlg/Toolbar/add-user-focus.png"/>
+	<bitmap id="image.common.bg.add-user.press" src="../images/IcqMessageDlg/Toolbar/add-user-press.png"/>
+	<bitmap id="image.common.bg" 		src="../images/IcqMessageDlg/Toolbar/comm-but.png"/>
+	<bitmap id="image.common.bg.over" 	src="../images/IcqMessageDlg/Toolbar/comm-but-over.png"/>
+	<bitmap id="image.common.bg.focus" src="../images/IcqMessageDlg/Toolbar/comm-but-focus.png"/>
+	<bitmap id="image.common.bg.press" src="../images/IcqMessageDlg/Toolbar/comm-but-press.png"/>
+	<bitmap id="image.common.bg.left" 		src="../images/IcqMessageDlg/Toolbar/comm-but-left.png"/>
+	<bitmap id="image.common.bg.left.over" 	src="../images/IcqMessageDlg/Toolbar/comm-but-left-over.png"/>
+	<bitmap id="image.common.bg.left.focus" src="../images/IcqMessageDlg/Toolbar/comm-but-left-focus.png"/>
+	<bitmap id="image.common.bg.left.press" src="../images/IcqMessageDlg/Toolbar/comm-but-left-press.png"/>
+	<bitmap id="image.common.bg.mid" 		src="../images/IcqMessageDlg/Toolbar/comm-but-mid.png"/>
+	<bitmap id="image.common.bg.mid.over" 	src="../images/IcqMessageDlg/Toolbar/comm-but-mid-over.png"/>
+	<bitmap id="image.common.bg.mid.focus" src="../images/IcqMessageDlg/Toolbar/comm-but-mid-focus.png"/>
+	<bitmap id="image.common.bg.mid.press" src="../images/IcqMessageDlg/Toolbar/comm-but-mid-press.png"/>
+	<bitmap id="image.common.bg.right" 		src="../images/IcqMessageDlg/Toolbar/comm-but-right.png"/>
+	<bitmap id="image.common.bg.right.over" 	src="../images/IcqMessageDlg/Toolbar/comm-but-right-over.png"/>
+	<bitmap id="image.common.bg.right.focus" src="../images/IcqMessageDlg/Toolbar/comm-but-right-focus.png"/>
+	<bitmap id="image.common.bg.right.press" src="../images/IcqMessageDlg/Toolbar/comm-but-right-press.png"/>
+
+	<!-- small Backgrounds -->
+	<bitmap id="image.common.bg.add-user.small" 		src="../images/IcqMessageDlg/Toolbar/SmallIcons/add-user-small.png"/>
+	<bitmap id="image.common.bg.add-user.small.over" 	src="../images/IcqMessageDlg/Toolbar/SmallIcons/add-user-small-over.png"/>
+	<bitmap id="image.common.bg.add-user.small.focus" src="../images/IcqMessageDlg/Toolbar/SmallIcons/add-user-small-focus.png"/>
+	<bitmap id="image.common.bg.add-user.small.press" src="../images/IcqMessageDlg/Toolbar/SmallIcons/add-user-small-press.png"/>
+	<bitmap id="image.common.bg.small" 		src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-small.png"/>
+	<bitmap id="image.common.bg.small.over" 	src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-small-over.png"/>
+	<bitmap id="image.common.bg.small.focus" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-small-focus.png"/>
+	<bitmap id="image.common.bg.small.press" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-small-press.png"/>
+	<bitmap id="image.common.bg.left.small" 		src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-left-small.png"/>
+	<bitmap id="image.common.bg.left.small.over" 	src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-left-small-over.png"/>
+	<bitmap id="image.common.bg.left.small.focus" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-left-small-focus.png"/>
+	<bitmap id="image.common.bg.left.small.press" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-left-small-press.png"/>
+	<bitmap id="image.common.bg.mid.small" 		src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-mid-small.png"/>
+	<bitmap id="image.common.bg.mid.small.over" 	src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-mid-small-over.png"/>
+	<bitmap id="image.common.bg.mid.small.focus" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-mid-small-focus.png"/>
+	<bitmap id="image.common.bg.mid.small.press" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-mid-small-press.png"/>
+	<bitmap id="image.common.bg.right.small" 		src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-right-small.png"/>
+	<bitmap id="image.common.bg.right.small.over" 	src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-right-small-over.png"/>
+	<bitmap id="image.common.bg.right.small.focus" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-right-small-focus.png"/>
+	<bitmap id="image.common.bg.right.small.press" src="../images/IcqMessageDlg/Toolbar/SmallIcons/comm-but-right-small-press.png"/>
+	
+
+    
+	<!-- Icons for communication buttons in Message window -->
+	<!-- big Icons -->
+	<bitmap id="icon.common.add-user" 			src="../images/common/IcqIcons/MessageWindowToolbar/add-user-big.png"/>
+	<bitmap id="icon.common.add-user-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/add-user-big-press.png"/>
+	<bitmap id="icon.common.im" 			src="../images/common/IcqIcons/MessageWindowToolbar/im-big.png"/>
+	<bitmap id="icon.common.im-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/im-big-press.png"/>
+	<bitmap id="icon.common.sms" 			src="../images/common/IcqIcons/MessageWindowToolbar/sms-big.png"/>
+	<bitmap id="icon.common.sms-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/sms-big-press.png"/>
+	<bitmap id="icon.common.pc2pc" 			src="../images/common/IcqIcons/MessageWindowToolbar/pc2pc-big.png"/>
+	<bitmap id="icon.common.pc2pc-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/pc2pc-big-press.png"/>
+	<bitmap id="icon.common.pc2video" 			src="../images/common/IcqIcons/MessageWindowToolbar/pc2video-big.png"/>
+	<bitmap id="icon.common.pc2video-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/pc2video-big-press.png"/>
+	<bitmap id="icon.common.pc2phone" 			src="../images/common/IcqIcons/MessageWindowToolbar/pc2phone-big.png"/>
+	<bitmap id="icon.common.pc2phone-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/pc2phone-big-press.png"/>
+	<bitmap id="icon.common.file-transfer" 			src="../images/common/IcqIcons/MessageWindowToolbar/file-transfer-big.png"/>
+	<bitmap id="icon.common.file-transfer-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/file-transfer-big-press.png"/>
+	
+	<!-- small Icons -->
+	<bitmap id="icon.common.add-user.small" 			src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/add-user-small.png"/>
+	<bitmap id="icon.common.add-user.small-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/add-user-small-press.png"/>
+	<bitmap id="icon.common.im.small" 			src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/im-small.png"/>
+	<bitmap id="icon.common.im.small-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/im-small-press.png"/>
+	<bitmap id="icon.common.sms.small" 			src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/sms-small.png"/>
+	<bitmap id="icon.common.sms.small-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/sms-small-press.png"/>
+	<bitmap id="icon.common.pc2pc.small" 			src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/pc2pc-small.png"/>
+	<bitmap id="icon.common.pc2pc.small-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/pc2pc-small-press.png"/>
+	<bitmap id="icon.common.pc2video.small" 			src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/pc2video-small.png"/>
+	<bitmap id="icon.common.pc2video.small-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/pc2video-small-press.png"/>
+	<bitmap id="icon.common.pc2phone.small" 			src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/pc2phone-small.png"/>
+	<bitmap id="icon.common.pc2phone.small-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/pc2phone-small-press.png"/>
+	<bitmap id="icon.common.file-transfer.small" 			src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/file-transfer-small.png"/>
+	<bitmap id="icon.common.file-transfer.small-press" 	src="../images/common/IcqIcons/MessageWindowToolbar/SmallIcons/file-transfer-small-press.png"/>
+	
+	<style id="CommToolbar_Spacer" width="5"/>
+	<style id="CommToolbar_sm_Spacer" width="3"/>
+	
+	<style id="DisabledObject" opacity="50%" colorSaturation="50%" animate="url(#controlDisable)" animateExit="url(#controlEnable)"/>
+	<style id="DisabledObjectBackground" opacity="80%" colorSaturation="80%" animate="url(#controlDisable)" animateExit="url(#controlEnable)"/>
+	
+	<!-- styles shared by all toolbar buttons -->
+	<style id="CommToolbarButton" fill="url(#image.common.bg)" height="32" width="40">
+		<state name="disabled" 	inherits="#DisabledObjectBackground"/>
+		<state name="pressed" 	fill="url(#image.common.bg.press)"/>
+		<state name="hovered" 	fill="url(#image.common.bg.over)">
+			<state name="pressed" 	fill="url(#image.common.bg.press)"/>
+		</state>		
+		
+		<attribute name="smallIcons" value="true" fill="url(#image.common.bg.small)" height="23" width="27">
+			<state name="pressed" fill="url(#image.common.bg.small.press)"/>
+			<state name="hovered" fill="url(#image.common.bg.small.over)">
+				<state name="pressed" fill="url(#image.common.bg.small.press)"/>
+			</state>
+		</attribute>
+
+		<part name="icon" opacity="100%">
+			<state name="disabled" inherits="#DisabledObject"/>
+			<state name="hovered" opacity="85%"/>
+			<state name="pressed" colorSubtract="#000C0C0A"/>
+		</part>
+	</style>
+			
+	<style id="CommToolbarRadioLeft" inherits="#CommToolbarButton" fill="url(#image.common.bg.left)">
+		<state name="pressed" 	fill="url(#image.common.bg.left.press)"/>
+		<state name="selected" 	fill="url(#image.common.bg.left.press)"/>
+		<state name="hovered" 	fill="url(#image.common.bg.left.over)">
+			<state name="selected" 	fill="url(#image.common.bg.left.press)"/>
+		</state>
+
+		<attribute name="smallIcons" value="true" fill="url(#image.common.bg.left.small)" height="23" width="25">
+			<state name="pressed" fill="url(#image.common.bg.left.small.press)"/>
+			<state name="selected" fill="url(#image.common.bg.left.small.press)"/>
+			<state name="hovered" fill="url(#image.common.bg.left.small.over)">
+				<state name="selected" fill="url(#image.common.bg.left.small.press)"/>
+			</state>
+		</attribute>					
+
+		<part name="icon" opacity="100%">
+			<state name="disabled" inherits="#DisabledObject"/>
+			<state name="hovered" opacity="85%"/>
+			<state name="pressed" colorSubtract="#000C0C0A"/>
+		</part>
+	</style>
+	
+	<style id="CommToolbarRadioMid" inherits="#CommToolbarButton" fill="url(#image.common.bg.mid)">
+		<state name="pressed" 	fill="url(#image.common.bg.mid.press)"/>
+		<state name="selected" 	fill="url(#image.common.bg.mid.press)"/>
+		<state name="hovered" 	fill="url(#image.common.bg.mid.over)">
+			<state name="selected" 	fill="url(#image.common.bg.mid.press)"/>
+		</state>
+
+		<attribute name="smallIcons" value="true" fill="url(#image.common.bg.mid.small)" height="23" width="25">
+			<state name="pressed" fill="url(#image.common.bg.mid.small.press)"/>
+			<state name="selected" fill="url(#image.common.bg.mid.small.press)"/>
+			<state name="hovered" fill="url(#image.common.bg.mid.small.over)">
+				<state name="selected" fill="url(#image.common.bg.mid.small.press)"/>
+			</state>
+		</attribute>					
+		
+		<part name="icon" opacity="100%">
+			<state name="disabled" inherits="#DisabledObject"/>
+			<state name="hovered" opacity="85%"/>
+			<state name="pressed" colorSubtract="#000C0C0A"/>
+		</part>
+	</style>	
+	
+	<style id="CommToolbarRadioRight" inherits="#CommToolbarButton" fill="url(#image.common.bg.right)">
+		<state name="pressed" 	fill="url(#image.common.bg.right.press)"/>
+		<state name="selected" 	fill="url(#image.common.bg.right.press)"/>
+		<state name="hovered" 	fill="url(#image.common.bg.right.over)">
+			<state name="selected" 	fill="url(#image.common.bg.right.press)"/>
+		</state>
+
+		<attribute name="smallIcons" value="true" fill="url(#image.common.bg.right.small)" height="23" width="25">
+			<state name="disabled" inherits="#DisabledObjectBackground"/>
+			<state name="pressed" fill="url(#image.common.bg.right.small.press)"/>
+			<state name="selected" fill="url(#image.common.bg.right.small.press)"/>
+			<state name="hovered" fill="url(#image.common.bg.right.small.over)">
+				<state name="selected" fill="url(#image.common.bg.right.small.press)"/>
+			</state>
+		</attribute>					
+
+		<part name="icon" opacity="100%">
+			<state name="disabled" inherits="#DisabledObject"/>
+			<state name="hovered" opacity="85%"/>
+			<state name="pressed" colorSubtract="#000C0C0A"/>
+		</part>
+	</style>
+
+	<!-- style for user session toolbar -->
+	<style id="icqCommToolbarStyle" tag="icqCommToolbar" hAlign="start" padding="2 5 2 5" inherits="#sGlbWindowBgColor">
+		
+		<part name="idVSpacer1" inherits="#CommToolbar_Spacer">
+			<attribute name="smallIcons" value="true" inherits="#CommToolbar_sm_Spacer"/>
+		</part>
+		
+		<part name="idVSpacer2" inherits="#CommToolbar_Spacer">
+			<attribute name="smallIcons" value="true" inherits="#CommToolbar_sm_Spacer"/>
+		</part>
+		
+        <part name="idContainer" vAlign="center"/>
+		<part name="AddUserSpacer" vAlign="center" minWidth="5"/>
+		
+		<part name="btnAddUser" inherits="#CommToolbarButton" fill="url(#image.common.bg.add-user)" height="32" width="50">
+			<state name="pressed" 	fill="url(#image.common.bg.add-user.press)"/>
+			<state name="hovered" 	fill="url(#image.common.bg.add-user.over)">
+				<state name="pressed" 	fill="url(#image.common.bg.add-user.press)"/>
+			</state>
+			<attribute name="smallIcons" value="true" fill="url(#image.common.bg.add-user.small)" height="23" width="30">
+				<state name="pressed" fill="url(#image.common.bg.add-user.small.press)"/>
+				<state name="hovered" fill="url(#image.common.bg.add-user.small.over)">
+					<state name="pressed" fill="url(#image.common.bg.add-user.small.press)"/>
+				</state>
+			</attribute>
+			
+			<part name="icon" icon="url(#icon.common.add-user)" padding="4 0 0 4">
+				<state name="pressed" icon="url(#icon.common.add-user-press)"/>
+
+				<attribute name="smallIcons" value="true" icon="url(#icon.common.add-user.small)" margin="-1 0 0 1">
+					<state name="pressed" icon="url(#icon.common.add-user.small-press)"/>
+				</attribute>
+			</part>		
+		</part>
+
+		<part name="btnIM" inherits="#CommToolbarRadioLeft">
+			<part name="icon" icon="url(#icon.common.im)" opacity="100%" padding="0 0 0 2">
+				<state name="selected" icon="url(#icon.common.im-press)"/>
+
+				<attribute name="smallIcons" value="true" icon="url(#icon.common.im.small)" margin="1 0 0 1">
+					<state name="selected" icon="url(#icon.common.im.small-press)"/>
+				</attribute>
+			</part>		
+		</part>
+	
+		<part name="btnSMS" inherits="#CommToolbarRadioRight">
+			<part name="icon"  icon="url(#icon.common.sms)" >
+				<state name="selected" icon="url(#icon.common.sms-press)"/>
+				
+				<attribute name="smallIcons" value="true" icon="url(#icon.common.sms.small)" margin="1 0 0 1">
+					<state name="selected" icon="url(#icon.common.sms.small-press)"/>
+				</attribute>
+			</part>
+		</part>
+		
+		<part name="btnVoice" inherits="#CommToolbarRadioLeft"> 
+			<part name="icon" icon="url(#icon.common.pc2pc)" margin="3 0 2 2">
+				<state name="selected" icon="url(#icon.common.pc2pc-press)"/>
+				
+				<attribute name="smallIcons" value="true" icon="url(#icon.common.pc2pc.small)" margin="1 0 0 1">
+					<state name="selected" icon="url(#icon.common.pc2pc.small-press)"/>
+				</attribute>
+			</part>
+		</part>
+		
+		<part name="btnVideo" inherits="#CommToolbarRadioMid">
+			<part name="icon" icon="url(#icon.common.pc2video)" margin="3 0 1 1">
+				<state name="selected" icon="url(#icon.common.pc2video-press)"/>
+				
+				<attribute name="smallIcons" value="true" icon="url(#icon.common.pc2video.small)" margin="1 0 0 1">
+					<state name="selected" icon="url(#icon.common.pc2video.small-press)"/>
+				</attribute>
+			</part>
+		</part>
+		
+		<part name="btnPhone" inherits="#CommToolbarRadioRight"> 
+			<part name="icon" icon="url(#icon.common.pc2phone)" >
+				<state name="selected" icon="url(#icon.common.pc2phone-press)"/>
+				
+				<attribute name="smallIcons" value="true" icon="url(#icon.common.pc2phone.small)" margin="1 0 0 1">
+					<state name="selected" icon="url(#icon.common.pc2phone.small-press)"/>
+				</attribute>
+			</part>
+		</part>
+		
+		<part name="btnFileTransfer" inherits="#CommToolbarButton">
+			<part name="icon" icon="url(#icon.common.file-transfer)" margin="3 0 0 0">
+				<state name="pressed" icon="url(#icon.common.file-transfer-press)"/>
+				
+				<attribute name="smallIcons" value="true" icon="url(#icon.common.file-transfer.small)" margin="2 0 0 3">
+					<state name="pressed" icon="url(#icon.common.file-transfer.small-press)"/>
+				</attribute>
+			</part>
+		</part>
+		
+	</style>
+	    
+</library>

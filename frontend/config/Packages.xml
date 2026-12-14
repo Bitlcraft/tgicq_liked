@@ -1,0 +1,9 @@
+<r>
+   <fs>
+      <f name="Key" type="string" index="true"/>
+      <f name="Value" type="string"/>
+   </fs>
+   <is>
+      <i Key="PackagesRootUrl" Value="http://update.icq.com/cb/icq6/packages/ms9"/>
+   </is>
+</r>

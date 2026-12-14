@@ -1,0 +1,19 @@
+<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Мигриране на хронологията на съобщенията">
+<!ENTITY HistoryMigrationDlg.Header						"Имате хронология от предишни версии. Щракнете върху „Старт”, за да започне мигрирането на хронологията в новата версия на ICQ:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Име: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Контакт: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Оставащо време: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Месец: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Операцията може да отнеме няколко минути">
+<!ENTITY HistoryMigrationDlg.Start						"Старт">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Не ме питай отново">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d контакта бяха преместени.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d контакта бяха преместени. Iyeie oaeeiaa ia ii?aoa aa auaao i?aianoaie.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Наистина ли искате да излезете?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Няма да имате възможност да продължите с миграцията на вашата хронология по-късно. Наистина ли искате да излезете?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

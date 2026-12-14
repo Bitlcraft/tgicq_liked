@@ -1,0 +1,38 @@
+﻿<!ENTITY CLItemGroup.OpenGroup "Rozbalit skupinu">
+<!ENTITY CLItemGroup.CloseGroup "Sbalit skupinu">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Zadaný název skupiny není platný.">
+<!ENTITY GroupNameError.TooLong "Zadaný název skupiny je příliš dlouhý.">
+<!ENTITY GroupNameError.Exists "Tento název skupiny již existuje.">
+<!ENTITY Group.InitialNewName "Nová skupina">
+<!ENTITY Group.InitialNewNameNextTemplate "Nová skupina &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Zadané zobrazované jméno není platné.">
+<!ENTITY UserDisplayNameError.TooLong "Zadané zobrazované jméno je příliš dlouhé.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Klepnutím zde můžete vyhledávat a přidávat kontakty">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Máte kontakty ve stavu offline, klepnutím zde je zobrazíte">
+<!ENTITY EmptyCLBox.GoOnline				"Nejste připojeni k síti ICQ, klepnutím zde se přihlásíte">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "Uživatel &#37;s byl přidán do seznamu blokovaných">
+<!ENTITY IgnoreList.AddUserFailed "Nezdařilo se přidání &#37;s do seznamu blokovaných kontaktů">
+<!ENTITY IgnoreList.RemoveUserSucceeded "Uživatel &#37;s byl odstraněn ze seznamu blokovaných">
+<!ENTITY IgnoreList.RemoveUserFailed "Nezdařilo se odstranění uživatele &#37;s ze seznamu blokovaných kontaktů">
+
+<!ENTITY InvisibleList.AddUserSucceeded "Uživatel &#37;s byl přidán do seznamu uživatelů, pro které jste neviditelný(á)">
+<!ENTITY InvisibleList.AddUserFailed "Nezdařilo se přidání uživatele &#37;s do seznamu kontaktů, pro které jste neviditelný(á)">
+<!ENTITY InvisibleList.RemoveUserSucceeded "Uživatel &#37;s byl odstraněn ze seznamu kontaktů, pro které jste neviditelný(á)">
+<!ENTITY InvisibleList.RemoveUserFailed "Nezdařilo se odstranění uživatele &#37;s ze seznamu kontaktů, pro které jste neviditelný(á)">
+
+<!ENTITY VisibleList.AddUserSucceeded "Uživatel &#37;s byl přidán do seznamu uživatelů, pro které jste viditelný(á)">
+<!ENTITY VisibleList.AddUserFailed "Nezdařilo se přidání uživatele &#37;s do seznamu kontaktů, pro které jste viditelný(á)">
+<!ENTITY VisibleList.RemoveUserSucceeded "Uživatel &#37;s byl odstraněn ze seznamu kontaktů, pro které jste viditelný(á)">
+<!ENTITY VisibleList.RemoveUserFailed "Nezdařilo se odstranění uživatele &#37;s ze seznamu kontaktů, pro které jste viditelný(á)">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

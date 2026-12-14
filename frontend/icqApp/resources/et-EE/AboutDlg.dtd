@@ -1,0 +1,36 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "ICQ kohta">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Minge ICQ veebisaidile">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Kasutustingimused">
+<!ENTITY AboutDlg.icqLegal_toolTip "Kasutustingimused">
+
+<!ENTITY AboutDlg.Label "ICQ versioon:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, ICQ päismik, lillemärk ja teised märgid (vaata ICQ Kasutamistingimusi aadressil http://www.icq.com/legal/) on ICQ Inc. kaubamärgid.&lt;br&gt;&lt;br&gt;Teised ettevõtete-, tootemarkide-, toodete- ja teenuste nimed on nende vastavatele omanikele kuuluvad kaubamärgid või registreeritud kaubamärgid.&lt;br&gt;Käesolevas tarkvaras esitatud viited teiste ettevõtete kaubamärkidele ei tähenda seda, et need toetavad seda tarkvara või kuuluvad käesoleva tarkvara- või ICQ juurde.">
+
+<!ENTITY AboutDlg.TextLineSecond "Käesolevas ICQ versioonis kasutatakse ettevõtte Adobe Systems Incorporated Adobe&#174; Flash&#174; Player`i tarkvara, Autoriõigus &#169; 1995-2006 Adobe Macromedia Software LLC.  Kõik õigused reserveeritud. Adobe ja Flash on ettevõttele Adobe Systems Incorporated kuuluvad kaubamärgid.">
+
+<!ENTITY AboutDlg.TextLineThird "Käesoleva versiooni helid on varustatud- ja teostatud Infected Mushroom`i poolt.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Alati kontrolli, kas kehtivatele kasutustingimustele ei pakuta värskendusi ">
+
+
+<!ENTITY AboutDlg.TextBuild "Rajatud: ">
+<!ENTITY AboutDlg.TextLicenseVer "Litsentseeritud versioon: 2006. aasta aprill">
+<!ENTITY AboutDlg.TextRights "Kõik õigused reserveeritud">
+<!ENTITY AboutDlg.TextCopyRights "Autoriõigus &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Käesolev tarkvara on kaetud USA Patendiga nr. 6449344 ">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

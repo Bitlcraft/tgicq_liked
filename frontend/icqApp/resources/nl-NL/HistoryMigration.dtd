@@ -1,0 +1,10 @@
+﻿<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Uw geschiedenis van ICQ-berichten">
+<!ENTITY HistoryMigration.MessageBody					"Klik hier om de geschiedenis van uw oude berichten in uw nieuwe versie van ICQ te bekijken.">
+<!ENTITY HistoryMigration.FinishPrompt					"Migratie van de geschiedenis voltooid. Wilt u de oude geschiedenisbestanden verwijderen?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Migratie van de geschiedenis voltooid, maar sommige bestanden konden niet gemigreerd worden. Wilt u de oude geschiedenisbestanden verwijderen?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Sorry, wij konden uw oude geschiedenisbestanden niet verwijderen?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

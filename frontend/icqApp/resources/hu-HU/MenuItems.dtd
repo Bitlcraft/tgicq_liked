@@ -1,0 +1,12 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "Profil megtekintése">
+  <!ENTITY user.contact.UserDetails_accessKey "P">
+<!ENTITY user.contact.History "Elozmények megtekintése">
+  <!ENTITY user.contact.History_accessKey "E">
+<!ENTITY user.contact.Files "Fájlok megtekintése">
+  <!ENTITY user.contact.Files_accessKey "F">
+<!ENTITY user.contact.moreXtraz "Továbbiak...">
+  <!ENTITY user.contact.moreXtraz_accessKey "T">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

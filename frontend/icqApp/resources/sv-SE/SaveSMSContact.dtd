@@ -1,0 +1,13 @@
+<!ENTITY SaveSMSContactDlg.windowTitle "Spara SMS-kontakt">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Vill du spara denna användare i din kontaktlista?">
+<!ENTITY SaveSMSContact.Nickname "Namn:">
+<!ENTITY SaveSMSContact.Group "Grupp:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Fråga aldrig om att spara SMS-kontakter">
+<!ENTITY SaveSMSContact.Yes "Ja">
+<!ENTITY SaveSMSContact.No "Nej">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

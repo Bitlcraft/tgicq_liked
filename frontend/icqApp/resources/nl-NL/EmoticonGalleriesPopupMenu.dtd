@@ -1,0 +1,34 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Emoticons beheren...">
+	<!ENTITY emoticons.OpenManager_accessKey "E">
+<!ENTITY emoticons.Download "Emoticons downloaden...">
+	<!ENTITY emoticons.Download_accessKey "d">
+<!ENTITY emoticons.ShowCustomEmoticons "Aangepaste emoticons tonen">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "A">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Mijn emoticons beheren...">
+<!ENTITY emoticonsManager.mainTitle "Uw emoticons beheren">
+<!ENTITY emoticonsManager.download "Meer emoticons...">
+	<!ENTITY emoticonsManager.download_accessKey "M">
+<!ENTITY emoticonsManager.browse "Emoticons zoeken naar:">
+	<!ENTITY emoticonsManager.browse_accessKey "z">
+<!ENTITY emoticonsManager.emoticonTitle "Titel emoticon:">
+<!ENTITY emoticonsManager.emoticonShortcut "Sneltoets:">
+<!ENTITY emoticonsManager.addEmoticon "Emoticon toevoegen">
+<!ENTITY emoticonsManager.deleteEmoticon "Dit emoticon verwijderen">
+<!ENTITY EmoticonsManager.browseDialogTitle "Afbeelding selecteren">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Alle bestanden (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Voer een snelkoppeling van een Emoticon in">
+<!ENTITY EmoticonsManager.emptyTitle "Voer een naam van een Emoticon in">
+<!ENTITY emoticonsManager.emptyGalleryTitle "U hebt momenteel geen emoticons">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Klik rechts in het berichtvenster om emoticons te downloaden/te zoeken/toe te voegen" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Deze reeks emoticons maakt deel uit van een pakket en kan niet verwijderd worden.">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

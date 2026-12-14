@@ -1,0 +1,16 @@
+﻿<!-- Color picker strings -->
+<!ENTITY pickers.Color.MenuItemText "Aangepaste kleur instellen...">
+<!ENTITY pickers.Color.tooltip "Kleur lettertype wijzigen">
+<!ENTITY pickers.Color.defaultColor "#000000">
+
+<!-- Font Face picker strings -->
+<!ENTITY pickers.FontFace.tooltip "Uw lettertype wijzigen">
+<!ENTITY pickers.FontFace.BaseFonts "Arial,Arial Black,Comic Sans MS,Courier New,Lucida Console,Tahoma,Times New Roman,Verdana">
+<!ENTITY pickers.FontFace.DefaultFont "Arial">
+<!ENTITY pickers.FontFace.MoreFonts "Meer lettertypen">
+
+<!-- Font Size picker strings -->
+<!ENTITY pickers.FontSize.tooltip "Lettergrootte wijzigen">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Pickers.dtd">
+%englishFallbackDTD;

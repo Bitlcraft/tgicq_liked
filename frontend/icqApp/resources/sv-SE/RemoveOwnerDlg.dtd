@@ -1,0 +1,25 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Ta bort ett konto">
+
+<!ENTITY removeOwnerDlg.basicRemove "Enkel borttagning:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Ta bort kontot ur listan med inloggningskonton.">
+<!ENTITY removeOwnerDlg.fullRemove "Komplett borttagning:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Ta bort alla spår av kontot ur denna dator.">
+<!ENTITY removeOwnerDlg.passwordLabel "Kontots lösenord:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Ange kontots lösenord">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Avbryt (Alt+A)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "A">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Verifierar lösenordet...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Det gick inte att ta bort kontot">
+<!ENTITY RemoveOwnerDlg.Header	  "Ta bort">
+<!ENTITY RemoveOwnerDlg.Header_2  "ur denna dator:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Ange ett lösenord">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Ogiltigt lösenord">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

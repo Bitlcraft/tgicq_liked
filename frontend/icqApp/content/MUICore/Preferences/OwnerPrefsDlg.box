@@ -1,0 +1,70 @@
+<!-- ICQ6 User Details dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % opDlg SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+  %common;
+  %opDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OwnerPrefsDlg.style.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	translucent="false" chromeless="true" name="dialog"
+	id="window" hideTitleSeparator="true"
+	maximizable="false" resizable="false" minimizable="false"
+	title="&ownerPrefsDlg.Title;" style="sOwnerPrefsDlg" icon="#image.OwnerPrefsDlg.Main.Icon">
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+
+	<!-- Input data box -->
+	<vbox s:flex="1">
+		<hbox style="sTabsAndDlg">	
+			<vbox style="sMainArea" >
+				<vbox style="sTabTop"></vbox>
+				<vbox id="idTabsContainer" style="sTabsYBox" >
+						<vbox id="idArea_Customization" active="false"  style="customizationTabBoxStyle" >
+							<aolLabel value="&OwnerPrefsDlg.TabGroups.Customization;" style="tabLabel" />
+							<icqTabs id="idTabs_Customization" panels="idPanelsDeck_Customization" axis="y" style="customizationTabStyle" />
+						</vbox>
+						<vbox id="idArea_Privacy" active="false"  style="privacyTabBoxStyle" >
+							<aolLabel value="&OwnerPrefsDlg.TabGroups.Privacy;" style="tabLabel" wordwrap="true"/>
+							<icqTabs id="idTabs_Privacy" panels="idPanelsDeck_Privacy" axis="y"  style="privacyTabStyle"/>
+						</vbox>
+						<vbox id="idArea_Advanced" active="false"  style="advancedTabBoxStyle">
+							<aolLabel value="&OwnerPrefsDlg.TabGroups.Advanced;" style="tabLabel" />
+							<icqTabs id="idTabs_Advanced" panels="idPanelsDeck_Advanced" axis="y"  style="advancedTabStyle"/>
+						</vbox>
+				</vbox>
+				<vbox style="sTabsBottom">
+				<hbox style="sTabsBottom1"/>
+<!--				<hbox style="sTabsBottom2"/>-->
+				</vbox>
+			</vbox>
+			<vbox id="idPanelDecksContainer" s:flex="1">
+				<aolTabPanels id="idPanelsDeck_Customization" style="sDeckPanels" collapsed="true"/>
+				<aolTabPanels id="idPanelsDeck_Privacy" style="sDeckPanels" collapsed="true"/>
+				<aolTabPanels id="idPanelsDeck_Advanced" style="sDeckPanels" collapsed="true"/> 
+			</vbox>
+		</hbox>		
+		<!-- Buttons -->
+		<hbox style="icqGroupBoxEx">
+			<icqPushButton id="idOK" label="&common.dialog.ok;" tooltip="" style="okButtStyle" accessKey="&common.dialog.ok_accessKey;"/>
+			<spacer style="spacerStyle"/>			
+			<icqPushButton id="idCancel" label="&common.dialog.cancel;" tooltip="" style="cancelButtStyle" accessKey="&common.dialog.cancel_accessKey;"/>
+		</hbox>
+		<hbox style="sBgFlowerBox">
+			<hbox style="sBgFlower"/>
+		</hbox>			
+	</vbox>
+	
+</icqWindow>

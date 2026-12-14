@@ -1,0 +1,53 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Východiskový">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Všetky zvuky">
+  <!ENTITY SoundMode.All_accessKey						"V">
+<!ENTITY SoundMode.Standard					"Štandardný">
+  <!ENTITY SoundMode.Standard_accessKey					"t">
+<!ENTITY SoundMode.Silent					"Tichý">
+  <!ENTITY SoundMode.Silent_accessKey					"T">
+<!ENTITY SoundMode.Custom					"Vlastný">
+  <!ENTITY SoundMode.Custom_accessKey					"n">
+<!ENTITY SoundMode.None						"Žiadne">
+<!ENTITY SoundMode.None_accessKey						"Ž">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Oznámenie online">
+<!ENTITY SoundAlias.ContactSignOut			"Oznámenie stavu offline">
+<!ENTITY SoundAlias.ContactAdded			"Pridanie kontaktu">
+<!ENTITY SoundAlias.AddedByContact			"Bol(-a) ste pridaný(-á)">
+<!ENTITY SoundAlias.IncomingIM				"Prijatie správy">
+<!ENTITY SoundAlias.IncomingSMS				"Príjem správy SMS">
+<!ENTITY SoundAlias.IncomingChat			"Pozvanie na chat">
+<!ENTITY SoundAlias.IncomingTzer			"Príjem animácie tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Pozvanie na web Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Príjem súboru">
+<!ENTITY SoundAlias.IncomingMail			"Príjem e-mailovej správy">
+<!ENTITY SoundAlias.IncomingAlert			"Príjem informačných upozornení">
+<!ENTITY SoundAlias.OutgoingIM				"Odoslanie správy">
+<!ENTITY SoundAlias.TypingIM				"Píše">
+<!ENTITY SoundAlias.OutgoingSMS				"Odoslanie správy SMS">
+<!ENTITY SoundAlias.FileTransferDone		"Prenos súboru bol dokončený">
+<!ENTITY SoundAlias.FileTransferFailed		"Prenos súboru sa nepodaril">
+<!ENTITY SoundAlias.UserSignIn				"Prihlasovanie">
+<!ENTITY SoundAlias.UserSignOut				"Odhlasovanie">
+<!ENTITY SoundAlias.IncomingCall			"Telefonický hovor">
+<!ENTITY SoundAlias.DigitsPressed			"Klávesnica">
+<!ENTITY SoundAlias.CallRinging				"Volanie...">
+<!ENTITY SoundAlias.CallBusy				"Číslo je obsadené">
+<!ENTITY SoundAlias.CallWaiting				"Čakajúce volanie">
+<!ENTITY SoundAlias.CallOnHold				"Volanie bolo pozastavené">
+<!ENTITY SoundAlias.CallHangup				"Volanie bolo ukončené">
+<!ENTITY SoundAlias.CallError				"Chyba volania">
+<!ENTITY SoundAlias.System					"Všeobecná chyba">
+<!ENTITY SoundAlias.BirthdayReminder		"Pripomenutie narodenín">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Bolo stlačené tlačidlo pre voľbu">
+<!ENTITY SoundAlias.CallConnected			"Prebieha pripájanie volania">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

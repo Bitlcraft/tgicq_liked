@@ -1,0 +1,53 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Predefinito">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Tutti i suoni">
+  <!ENTITY SoundMode.All_accessKey						"T">
+<!ENTITY SoundMode.Standard					"Standard">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Silenzioso">
+  <!ENTITY SoundMode.Silent_accessKey					"i">
+<!ENTITY SoundMode.Custom					"Personalizzato">
+  <!ENTITY SoundMode.Custom_accessKey					"P">
+<!ENTITY SoundMode.None						"Nessuno">
+<!ENTITY SoundMode.None_accessKey						"N">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Notifica online">
+<!ENTITY SoundAlias.ContactSignOut			"Notifica offline">
+<!ENTITY SoundAlias.ContactAdded			"Aggiunta contatto in corso">
+<!ENTITY SoundAlias.AddedByContact			"Sei stato aggiunto">
+<!ENTITY SoundAlias.IncomingIM				"Ricezione messaggio in corso">
+<!ENTITY SoundAlias.IncomingSMS				"Ricezione messaggio SMS in corso">
+<!ENTITY SoundAlias.IncomingChat			"Invito a chat">
+<!ENTITY SoundAlias.IncomingTzer			"Ricezione tZer in corso">
+<!ENTITY SoundAlias.IncomingXtra			"Invito a Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Ricezione file in corso">
+<!ENTITY SoundAlias.IncomingMail			"Ricezione messaggio mail in corso">
+<!ENTITY SoundAlias.IncomingAlert			"Ricezione di avvisi info">
+<!ENTITY SoundAlias.OutgoingIM				"Invio messaggio in corso">
+<!ENTITY SoundAlias.TypingIM				"Digitazione in corso">
+<!ENTITY SoundAlias.OutgoingSMS				"Invio messaggio SMS in corso">
+<!ENTITY SoundAlias.FileTransferDone		"Trasferimento file completato">
+<!ENTITY SoundAlias.FileTransferFailed		"Trasferimento file non riuscito">
+<!ENTITY SoundAlias.UserSignIn				"Accesso in corso">
+<!ENTITY SoundAlias.UserSignOut				"Uscita in corso">
+<!ENTITY SoundAlias.IncomingCall			"Chiamata">
+<!ENTITY SoundAlias.DigitsPressed			"Indicatore chiamata">
+<!ENTITY SoundAlias.CallRinging				"Chiamata in corso...">
+<!ENTITY SoundAlias.CallBusy				"Occupato">
+<!ENTITY SoundAlias.CallWaiting				"In attesa di chiamata">
+<!ENTITY SoundAlias.CallOnHold				"Chiamata in pausa">
+<!ENTITY SoundAlias.CallHangup				"Chiamata terminata">
+<!ENTITY SoundAlias.CallError				"Errore chiamata">
+<!ENTITY SoundAlias.System					"Errore generale">
+<!ENTITY SoundAlias.BirthdayReminder		"Promemoria compleanno">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Tasto di composizione premuto">
+<!ENTITY SoundAlias.CallConnected			"Chiamata in corso di connessione">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,59 @@
+<!-- ICQ6 User Phone Contact Details dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+<?import href="box://icqApp/content/MUICore/PhoneEntry.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/UserPhoneContactDetailsDlgStyle.box"?>
+
+
+<icqWindow 
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window"
+	translucent="false" chromeless="true"
+	minimizable="true" resizable="false" maximizable="false"
+	name="dialog"
+	title="&detailsDlg.UserPhoneContactDetails;" style="sUserPCDDlg" icon="#image.icqWindow.win-default-icon"
+>
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+
+<vbox style="phoneContact" >
+	<vbox style="phoneContact-1" s:layer="stack" >
+		<!-- Input data box -->
+		<vbox style="phoneContact-1-1" >
+			<hbox style="DisplayName">
+				<aolLabel id="DisplayNameLabel" value="&detailsDlg.DisplayNameLabel;" style="DisplayName-1"/>							
+				<aolInput id="DisplayNameInput" style="DisplayName-2" />
+			</hbox>	
+			<hbox>
+				<aolLabel id="PhoneNoLabel" value="&detailsDlg.PhoneNoLabel;" style="sGlbMaxWidth_100"/>
+				<vbox>
+					<icqPhoneEntry id="PhoneEntry1" EnableDefault="false"/>
+					<icqPhoneEntry id="PhoneEntry2" EnableDefault="false"/>
+					<icqPhoneEntry id="PhoneEntry3" EnableDefault="false"/>
+					<icqPhoneEntry id="PhoneEntry4" EnableDefault="false"/>
+				</vbox>
+			</hbox>
+		</vbox>	
+	</vbox>
+	<!-- Buttons -->
+	<vbox style="phoneContact-2">
+		<icqSeparator style="phoneContact-2-1"/>
+		<hbox style="phoneContact-2-2">
+			<icqPushButton id="OKButton" label="&detailsDlg.OK;" tooltip="&detailsDlg.OK_toolTip;" accessKey="&detailsDlg.OK_accessKey;" name="OK" style="phoneContact-2-2-1"/>
+			<icqPushButton id="CancelButton" label="&detailsDlg.cancel;" tooltip="&detailsDlg.cancel_toolTip;" accessKey="&detailsDlg.cancel_accessKey;" name="cancel" style="phoneContact-2-2-2"/>
+							
+		</hbox>
+	</vbox>
+</vbox>	
+	
+</icqWindow>

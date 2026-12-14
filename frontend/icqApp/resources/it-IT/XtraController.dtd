@@ -1,0 +1,48 @@
+<!-- Strings which are dynamically loaded by the Xtra controller -->
+
+<!ENTITY XtraController.InvitationReceived "&lt;B&gt;&#37;s&lt;/B&gt; ti ha mandato un invito a &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationSent "Hai mandato a &lt;B&gt;&#37;s&lt;/B&gt; un invito a &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationAccepted "&lt;B&gt;&#37;s&lt;/B&gt; ha accettato il tuo invito a &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationAcceptedReciever "Hai accettato l'invito di &lt;B&gt;&#37;s&lt;/B&gt; a &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationCanceled "Hai annullato l'invito di &lt;B&gt;&#37;s&lt;/B&gt; a &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationCanceledReciever "Hai perso un invito da &lt;B&gt;&#37;s&lt;/B&gt; a &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationRejected "&lt;B&gt;&#37;s&lt;/B&gt; ha rifiutato il tuo invito a &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationRejectedReciever "Hai rifiutato l'invito di &lt;B&gt;&#37;s&lt;/B&gt; a &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.MessageReceived "&lt;B&gt;&#37;s&lt;/B&gt; ti ha inviato un &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.MessageSent "Hai inviato &lt;B&gt;&#37;s&lt;/B&gt; a &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationToasterTitle "Xtra ICQ">
+<!ENTITY XtraController.MessageToasterTitle "Xtra ICQ">
+
+<!ENTITY XtraController.XtraNotAvailable "Xtra non è disponibile">
+<!ENTITY XtraController.DesktopShortcutPrompt "Vuoi collocare un collegamento &#37;s sul tuo desktop?">
+<!ENTITY XtraController.DefaultDesktopShortcutName "Xtra ICQ">
+
+<!ENTITY XtraController.ActionAccept "Accetta">
+<!ENTITY XtraController.ActionDecline "Rifiuto">
+<!ENTITY XtraController.ActionOpen "Apri">
+<!ENTITY XtraController.ActionDiscard "Ignora">
+<!ENTITY XtraController.ActionCancel "Annulla">
+<!ENTITY XtraController.ActionResend "Reinvia">
+
+<!ENTITY XtraController.Accept_AccelKey "A">
+<!ENTITY XtraController.Decline_AccelKey "f">
+<!ENTITY XtraController.Open_AccelKey "O">
+<!ENTITY XtraController.Discard_AccelKey "I">
+<!ENTITY XtraController.Cancel_AccelKey "Esc">
+<!ENTITY XtraController.Resend_AccelKey "R">
+
+<!ENTITY XtraController.Accept_AccelText "Alt + A">
+<!ENTITY XtraController.Decline_AccelText "Alt + F">
+<!ENTITY XtraController.Open_AccelText "Alt + A">
+<!ENTITY XtraController.Discard_AccelText "Alt + I">
+<!ENTITY XtraController.Cancel_AccelText "Esc">
+<!ENTITY XtraController.Resend_AccelText "Alt + R">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraController.dtd">
+%englishFallbackDTD;

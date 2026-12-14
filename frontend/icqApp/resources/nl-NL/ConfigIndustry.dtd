@@ -1,0 +1,22 @@
+﻿<!ENTITY  2 "Landbouw">
+<!ENTITY  3 "Kunst">
+<!ENTITY  4 "Bouw">
+<!ENTITY  5 "Verbruikersgoederen">
+<!ENTITY  6 "Diensten voor bedrijven">
+<!ENTITY  7 "Onderwijs">
+<!ENTITY  8 "Financiën">
+<!ENTITY  9 "Overheid">
+<!ENTITY  10 "Higtech">
+<!ENTITY  11 "Juridisch">
+<!ENTITY  12 "Fabricage">
+<!ENTITY  13 "Media">
+<!ENTITY  14 "Medisch &amp; gezondheidszorg">
+<!ENTITY  15 "Non-profit organisatiebeheer">
+<!ENTITY  16 "Recreatie, reizen en ontspanning">
+<!ENTITY  17 "Dienstensector">
+<!ENTITY  18 "Vervoer">
+<!ENTITY  19 "Andere">				
+<!ENTITY  0 " Niet gespecificeerd">					
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

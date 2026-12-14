@@ -1,0 +1,12 @@
+<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "Pozvať kontakt">
+<!ENTITY MultiChat.Select "Pridať">
+<!ENTITY MultiChat.Cancel "Zrušiť">
+<!ENTITY MultiChat.ClearAll "Vymazať všetko">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SelectUsersDlg.dtd">
+%englishFallbackDTD;

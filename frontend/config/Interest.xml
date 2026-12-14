@@ -1,0 +1,60 @@
+<r>
+	<fs>
+		<f name="Code" type="int" alias="c" index="true" />
+		<f name="IconIndex" type="string" alias="x" />
+		<f name="Description" type="string" alias="n" localize="true" sortIndex="true"/>
+	</fs>
+	<is>
+		<i c="137" x="Int50" n="50's" />
+		<i c="134" x="Int60" n="60's" />
+		<i c="135" x="Int70" n="70's" />
+		<i c="136" x="Int80" n="80's" />
+		<i c="100" x="IntArt" n="Art" />
+		<i c="128" x="IntAstronomy" n="Astronomy" />
+		<i c="147" x="IntAudioVisual" n="Audio and Visual" />
+		<i c="125" x="IntBusiness" n="Business" />
+		<i c="146" x="IntBusinessServices" n="Business Services" />
+		<i c="101" x="IntCars" n="Cars" />
+		<i c="102" x="IntCelebrityFans" n="Celebrity Fans" />
+		<i c="130" x="IntClothing" n="Clothing" />
+		<i c="103" x="IntCollections" n="Collections" />
+		<i c="104" x="IntComputers" n="Computers" />
+		<i c="105" x="IntCulture" n="Culture" />
+		<i c="122" x="IntEcology" n="Ecology" />
+		<i c="139" x="IntEntertainment" n="Entertainment" />
+		<i c="138" x="IntFinanceCorporate" n="Finance and Corporate" />
+		<i c="106" x="IntFitness" n="Fitness" />
+		<i c="142" x="IntHealthBeauty" n="Health and Beauty" />
+		<i c="108" x="IntHobbies" n="Hobbies" />
+		<i c="150" x="IntHomeAutomation" n="Home Automation" />
+		<i c="144" x="IntHouseholdProducts" n="Household Products" />
+		<i c="107" x="IntGames" n="Games" />
+		<i c="124" x="IntGovernment" n="Government" />
+		<i c="109" x="IntICQHelp" n="ICQ - Help" />
+		<i c="110" x="IntInternet" n="Internet" />
+		<i c="111" x="IntLifestyle" n="Lifestyle" />
+		<i c="145" x="IntMailOrderCatalog" n="Mail Order Catalog" />
+		<i c="143" x="IntMedia" n="Media" />
+		<i c="112" x="IntMoviesTV" n="Movies and TV" />
+		<i c="113" x="IntMusic" n="Music" />
+		<i c="126" x="IntMystics" n="Mystics" />
+		<i c="123" x="IntNewsMedia" n="News and Media" />
+		<i c="114" x="IntOutdoors" n="Outdoors" />
+		<i c="115" x="IntParenting" n="Parenting" />
+		<i c="131" x="IntParties" n="Parties" />
+		<i c="116" x="IntPetsAnimals" n="Pets and Animals" />
+		<i c="149" x="IntPublishing" n="Publishing" />
+		<i c="117" x="IntReligion" n="Religion" />
+		<i c="141" x="IntRetailStores" n="Retail Stores" />
+		<i c="118" x="IntScience" n="Science" />
+		<i c="119" x="IntSkills" n="Skills" />
+		<i c="133" x="IntSocialscience" n="Social science" />
+		<i c="129" x="IntSpace" n="Space" />
+		<i c="148" x="IntSportingAthletic" n="Sporting and Athletic" />
+		<i c="120" x="IntSports" n="Sports" />
+		<i c="127" x="IntTravel" n="Travel" />
+		<i c="121" x="IntWebDesign" n="Web Design" />
+		<i c="132" x="IntWomen" n="Women" />
+		<i c="0" x="IntNoanswer" n=" Not specified" />
+	</is>
+</r>

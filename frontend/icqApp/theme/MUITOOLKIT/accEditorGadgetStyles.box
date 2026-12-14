@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?boxely version="1.0"?>
+
+<!--
+******************************************************************************
+*
+*     File Name:    accEditorGadgetStyles.box
+*
+******************************************************************************
+*   C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+**********************************************************************
+*
+*      Copyright (c) 2004-2005 America Online, Inc.  All rights reserved.
+*      This software contains valuable confidential and proprietary
+*      information of America Online, Inc. and is subject to applicable
+*      licensing agreements.  Unauthorized reproduction, transmission or
+*      distribution of this file and its contents is a violation of
+*      applicable laws.
+*
+*            A M E R I C A   O N L I N E   C O N F I D E N T I A L
+*
+**********************************************************************
+-->
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+<!--
+********************************
+    accAolFontFamilyMenuBoxStyle
+********************************    
+-->
+<style 
+    id="accAolFontFamilyMenuBoxStyle" 
+    accStyleFor="aolFontFamilyMenuBoxStyle"
+    inherits="#accAolThemeTextToolbarControl,#accControl" 
+    orient="vertical" margin="0" padding="0">
+    <part name="container" vAlign="center" margin="0" padding="0"/>
+    <part name="menuBoxLabel" inherits="#controlText" hAlign="center" flex="1" maxWidth="95"/>
+    <part name="dropdown" margin="0 4" width="7" height="22" fill="sysColorButtonText" mask="url(#mask.smalldropmark)"/>
+</style>
+
+<!--
+********************************
+    accAolTextToolbarButtonWithDropmarkStyle
+********************************    
+-->
+<style 
+    id="accAolTextToolbarButtonWithDropmarkStyle" 
+    accStyleFor="aolTextToolbarButtonWithDropmarkStyle"
+    inherits="#accAolThemeTextToolbarControl,#accControl" 
+    orient="vertical" margin="0" padding="0">
+    
+    <part name="container" vAlign="center" margin="0" padding="0"/>
+    <part id="image" padding="0 1 0 3"/>
+    <part name="dropdown" margin="0 4" width="7" height="22" fill="sysColorButtonText" mask="url(#mask.smalldropmark)"/>
+</style>
+
+<!--
+********************************
+    accAolToolbarFontMenuBoxStyle
+********************************    
+-->
+<style 
+    id="accAolToolbarFontMenuBoxStyle" 
+    accStyleFor="aolToolbarFontMenuBoxStyle"
+    inherits="#accAolThemeTextToolbarControl,#accControl" 
+    orient="vertical" margin="0" padding="0">
+    
+    <part name="container" vAlign="center" margin="0" padding="0"/>
+    <part name="menuBoxLabel" flex="1" inherits="#controlText" hAlign="center" width="20"/>
+    <part name="dropdown" margin="0 4" width="7" height="22" fill="sysColorButtonText" mask="url(#mask.smalldropmark)"/>
+</style>
+
+<!--
+********************************
+    accAolThemeTextToolbarControl
+********************************    
+-->
+<style 
+    id="accAolThemeTextToolbarControl"
+    accStyleFor="aolThemeTextToolbarControl" 
+    vAlign="center" hAlign="center" 
+    margin="0" padding="0">
+    
+    <state name="pressed" stroke="sysColor3dShadow" strokeWidth="1" padding="1 1 1 1"/>
+    <state name="toggled" stroke="sysColor3dShadow" strokeWidth="1" padding="1 1 1 1"/>
+    
+    <attribute name="toggled" value="true">
+        <state name="hovered" strokeWidth="1" fill="sysColor3dShadow"/>
+    </attribute>
+    <attribute name="toggled" value="false">
+        <state name="hovered" strokeWidth="1" fill="sysColor3dShadow"/>
+    </attribute>
+</style>
+
+<!--
+********************************
+    accAolThemeTextToolbarPushButton
+********************************    
+-->
+<style 
+    id="accAolThemeTextToolbarPushButton"
+    accStyleFor="aolThemeTextToolbarPushButton" 
+    inherits="#accAolThemeTextToolbarControl,#accControl">
+</style>
+
+<!--
+********************************
+    accAolTextToolbarPushButtonStyle
+********************************    
+--> 
+<style 
+    id="accAolTextToolbarPushButtonStyle"
+    accStyleFor="aolTextToolbarPushButtonStyle" 
+    inherits="#accAolThemeTextToolbarControl" 
+    minWidth="22" maxWidth="22">
+</style>
+
+<!--
+********************************
+    accAolFontToolbarStyle
+********************************    
+-->
+<style 
+    id="accAolFontToolbarStyle" 
+    accStyleFor="aolFontToolbarStyle"
+    flex="1" padding="0" margin="0" 
+    fill="sysColor3dFace" stroke="none">
+    
+    <part name="insideSeparators" padding="0"/>
+    <part name="container" height="22" maxHeight="22" vAlign="stretch" flex="1" padding="0" margin="0" maxWidth="auto" overflow="hidden"/>
+    <part name="topSeparator" margin="1 0 0 0" padding="0" fill="#E2E2E2" stroke="none"/>
+    <part name="btnHideFontTools" margin="3 10 0 0"/>
+    <part name="bottomSeparator" margin="0 0 1 0" padding="0" fill="none" stroke="none" />
+</style>
+
+<!--
+********************************
+    accAolEditToolsStyle
+********************************    
+-->
+<style 
+    id="accAolEditToolsStyle" 
+    accStyleFor="aolEditToolsStyle"
+    orient="vertical" hAlign="center" 
+    padding="0" fill="sysColorWindow">
+    
+    <part name="btnHideEditTools" layer="stack" position="fixed" zIndex="3" top="1" right="4"/>
+    <part name="smileys"/>
+    <part name="horizontalRule1" width="300" margin="0 2"/>
+    <part name="horizontalRule2" width="300" margin="0 2"/>
+    <part name="fontButtons"/>
+    <part name="otherButtons"/>
+</style>
+
+
+<!--
+********************************
+    accAolEditorDropDownPopupStyle
+********************************    
+-->
+<style 
+    id="accAolEditorDropDownPopupStyle" 
+    accStyleFor="aolEditorDropDownPopupStyle"
+    position="fixed" layer="stack"
+    vAlign="middle" orient="vertical" zIndex="2000"
+    margin="0" padding="0" maxWidth="auto" maxHeight="auto" minHeight="75">
+    
+    <part name="container" vAlign="middle" fill="sysColorWindow" padding="1" 
+        margin="1 0 0 0" stroke="sysColorWindowText" strokeWidth="1" minWidth="150" hAlign="center">
+    </part>        
+</style>
+
+<!--
+********************************
+    accAolTextToolbarSpacerStyle
+********************************    
+-->
+<style 
+    id="accAolTextToolbarSpacerStyle" 
+    accStyleFor="aolTextToolbarSpacerStyle"
+    fill="url(#bmp.text.toolbarbutton.separator)" width="8">
+</style> 
+
+<!--
+********************************
+    accAolThemeTextTbPushBtn
+********************************    
+-->
+<style 
+    id="accAolThemeTextTbPushBtn" 
+    accStyleFor="aolThemeTextToolbarPushButton" 
+    inherits="#accControl,#accAolThemeTextToolbarControl">
+</style>
+
+<!--
+********************************
+    accAolTextButtonAndDropStyle
+********************************    
+-->
+<style 
+    id="accAolTextButtonAndDropStyle" 
+    accStyleFor="aolTextButtonAndDrop" 
+    inherits="#accAolThemeTextToolbarControl,#accControl"    
+    orient="horizontal" padding="0 3" margin="0">
+    
+    <part id="textSample" margin="0 0 3 0"/>
+    <part id="divider" fill="none" margin="0 2 0 2" width="1">
+        <state name="hovered" fill="url(#bmp.text.toolbarbutton.dropSeparatorHovered)"/>
+    </part>
+    
+    <part name="dropdown" margin="0 4" width="7" height="22" fill="sysColorButtonText" mask="url(#mask.smalldropmark)"/>
+    <part id="colorSampleLayered" layer="above" position="fixed" zIndex="3">
+        <attribute name="solidFill" value="true" left="2" right="2" bottom="6" top="6"/>
+        <attribute name="solidFill" value="false" left="3" right="2" bottom="4" height="3"/>
+    </part>
+</style>
+
+<!--
+********************************
+    accAolSmileyButtonMenuStyle
+********************************    
+-->
+<style 
+    id="accAolSmileyButtonMenuStyle" 
+    accStyleFor="aolSmileyButtonMenuStyle"
+    inherits="#accAolThemeTextToolbarControl,#accControl" 
+    orient="vertical" margin="0" padding="0">
+    
+    <part name="container" vAlign="center" margin="0" padding="0"/>
+    <part id="image" padding="0 1 0 3"/>
+    <part name="dropdown" margin="0 4" width="7" height="22" fill="sysColorButtonText" mask="url(#mask.smalldropmark)"/>
+</style>
+
+
+
+</library>

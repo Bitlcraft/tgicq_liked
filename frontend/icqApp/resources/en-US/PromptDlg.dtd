@@ -1,0 +1,4 @@
+<!ENTITY PromptDlg.SuppressNotification "Do not show this message again">
+<!ENTITY PromptDlg.SuppressQuestion "Do not ask me this question again">
+<!ENTITY PromptDlg.SuppressWarning "Do not show this warning again">
+<!ENTITY PromptDlg.Suppress_accessKey "D">

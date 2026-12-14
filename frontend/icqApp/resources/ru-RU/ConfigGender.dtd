@@ -1,0 +1,7 @@
+<!ENTITY 2 "Мужской">
+<!ENTITY 1 "Женский">		
+<!ENTITY 0 "Нет">				
+	
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigGender.dtd">
+%englishFallbackDTD;

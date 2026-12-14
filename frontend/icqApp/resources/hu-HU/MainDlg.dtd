@@ -1,0 +1,91 @@
+<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Fomenü">
+	<!ENTITY mainMenu.Main_accessKey "F">
+
+	<!ENTITY mainMenu.main.MyDetails "Profil szerkesztése">
+	<!ENTITY mainMenu.main.ViewMyDetails "Profil megtekintése">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "P">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Avatar módosítása">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "A">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Állapot módosítása">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "t">
+
+	<!ENTITY mainMenu.main.Options "Beállítások">
+    <!ENTITY mainMenu.main.Options_accessKey "B">
+
+<!ENTITY mainMenu.main.Customize "Az ICQ testreszabása">
+  <!ENTITY mainMenu.main.Customize_accessKey "z">
+
+<!ENTITY mainMenu.main.Dock "Az ICQ dokkolása">
+  <!ENTITY mainMenu.main.Dock_accessKey "Q">
+
+		<!ENTITY mainMenu.main.DockLeft "Balra">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "l">
+
+		<!ENTITY mainMenu.main.DockRight "Jobbra">
+      <!ENTITY mainMenu.main.DockRight_accessKey "J">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Üdvözlooldal">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "o">
+
+	<!ENTITY mainMenu.Help "Súgó">
+		<!ENTITY mainMenu.Help_accessKey "S">
+		<!ENTITY mainMenu.help.IcqHelp "Az ICQ súgója">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "g">
+		<!ENTITY mainMenu.help.AboutIcq "Az ICQ névjegye">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "y">
+
+	<!ENTITY mainMenu.main.SwitchUser "Fiókváltás">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "v">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Kilépés">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "K">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Kijelentkezés: &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "i">
+
+	<!ENTITY mainMenu.Contacts "Partnerek">
+  	<!ENTITY mainMenu.Contacts_accessKey "P">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Partnerek felvétele">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Ismeros meghívása az ICQ-ba">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "I">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Partnerek importálása/exportálása">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "x">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Importálás fájlból">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "f">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Exportálás fájlba">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "j">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Csoportok rendezése">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "C">
+
+	<!ENTITY mainMenu.contacts.History "Elozmények megtekintése">
+    <!ENTITY mainMenu.contacts.History_accessKey "y">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "Kijelentkezés">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "t">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "Legalább egy csoportnak lennie kell a partnerlistában. Tipp - a Partnerek menüt használva elrejtheted a csoportokat.">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Adatok elrejtése (Alt+A)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "A">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Adatok megjelenítése (Alt+D)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "d">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

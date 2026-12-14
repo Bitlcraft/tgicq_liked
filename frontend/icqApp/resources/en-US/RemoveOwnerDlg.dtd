@@ -1,0 +1,21 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Remove an account">
+
+<!ENTITY removeOwnerDlg.basicRemove "Simple Removal:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Remove the account from the sign-in accounts list.">
+<!ENTITY removeOwnerDlg.fullRemove "Full Removal:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Remove any recollection of the account from this computer.">
+<!ENTITY removeOwnerDlg.passwordLabel "Account Password:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Type the account password">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Cancel (Alt+C)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "C">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Verifying password...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Account could not be removed">
+<!ENTITY RemoveOwnerDlg.Header	  "Remove">
+<!ENTITY RemoveOwnerDlg.Header_2  "from this computer:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Please type a password">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Invalid password">

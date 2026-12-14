@@ -1,0 +1,7 @@
+<!ENTITY PromptDlg.SuppressNotification "Älä näytä tätä viestiä uudelleen">
+<!ENTITY PromptDlg.SuppressQuestion "Älä kysy minulta tätä kysymystä uudelleen">
+<!ENTITY PromptDlg.SuppressWarning "Älä näytä tätä varoitusta uudelleen">
+<!ENTITY PromptDlg.Suppress_accessKey "l">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

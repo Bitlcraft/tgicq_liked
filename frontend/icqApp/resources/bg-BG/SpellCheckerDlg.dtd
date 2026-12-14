@@ -1,0 +1,16 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Правописна проверка на ICQ">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Не е в речника">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Промени  на:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Предложения:">
+<!ENTITY SpellCheckerDlg.Close					"Затвори">
+<!ENTITY SpellCheckerDlg.Help					"Помощ">
+<!ENTITY SpellCheckerDlg.Ignore					"Игнорирай">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Игнорирай всички">
+<!ENTITY SpellCheckerDlg.Change					"Промени ">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Промени всички">
+<!ENTITY SpellCheckerDlg.Add					"Добави">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Няма намерени правописни грешки.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

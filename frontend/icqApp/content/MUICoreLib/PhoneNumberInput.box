@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?boxely version="1.0"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/CountryCombo.box"?>	
+<?import href="box://icqApp/theme/MUICoreLib/PhoneNumberInput.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		Phone Adding / Editing gadget
+	****************************************************************************  -->
+	
+   <gadget id="icqPhoneTypeCombo" type="control">
+        <attributes cursorMode="wrap" blockEvents="false" popup="_child" accRole="buttonMenu" selectableMode="item" icon="" />
+        <parts>
+			<box:hbox id="iconBox">
+	            <box:image id="icon" inherits="src=icon">
+					<box:binding elementSource="_gadget" targetProperty="tooltip" path="toolTipText" method="oneWay"/>
+				</box:image>
+			</box:hbox>
+            <box:box id="dropmark" ornament="true"/>
+            <box:box id="preLightLayer" inherits="focused,defaultButton" ornament="true"/>
+            <box:menuPopup showNoActivate="true" style="preLightLayer"> 
+				<box:content/>
+			</box:menuPopup>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" keyCode="SPACE" action="toolkit:Pop"/>
+        </behavior>
+    </gadget>    
+
+
+    <gadget id="icqPhoneNumberInput" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+        <attributes blockEvents="false" PhoneTypeOnly="false" networkAndNumber="" IsDefault="false"/>
+        <parts>
+		<box:hbox style="icqPhoneNumberInput">
+			<box:icqPhoneTypeCombo inherits="tooltip=toolTipText" id="PhoneTypeCombo" >
+				<box:aolMenuItem id="MobileItem" label="&detailsDlg.Mobile;" icon="#image.PhoneType.Mobile" style="sGlbMaxWidth_90"/>
+				<box:aolMenuItem id="HomeItem" label="&detailsDlg.Home;" icon="#image.PhoneType.Home" style="sGlbMaxWidth_90" />
+        <box:aolMenuItem id="WorkItem" label="&detailsDlg.Work;" icon="#image.PhoneType.Work" style="sGlbMaxWidth_90"/>
+				<box:aolMenuItem id="OtherItem" label="&detailsDlg.Other;" icon="#image.PhoneType.Other" style="sGlbMaxWidth_90"/>
+				<box:aolMenuItem collapsed="true" id="DefaultItem" label="&detailsDlg.Default;" icon="#image.PhoneType.Default" style="sGlbMaxWidth_90"/>
+        <box:aolMenuItem collapsed="true" id="MobileItemDef" label="" icon="#image.PhoneType.Mobile_Def" />
+				<box:aolMenuItem collapsed="true" id="HomeItemDef" label="" icon="#image.PhoneType.Home_Def" />
+				<box:aolMenuItem collapsed="true" id="WorkItemDef" label="" icon="#image.PhoneType.Work_Def" />
+				<box:aolMenuItem collapsed="true" id="OtherItemDef" label="" icon="#image.PhoneType.Other_Def" />
+			</box:icqPhoneTypeCombo>    
+																							
+			<box:icqCountryPhoneCombo id="countries" inherits="collapsed=PhoneTypeOnly" listheight="250" style="countries" on:command="gadget:OnCountrySelected();" >
+				<box:binding elementSource="_gadget" targetProperty="selectedKey" path="countryCode" method="twoWay" />
+			</box:icqCountryPhoneCombo>																				
+
+			<box:hbox style="inputNumberBox">
+				<box:aolInput id="number" inherits="collapsed=PhoneTypeOnly" filter="toolkit:numeric" style="inputNumber" maxlength="11" on:modified="gadget:OnNumberModified();">
+					<box:binding elementSource="_gadget" targetProperty="value" path="NetworkAndNumber" method="twoWay" />				
+				</box:aolInput>
+			</box:hbox>									
+		</box:hbox>		
+        </parts>
+
+	<behavior>
+		<reaction event="initialized" action="gadget:OnInitialized();" />
+		<reaction event="focus" action="gadget:OnFocus();" />
+	</behavior>
+    </gadget>			
+    
+</library>

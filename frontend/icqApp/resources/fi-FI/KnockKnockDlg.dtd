@@ -1,0 +1,12 @@
+﻿<!ENTITY KnockKnockController.Title "Viesti">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (ei luettelossasi) lähetti sinulle viestin.">
+<!ENTITY KnockKnockController.Accepted "Viesti lähettäjältä &#37;s luettiin.">
+
+<!ENTITY KnockKnockController.Accept "Luettu">
+<!ENTITY KnockKnockController.Reject "Hylkää">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,18 @@
+﻿<!ENTITY perContactPrefDlg.title									"Állítsd be partnerenként">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Engedélyezés">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Letiltás">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Előzmények mentése">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Ne mentse az előzményeket">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Automatikus elfogadás">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Ne fogadja el automatikusan">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Értesítés megjelenítése">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Ne jelenjen meg értesítés">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Értesítés megjelenítése">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Ne jelenjen meg értesítés">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

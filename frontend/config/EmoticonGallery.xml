@@ -1,0 +1,11 @@
+<gallery>
+	<galleryName>
+		<text language="en-us">ICQ 6.0 gallery (animated)</text>
+	</galleryName>
+	
+	<emoticonSetList>
+		<emoticonSet id="hex:30696371536d696c65795365743033"/>
+		<emoticonSet id="hex:30696371536d696c65795365743034"/>
+	</emoticonSetList>
+	<previewIcon path="box://icqApp/theme/images/Common/IcqIcons/SpecificIcons/Emoticons/icq6-preview-emoticon.png"/>
+</gallery>

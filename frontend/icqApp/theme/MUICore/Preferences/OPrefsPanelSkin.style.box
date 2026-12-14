@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelPrivacy.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+
+
+    <bitmap id="image.Sound-btn" src="../../images/Preferences/small-btn.png"/>	
+    <bitmap id="image.Sound-btn-ov" src="../../images/Preferences/small-btn-over.png"/>
+    <bitmap id="image.Sound-btn-pr" src="../../images/Preferences/small-btn-press.png"/>
+    <bitmap id="image.Sound-btn-fo" src="../../images/Preferences/small-btn-focus.png"/>
+		
+	<style id="OPskinPanelLabel" tag="OPskinPanelLabel" inherits="#aolLabelStyle" maxWidth="150" minWidth="150" width="150" crop="right"/>
+	<style id="OPskinPanelCombo" tag="OPskinPanelCombo" inherits="#aolCombobox" paddingLeft="10" marginRight="30" maxWidth="80" />
+	<style id="sRestartWarningLabel" tag="sRestartWarningLabel" maxWidth="300" crop="right" inherits="#aolLabelStyle" textColor="red" padding="0 0 5 25" />
+	
+	<style id="icqSoundCell" tag="icqSoundCell">
+		<part name="idCheckBox" maxWidth="302" width="302" overflow="hidden" />
+	</style>
+	
+	<style id="sBtnIcon" maxWidth="17" maxHeight="16">
+		<part name="label" fill="url(#image.Sound-btn)">
+			<state name="hovered" fill="url(#image.Sound-btn-ov)"/>
+			<state name="pressed" fill="url(#image.Sound-btn-pr)"/>
+      <state name="focused" fill="url(#image.Sound-btn-fo)">
+        <state name="pressed" fill="url(#image.Sound-btn-pr)"/>
+      </state>
+      <state name="disabled" colorScaleA="90" strokeWidth="2" />
+		</part>
+	</style>
+
+  <style id="soundBordered" inherits="#basicBox"
+         margin="0"
+         padding="5"
+         fill="url(#brush.icq_input_normal)"/>	
+		 
+    <style id="icqOPrefsPanelSkin" tag="icqOPrefsPanelSkin">
+		<part name="sOPrefsPanelSkinMainContainer" flex="1" maxWidth="380" />
+		<part name="idSelectSkin" inherits="#OPskinPanelLabel"/>    
+		<part name="idSkinsCombo"  inherits="#OPskinPanelCombo" />
+		<part name="idSelectLanguage" inherits="#OPskinPanelLabel" />
+		<part name="idLanguagesCombo" inherits="#OPskinPanelCombo" />
+		<part name="idSelectSoundMode" inherits="#OPskinPanelLabel" />
+		<part name="idSoundModesCombo" inherits="#OPskinPanelCombo" />
+		<part name="idSelectSound" inherits="#OPskinPanelLabel" />
+		<part name="idSoundsCombo" inherits="#OPskinPanelCombo" />
+		<part name="idSoundList" inherits="#soundBordered" width="358" maxWidth="358" maxHeight="125" height="125" overflow="scroll" marginBottom="8" marginTop="20"/>
+		<part name="idSoundListVBox" overflow="scroll" />
+	</style>
+
+   
+	<style id="mainTweakMyIcqWindow" vAlign="center" hAlign="start"/>
+
+	<style id="mainTweakMyIcqTextBox" vAlign="center"/>
+
+	<style id="mainTweakMyIcqPackages" paddingTop="3"/>
+
+	<style id="tweakComboBoxMargin" marginLeft="10">
+		<part name="label" stroke="none" maxWidth="50" minWidth="50" width="50" />
+	</style>
+  
+</library>

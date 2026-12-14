@@ -1,0 +1,19 @@
+<!ENTITY perContactPrefDlg.title									"Nastaviť pre jednotlivé kontakty">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Povoliť">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Zakázať">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Uložiť históriu">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Neukladať históriu">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Automaticky prijať">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Neprijímať automaticky">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Zobraziť oznámenie">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Nezobrazovať oznámenie">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Zobraziť oznámenie">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Nezobrazovať oznámenie">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

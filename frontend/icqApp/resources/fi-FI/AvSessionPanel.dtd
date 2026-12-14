@@ -1,0 +1,57 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Soita puhelu (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "g">
+<!ENTITY AvSessionPanel.Redial_tooltip "Valitse uudelleen (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Laita puhelu odottamaan (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Ota puhelu odottamasta (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Katkaise puhelu (Alt+P)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "p">
+<!ENTITY AvSessionPanel.Accept_tooltip "Vastaa puheluun (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Hylkää puhelu (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Vaihda odottavaan puheluun (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Peruuta puhelu (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Mykistä mikrofoni (Alt+Y)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "y">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Mykistä kaiuttimet (Alt+K)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "k">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Poista mikrofonin mykistys (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Poista kaiuttimien mykistys (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Säädä ääntä (Alt+D)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "d">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Videokameraa ei ole kytketty tai se ei toimi oikein">
+
+<!ENTITY AvSessionPanel.Record "Tallenna ">
+<!ENTITY AvSessionPanel.MuteMic "Mykistä">
+<!ENTITY AvSessionPanel.MuteSpeaker "Mykistä">
+
+<!ENTITY AvSessionPanel.CallInitiated "Soittaa...">
+<!ENTITY AvSessionPanel.CallReceived "Tuleva puhelu ">
+<!ENTITY AvSessionPanel.CallWaiting "Puhelu odottaa">
+<!ENTITY AvSessionPanel.CallConnecting "Yhdistetään...">
+<!ENTITY AvSessionPanel.CallRejected "Puhelu hylätty">
+<!ENTITY AvSessionPanel.CallCanceled "Puhelu peruttu">
+<!ENTITY AvSessionPanel.CallTimeout "Puheluun ei vastattu">
+<!ENTITY AvSessionPanel.CallBusy "Käyttäjä on varattu">
+<!ENTITY AvSessionPanel.CallMissed "Puhelu jäänyt vastaamatta">
+<!ENTITY AvSessionPanel.CallFailed "Puhelu epäonnistui">
+<!ENTITY AvSessionPanel.CallConnected "Yhdistetty">
+<!ENTITY AvSessionPanel.CallDisconnected "Puhelu loppu">
+<!ENTITY AvSessionPanel.CallPaused "Puhelu odottamassa">
+
+<!ENTITY AvSessionPanel.CallDuration "Puhuu: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s on odottanut pitkän aikaa. Haluatko lopettaa tämän puhelun?">
+<!ENTITY AvSessionPanel.VideoDevices "Valitse kamera">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Katso profiilia">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "f">
+<!ENTITY AvSessionPartyMenu.Mute "Mykistä">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "i">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Tallenna ruutu">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Videon asetukset">
+<!ENTITY AvSessionPartyMenu.FullScreen "Koko näyttö">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,160 @@
+<!-- ICQ6 User Search Dialog gadgets box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/HistorySearchDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/listGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/behaviors.box"?>
+<?import href="box://icqApp/theme/MUICore/HistorySearchDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+    
+	<gadget id="icqMSCalendar" type="control" s:width="200" s:height="200" >
+		<attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="false" />
+        <parts>
+			<box:object progid="MSCAL.Calendar" id="idTheCal" s:width="200" s:height="200" windowless="true" />
+		</parts>
+	</gadget>
+	
+	<gadget id="icqMSCalendarPopup" type="control">
+		<parts>
+			<box:comboPopup collapsed="true" >
+				<box:icqMSCalendar id="calendar" />
+				<box:aolButton label="test" />
+			</box:comboPopup>	
+		</parts>
+	</gadget>
+    
+    <gadget id="icqHistoryCalendarCombo" type="control" >
+		<attributes blockEvents="false" popup="_child" />
+		<parts>
+			<box:aolImageButton id="idPushButton" />
+			<box:comboPopup collapsed="true" id="thePopup" />
+		</parts>
+    </gadget>
+    	
+    <gadget id="imageCell">
+        <attributes focusMode="ignore"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon, tooltip"/>
+        </parts>
+        <behavior>
+            <reaction event="mouseOver" action="OnMouseOver();"/>
+            <reaction event="mouseOut" action="OnMouseOut();"/>
+        </behavior>
+    </gadget>
+	  
+	<gadget id="icqHistoryGrid" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" accRole="list"  rightMouseMode="cursor"/>
+		<parts>
+			<box:hbox id="idResultsSelectContainer" style="sIdResultsSelectContainer">
+				<box:aolListBox id="idResultsSelect" view="datagrid" style="sListBox" on:doubleClick="gadget:OnRowDoubleClicked();" on:click="gadget:OnRowClicked();" on:select="gadget:OnSelectedIndexChanged();" selectMode="multiple">
+					<box:columns id="idColumns" header="true" s:maxWidth="auto" >
+						<box:aolColumn id="idColumnMsgType" style="sHisGridColumn" Tooltip="&HistorySearchDlg.Columns.MsgType;" name="" s:minWidth="30" s:maxWidth="50" s:width="30" on:command="gadget:OnSortGrid('sortByMsgType')" />
+						<box:aolColumn id="idColumnMsgDirection" style="sHisGridColumn" Tooltip="&HistorySearchDlg.Columns.MsgDirection;" name="" s:minWidth="30" s:maxWidth="50" s:width="30" on:command="gadget:OnSortGrid('sortByMsgDirection')" />
+		                <box:aolColumn id="idColumnFromTo" style="sHisGridColumn" Tooltip="&HistorySearchDlg.Columns.FromTo;" name="&HistorySearchDlg.Columns.FromTo;" s:minWidth="50" s:width="60" on:command="gadget:OnSortGrid('sortByFromTo')" />
+		                <box:aolColumn id="idColumnDateTime" style="sHisGridColumn" Tooltip="&HistorySearchDlg.Columns.DateTime;" name="&HistorySearchDlg.Columns.DateTime;" s:minWidth="55" s:width="115" sortIcon="ascending" on:command="gadget:OnSortGrid('sortByDateTime')" />
+		                <box:aolColumn id="idColumnPreview" style="sHisGridColumn" Tooltip="&HistorySearchDlg.Columns.Preview;" name="&HistorySearchDlg.Columns.Preview;" s:minWidth="100" s:flex="1" on:command="gadget:OnSortGrid('sortByPreview')" />
+					</box:columns>
+					
+					<box:rows id="idRows">
+						<box:binding collectionSource="_DataSource" targetProperty="content" method="oneWay" replication="lazy">
+							<box:template>
+								<box:aolListItem style="rowContainer" blockEvents="false" msgId="{msgId}" >
+									<box:imageCell icon="{msgType}" tooltip="{typeTooltip}" />
+									<box:imageCell icon="{msgDirection}"  />
+									<box:aolCell id="idCellFromTo" value="{fromTo}" style="sHisGridFromTo" tooltip="{openTooltip}" />
+									<box:aolCell value="{dateTime}" style="sHisGridDateTime" />
+									<box:aolCell value="{msgPreview}" style="sHisGridMsgPreview" s:flex="1"/>
+								</box:aolListItem>																		
+							</box:template>
+						</box:binding>
+					</box:rows>
+				</box:aolListBox>
+			</box:hbox>
+		</parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="gadget:OnRowDoubleClicked();" />
+            <reaction event="keyPress" keyCode="DELETE" action="gaget:OnDeleteSelection();" />
+        </behavior>
+	</gadget>	
+		
+    <gadget id="icqListItem" type="control">
+        <attributes focusMode="defer" selectableMode="item" engaged="true" blockEvents="false" accRole="listItem"/>
+    </gadget>
+		
+    <gadget id="icqCell" type="text">
+        <attributes focusMode="ignore" autoTooltip="aolCell" accRole="staticText" tooltipAlign="overlap"/>
+    </gadget>
+	
+    <gadget id="icqTextAndTwistyButton" type="control" style="icqSearchTwistyStyle">
+        <attributes accRole="pushButton"/>
+        <parts>
+			<box:hbox id="labelBox">
+            <box:aolLabel id="lbl1" inherits="value=label,disabled,$fontBold=fontBold,$fontSize=fontSize,$fontFamily=fontFamily,$textColor=textColor,plainText">
+                <box:binding elementSource="_gadget" targetProperty="$flex" path="$flex"/>
+                <box:binding elementSource="_gadget" targetProperty="$crop" path="$crop"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="twoWay" />
+            </box:aolLabel>
+            <box:aolLabel id="lbl2" inherits="value=toggledLabel,disabled,$fontBold=fontBold,$fontSize=fontSize,$fontFamily=fontFamily,$textColor=textColor,plainText">
+                <box:binding elementSource="_gadget" targetProperty="$flex" path="$flex"/>
+                <box:binding elementSource="_gadget" targetProperty="$crop" path="$crop"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="twoWay" sourceTransformer="toolkit:not"/>
+            </box:aolLabel>
+            <box:image id="img1" src="#image.common.arrow-up">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="oneway" />
+            </box:image>
+            <box:image id="img2" src="#image.common.arrow-down">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="oneway" sourceTransformer="toolkit:not"/>
+            </box:image>
+            </box:hbox >
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+    
+    <gadget id="icqHistoryDateCombos" type="box" language="nativeObject" code="MNObjFactory.createInstance" >
+		<attributes day="3" month="5" year="2003" />
+		<parts>
+			<box:hbox>
+				<box:aolCombobox id="idDayCombo" listHeight="150">
+					<box:aolMenuItem label=" " />
+					<box:aolMenuItem label="1" /><box:aolMenuItem label="2" /><box:aolMenuItem label="3" />
+					<box:aolMenuItem label="4" /><box:aolMenuItem label="5" /><box:aolMenuItem label="6" />
+					<box:aolMenuItem label="7" /><box:aolMenuItem label="8" /><box:aolMenuItem label="9" />
+					<box:aolMenuItem label="10" /><box:aolMenuItem label="11" /><box:aolMenuItem label="12" />
+					<box:aolMenuItem label="13" /><box:aolMenuItem label="14" /><box:aolMenuItem label="15" />
+					<box:aolMenuItem label="16" /><box:aolMenuItem label="17" /><box:aolMenuItem label="18" />
+					<box:aolMenuItem label="19" /><box:aolMenuItem label="20" /><box:aolMenuItem label="21" />
+					<box:aolMenuItem label="22" /><box:aolMenuItem label="23" /><box:aolMenuItem label="24" />
+					<box:aolMenuItem label="25" /><box:aolMenuItem label="26" /><box:aolMenuItem label="27" />
+					<box:aolMenuItem label="28" /><box:aolMenuItem label="29" /><box:aolMenuItem label="30" />
+					<box:aolMenuItem label="31" />
+					<box:binding elementSource="_gadget" path="day" targetProperty="value" method="twoWay" />
+				</box:aolCombobox>
+				<box:icqConfigDataCombo id="idMonthCombo" dataFile="Months" keyField="Code" sortitems="false" valueField="Description" listHeight="150">
+					<box:binding elementSource="_gadget" path="month" targetProperty="selectedKey" method="twoWay" />
+				</box:icqConfigDataCombo>
+				<box:aolCombobox id="idYearCombo" listHeight="150">
+					<box:aolMenuItem label=" " />
+					<box:aolMenuItem label="1995" /><box:aolMenuItem label="1996" /><box:aolMenuItem label="1997" />
+					<box:aolMenuItem label="1998" /><box:aolMenuItem label="1999" /><box:aolMenuItem label="2000" />
+					<box:aolMenuItem label="2001" /><box:aolMenuItem label="2002" /><box:aolMenuItem label="2003" />
+					<box:aolMenuItem label="2004" /><box:aolMenuItem label="2005" /><box:aolMenuItem label="2006" />
+					<box:aolMenuItem label="2007" /><box:aolMenuItem label="2008" /><box:aolMenuItem label="2009" />
+					<box:aolMenuItem label="2010" /><box:aolMenuItem label="2011" /><box:aolMenuItem label="2012" />
+					<box:aolMenuItem label="2013" /><box:aolMenuItem label="2014" /><box:aolMenuItem label="2015" />
+					<box:aolMenuItem label="2016" /><box:aolMenuItem label="2017" /><box:aolMenuItem label="2018" />
+					<box:aolMenuItem label="2019" /><box:aolMenuItem label="2020" /><box:aolMenuItem label="2021" />
+					<box:aolMenuItem label="2022" /><box:aolMenuItem label="2023" /><box:aolMenuItem label="2024" />
+					<box:aolMenuItem label="2025" />				
+					<box:binding elementSource="_gadget" path="year" targetProperty="value" method="twoWay" />
+				</box:aolCombobox>
+			</box:hbox>
+		</parts>
+    </gadget>
+	
+</library>	
+

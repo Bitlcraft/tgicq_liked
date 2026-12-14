@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "Az ICQ megnyitása">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "Q">
+<!ENTITY trayPopupMenu.minimize "Minimalizálás">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Bejelentkezés">
+  <!ENTITY trayPopupMenu.signIn_accessKey "B">
+<!ENTITY trayPopupMenu.signOut "Kijelentkezés">
+  <!ENTITY trayPopupMenu.signOut_accessKey "K">
+<!ENTITY trayPopupMenu.exit "Kilépés">
+<!ENTITY trayPopupMenu.open "Megnyitás">
+<!ENTITY trayPopupMenu.accept "Elfogadás">
+<!ENTITY trayPopupMenu.decline "Elutasítás">
+<!ENTITY trayPopupMenu.openAll "Az összes megnyitása">
+<!ENTITY trayPopupMenu.discard "Eldobás">
+<!ENTITY trayPopupMenu.discardAll "Az összes eldobása">
+<!ENTITY TrayIcon.OpenMessage "Üzenet megnyitása">
+<!ENTITY TrayIcon.DiscardMessage "Üzenet eldobása">
+<!ENTITY trayPopupMenu.statusMenu "Állapot módosítása">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "d">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Olvasatlan üzenet">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d olvasatlan üzenet">
+
+<!ENTITY TrayIcon.LoginTooltip "Bejelentkezés az ICQ-ba">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - On-line">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Nem vagyok a gépnél">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Elfoglalt">
+<!ENTITY TrayIcon.NaTooltip "ICQ - Nem elérheto">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Kövess">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s küldött valamit">
+<!ENTITY TrayIcon.ConnectingTooltip "Bejelentkezés...">
+<!ENTITY TrayIcon.StandbyTooltip "Készenléti állapotba váltás...">
+<!ENTITY TrayIcon.WaitingTooltip "Újracsatlakozás...">
+<!ENTITY TrayIcon.BirthdayTooltip "&#37;s partnerednek születésnapja van">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Kapcsolódás elrejtése">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

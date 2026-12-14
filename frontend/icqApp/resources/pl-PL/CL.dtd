@@ -1,0 +1,34 @@
+﻿<!ENTITY CLItemGroup.OpenGroup "Rozwiń grupę">
+<!ENTITY CLItemGroup.CloseGroup "Zwiń grupę">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Wprowadzona nazwa grupy jest niepoprawna.">
+<!ENTITY GroupNameError.TooLong "Wprowadzona nazwa grupy jest zbyt długa.">
+<!ENTITY GroupNameError.Exists "Grupa o takiej nazwie już istnieje.">
+<!ENTITY Group.InitialNewName "Nowa grupa">
+<!ENTITY Group.InitialNewNameNextTemplate "Nowa grupa &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Wprowadzona nazwa wyświetlana jest niepoprawna.">
+<!ENTITY UserDisplayNameError.TooLong "Wprowadzona nazwa wyświetlana jest zbyt długa.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Kliknij tutaj, aby wyszukać i dodać kontakty">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Niektórzy użytkownicy są offline; kliknij tutaj, aby ich wyświetlić">
+<!ENTITY EmptyCLBox.GoOnline				"Nie masz połączenia z ICQ. Kliknij tutaj, aby się zalogować">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "Użytkownik &#37;s został dodany do listy zablokowanych">
+<!ENTITY IgnoreList.AddUserFailed "Nie powiodło się dodawanie użytkownika &#37;s do listy zablokowanych">
+<!ENTITY IgnoreList.RemoveUserSucceeded "Użytkownik &#37;s został usunięty z listy zablokowanych">
+<!ENTITY IgnoreList.RemoveUserFailed "Nie powiodło się usuwanie użytkownika &#37;s z listy zablokowanych">
+
+<!ENTITY InvisibleList.AddUserSucceeded "Użytkownik &#37;s został dodany do listy niewidocznych">
+<!ENTITY InvisibleList.AddUserFailed "Nie powiodło się dodawanie użytkownika &#37;s do listy niewidocznych">
+<!ENTITY InvisibleList.RemoveUserSucceeded "Użytkownik &#37;s został usunięty z listy niewidocznych">
+<!ENTITY InvisibleList.RemoveUserFailed "Nie powiodło się usuwanie użytkownika &#37;s z listy niewidocznych">
+
+<!ENTITY VisibleList.AddUserSucceeded "Użytkownik &#37;s został dodany do listy widocznych">
+<!ENTITY VisibleList.AddUserFailed "Nie powiodło się dodawanie użytkownika &#37;s do listy widocznych">
+<!ENTITY VisibleList.RemoveUserSucceeded "Użytkownik &#37;s został usunięty z listy widocznych">
+<!ENTITY VisibleList.RemoveUserFailed "Nie powiodło się usuwanie użytkownika &#37;s z listy widocznych">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

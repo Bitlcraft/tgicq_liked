@@ -1,0 +1,7 @@
+<!-- Xtra Host Dialog Strings -->
+
+<!ENTITY XtraDlg.XtraLoadFail "Pri otváraní doplnku Xtra sa vyskytol problém. Opakujte akciu neskôr.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraDlg.dtd">
+%englishFallbackDTD;

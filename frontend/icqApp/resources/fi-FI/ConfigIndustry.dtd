@@ -1,0 +1,22 @@
+﻿<!ENTITY  2 "Maanviljely">
+<!ENTITY  3 "Taide">
+<!ENTITY  4 "Rakennus">
+<!ENTITY  5 "Kulutustavarat">
+<!ENTITY  6 "Yrityspalvelut">
+<!ENTITY  7 "Koulutus">
+<!ENTITY  8 "Rahoitus">
+<!ENTITY  9 "Valtio">
+<!ENTITY  10 "Korkea teknologia">
+<!ENTITY  11 "Laki">
+<!ENTITY  12 "Tuotanto">
+<!ENTITY  13 "Media">
+<!ENTITY  14 "Lääketiede ja terveydenhoito">
+<!ENTITY  15 "Hyväntekeväisyysjärjestön johto">
+<!ENTITY  16 "Virkistys, matkailu ja vapaa-aika">
+<!ENTITY  17 "Palveluala">
+<!ENTITY  18 "Kuljetus">
+<!ENTITY  19 "Muu">				
+<!ENTITY  0 " Määrittämätön">					
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

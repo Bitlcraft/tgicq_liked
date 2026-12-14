@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	<!-- Shows user status and nickname, handles user status and display name change events -->
+	<gadget id="icqUserStatus" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes hideName="false" hideBlinker="true" eventIcon="#image.Status.Transparent" screenName="" isVisible="true"/>
+		<parts>
+			<box:box id="idStatusBox">
+				<box:image id="imageBase" s:top="0" s:position="fixed" inherits="src=baseIcon"/>
+				<box:image id="imageOverlay" s:top="0" s:position="fixed" inherits="src=overlayIcon"/>
+				<box:image id="imageVisibility" src="#image.Visibility.Overlay.Invisible" s:top="0" s:position="fixed" inherits="hidden=isVisible"/>
+			</box:box>
+			<box:image id="imageEvent" s:position="fixed" s:top="0" inherits="src=eventIcon"/>
+		
+			<box:aolLabel id="lblNickname" inherits="value=name,tooltip=name,collapsed=hideName,$fontFamily,$fontSize,fontBold,$fontName,chatDevil"
+				s:marginLeft="18"/>
+		</parts>
+		<behavior>
+			<box:reaction event="attributeSet" attributeName="hideBlinker" action="gadget:OnHideBlinkerChanged();" />
+			<box:reaction event="attributeSet" attributeName="screenName"  action="gadget:OnScreenNameChanged();" />
+		</behavior>
+	</gadget>
+</library>

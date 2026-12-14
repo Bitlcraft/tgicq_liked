@@ -1,0 +1,14 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "Telefónna služba ICQ nie je zatiaľ vo vašej krajine k dispozícii.">
+<!ENTITY AvServiceController.ProviderLabelFormat "Pomocou &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Stav účtu: &#37;0,2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Žiadosť na účet zlyhala.">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Kúpiť kredit">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Podrobnosti o účte">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "História volaní">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Predvoľby">
+<!ENTITY AvServiceAccountBar.menuItem.About "O telefónnej službe ICQ">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

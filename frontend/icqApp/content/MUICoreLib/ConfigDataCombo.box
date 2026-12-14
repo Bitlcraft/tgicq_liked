@@ -1,0 +1,46 @@
+
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/listPack/listGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/listGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+			 
+	<!-- ****************************************************************************
+		ConfigFile-bound combo gadget
+		
+		attributes:
+			dataFile		: name of config file associated with combo (NOT full path)
+							  e.g "countries"
+							  
+			keyField		: name of config record field with item key ("Code" assumed)
+			valueField		: name of config record field with item value ("Description" assumed)
+			selectedKey		: key of currently selected item (read/write)
+			selectedIndex	: index of currently selected item (read/write)
+			sortItems		: boolean
+						 
+	****************************************************************************  -->
+    <gadget id="icqConfigDataCombo" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" keyField="Code" valueField="Description" sortItems="true"/>
+		<parts>
+			<box:aolComboBox id="combo" inherits="listHeight,maxWidthLabel,dropdownColor" s:flex="1" on:command="gadget:OnComboSelection();">
+				<box:binding elementSource="_self" targetProperty="tooltip" path="label" method="oneWay"/>
+				<box:binding collectionSource="_DataSource" method="oneWay" replication="full">
+					<box:template>
+						<box:aolMenuItem id="icqConfigCombo" label="{value}"/>
+					</box:template>
+				</box:binding>			
+			</box:aolComboBox>
+		</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="selectedIndex" action="gadget:OnSelectedIndexChanged();" />
+            <reaction event="attributeSet" attributeName="selectedKey" action="gadget:OnSelectedKeyChanged();" />
+		</behavior>
+	</gadget>
+		
+</library>
+

@@ -1,0 +1,10 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "מחק איש קשר">
+<!ENTITY DeleteUserDlg.Message "האם אתה בטוח שברצונך למחוק את &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "העבר את &#37;s לרשימת ההתעלמות שלך">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "ע">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "העבר אל רשימת התעלמות (ב+Alt)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

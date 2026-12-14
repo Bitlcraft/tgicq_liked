@@ -1,0 +1,11 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ-csomag telepítése">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Mit szeretnél telepíteni a(z) &#37;s csomaggal?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Legyen a(z) &#37;s az alapértelmezett keresőm">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Legyen a(z) &#37;s az alapértelmezett kezdőlapom">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"A(z) &#37;s eszköztár telepítése">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

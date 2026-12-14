@@ -1,0 +1,13 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "Услуга ICQ-Phone в вашей стране недоступна">
+<!ENTITY AvServiceController.ProviderLabelFormat " Предоставляется &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Ваш остаток: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Сбой запроса по учетной записи: ">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Приобрести кредит">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Детали учетной записи">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "История звноков">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Предпочтения">
+<!ENTITY AvServiceAccountBar.menuItem.About "О программе ICQ-Phone">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

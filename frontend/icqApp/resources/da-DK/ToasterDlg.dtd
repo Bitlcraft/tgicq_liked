@@ -1,0 +1,19 @@
+﻿<!-- Toaster -->
+<!ENTITY  ToasterDialog.UserOnlineEvent "&#37;s er online">
+<!ENTITY  ToasterDialog.UserOfflineEvent "&#37;s er offline">
+<!ENTITY  ToasterDialog.OnlineNotification "Kontakt er online">
+<!ENTITY  ToasterDialog.OfflineNotification "Kontakt er offline">
+
+<!ENTITY ToasterDlg.ReplyToText "Svar til &#37;s nu">
+<!ENTITY ToasterDlg.ReplyToChatRoom "Svar til chat-room nu">
+<!ENTITY ToasterDlg.Next_toolTip "Næste meddelelse">
+<!ENTITY ToasterDlg.Prev_toolTip "Forrige meddelelse">
+<!ENTITY ToasterDlg.Send_toolTip "Send">
+	
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ToasterDlg.dtd">
+%englishFallbackDTD;

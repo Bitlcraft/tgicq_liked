@@ -1,0 +1,31 @@
+<!ENTITY SMS.StatusFailed "Az SMS-t nem sikerült elküldeni">
+<!ENTITY SMS.StatusSending "Küldés...">
+<!ENTITY SMS.SentByText "Az SMS elküldése sikerült, a továbbító: ">
+<!ENTITY SMS.ActionResend "Újraküldés">
+
+<!ENTITY SMS.BalanceText "&#37;d SMS van még hátra">
+<!ENTITY SMS.URLDefineNumber "Add meg &#37;s mobilszámát">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Adj meg egy mobilszámot">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "További információk">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Több vásárlása">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Kattints ide">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Kattints ide a fiók aktiválásához">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Kattints ide SMS-ek vásárlásához">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Elofizetés most">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Kattints ide a fiókadatok beírásához">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Kattints ide">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Kattints ide">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

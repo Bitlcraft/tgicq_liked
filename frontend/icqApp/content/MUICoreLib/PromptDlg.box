@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/Prompt.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/PromptDlg.style.box"?>
+
+<!DOCTYPE common SYSTEM "box://icqApp/resources/common.dtd">
+
+<icqWindow	xmlns="http://www.aol.com/boxely/box.xsd" 
+			xmlns:s="http://www.aol.com/boxely/style.xsd"
+			xmlns:on="http://www.aol.com/boxely/reaction.xsd" 
+			chromeless="true" 
+			maximizable="false"
+			minimizable="false" 
+			resizable="false" 
+			floating="true" 
+			icon="#image.icqWindow.win-default-icon" 
+			style="icqPromptDlgStyle"
+			title="&common.dialog.title;"
+>
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+	
+	<icqPrompt>
+		<!-- add custom content here -->
+	</icqPrompt>
+	
+</icqWindow>		
+

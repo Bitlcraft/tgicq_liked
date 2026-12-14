@@ -1,0 +1,9 @@
+﻿<!ENTITY Tzer.PreviewLabel "Esikatselu">
+<!ENTITY MessageController.TzerToaster "Sinut on tZedattu: &#37;s">
+<!ENTITY MessageController.TzerInHistory "Sinut on tZedattu: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.TzerOutHistory "Olet tZedannut: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.FirstTzerMsg "Voit valita haluatko jättää tZerit käyttämättä automaattisesti &lt;a href=&quot;http://tzersPrefs&quot;&gt;viestien oletusasetuksissa&lt;/a&gt;">
+<!ENTITY MessageController.NoFlashInstalled "Sinulla täytyy olla Flash asennettu, jotta voit suorittaa tZerit. Lataa Flash &lt;a href=&quot;http://www.macromedia.com/&quot;&gt;Macromedian&lt;/a&gt; sivustolta">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Tzer.dtd">
+%englishFallbackDTD;

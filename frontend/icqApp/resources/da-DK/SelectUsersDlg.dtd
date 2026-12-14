@@ -1,0 +1,11 @@
+﻿<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "Inviter kontakt">
+<!ENTITY MultiChat.Select "Tilføj">
+<!ENTITY MultiChat.Cancel "Annuller">
+<!ENTITY MultiChat.ClearAll "Ryd alle">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SelectUsersDlg.dtd">
+%englishFallbackDTD;

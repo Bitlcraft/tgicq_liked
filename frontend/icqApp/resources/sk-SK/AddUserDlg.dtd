@@ -1,0 +1,34 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Pridať kontakt">
+<!ENTITY AddUserDlg.Title "Pridať používateľa &#37;s do zoznamu kontaktov">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Napísať správu používateľovi &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "Číslo ICQ">
+
+<!ENTITY addUserDlg.shareStatusCheck "Zdieľať môj stav">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "s">
+<!ENTITY addUserDlg.groupLabel "Pridať do skupiny:">
+
+<!ENTITY addUserDlg.cancelButton "Zrušiť">
+<!ENTITY addUserDlg.cancelButton_accessKey "Z">
+<!ENTITY addUserDlg.cancelButtonTooltip "Zrušiť">
+<!ENTITY addUserDlg.addButton "Pridať">
+<!ENTITY addUserDlg.addButton_accessKey "P">
+<!ENTITY addUserDlg.addButtonTooltip "Pridať">
+
+<!ENTITY AddUserDlg.CantAddOwner "Do vlastného zoznamu kontaktov nemôžete pridať sami seba.">
+<!ENTITY AddUserDlg.FailedAddingUser "Vyskytla sa chyba. Používateľ &#37;s nebol pridaný do zoznamu kontaktov.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Do zoznamu kontaktov už nie je možné pridať žiadnych ďalších používateľov.">
+<!ENTITY AddUserBaseDlg.GroupError "Vyskytla sa chyba. Používateľ &#37;s bol pridaný do skupiny Všeobecné.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "Používateľ &#37;s už je v zozname kontaktov">
+<!ENTITY AddUserBaseDlg.UserAdded "Používateľ &#37;s bol pridaný do zoznamu kontaktov">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,14 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "Услугата ICQ-телефон не се предлага за вашата страна">
+<!ENTITY AvServiceController.ProviderLabelFormat "Управлявано от &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Вашият баланс: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Неуспешна заявка за акаунт">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Кредит за покупка">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Данни за акаунта">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Хронология на разговорите">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Предпочитания">
+<!ENTITY AvServiceAccountBar.menuItem.About "За ICQ-телефон">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,38 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Spravovat emotikony...">
+	<!ENTITY emoticons.OpenManager_accessKey "e">
+<!ENTITY emoticons.Download "Stáhnout emotikony...">
+	<!ENTITY emoticons.Download_accessKey "S">
+<!ENTITY emoticons.ShowCustomEmoticons "Zobrazit vlastní emotikony">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "Z">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Spravovat mé emotikony">
+<!ENTITY emoticonsManager.mainTitle "Správa emotikonů">
+<!ENTITY emoticonsManager.download "Načíst další emotikony...">
+	<!ENTITY emoticonsManager.download_accessKey "N">
+<!ENTITY emoticonsManager.browse "Hledat emotikony...">
+	<!ENTITY emoticonsManager.browse_accessKey "H">
+<!ENTITY emoticonsManager.emoticonTitle "Název emotikonu:">
+<!ENTITY emoticonsManager.emoticonShortcut "Zástupce: ">
+<!ENTITY emoticonsManager.addEmoticon "Přidat emotikon">
+<!ENTITY emoticonsManager.deleteEmoticon "Odstranit tento emotikon">
+<!ENTITY EmoticonsManager.browseDialogTitle "Vybrat obrázek">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Všechny soubory (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Zadejte klávesovou zkratku emotikonu">
+<!ENTITY EmoticonsManager.emptyTitle "Zadejte název emotikonu">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Momentálně nemáte žádné emotikony">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Chcete-li stáhnout, hledat nebo přidat emotikony, klepněte pravým tlačítkem myši na panel zpráv." >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Tato galerie emotikonů je součástí balíčku a nelze ji odstranit!">
+
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

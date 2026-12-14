@@ -1,0 +1,74 @@
+<!-- AOL Libraries -->
+<?import href="box://boxelyToolkit/content/gadgets.box"?>
+<?import href="box://boxelyToolkit/theme/toolkit.box"?>
+
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlgPanelOwner.style.box"?>
+<?import href="box://icqApp/content/MUICoreLIB/SuggestBox.box"?>
+<?import href="box://icqApp/content/MUICoreLib/SelectUsersDlg.gadgets.box"?> 
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/content/MUICore/ContactList/CL.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLIB/SelectUsersDlg.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/SelectUsersDlg.dtd">
+
+<icqWindow  xmlns="http://www.aol.com/boxely/box.xsd"
+	        xmlns:s="http://www.aol.com/boxely/style.xsd"
+	        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		    id="window" 
+		    chromeless="true" 
+		    translucent="false" 
+			maximizable="false" 
+			resizable="true" 
+			minimizable="false"
+			title="&MultiChat.Title;" style="sMultiChatDlg" icon="#image.AddUserDlg.Main.Icon">
+			
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+	
+	<vbox  style__="sMultiChatMain" s:padding="0 10" s:maxHeight="auto" s:maxWidth="auto" s:flex="1" s:strokeWidth="0" s:stroke="red">  
+		<!-- multi Chat suggest  -->
+		<hbox s:minWidth="190" s:minHeight="23" s:maxHeight="23" s:flex="1">					
+			<icqSuggestBox id="idSuggest" s:flex="1"/>
+		</hbox>
+		<!-- multi Chat contact List  -->
+		<vbox s:maxHeight="auto" s:maxWidth="auto" s:flex="1">
+			<hbox s:padding="5 0 5 5">
+				<aolLabel id="idTitle" value="Tree Test" s:fontBold="true" collapsed="true"/>
+			</hbox>			
+			<box s:hAlign="start" margin="0" s:minWidth="auto" s:minHeight="10" s:maxHeight="auto" s:maxWidth="auto" s:flex="1" s:padding="3" style="icqCLborder">
+				<icqThinCLView id="idMyThinCL" s:minWidth="auto" s:minHeight="auto" s:maxHeight="auto" s:maxWidth="auto" s:flex="1" />
+	        </box>
+		</vbox>
+    </vbox>
+	
+	
+	<vbox s:maxHeight="18" s:minHeight="18" s:minWidth="195" s:maxWidth="auto" s:hAlign="end" s:padding="0 15 0 0 " s:flex="1"> 
+		<aolTextButton id="idClearAll" label="&MultiChat.ClearAll;" tooltip="&MultiChat.ClearAll;" command="cmdClearAll"/>
+	</vbox>	
+	
+	<vbox s:maxHeight="18" s:minHeight="18" s:minWidth="195" s:maxWidth="auto" s:hAlign="center" s:flex="1" collapsed="true">
+		<hbox s:vAlign="center" s:hAlign="center">
+			<image src="#image.MultiChat.connecting" s:margin="-2 2 0 0" >
+				<!--<box:binding elementSource="_gadget" targetProperty="collapsed" path="callActive" sourceTransformer="toolkit:not" method="oneWay" />-->
+			</image>					
+			<aolLabel value="Opening The Chat Room" s:vAlign="center" s:hAlign="center" s:textColor="#579da8" s:fontBold="true"/>	
+		</hbox>	
+	</vbox>
+							
+	
+	<icqSeparator s:padding="10 20" /> 
+	
+	<vbox s:strokeWidth="0" s:stroke="black" s:padding="0" s:height="30" s:maxHeight="30" s:hAlign="center"> 
+		<hbox s:height="20" s:maxHeight="20" s:padding="0">
+			<icqPushButton id="idSelect" label="&MultiChat.Select;" defaultButton="true" command="cmdSelect"/>
+			<icqPushButton id="idCancel1" label="&MultiChat.Cancel;" command="cmdCancel"/>
+		</hbox>
+	</vbox>
+	
+	
+</icqWindow>
+ 

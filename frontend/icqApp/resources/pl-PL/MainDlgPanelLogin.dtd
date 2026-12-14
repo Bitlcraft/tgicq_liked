@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Konto:">
+<!ENTITY loginDlg.passwordLabel "Hasło:">
+
+<!ENTITY loginDlg.savePassword "Zapisz moje hasło">
+<!ENTITY loginDlg.savePassword_toolTip "Pamiętaj moje hasło przy następnym uruchomieniu ICQ">
+<!ENTITY loginDlg.savePassword_accessKey "t">
+<!ENTITY loginDlg.autoLogin "Automatyczne logowanie">
+<!ENTITY loginDlg.autoLogin_toolTip "Zaloguj automatycznie przy kolejnym uruchomieniu ICQ">
+<!ENTITY loginDlg.autoLogin_accessKey "Z">
+<!ENTITY loginDlg.guest "Nie zapisuj moich danych">
+<!ENTITY loginDlg.guest_toolTip "Nie zapamiętuj żadnych informacji o mnie ani historii">
+<!ENTITY loginDlg.guest_accessKey "e">
+<!ENTITY loginDlg.startICQ "Uruchamiaj po uruchomieniu komputera">
+<!ENTITY loginDlg.startICQ_toolTip "Uruchamiaj ICQ razem z systemem Windows">
+<!ENTITY loginDlg.startICQ_accessKey "U">
+<!ENTITY loginDlg.connectAs "Zaloguj">
+<!ENTITY loginDlg.connectAs_toolTip "Zaloguj do ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "g">
+<!ENTITY loginDlg.cancel "Anuluj">
+<!ENTITY loginDlg.cancel_toolTip "Anuluj">
+<!ENTITY loginDlg.cancel_accessKey "A">
+
+<!ENTITY loginDlg.newAccount "Utwórz nowe konto">
+<!ENTITY loginDlg.newAccount_toolTip "Jeśli nie masz konta ICQ, kliknij tutaj, aby się zarejestrować.">
+<!ENTITY loginDlg.removeAccount_toolTip "Usuń konto">
+<!ENTITY loginDlg.retrievePassword "Nie pamiętam hasła">
+<!ENTITY loginDlg.retrievePassword_toolTip "Kliknij tutaj, jeśli nie pamiętasz hasła lub szczegółów konta.">
+<!ENTITY loginDlg.ownerRemoved "Użytkownik &#37;s został pomyślnie usunięty z tego komputera">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Wybierz konto ICQ">
+<!ENTITY loginDlg.password_toolTip "Wpisz hasło ICQ">
+<!ENTITY loginDlg.loginStatus_toolTip "Wybierz status">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Dostępna jest nowa wersja. Aby zalogować się do ICQ, zainstaluj nową wersję. Czy chcesz ją zainstalować teraz?">
+<!ENTITY LoginDlgError.EmptyPassword		"Wpisz hasło.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Wybierz lub wpisz numer konta.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Wybierz lub wpisz poprawny numer konta.">
+<!ENTITY LoginDlgError.InvalidPassword		"Niepoprawny numer konta lub hasło.">
+<!ENTITY LoginDlgError.SignInFailed			"Coś poszło nie tak. Ponownie spróbuj się zalogować.">
+
+<!ENTITY ConnectionStatus.Connecting		"Łączenie...">
+<!ENTITY ConnectionStatus.Challenging		"Łączenie...">
+<!ENTITY ConnectionStatus.Discovering		"Łączenie...">
+<!ENTITY ConnectionStatus.Validating		"Sprawdzanie poprawności...">
+<!ENTITY ConnectionStatus.Transferring		"Uruchamianie...">
+<!ENTITY ConnectionStatus.Negotiating		"Uruchamianie...">
+<!ENTITY ConnectionStatus.Starting			"Uruchamianie...">
+<!ENTITY ConnectionStatus.Online			"Wczytywanie kontaktów...">
+<!ENTITY ConnectionStatus.Disconnected		"Rozłączenie">
+<!ENTITY ConnectionStatus.Standby			"Gotowy">
+<!ENTITY ConnectionStatus.Waiting			"Oczekiwanie...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Ponowne łączenie z &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Ponowne łączenie z &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Aktualizowanie danych &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

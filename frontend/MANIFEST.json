@@ -1,0 +1,60 @@
+{
+  "icqApp_files": 2522,
+  "boxelyToolkit_files": 217,
+  "boxelyRenderer_meta": 1,
+  "icqXtraz_files": 1,
+  "bart": {
+    "zip_packs": 6,
+    "zip_files": 77,
+    "gifs": 24,
+    "other": 0
+  },
+  "packages_raw_files": 390,
+  "packages_kolobok_bart": {
+    "zip_packs": 4,
+    "zip_files": 47,
+    "gifs": 0,
+    "other": 0
+  },
+  "sounds_files": 32,
+  "config_files": 46,
+  "config_7z": {
+    "TopSearches.7z": {
+      "status": "encrypted_7zAES_skipped",
+      "exit_code": 2
+    },
+    "TopSearchesDe.7z": {
+      "status": "encrypted_7zAES_skipped",
+      "exit_code": 2
+    }
+  },
+  "pe_resources": {
+    "ICQ.exe": {
+      "icons": 2,
+      "strings": 7
+    },
+    "ICQDevilImg.ocx": {
+      "icons": 2,
+      "bitmaps": 4,
+      "strings": 3
+    },
+    "IcqUpdater.exe": {
+      "icons": 2,
+      "strings": 4
+    },
+    "AOLSvcMgr.dll": {
+      "icons": 1,
+      "strings": 21
+    },
+    "pb_videoconf.dll": {
+      "cursors": 2,
+      "models": 1
+    },
+    "MCrashReport.dll": {
+      "strings": 1
+    },
+    "services/boxelyRenderer/VER2_5_5_1/boxelyrenderer.dll": {
+      "cursors": 2
+    }
+  }
+}

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUIUtils/Pickers.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Messages.style.box"?>
+<?import href="box://icqApp/theme/MUIMessage/MsgSessionDlg.style.box"?>
+<?import href="box://icqApp/content/MUIMessage/MsgSessionPanel.box"?>
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/theme/MUIMessage/AvSessionPanel.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MsgSessionDlg.dtd">
+
+<icqWindow xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        id="MsgSessionDialog" translucent="false" chromeless="true"
+        title="&MsgSessionDlg.title;"
+        s:Width="532" s:Height="550"
+        titleWidthPct="70%"
+        s:minWidth="532" s:minHeight="555"
+        minimizable="true"
+        maximizable="true"
+        resizable="true"
+        hideTitleSeparator="true"
+        splitWindow="false"
+        closeOnEscape="false"
+        iconAfterHide="false"
+     hidden="true"
+		icon="#image.MsgSessionDlg.Main.Icon">
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+					 
+<keyGroup>
+	<key key="RETURN" ctrl="true" command="cmdCtrlEnterPressed"/>
+	<key key="TAB" ctrl="true" command="cmdSwitchToNextTab"/>
+	<key key="TAB" ctrl="true" shift="true" command="cmdSwitchToPrevTab"/>
+	<key key="PAGEUP" ctrl="true" command="cmdSwitchToNextTab"/>
+	<key key="PAGEDOWN" ctrl="true" command="cmdSwitchToPrevTab"/>
+	<key key="LBRACKET" ctrl="true" command="cmdReduceFontSize"/>
+	<key key="RBRACKET" ctrl="true" command="cmdEnlargeFontSize"/>
+
+	<key key="B" ctrl="true" command="cmdTextBold"/>
+	<key key="I" ctrl="true" command="cmdTextItalic"/>
+	<key key="U" ctrl="true" command="cmdTextUnderline"/>
+</keyGroup>
+
+<menupopup id="idmenu_history" popupAlign="cursor_left_top" collapsed="true" style="sGlbMainMenuPopupWidth">
+	<aolMenuItem label="&MsgSessionDlg.dhtmlMenu.Copy;" accelText="&MsgSessionDlg.dhtmlMenu.Copy_accelText;" command="cmdCopy"/>
+	<aolMenuSeparator/>
+	<aolMenuItem label="&MsgSessionDlg.dhtmlMenu.SelectAll;" accelText="&MsgSessionDlg.dhtmlMenu.SelectAll_accelText;" command="cmdSelectAll"/>
+	<aolMenuItem collapsed="true" id="idmenuHistory_SearchWeb" label="" command="cmdSearchWeb"/>
+</menupopup>
+<menupopup id="idmenu_input" collapsed="true" popupAlign="cursor_left_top" style="sGlbMainMenuPopupWidth">
+	<aolMenuItem label="&MsgSessionDlg.dhtmlMenu.Cut;" accelText="&MsgSessionDlg.dhtmlMenu.Cut_accelText;" command="cmdCut"/>
+	<aolMenuItem label="&MsgSessionDlg.dhtmlMenu.Copy;" accelText="&MsgSessionDlg.dhtmlMenu.Copy_accelText;" command="cmdCopy"/>
+	<aolMenuItem label="&MsgSessionDlg.dhtmlMenu.Paste;" accelText="&MsgSessionDlg.dhtmlMenu.Paste_accelText;" command="cmdPaste"/>
+	<aolMenuItem label="&MsgSessionDlg.dhtmlMenu.Clear;" accelText="&MsgSessionDlg.dhtmlMenu.Clear_accelText;" command="cmdClear"/>
+	<aolMenuSeparator/>
+	<aolMenuItem label="&MsgSessionDlg.dhtmlMenu.SelectAll;" accelText="&MsgSessionDlg.dhtmlMenu.SelectAll_accelText;" command="cmdSelectAll"/>
+	<aolMenuItem collapsed="true" id="idmenuInput_SearchWeb" label="" command="cmdSearchWeb"/>
+</menupopup>
+<menupopup id="idtab_context" collapsed="true" popupAlign="cursor_left_top" style="sGlbMainMenuPopupWidth">
+	<aolMenuItem label="&MsgSessionDlg.tabMenu.DetachSession;" command="cmdDetachTab"/>
+	<aolMenuItem label="&MsgSessionDlg.tabMenu.CloseSession;" command="cmdCloseTab"/>
+</menupopup>
+<menupopup id="idmenu_Sessions" popupAlign="cursor_left_top" style="sGlbMainMenuPopupWidth"/>
+
+<!-- Move here the definition of icqFlashPlayer after it will be fixed -->
+<vbox s:flex="1">
+	<vbox s:flex="1">
+		<hbox id="idboxTabsContainer" collapsed="true">
+			<vbox id="idBoxTabs" style="BoxTabsStyle">
+        		<icqTabs id="idUsersTab" panels="iddeckPanels" axis="x" style="BuddiesTabs"
+        			prevTooltip="&MsgSessionDlg.tabs.prevTooltip;" nextTooltip="&MsgSessionDlg.tabs.nextTooltip;"/>
+        		<hbox style="BoxTabsStyleUnderline"/>
+			</vbox>
+			<hbox id="idMoreUsers">
+				<icqImageButton id="idshowSessions" focusMode="ignore" command="cmdShowSessions" tooltip="&MsgSessionDlg.tabs.showAllUsersTooltip;"/>
+			</hbox>
+		</hbox>
+
+		<aolTabPanels id="iddeckPanels"/>
+	</vbox>
+	<aolButton id="idCancel" hidden="true" cancelButton="true"/>
+</vbox>
+</icqWindow>

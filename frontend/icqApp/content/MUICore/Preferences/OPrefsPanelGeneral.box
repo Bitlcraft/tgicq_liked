@@ -1,0 +1,109 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- Boxely libraries -->
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUITOOLKIT/menuGadgetStyles.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelGeneral.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqOPrefsPanelGeneral" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes disableOwner="false" />
+		<parts>
+			<!--<box:vbox s:flex="1">-->
+			<box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">						
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.general.headers.general;">
+						<box:aolCheckButton id="idStartIcqOnStartup" label="&ownerPrefsDlg.general.startICQOnStartup;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.general.startICQOnStartup_accessKey;"/>
+						<box:aolCheckButton id="idAlwaysOnTop" label="&ownerPrefsDlg.general.alwaysOnTop;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.general.alwaysOnTop_accessKey;"/>
+						<box:vbox>
+							<box:aolCheckButton id="idShowWelcome" label="&ownerPrefsDlg.general.showWelcome;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.general.showWelcome_accessKey;"/>
+							<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />
+						</box:vbox>						
+					</box:icqPrefsGroupBox>	
+					<box:icqSeparator style="prefIcqSeparator" />
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.general.headers.contactList;" accessKey="&ownerPrefsDlg.general.headers.contactList_accessKey;">
+						<!-- collapsed="true" disabled="true" -->
+						<box:aolCheckButton id="idShowMiniProfile" label="&ownerPrefsDlg.general.showMiniProfile;" style="sGlbaolCheckButtonPref" accessKey="&ownerPrefsDlg.general.showMiniProfile_accessKey;"/>
+						<box:aolCheckButton id="idRememberSearchHistory" label="&ownerPrefsDlg.general.rememberSearchHistory;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.general.rememberSearchHistory_accessKey;" />
+						<box:hbox style="DoubleClickBoxStyle">
+							<box:aolLabel value="&ownerPrefsDlg.general.whenCLDoubleClick;" style="sPrefLabel" accessKey="&ownerPrefsDlg.general.whenCLDoubleClick_accessKey;"/>
+							<box:radioBox id="idCLDoubleClickRadioBox">
+								<box:vbox>
+									<box:aolRadioButton style="generalPrefsCheck" id="idRadioOpenAMessage" label="&ownerPrefsDlg.general.openAMessage;" accessKey="&ownerPrefsDlg.general.openAMessage_accessKey;"/>
+                  <box:aolRadioButton style="generalPrefsCheck" id="idRadioStartACall" label="&ownerPrefsDlg.general.startACall;" accessKey="&ownerPrefsDlg.general.startACall_accessKey;"/>
+								</box:vbox>
+							</box:radioBox>
+						</box:hbox>
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />
+					</box:icqPrefsGroupBox>
+					<box:icqSeparator style="prefIcqSeparator" />							
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.general.headers.status;" accessKey="&ownerPrefsDlg.general.headers.status_accessKey;">
+						<box:hbox style="valignCenter">
+							<box:aolCheckButton id="idShowMeAsAway" label="&ownerPrefsDlg.general.showMeAsAway;" style="sCropTextShort" accessKey="&ownerPrefsDlg.general.showMeAsAway_accessKey;">
+								<box:binding elementSource="_gadget" targetProperty="toggled" path="ShowMeAsAwayToggled" method="twoWay" />
+							</box:aolCheckButton>
+							<box:aolEditableCombobox id="idInputShowMeAsAway" filter="toolkit:numeric" maxlength="2" listHeight="100" style="sPrefEditCombo">
+								<box:aolMenuItem label="5" style="ShowMeAsItem"/>
+								<box:aolMenuItem label="10" style="ShowMeAsItem"/>
+								<box:aolMenuItem label="20" style="ShowMeAsItem"/>
+								<box:aolMenuItem label="30" style="ShowMeAsItem"/>
+								<box:binding elementSource="_gadget" targetProperty="disabled" path="ShowMeAsAwayToggled" sourceTransformer="toolkit:not" method="oneWay" />
+							</box:aolEditableCombobox>
+							<box:aolLabel value="&ownerPrefsDlg.minutes;" style="sLabelSpace" />
+						</box:hbox>
+						<box:hbox style="valignCenter">
+							<box:aolCheckButton id="idShowMeAsNA" label="&ownerPrefsDlg.general.showMeAsNA;" style="sCropTextShort" accessKey="&ownerPrefsDlg.general.showMeAsNA_accessKey;">
+								<box:binding elementSource="_gadget" targetProperty="toggled" path="ShowMeAsNAToggled" method="twoWay" />
+							</box:aolCheckButton>
+							<box:aolEditableCombobox id="idInputShowMeAsNA" filter="toolkit:numeric" maxlength="2" listHeight="100" style="sPrefEditCombo">
+									<box:aolMenuItem label="5" style="ShowMeAsItem"/>
+									<box:aolMenuItem label="10" style="ShowMeAsItem"/>
+									<box:aolMenuItem label="20" style="ShowMeAsItem"/>
+									<box:aolMenuItem label="30" style="ShowMeAsItem"/>		
+									<box:binding elementSource="_gadget" targetProperty="disabled" path="ShowMeAsNAToggled" sourceTransformer="toolkit:not" method="oneWay" />				
+							</box:aolEditableCombobox>
+							<box:aolLabel value="&ownerPrefsDlg.minutes;" style="sLabelSpace"/>
+							<box:binding elementSource="_gadget" targetProperty="disabled" path="ShowMeAsAwayToggled" sourceTransformer="toolkit:not" method="oneWay" />
+						</box:hbox>					
+						<box:aolCheckButton id="idShowMeAsOccupied" label="&ownerPrefsDlg.general.showMeAsOccupied;" wordwrap="true" style="sCropText" accessKey="&ownerPrefsDlg.general.showMeAsOccupied_accessKey;"/>
+						<box:aolCheckButton id="idBlockNotifWhenOccupied" label="&ownerPrefsDlg.general.blockNotifWhenOccupied;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey;"/>
+						<box:hbox>
+							<box:aolCheckButton id="idEnableAutoSms" label="&ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.general.enableImForwadingWhenOfflineOrNA_accessKey;" on:command="gadget:OnAutoSmsToggled();"/>
+							<!--<box:aolTextButton id="idMoreInfoAutoSms" label="&ownerPrefsDlg.general.moreInfoAutoSms;" on:command="gadget:OnMoreInfoAutoSms();"/>-->
+						</box:hbox>
+						<box:hbox id="idAutoSmsGroup">
+							<box:binding elementSource="gadget:idEnableAutoSms" targetProperty="collapsed" path="toggled" sourceTransformer="toolkit:not" method="oneWay" />
+							
+							<!--<box:image id="idAutoSmsImage"/>-->
+							<box:aolLabel id="idAutoSmsPhoneNumber" disabled="true" />
+							<box:aolTextButton id="idChangeAutoSmsPhoneNumber" label="&ownerPrefsDlg.general.changeAutoSmsPhoneNumber;" on:command="gadget:OnChangeAutoSmsPhoneNumber();"/>
+						</box:hbox>
+						<box:hbox style="valignCenter" collapsed="true">
+							<box:aolCheckButton id="idActivateBossMode" label="&ownerPrefsDlg.general.activateBossMode;" disabled="true" accessKey="&ownerPrefsDlg.general.activateBossMode_accessKey;"/>
+							<box:aolTextButton id="idBossModeShortcut" label="Temp" disabled="true"/>
+						</box:hbox>
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />
+					</box:icqPrefsGroupBox>							
+					<box:hbox s:flex="1"/>
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>							
+			</box:vbox>
+		</parts>      
+    </gadget>
+
+</library>

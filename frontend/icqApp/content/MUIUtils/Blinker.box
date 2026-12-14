@@ -1,0 +1,32 @@
+
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<!DOCTYPE window SYSTEM "box://boxelyToolkit/resources/localization.dtd">
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+   
+	<!-- ****************************************************************************
+		Blinker gadget 
+
+		Used for implementing application-wide synchronized blinking 
+	****************************************************************************  -->
+    <gadget id="icqBlinker" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes hideBlinker="true" interval="500"/>
+		<parts>
+			<box:image id="image">
+				<box:binding elementSource="_gadget" targetProperty="hidden" path="hideBlinker" method="oneWay"/>
+			</box:image>
+		</parts>
+		<behavior>
+			<box:reaction event="attributeSet" attributeName="image" action="gadget:OnImageAttrChanged();" />
+			<box:reaction event="attributeSet" attributeName="hideBlinker" action="gadget:OnHideBlinkerChanged();" />
+		</behavior>
+	</gadget>
+    
+</library>
+

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: MiniUserProfileDlg.gadgets.box -->
+
+<!DOCTYPE window [
+  <!ENTITY % common 	SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % details 	SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+  <!ENTITY % miniUserProfile 	SYSTEM "box://icqApp/resources/MiniUserProfileDlg.dtd">
+  %common;
+  %details;
+  %miniUserProfile;
+]>
+
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://icqApp/theme/MUICore/ContactList/MiniUserProfileDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/statuses.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/PhoneNumberInput.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		persists="true">
+		
+	<gadget id="icqMiniUserProfileInnerFrame" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes
+			autoSms="false" isPhoneType="false" isIcqType="true" isAimType="false"
+			displayName="" screenName=""
+			mail=""
+			webPage=""
+			phoneTypeIconPath="" phoneNumber=""
+			moodTitle=""
+			remark=""
+			idleText=""
+			lastLoginText=""
+		/> <!-- phone2TypeIconPath="" phone2Number="" -->
+
+		<parts>
+
+			<box:vbox style="miniUserDetails.mainOutterShell">
+
+				<box:hbox id="miniUserDetails.upperHalf" style="sMiniUserDetails.upperHalf">
+
+					<box:vbox id="miniUserDetails.userDevilContainer" style="sMiniUserDetails.userDevilContainer">
+						<box:icqDevil id="idDevil" borderWidth="2" inherits="isPhoneType,isIcqType,isAimType" style="miniUserDetails.devilImage" />
+					</box:vbox>
+
+					<box:vbox id="miniUserDetails.personalInfo" style="sMiniUserDetails.personalInfo">
+
+						<box:hbox id="miniUserDetails.flowerNameContainer">
+							<box:hbox id="miniUserDetails.flower" style="sMiniUserDetails.flower" s:width="16" s:height="16">
+								<box:icqUserStatus id="idUserStatus" hideName="true"/>	
+							</box:hbox>
+							<box:hbox id="miniUserDetails.name">
+								<box:aolLabel inherits="value=displayName" id="miniUserDetails.nameLabel" style="sMiniUserDetails.nameLabel" />
+							</box:hbox>
+						</box:hbox>
+
+						<box:vbox>
+							<box:hbox id="miniUserDetails.icqNumber" style="sMiniUserDetails.icqNumber">
+								<box:hbox>
+									<box:aolLabel id="miniUserDetails.icqTitle" style="sMiniUserDetails.icqTitle" value="&miniUserDetails.icqPoundTitle;"/>
+									<box:aolLabel id="sMiniUserDetails.icqNumber" style="sMiniUserDetails.icqNumber" inherits="value=screenName"/>
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="isIcqType" method="oneWay" sourceTransformer="toolkit:not"/>
+								</box:hbox>
+								<box:hbox>
+									<box:aolLabel id="miniUserDetails.icqTitle" style="sMiniUserDetails.aolTitle" value="&miniUserDetails.aolTitle;"/>
+									<box:aolLabel id="sMiniUserDetails.icqNumber" style="sGlbMaxWidth_60" inherits="value=screenName"/>
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="isIcqType" method="oneWay"/>
+								</box:hbox>
+							</box:hbox>
+
+							<box:hbox style="sMiniUserDetails.icqTitleSpacePhoneMail">
+							</box:hbox>
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay"/>
+						</box:vbox>
+						
+						<box:hbox style="sMiniUserDetails.icqTitleSpacePhoneMailPhoneTrue">
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay" sourceTransformer="toolkit:not"/>
+						</box:hbox>
+							
+						<box:vbox id="miniUserDetails.phoneMail" style="sMiniUserDetails.phoneMail">
+							<box:vbox>
+								<box:hbox style="miniUserDetails.phoneMailSpacing">
+									<box:image src="box://icqApp/theme/IMAGES/Common/IcqIcons/SpecificIcons/PhoneGadget/email-ic.png" id="miniUserDetails.userDevil" style="miniUserDetails.sMail"/>
+									<box:aolTextButton inherits="label=mail,toolTip=mail" id="idSendMail" style="sGlbMaxWidth_120" s:flex="1"/>
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="mail" method="oneWay" sourceTransformer="toolkit:empty"/>
+								</box:hbox>
+
+								<box:hbox style="miniUserDetails.phoneMailSpacing">
+									<box:image src="box://icqApp/theme/IMAGES/Common/IcqIcons/SpecificIcons/PhoneGadget/web-ic.png" id="miniUserDetails.userDevil" style="miniUserDetails.sHome"/>
+									<box:aolTextButton id="idOpenHomePage" inherits="label=webPage,toolTip=webPage" style="sGlbMaxWidth_120" s:flex="1"/>
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="webPage" method="oneWay" sourceTransformer="toolkit:empty"/>
+								</box:hbox>
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay"/>
+							</box:vbox>
+
+							<box:hbox>
+								<box:image inherits="src=phoneTypeIconPath" style="miniUserDetails.sMobile"/>
+								<box:aolLabel id="idNotifyOnlineSetPerContact" inherits="value=phoneNumber" style="sGlbMaxWidth_120" s:flex="1"/>
+								<box:binding elementSource="_gadget" targetProperty="collapsed" path="phoneNumber" method="oneWay" sourceTransformer="toolkit:empty"/>
+							</box:hbox>
+
+							<!--
+							<box:hbox style="miniUserDetails.phoneMailSpacingOther">
+								<box:hbox>
+									<box:image inherits="src=phone2TypeIconPath" style="miniUserDetails.sOther"/>
+									<box:aolLabel id="idNotifyOnlineSetPerContact" inherits="value=phone2Number" style="sGlbMaxWidth_120" s:flex="1"/>
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="phone2Number" method="oneWay" sourceTransformer="toolkit:empty"/>
+								</box:hbox>
+								<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay" sourceTransformer="toolkit:not"/>
+							</box:hbox>
+							-->
+						</box:vbox>
+					</box:vbox>
+
+				</box:hbox>
+
+				<box:vbox id="miniUserDetails.lowerHalfLogin" style="sMiniUserDetails.lowerHalfLogin">
+					<box:hbox>
+						<box:hbox>
+							<box:aolLabel id="miniUserDetails.lastLogin" style="sMiniUserDetails.Login" value="&miniUserDetails.lastLogin;"/>
+							<box:aolLabel inherits="value=lastLoginText"  id="miniUserDetails.lastLogin" style="sMiniUserDetails.Login"/>
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="lastLoginText" method="oneWay" sourceTransformer="toolkit:empty"/>
+						</box:hbox>
+					</box:hbox>
+
+					<box:hbox style="sMiniUserDetails.lowerHalfIdleLogin">
+						<box:hbox>
+							<box:aolLabel id="miniUserDetails.idleLogin" style="sMiniUserDetails.Login" value="&miniUserDetails.idleLogin;"/>
+							<box:aolLabel inherits="value=idleText" id="miniUserDetails.idleLogin" style="sMiniUserDetails.Login" />
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="idleText" method="oneWay" sourceTransformer="toolkit:empty" />
+						</box:hbox>
+					</box:hbox>
+
+					<box:hbox>
+						<box:aolLabel id="miniUserDetails.autoSmsLine" style="sminiUserDetails.autoSmsLine" value="&miniUserDetails.autoSmsLine;"/>
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="autoSms" method="oneWay" sourceTransformer="toolkit:not"/>
+					</box:hbox>
+					
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay"/>
+				</box:vbox>
+
+				<box:vbox style="preSeparatorSpacing">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay"/>
+				</box:vbox>
+				
+				<box:vbox style="prefIcqSeparatorBox">
+					<box:icqSeparator style="prefIcqSeparator"/>
+				</box:vbox>
+
+				<box:vbox id="miniUserDetails.lowerHalfNote" style="sMiniUserDetails.lowerHalfNote">
+					<box:hbox style="sMiniUserDetails.lowerHalfNoteBox">
+						<box:aolLabel id="miniUserDetails.moodTitle" style="sMiniUserDetails.moodTitleAndRemark" value="&miniUserDetails.moodTitle;"/>
+						<box:hbox>
+							<box:aolLabel inherits="value=moodTitle" style="sMiniUserDetails.textValues"/>
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="moodTitle" method="oneWay" sourceTransformer="toolkit:empty"/>
+						</box:hbox>
+					</box:hbox>
+
+					<box:hbox>
+						<box:aolLabel id="miniUserDetails.remark" style="sMiniUserDetails.moodTitleAndRemark" value="&detailsDlg.NoteLabel;"/>
+						<box:hbox>
+							<box:aolLabel inherits="value=remark" style="sMiniUserDetails.textValues"/>
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="remark" method="oneWay" sourceTransformer="toolkit:empty"/>
+						</box:hbox>
+					</box:hbox>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay"/>
+				</box:vbox>
+
+				<box:hbox style="miniUserDetails.viewProfileBox">
+					<box:aolTextButton id="idViewFullProfile" style="sIdNotifyOnlineSetPerContact" label="&miniUserDetails.idNotifyOnlineSetPerContact;"/>
+					<!--
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay"/>
+					-->
+				</box:hbox>
+
+				<!--
+				<box:hbox style="miniUserDetails.viewProfileBox">
+					<box:aolTextButton id="idAttachToIcqNumber" style="sIdNotifyOnlineSetPerContact" label="&miniUserDetails.idNotifyOnlineSetPerContactPhone;" collapsed="true"/>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="isPhoneType" method="oneWay" sourceTransformer="toolkit:not"/>
+				</box:hbox>
+				-->
+				
+			</box:vbox>
+	
+		</parts>
+		<behavior>
+			<reaction event="mouseOut" action="gadget:OnBoxEvent_MouseOut();"/>
+			<reaction event="command" action="gadget:OnBoxEvent_Command();" />
+		</behavior>
+	</gadget>
+	
+	<gadget id="icqMiniUserProfileWindow" type="window" language="jscript" code="box://boxelyToolkit/content/windowingPack/aolDialog.js">
+		<attributes
+			regularWidth="254" regularHeight="228"
+			phoneWidth="243" phoneHeight="124"
+			frameWidth="253" frameHeight="227" /> <!-- trick: to fix problem that some fields are not rendered, set initial dialog size differ than final one -->
+        <parts>
+			<box:icqMiniUserProfileInnerFrame id="idInnerFrame" inherits="$width=frameWidth,$height=frameHeight"/>
+        </parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#dialog">
+			<reaction event="attributeSet" attributeName="accTheme" action="gadget:onAccThemeChange();"/>
+		</behavior>
+	</gadget>
+	
+</library>

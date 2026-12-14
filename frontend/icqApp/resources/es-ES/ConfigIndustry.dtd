@@ -1,0 +1,22 @@
+<!ENTITY  2 "Agricultura">
+<!ENTITY  3 "Arte">
+<!ENTITY  4 "Construcción">
+<!ENTITY  5 "Bienes de consumo">
+<!ENTITY  6 "Servicios corporativos">
+<!ENTITY  7 "Educación">
+<!ENTITY  8 "Finanzas">
+<!ENTITY  9 "Gobierno">
+<!ENTITY  10 "High Tech">
+<!ENTITY  11 "Derecho">
+<!ENTITY  12 "Fabricación">
+<!ENTITY  13 "Medios de comunicación">
+<!ENTITY  14 "Medicina &amp; Cuidado de la salud">
+<!ENTITY  15 "Gestión de organizaciones no lucrativas">
+<!ENTITY  16 "Ocio, viajes y esparcimiento">
+<!ENTITY  17 "Industria de los servicios">
+<!ENTITY  18 "Transporte">
+<!ENTITY  19 "Otros">				
+<!ENTITY  0 " No especificado">					
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

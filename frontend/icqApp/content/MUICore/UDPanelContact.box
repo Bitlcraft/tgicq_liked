@@ -1,0 +1,164 @@
+<!-- ICQ6 User Details Contact Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+			 	
+    <gadget id="icqUDPanelContact" type="box" language="nativeObject" code="MNObjFactory.createInstance" s:layer="stack" s:fill="none">	
+	<parts>
+		<box:vbox s:flex="1">
+			<box:vbox style="sContactBorder" >
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>			
+			<box:vbox style="sContactBox" >
+				<box:aolLabel id="HomeAddressLabel" value="&detailsDlg.HomeAddressLabel;" style="sGlbTitleBlueProfile"/>			
+				<box:vbox style="sContactsRowFrame" >
+					<box:hbox style="sContactsRow">
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="StreetAddressLabel" value="&detailsDlg.StreetAddressLabel;" style="sGlbHeaderDetails"/>
+							<box:hbox>
+								<box:aolInput readonly="true" s:fill="none" id="StreetAddressInput" style="sContactsCol_1"/>
+							</box:hbox>						
+						</box:hbox>
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="StateLabel" value="&detailsDlg.StateLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="StateInput" style="sContactsCol_5">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolInput> 
+						</box:hbox>
+					</box:hbox>
+					<box:hbox style="sContactsRow">				
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="CityLabel" value="&detailsDlg.CityLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="CityInput" style="sContactsCol_3">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolInput> 
+						</box:hbox>
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="CountryLabel" value="&detailsDlg.CountryLabel;" style="sGlbHeaderDetails"/>
+							<box:icqConfigDataLabel id="CountryCombo" dataFile="Countries" keyField="Code" valueField="Description" maxWidth="140" crop="right">
+								<box:binding elementSource="_self" targetProperty="collapsed" path="isEmpty" method="oneWay" />
+							</box:icqConfigDataLabel>
+						</box:hbox>
+					</box:hbox>
+				</box:vbox>
+	
+				<box:vbox style="sContactsSeperatorBox">
+					<box:icqSeparator col_left="false" col_right="false" />
+				</box:vbox>			
+				
+				<box:aolLabel id="IamOriginallyFromLabel" value="&detailsDlg.IamOriginallyFromLabel;" style="sGlbTitleBlueProfile"/>
+				
+				<box:vbox  style="sContactsRowFrame">
+					<box:hbox  style="sContactsRow">
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="OrStateLabel" value="&detailsDlg.StateLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="OrStateInput" style="sContactsCol_2">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolInput> 
+						</box:hbox>
+					</box:hbox>
+					<box:hbox  style="sContactsRow">				
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="OrCityLabel" value="&detailsDlg.CityLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="OrCityInput" style="sContactsCol_3">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolInput> 
+						</box:hbox>
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="OrCountryLabel" value="&detailsDlg.CountryLabel;" style="sGlbHeaderDetails"/>
+							<box:icqConfigDataLabel id="OrCountryCombo" dataFile="Countries" keyField="Code" valueField="Description" maxWidth="140" crop="right">
+								<box:binding elementSource="_self" targetProperty="collapsed" path="isEmpty" method="oneWay" />
+							</box:icqConfigDataLabel>
+						</box:hbox>
+					</box:hbox>
+				</box:vbox>			
+	
+				<box:vbox style="sContactsSeperatorBox">
+					<box:icqSeparator col_left="false" col_right="false" />
+				</box:vbox>			
+				
+				<box:aolLabel id="WorkDetails" value="&detailsDlg.WorkHealine;" style="sGlbTitleBlueProfile"/>
+							
+				<box:vbox  style="sContactsRowFrame">
+					<box:hbox  style="sContactsRow">
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="CompanyLabel" value="&detailsDlg.CompanyLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="CompanyInput" style="sContactsCol_4">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolInput> 
+						</box:hbox>
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="WStreetAddressLabel" value="&detailsDlg.StreetAddressLabel;" style="sGlbHeaderDetails"/>
+							<box:hbox>
+								<box:aolInput readonly="true" s:fill="none" id="WStreetAddressInput" style="sContactsCol_2"/>
+							</box:hbox>							
+						</box:hbox>
+					</box:hbox>
+					<box:hbox  style="sContactsRow">				
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="OcupationLabel" value="&detailsDlg.OcupationLabel;" style="sGlbHeaderDetails" />
+							<box:icqConfigDataLabel id="OcupationCombo" dataFile="Industry" keyField="Code" valueField="Description" maxWidth="115" crop="right">
+								<box:binding elementSource="gadget:OcupationCombo" targetProperty="collapsed" path="isEmpty" method="oneWay" />
+							</box:icqConfigDataLabel>
+						</box:hbox>
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="WCityLabel" value="&detailsDlg.CityLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="WCityInput" style="sContactsCol_3">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolInput> 
+						</box:hbox>
+					</box:hbox>
+					<box:hbox  style="sContactsRow">
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="PositionLabel" value="&detailsDlg.PositionLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="PositionInput" style="sContactsCol_4">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />
+							</box:aolInput>
+						</box:hbox>
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="WStateLabel" value="&detailsDlg.StateLabel;" style="sGlbHeaderDetails"/>
+							<box:aolInput readonly="true" s:fill="none" id="WStateInput" style="sContactsCol_1">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolInput> 
+						</box:hbox>
+					</box:hbox>
+					<box:hbox  style="sContactsRow">				
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="WebSiteLabel" value="&detailsDlg.WebSiteLabel;" style="sGlbHeaderDetails"/>
+							<box:aolTextButton id="WebSiteInput" s:cursor="pointer" style="sContactsCol_4">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+							</box:aolTextButton> 
+						</box:hbox>
+						<box:hbox style="sContactsCol">
+							<box:aolLabel id="WCountryLabel" value="&detailsDlg.CountryLabel;" style="sGlbHeaderDetails"/>
+							<box:hbox style="wCountryLabelStyle">
+								<box:icqConfigDataLabel id="WCountryCombo" dataFile="Countries" keyField="Code" valueField="Description">
+									<box:binding elementSource="_self" targetProperty="collapsed" path="isEmpty" method="oneWay" />
+								</box:icqConfigDataLabel>
+							</box:hbox>
+						</box:hbox>
+					</box:hbox>				
+				</box:vbox>		
+			</box:vbox>			
+			<box:vbox style="sContactBorder" >
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>				
+		</box:vbox>						
+	</parts>      
+    </gadget>			
+	
+</library>

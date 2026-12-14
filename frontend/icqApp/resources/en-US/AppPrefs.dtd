@@ -1,0 +1,4 @@
+<!-- Application prefences Strings -->
+
+<!-- temporary users group name -->
+<!ENTITY CL.DefaultTempGroupName "Not In List">

@@ -1,0 +1,19 @@
+<!ENTITY perContactPrefDlg.title									"Настройка за контакт">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Разреши">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Забрани">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Запази хронологията">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Не запазвай хронологията">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Приемай автоматично">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Не приемай автоматично">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Покажи известието">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Не показвай известието">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Покажи известието">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Не показвай известието">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

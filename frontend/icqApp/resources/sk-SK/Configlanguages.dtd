@@ -1,0 +1,78 @@
+<!ENTITY  0 " Žiadna odpoveď">	
+<!ENTITY  1 "Arabčina">
+<!ENTITY  2 "Bhojpuri">
+<!ENTITY  3 "Bulharčina">
+<!ENTITY  4 "Barmčina">
+<!ENTITY  5 "Zjednodušená čínština">
+<!ENTITY  6 "Katalánčina">
+<!ENTITY  7 "Čínština">
+<!ENTITY  8 "Chorvátčina">
+<!ENTITY  9 "Čeština">
+<!ENTITY  10 "Dánčina">
+<!ENTITY  11 "Holandčina">
+<!ENTITY  12 "Angličtina">
+<!ENTITY  13 "Esperanto">
+<!ENTITY  14 "Estónčina">
+<!ENTITY  15 "Perzština">
+<!ENTITY  16 "Fínčina">
+<!ENTITY  17 "Francúzština">
+<!ENTITY  18 "Galčina">
+<!ENTITY  19 "Nemčina">
+<!ENTITY  20 "Gréčtina">
+<!ENTITY  21 "Hebrejčina">
+<!ENTITY  22 "Hindčina">
+<!ENTITY  23 "Maďarčina">
+<!ENTITY  24 "Islandčina">
+<!ENTITY  25 "Indonézsky jazyk">
+<!ENTITY  26 "Taliančina">
+<!ENTITY  27 "Japončina">
+<!ENTITY  28 "Khmérčina">
+<!ENTITY  29 "Kórejčina">
+<!ENTITY  30 "Laoština">
+<!ENTITY  31 "Lotyština">
+<!ENTITY  32 "Litovčina">
+<!ENTITY  33 "Malajčina">
+<!ENTITY  34 "Nórčina">
+<!ENTITY  35 "Poľština">
+<!ENTITY  36 "Portugalčina">
+<!ENTITY  37 "Rumunčina">
+<!ENTITY  38 "Ruština">
+<!ENTITY  39 "Srbčina">
+<!ENTITY  40 "Slovenčina">
+<!ENTITY  41 "Slovinčina">
+<!ENTITY  42 "Somálčina">
+<!ENTITY  43 "Španielčina">
+<!ENTITY  44 "Svahilčina">
+<!ENTITY  45 "Švédčina">
+<!ENTITY  46 "Tagalog">
+<!ENTITY  47 "Tatárčina">
+<!ENTITY  48 "Thajčina">
+<!ENTITY  49 "Turečtina">
+<!ENTITY  50 "Ukrajinčina">
+<!ENTITY  51 "Urdčina">
+<!ENTITY  52 "Vietnamčina">
+<!ENTITY  53 "Jidiš">
+<!ENTITY  54 "Jorubčina">
+<!ENTITY  55 "Afrikánčina">
+<!ENTITY  56 "Bosenčina">
+<!ENTITY  57 "Perzština">
+<!ENTITY  58 "Albánčina">
+<!ENTITY  59 "Arménčina">
+<!ENTITY  60 "Paňdžábčina">
+<!ENTITY  61 "Chamorro">
+<!ENTITY  62 "Mongolčina">
+<!ENTITY  63 "Tradičná čínština">
+<!ENTITY  64 "Tradičná čínština">
+<!ENTITY  65 "Macedónčina">
+<!ENTITY  66 "Sindhština">
+<!ENTITY  67 "Walesčina">
+<!ENTITY  68 "Azerbajdžančina">
+<!ENTITY  69 "Kurdčina">
+<!ENTITY  70 "Gudžaráčina">
+<!ENTITY  71 "Tamilčina">
+<!ENTITY  72 "Bieloruština">
+ 
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Configlanguages.dtd">
+%englishFallbackDTD;

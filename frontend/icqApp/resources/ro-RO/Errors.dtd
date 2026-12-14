@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "Oops, ICQ are o problemă!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Faceţi clic aici pentru a detalia setările conexiunii.">
+
+<!ENTITY Error.ErrorGeneric		"Eroare generală (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Nu mai puteţi adăuga grupuri sau utilizatori pe Lista dumneavoastră de contacte.">
+<!ENTITY Error.0x80040201   "Din păcate, mesajul dvs. este prea lung. Scrieţi unul mai scurt.">
+<!ENTITY Error.0x80040202   "Ne pare rău, dar nu vă putem îndeplini solicitarea.">
+<!ENTITY Error.0x80040203   "Oops, s-a produs o eroare. Încercaţi din nou mai târziu.">
+<!ENTITY Error.0x80040204   "Ne pare rău, dar nu vă putem îndeplini solicitarea.">
+<!ENTITY Error.0x80040205   "Ne pare rău, dar nu vă putem îndeplini solicitarea.">
+<!ENTITY Error.0x80040210   "Ne pare rău, dar aţi încercat de prea multe ori această acţiune. Încercaţi din nou mai târziu.">
+<!ENTITY Error.0x80040211   "Aţi fost deconectat de la ICQ, deci nu am putut să vă îndeplinim solicitarea.">
+<!ENTITY Error.0x80040213   "Aţi introdus greşit parola sau contul ICQ.">
+<!ENTITY Error.0x80040214   "Ne pare rău, dar nu vă putem îndeplini solicitarea.">
+<!ENTITY Error.0x80040215   "Ne pare rău, dar nu vă putem îndeplini solicitarea.">
+<!ENTITY Error.0x80040218   "Activare Chat Utilizatorul curent nu are dreptul de a face această operaţie.">
+<!ENTITY Error.0x80040220   "Fişierul pe care doriţi să îl trimiteţi nu a fost găsit.">
+<!ENTITY Error.0x80040221   "Fişierul nu a putut fi salvat.">
+<!ENTITY Error.0x80040222   "Aţi introdus greşit parola sau contul ICQ.">
+<!ENTITY Error.0x80040223   "Fişierul nu a putut fi primit.">
+<!ENTITY Error.0x80040224   "Fişierul pe care l-aţi primit pare a fi deteriorat.">
+<!ENTITY Error.0x80040225   "Ne pare rău, dar nu puteţi trimite mesaje.">
+<!ENTITY Error.0x80040226   "Ne pare rău, nu am putut stabili legătura.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Oops, s-a produs o eroare. Încercaţi din nou.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "Numele de gazdă specificat pentru server este incorect. ">
+<!ENTITY Error.0x80040231   "Nu am putut realiza conectarea la server.">
+<!ENTITY Error.0x80040232   "Numele de gazdă specificat pentru proxy este incorect.">
+<!ENTITY Error.0x80040233   "Nu am putut realiza conectarea la proxy.">
+<!ENTITY Error.0x80040234   "Proxy, server, nume de utilizator sau parolă incorectă.">
+<!ENTITY Error.0x80040235   "Numele de gazdă specificat pentru tunelul HTTP este incorect.">
+<!ENTITY Error.0x80040236   "Nu am putut realiza conectarea la tunelul HTTP."> 
+<!ENTITY Error.0x80040237   "Cineva a accesat contul dumneavoastră de pe un alt computer.">
+<!ENTITY Error.0x8004023f   "Conexiunea la reţeaua ICQ a fost pierdută."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Nu puteţi să vă autentificaţi, deoarece contul dumneavoastră a fost suspendat.">
+<!ENTITY Error.0x80040241   "Ne pare rău, dar va trebui să descărcaţi versiunea cea mai recentă de ICQ pentru a vă putea autentifica.">
+<!ENTITY Error.0x80040242   "Numărul dumneavoastră SecureID este incorect."> 
+<!ENTITY Error.0x80040243   "Ne pare rău, nu vă puteţi datorită restricţiilor de vârstă.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "Activare Chat Sesiunea este plină, nu mai pot fi adăugaţi utilizatori."> 
+<!ENTITY Error.0x80040254   "Activare Chat Numele specificat pentru această sesiune a fost incorect."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "Activare Chat Invitatul menţionat este blocat de către dumneavoastră.">
+<!ENTITY Error.0x80040261   "Ne pare rău, se pare că această caracteristică nu funcţionează la contactul dumneavoastră.">
+<!ENTITY Error.0x80040262   "Acest contact nu poate primi mesaje offline.">
+<!ENTITY Error.0x80040263   "Ne pare rău, nu vă putem îndeplini solicitarea datorită restricţiilor parentale ale concactului.">
+<!ENTITY Error.0x80040267   "Puteţi raporta utilizatorii care trimit mesaje nesolicitate doar atunci când ei trimit asemenea mesaje.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Persoana a respins invitaţia dumneavoastră.">
+<!ENTITY Error.0x80040271   "Persoana este plecată, deci nu poate accepta invitaţia.">
+<!ENTITY Error.0x80040272   "Ne pare rău, dar nu vă putem îndeplini solicitarea.">
+<!ENTITY Error.0x80040273   "Ne pare rău, dar nu vă putem îndeplini solicitarea.">
+<!ENTITY Error.0x80040274   "Persoana este ocupată, deci nu poate accepta invitaţia.">
+<!ENTITY Error.0x80040278   "Invitaţia a fost anulată. Retrimiteţi o invitaţie pentru acest contact.">
+<!ENTITY Error.0x80040279   "Invitaţia dumneavoastră a expirat.">
+<!ENTITY Error.0x8004027a   "Ne pare rău, dar nu vă putem îndeplini solicitarea."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "Activare chat vocal: Această sesiune a fost închisă de către proprietarul său.">
+<!ENTITY Error.0x80040281   "Activare chat vocal: Această sesiune a depăşit limita de timp.">
+<!ENTITY Error.0x80040282   "Activare chat vocal: Sesiunea s-a încheiat pentru că serverul este deconectat.">
+<!ENTITY Error.0x80040283   "Activare chat vocal: Participantul a fost scos de către un alt utilizator.">
+<!ENTITY Error.0x8004028f   "Cererea dumneavoastră nu poate fi satisfăcută, sesiunea este în curs de conectare în acest moment, vă rugăm să încercaţi din nou mai târziu.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Asiguraţi-vă că microfonul sau camera sunt instalate corect.">
+<!ENTITY Error.0x80040324   "Dispozitivul multimedia este folosit de o altă aplicaţie."> 
+<!ENTITY Error.0x80042006   "Ne pare rău, nu am putut stabili legătura."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Ne pare rău, nu am putut adăuga contactul.">
+<!ENTITY Error.0x80040628   "Nu vă puteţi adăuga pe dumneavoastră înşivă la propria Listă de contacte.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Ne pare rău, accesul la versiunea de previzualizare ICQ a fost închis. Trebuie să fiţi invitat sau să vă înregistraţi când este disponibil.">
+<!ENTITY Error.0x80040901   "Persoana este plecată, deci nu poate accepta invitaţia.">
+<!ENTITY Error.0x80040902   "Se pare că nu mai sunteţi conectat la Internet.">
+<!ENTITY Error.0x80040903   "Pentru a utiliza această caracteristică, trebuie să aveţi Flash instalat. Pentru a descărca acum Flash &lt;a href=http://www.macromedia.com&gt; faceţi clic aici&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Această adresă de e-mail este folosită deja de către un alt număr ICQ.">
+<!ENTITY Error.0x80040941	"Introduceţi o adresă de e-mail validă.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Mai puteţi trimite doar #&#37;s mesaje SMS.">
+<!ENTITY Error.0x80040951   "Introduceţi un număr de mobil valid.">
+<!ENTITY Error.0x80040952   "În prezent nu puteţi trimite mesaje SMS către această ţară sau reţea de telefonie celulară.">
+<!ENTITY Error.0x80040953   "Nu mai puteţi trimite alte mesaje SMS astăzi. Reveniţi mâine.">
+<!ENTITY Error.0x80040954   "Trebuie să vă activaţi contul pentru a trimite mesaje SMS.">
+<!ENTITY Error.0x80040955   "Nu mai puteţi trimite alte mesaje SMS.">
+<!ENTITY Error.0x80040956   "Trebuie să vă înscrieţi pentru serviciu ca să trimiteţi mesaje SMS.">
+<!ENTITY Error.0x80040957   "Trebuie să vă introduceţi datele contului pentru a trimite mesaje SMS.">
+<!ENTITY Error.0x80040958   "Contul dumneavoastră este momentan suspendat.">
+<!ENTITY Error.0x80040959   "Nu mai puteţi trimite alte mesaje SMS.">
+<!ENTITY Error.0x80040960   "Trebuie să vă introduceţi datele contului pentru a trimite mesaje SMS.">
+<!ENTITY Error.0x80040961   "Nu mai puteţi trimite alte mesaje SMS.">
+<!ENTITY Error.0x80040962   "Trebuie să vă introduceţi un număr de mobil pentru a trimite mesaje SMS.">
+<!ENTITY Error.0x00040951   "Nu mai aveţi mesaje SMS. Suma taxată este de HK$0.8.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Nu s-a putut încărca Xtra.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

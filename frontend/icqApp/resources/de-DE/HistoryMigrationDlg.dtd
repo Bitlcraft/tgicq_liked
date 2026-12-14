@@ -1,0 +1,18 @@
+﻿<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Migration Nachr.-Verlauf">
+<!ENTITY HistoryMigrationDlg.Header						"Du hast einen Verlauf aus älteren Versionen. Klick hier, um die Migration des Verlaufs in Deine neue ICQ-Version zu beginnen:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Name: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Kontakt: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Verbleibende Zeit: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Monat: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Das kann ein paar Minuten dauern">
+<!ENTITY HistoryMigrationDlg.Start						"Start ">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Nicht wieder fragen">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d Kontakte wurden migriert.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d Kontakte wurden migriert. Einige Dateien konnten nicht migriert werden.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Möchtest Du den Vorgang wirklich beenden?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Du kannst die Migration des Verlaufs später nicht fortsetzen. Möchtest Du den Vorgang wirklich beenden?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

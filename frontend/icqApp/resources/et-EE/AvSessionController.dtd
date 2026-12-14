@@ -1,0 +1,49 @@
+﻿
+<!ENTITY AvSessionController.VoiceCall "Häälkõne">
+<!ENTITY AvSessionController.VideoCall "Videokõne">
+<!ENTITY AvSessionController.PhoneCall "Telefonikõne">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "Te olete juba telefoniühenduses &#37;s-ga. Kas te soovite alustada uut kõnet?">
+<!ENTITY AvSessionController.EndCallWarning "Hetkel olete vestluses &#37;s-iga. Kas soovite selle kõne lõpetada?">
+<!ENTITY AvSessionController.FatalError "Kõne ebaõnnestus. Proovite kõnet uuesti alustada?">
+
+<!ENTITY AvSessionController.CallInitiated "Kutsub numbrit &#37;s...">
+<!ENTITY AvSessionController.CallReceived "&#37;s helistab...">
+<!ENTITY AvSessionController.CallWaiting "Kõne ootamine &#37;s-lt ...">
+<!ENTITY AvSessionController.CallConnecting "Ühendan kõne &#37;s-ga ...">
+<!ENTITY AvSessionController.CallConnected "Te räägite &#37;s-ga">
+<!ENTITY AvSessionController.CallDisconnected "Teie kõne &#37;s-ga lõppes &#37;s ">
+<!ENTITY AvSessionController.CallRejected "&#37;s keeldus teie kõnele vastamast">
+<!ENTITY AvSessionController.CallDeclined "Te keeldusite &#37;s-i kõnele vastamast ">
+<!ENTITY AvSessionController.CallCanceled "Te katkestasite kõne &#37;s-ga">
+<!ENTITY AvSessionController.CallTimeout "Teie kutsele numbril &#37;s ei vastatud">
+<!ENTITY AvSessionController.CallBusy "&#37;s on hõivatud ja ei saa teie kõnele vastata">
+<!ENTITY AvSessionController.CallMissed "Teil on vastamata kõne &#37;s-lt">
+<!ENTITY AvSessionController.CallFailed "Teie kõne &#37;s-ga ebaõnnestus">
+
+<!ENTITY AvSessionController.Call "Tagasihelistamine">
+<!ENTITY AvSessionController.Retry "Vali uuesti">
+<!ENTITY AvSessionController.Accept "Vasta">
+<!ENTITY AvSessionController.Reject "Keeldu">
+<!ENTITY AvSessionController.Switch "Lülita ümber">
+<!ENTITY AvSessionController.Cancel "Tühista">
+<!ENTITY AvSessionController.Hangup "Katkesta">
+
+<!ENTITY AvSessionController.Call_AccelKey "T">
+<!ENTITY AvSessionController.Accept_AccelKey "V">
+<!ENTITY AvSessionController.Reject_AccelKey "d">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "K">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + T">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + V">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + D">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + K">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s numbril &#37;s ">
+<!ENTITY AvSessionController.EnterPhoneNumber "Palun esitage number, millele te soovite helistada">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

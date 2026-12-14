@@ -1,0 +1,21 @@
+102: AOL kann nicht gestartet werden. Führen Sie einen Neustart des Computers durch oder installieren Sie die Software erneut.
+103: Fehleranfang:
+104: Fehlercode:
+105: Erneut installieren
+106: Schließen
+107: The AOL software cannot start up correctly.  Please try again, restart your computer, or reinstall the software.
+108: Error starting:
+109: Error code:
+110: Reinstall
+111: Close
+112: El software de AOL no puede iniciarse correctamente. Por favor reinicia tu computadora o reinstala el software.
+113: Inicio del Error:
+114: Código de Error:
+115: Reinstalar
+116: Cerrar
+117: Impossible de lancer AOL. Veuillez redémarrer votre ordinateur et réessayer. Si le problème persiste, réinstallez AOL.
+118: Erreur:
+119: Code d'erreur:
+120: Réinstaller
+121: Fermer
+122: http://downloads.aol.com/products/downloads.adp

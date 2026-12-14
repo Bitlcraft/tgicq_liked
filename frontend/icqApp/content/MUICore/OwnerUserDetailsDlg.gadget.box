@@ -1,0 +1,22 @@
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MsgPanel.dtd">
+
+<?import href="box://icqApp/theme/MUIMessage/MessageDlg.style.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+         
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+		 
+	<gadget id="icqDetailsTab" type="control" language="nativeObject" code="ee://aol/icqApp/MNativeObject" inherits="#aolTab">
+		<attributes tabId="" selectableMode="item" focusMode="ignore" blockEvents="false" canClose="true"/>
+		<parts>		
+			<box:aolTab id="tab" blockEvents="false" inherits="focused,selected,label,icon,context" />
+		</parts>
+		<behavior>
+            <reaction event="command" action="gadget:OnTabXClicked();" />
+		</behavior>		
+	</gadget>
+
+</library>

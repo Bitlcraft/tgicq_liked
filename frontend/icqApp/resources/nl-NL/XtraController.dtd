@@ -1,0 +1,47 @@
+<!-- Strings which are dynamically loaded by the Xtra controller -->
+
+<!ENTITY XtraController.InvitationReceived "&lt;B&gt;&#37;s&lt;/B&gt; heeft u een uitnodiging gestuurd om &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationSent "U hebt &lt;B&gt;&#37;s&lt;/B&gt; een uitnodiging gestuurd om &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationAccepted "&lt;B&gt;&#37;s&lt;/B&gt; heeft uw uitnodiging om &lt;B&gt;&#37;s&lt;/B&gt; aanvaard">
+<!ENTITY XtraController.InvitationAcceptedReciever "U hebt de uitnodiging van &lt;B&gt;&#37;s&lt;/B&gt; om &lt;B&gt;&#37;s&lt;/B&gt; aanvaard">
+
+<!ENTITY XtraController.InvitationCanceled "U hebt de uitnodiging van &lt;B&gt;&#37;s's&lt;/B&gt; om &lt;B&gt;&#37;s&lt;/B&gt; geannuleerd">
+<!ENTITY XtraController.InvitationCanceledReciever "U hebt een uitnodiging van &lt;B&gt;&#37;s&lt;/B&gt; om &lt;B&gt;&#37;s&lt;/B&gt; gemist">
+
+<!ENTITY XtraController.InvitationRejected "&lt;B&gt;&#37;s&lt;/B&gt; heeft uw uitnodiging om &lt;B&gt;&#37;s&lt;/B&gt; geweigerd">
+<!ENTITY XtraController.InvitationRejectedReciever "U hebt de uitnodiging van &lt;B&gt;&#37;s&lt;/B&gt; om &lt;B&gt;&#37;s&lt;/B&gt; geweigerd">
+
+<!ENTITY XtraController.MessageReceived "&lt;B&gt;&#37;s&lt;/B&gt; heeft u een &lt;B&gt;&#37;s&lt;/B&gt; gestuurd">
+<!ENTITY XtraController.MessageSent "U hebt &lt;B&gt;&#37;s&lt;/B&gt; naar &lt;B&gt;&#37;s&lt;/B&gt; gestuurd">
+
+<!ENTITY XtraController.InvitationToasterTitle "ICQ Xtra">
+<!ENTITY XtraController.MessageToasterTitle "ICQ Xtra">
+
+<!ENTITY XtraController.XtraNotAvailable "Xtra is niet beschikbaar">
+<!ENTITY XtraController.DesktopShortcutPrompt "Wilt u de snelkoppeling naar &#37;s op uw bureaublad plaatsen?">
+<!ENTITY XtraController.DefaultDesktopShortcutName "ICQ Xtra">
+
+<!ENTITY XtraController.ActionAccept "Aanvaarden">
+<!ENTITY XtraController.ActionDecline "Weigeren">
+<!ENTITY XtraController.ActionOpen "Openen">
+<!ENTITY XtraController.ActionDiscard "Verwijderen">
+<!ENTITY XtraController.ActionCancel "Annuleren">
+<!ENTITY XtraController.ActionResend "Opnieuw verzenden">
+
+<!ENTITY XtraController.Accept_AccelKey "A">
+<!ENTITY XtraController.Decline_AccelKey "W">
+<!ENTITY XtraController.Open_AccelKey "O">
+<!ENTITY XtraController.Discard_AccelKey "V">
+<!ENTITY XtraController.Cancel_AccelKey "Esc">
+<!ENTITY XtraController.Resend_AccelKey "r">
+
+<!ENTITY XtraController.Accept_AccelText "Alt + A">
+<!ENTITY XtraController.Decline_AccelText "Alt + W">
+<!ENTITY XtraController.Open_AccelText "Alt + O">
+<!ENTITY XtraController.Discard_AccelText "Alt + V">
+<!ENTITY XtraController.Cancel_AccelText "Esc">
+<!ENTITY XtraController.Resend_AccelText "Alt + R">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraController.dtd">
+%englishFallbackDTD;

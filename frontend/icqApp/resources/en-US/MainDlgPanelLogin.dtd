@@ -1,0 +1,58 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Account:">
+<!ENTITY loginDlg.passwordLabel "Password:">
+
+<!ENTITY loginDlg.savePassword "Save my password">
+<!ENTITY loginDlg.savePassword_toolTip "Remember my password next time ICQ starts">
+<!ENTITY loginDlg.savePassword_accessKey "p">
+<!ENTITY loginDlg.autoLogin "Auto Sign-In">
+<!ENTITY loginDlg.autoLogin_toolTip "Sign me in automatically next time ICQ starts">
+<!ENTITY loginDlg.autoLogin_accessKey "A">
+<!ENTITY loginDlg.guest "Don't remember me">
+<!ENTITY loginDlg.guest_toolTip "Don't remember any of my details or history">
+<!ENTITY loginDlg.guest_accessKey "n">
+<!ENTITY loginDlg.startICQ "Open on startup">
+<!ENTITY loginDlg.startICQ_toolTip "Open ICQ when I start Windows">
+<!ENTITY loginDlg.startICQ_accessKey "t">
+<!ENTITY loginDlg.connectAs "Sign in">
+<!ENTITY loginDlg.connectAs_toolTip "Sign in to ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "S">
+<!ENTITY loginDlg.cancel "Cancel">
+<!ENTITY loginDlg.cancel_toolTip "Cancel">
+<!ENTITY loginDlg.cancel_accessKey "C">
+
+<!ENTITY loginDlg.newAccount "Get a new account">
+<!ENTITY loginDlg.newAccount_toolTip "If you don't have an ICQ account, click here to sign up.">
+<!ENTITY loginDlg.removeAccount_toolTip "Remove Account">
+<!ENTITY loginDlg.retrievePassword "Forgot my password">
+<!ENTITY loginDlg.retrievePassword_toolTip "Click here if you forgot your account details or password.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s was successfully removed from your computer">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Select ICQ an account">
+<!ENTITY loginDlg.password_toolTip "Type your ICQ password">
+<!ENTITY loginDlg.loginStatus_toolTip "Select a status">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "There is a new version available. You must install it in order to sign in to ICQ. Would you like to install it now?">
+<!ENTITY LoginDlgError.EmptyPassword		"Please type a password.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Please select or type an account.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Please select or type a valid account.">
+<!ENTITY LoginDlgError.InvalidPassword		"Your account or password details are incorrect.">
+<!ENTITY LoginDlgError.SignInFailed			"Oops, something went wrong. Please try signing in again.">
+
+<!ENTITY ConnectionStatus.Connecting		"Connecting...">
+<!ENTITY ConnectionStatus.Challenging		"Connecting...">
+<!ENTITY ConnectionStatus.Discovering		"Connecting...">
+<!ENTITY ConnectionStatus.Validating		"Validating...">
+<!ENTITY ConnectionStatus.Transferring		"Starting...">
+<!ENTITY ConnectionStatus.Negotiating		"Starting...">
+<!ENTITY ConnectionStatus.Starting			"Starting...">
+<!ENTITY ConnectionStatus.Online			"Loading Contacts...">
+<!ENTITY ConnectionStatus.Disconnected		"Disconnected">
+<!ENTITY ConnectionStatus.Standby			"Standby">
+<!ENTITY ConnectionStatus.Waiting			"Waiting...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Reconnecting in &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Reconnecting in &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Updating data &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+

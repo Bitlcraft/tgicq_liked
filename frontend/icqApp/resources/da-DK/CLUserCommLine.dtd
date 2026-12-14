@@ -1,0 +1,12 @@
+<!ENTITY UserCommLine.tooltip.im "Send en straks-meddelelse">
+<!ENTITY UserCommLine.tooltip.sms "Send en SMS-meddelelse">
+<!ENTITY UserCommLine.tooltip.voice "Start et stemmeopkald">
+<!ENTITY UserCommLine.tooltip.video "Start et video-opkald">
+<!ENTITY UserCommLine.tooltip.phone "Start et telefonopkald">
+<!ENTITY UserCommLine.tooltip.filetransfer "Send en fil">
+<!ENTITY UserCommLine.tooltip.moreTools "Mere &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Start indtastning for at sende en QuickIM">
+<!ENTITY UserCommLine.tooltip.feed "Se ny tilførsel fra denne kontakt">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

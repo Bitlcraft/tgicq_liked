@@ -1,0 +1,76 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelAdvanced.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+       
+    <gadget id="icqShortcutListItem" type="box">
+		<attributes mode="On" shortcut="" />
+		<parts>
+			<box:text id="idName" />
+			<box:aolLabel id="idMode">
+				<box:binding elementSource="_gadget" targetProperty="value" path="mode" method="oneWay" />
+			</box:aolLabel>
+			<box:aolTextButton id="idShortcut">
+				<box:binding elementSource="_gadget" targetProperty="label" path="shortcut" method="oneWay" />
+			</box:aolTextButton>
+		</parts>
+    </gadget>  
+    
+    <gadget id="icqOPrefsPanelAdvanced" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes disableOwner="false" />
+		<parts>
+			<box:vbox s:flex="1">
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">						
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.advanced.headers.messageOptions;">
+						<box:aolCheckButton id="idDisplayWebLinkAsHyperlinks" label="&ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey;"/>
+						<box:hbox style="AdvMsgOptLastMsg">
+							<box:aolCheckButton id="idShowOnlyTheLast" label="&ownerPrefsDlg.advanced.showOnlyTheLast;" style="sGlbaolCheckButtonPref-1" accessKey="&ownerPrefsDlg.advanced.showOnlyTheLast_accessKey;">
+								<box:binding elementSource="_gadget" targetProperty="toggled" path="ShowOnlyLastToggled" method="twoWay" />
+							</box:aolCheckButton>
+							<box:aolInput id="idShowNMessagesInput" filter="toolkit:numeric" maxlength="2" >
+								<box:binding elementSource="_gadget" targetProperty="disabled" path="ShowOnlyLastToggled" sourceTransformer="toolkit:not" method="oneWay" />
+							</box:aolInput>
+							<box:aolLabel value="&ownerPrefsDlg.advanced.messagesOfAConversation;" style="sLabelSpace-1"/>
+						</box:hbox>
+						<box:aolCheckButton id="idCloseConvAfterSend" label="&ownerPrefsDlg.advanced.closeConvAfterSend;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.advanced.closeConvAfterSend_accessKey;"/>
+						<box:aolCheckButton id="idOpenAndMinimizeMsgWindow" label="&ownerPrefsDlg.advanced.openAndMinimizeMsgWindow;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey;"/>
+						<box:aolCheckButton id="idSendMessageWithEnter" label="&ownerPrefsDlg.advanced.sendMessageWithEnter;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey;" />
+						<box:aolCheckButton id="idAutoConvertTextToZlango" label="&ownerPrefsDlg.advanced.autoConvertTextToZlango;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey;" />
+						<box:aolCheckButton id="idEnableTopSearchesService" label="&ownerPrefsDlg.advanced.enableTopSearchesService;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.advanced.enableTopSearchesService_accessKey;" />
+					</box:icqPrefsGroupBox>
+					<box:icqSeparator style="prefIcqSeparator" collapsed="true"/>
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.advanced.headers.keyboard;" collapsed="true" >
+						<box:aolCheckButton id="idEnableKeyboardShortcuts" label="&ownerPrefsDlg.advanced.enableKeyboardShortcuts;" collapsed="true" disabled="true" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey;"/>
+					</box:icqPrefsGroupBox>	
+					<box:vbox style="KeyBrdShortCut">
+            <box:aolListbox id="idShortcutList" collapsed="true">
+							<box:binding elementSource="gadget:idEnableKeyboardShortcuts" targetProperty="disabled" path="disabled" method="oneWay" />						
+							<box:aolColumn header="false">
+								<box:column label="" s:flex="1"/>
+							</box:aolColumn>							
+							<box:rows>
+							</box:rows>
+						</box:aolListbox>
+					</box:vbox>
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>							
+			</box:vbox>
+		</parts>      
+    </gadget>
+
+</library>

@@ -1,0 +1,58 @@
+﻿<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Обади се (Alt+Б)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "б">
+<!ENTITY AvSessionPanel.Redial_tooltip "Набери отново (Alt+Б)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Задръж разговора (Alt+Б)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Продължи задържания разговор (Alt+Б)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Затвори (Alt+Т)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "т">
+<!ENTITY AvSessionPanel.Accept_tooltip "Отговори на обаждането (Alt+Б)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Отхвърли обаждането (Alt+Т)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Превключи към чакащо обаждане (Alt+Б)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Отмени всички (Alt+Т)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Изключи микрофона (Alt+Т)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "т">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Изключи високоговорителите (Alt+К)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "к">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Включи микрофона (Alt+Т)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Включи високоговорителите (Alt+К)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Регулиране на силата на звука (Alt+Г)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "г">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Видеокамерата не е свързана или не работи правилно">
+
+<!ENTITY AvSessionPanel.Record "Запис">
+<!ENTITY AvSessionPanel.MuteMic "Без звук">
+<!ENTITY AvSessionPanel.MuteSpeaker "Без звук">
+
+<!ENTITY AvSessionPanel.CallInitiated "Обаждане на ...">
+<!ENTITY AvSessionPanel.CallReceived "Входящо обаждане">
+<!ENTITY AvSessionPanel.CallWaiting "Чакащо обаждане">
+<!ENTITY AvSessionPanel.CallConnecting "Свързване...">
+<!ENTITY AvSessionPanel.CallRejected "Обаждането е отхвърлено">
+<!ENTITY AvSessionPanel.CallCanceled "Обаждането е отменено">
+<!ENTITY AvSessionPanel.CallTimeout "Неотговорено обаждане">
+<!ENTITY AvSessionPanel.CallBusy "Потребителят е зает">
+<!ENTITY AvSessionPanel.CallMissed "Пропуснато обаждане">
+<!ENTITY AvSessionPanel.CallFailed "Неуспешно обаждане">
+<!ENTITY AvSessionPanel.CallConnected "Осъществено свързване">
+<!ENTITY AvSessionPanel.CallDisconnected "Приключен разговор">
+<!ENTITY AvSessionPanel.CallPaused "Задържан разговор">
+
+<!ENTITY AvSessionPanel.CallDuration "Разговор: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s е зает за дълъг период. Искаш ли да приключиш разговора?">
+<!ENTITY AvSessionPanel.VideoDevices "Избор на камера">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Покажи профила">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "П">
+<!ENTITY AvSessionPartyMenu.Mute "Без звук">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "Б">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Снимай">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Видео настройки">
+<!ENTITY AvSessionPartyMenu.FullScreen "Цял екран">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

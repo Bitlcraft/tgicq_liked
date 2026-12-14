@@ -1,0 +1,9 @@
+﻿<!-- Upgrade progress dialog strings -->
+
+<!ENTITY UpgradeProgressDlg.Title "Ladataan uutta versiota">
+<!ENTITY UpgradeProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY UpgradeProgressDlg.Cancel "Peruuta">
+<!ENTITY UpgradeProgressDlg.AbortDownload "Oletko varma, että haluat keskeyttää uuden version latauksen?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeProgressDlg.dtd">
+%englishFallbackDTD;

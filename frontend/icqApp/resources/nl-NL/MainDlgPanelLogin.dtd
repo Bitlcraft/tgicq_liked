@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Account:">
+<!ENTITY loginDlg.passwordLabel "Wachtwoord:">
+
+<!ENTITY loginDlg.savePassword "Mijn wachtwoord opslaan">
+<!ENTITY loginDlg.savePassword_toolTip "Mijn wachtwoord onthouden wanneer ICQ opnieuw start">
+<!ENTITY loginDlg.savePassword_accessKey "M">
+<!ENTITY loginDlg.autoLogin "Automatisch aanmelden">
+<!ENTITY loginDlg.autoLogin_toolTip "Automatisch aanmelden wanneer ICQ opnieuw start">
+<!ENTITY loginDlg.autoLogin_accessKey "u">
+<!ENTITY loginDlg.guest "Mij niet onthouden">
+<!ENTITY loginDlg.guest_toolTip "Mijn details of geschiedenis niet onthouden">
+<!ENTITY loginDlg.guest_accessKey "j">
+<!ENTITY loginDlg.startICQ "Openen tijdens het starten">
+<!ENTITY loginDlg.startICQ_toolTip "ICQ openen wanneer ik Windows start">
+<!ENTITY loginDlg.startICQ_accessKey "W">
+<!ENTITY loginDlg.connectAs "Aanmelden">
+<!ENTITY loginDlg.connectAs_toolTip "Aanmelden op ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "Q">
+<!ENTITY loginDlg.cancel "Annuleren">
+<!ENTITY loginDlg.cancel_toolTip "Annuleren">
+<!ENTITY loginDlg.cancel_accessKey "A">
+
+<!ENTITY loginDlg.newAccount "Een nieuwe account maken">
+<!ENTITY loginDlg.newAccount_toolTip "Als u geen ICQ-account hebt, klikt u hier om u in te schrijven.">
+<!ENTITY loginDlg.removeAccount_toolTip "Account verwijderen">
+<!ENTITY loginDlg.retrievePassword "Mijn wachtwoord vergeten">
+<!ENTITY loginDlg.retrievePassword_toolTip "Klik hier als u uw accountgegevens of uw wachtwoord vergeten bent">
+<!ENTITY loginDlg.ownerRemoved "&#37;s is met succes van uw computer verwijderd">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Een ICQ-account selecteren">
+<!ENTITY loginDlg.password_toolTip "Typ uw wachtwoord voor ICQ">
+<!ENTITY loginDlg.loginStatus_toolTip "Een status selecteren ">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Er is een nieuwe versie beschikbaar. U moet ze installeren om in te schrijven op ICQ. Wilt u ze nu installeren?">
+<!ENTITY LoginDlgError.EmptyPassword		"Typ een wachtwoord.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Selecteer of typ een account.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Selecteer of typ een geldige account.">
+<!ENTITY LoginDlgError.InvalidPassword		"Uw account- of wachtwoordgegevens zijn verkeerd.">
+<!ENTITY LoginDlgError.SignInFailed			"Er is iets fout gegaan. Probeer opnieuw.">
+
+<!ENTITY ConnectionStatus.Connecting		"Verbinding wordt gemaakt...">
+<!ENTITY ConnectionStatus.Challenging		"Verbinding wordt gemaakt...">
+<!ENTITY ConnectionStatus.Discovering		"Verbinding wordt gemaakt...">
+<!ENTITY ConnectionStatus.Validating		"Validatie bezig...">
+<!ENTITY ConnectionStatus.Transferring		"Starten...">
+<!ENTITY ConnectionStatus.Negotiating		"Starten...">
+<!ENTITY ConnectionStatus.Starting			"Starten...">
+<!ENTITY ConnectionStatus.Online			"Contacten worden geladen">
+<!ENTITY ConnectionStatus.Disconnected		"Verbinding verbroken">
+<!ENTITY ConnectionStatus.Standby			"Stand-by">
+<!ENTITY ConnectionStatus.Waiting			"Wachten...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Verbinding wordt hersteld in &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Verbinding wordt hersteld in &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Gegevens worden geüpdatet &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

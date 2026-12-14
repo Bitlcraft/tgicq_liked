@@ -1,0 +1,75 @@
+<html>
+<head>
+<title>Loadingr</title>
+<script language="VBScript">
+Function flashVersion ()
+	on error resume next
+	
+maxVersion = 9
+userVersion = 0
+flash6Installed = (IsObject(CreateObject("ShockwaveFlash.ShockwaveFlash.6"))) 
+flash7Installed = (IsObject(CreateObject("ShockwaveFlash.ShockwaveFlash.7"))) 
+flash8Installed = (IsObject(CreateObject("ShockwaveFlash.ShockwaveFlash.8"))) 
+flash9Installed = (IsObject(CreateObject("ShockwaveFlash.ShockwaveFlash.9"))) 
+
+for i=6 to maxVersion	
+	If  eval("flash" & i & "Installed") then userVersion = i
+Next
+	
+	flashVersion = userVersion
+End Function
+</script>
+
+<script language="JScript">
+document.onerror = errorHandler;
+
+function errorHandler(errType, errURL,errLineNum)
+{
+	return true
+}
+
+ function getHtm()
+ {
+ 	var html=""
+ 	if(flashVersion() >=  6){ //if small flash
+			if(document.body.clientWidth<200){	
+				html ='<div style="margin-top : -10px;">'
+				html +='<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="150" height="102" id="loader">'
+				html +='<param name="allowScriptAccess" value="sameDomain" />'
+				html +='<param name="movie" value="loader.swf" />'
+				html +='<param name="quality" value="high" />'
+				html +='<param name="bgcolor" value="#ffffff" />'
+				html +='</object></div>'
+			}
+			else{ //If big flash
+				html ='<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="125" height="85" id="loader" >'
+				html +='<param name="allowScriptAccess" value="sameDomain" />'
+				html +='<param name="movie" value="loader.swf" />'
+				html +='<param name="quality" value="high" />'
+				html +='<param name="bgcolor" value="#ffffff" />'
+				html +='</object>'
+			}
+	}
+	else{//if flash is not supported
+		html = '<img src="loader.gif" width="115" height="61">';		
+	}	
+	
+	return html
+ }
+
+</script>
+
+</head>
+<body topmargin="0" leftmargin="0" rightmargin="0" bottommargin="0" scroll="no">
+<table width="100%" height="100%" border="0">
+	<tr>
+		<td align="center" valign="middle">
+			<script>
+			document.write(getHtm())
+			</script>
+		</td>
+	</tr>
+</table>
+
+</body>
+</html>

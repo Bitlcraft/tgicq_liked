@@ -1,0 +1,54 @@
+﻿<!ENTITY   137  "50's" >
+<!ENTITY   134  "60's" >
+<!ENTITY   135  "70's" >
+<!ENTITY   136  "80's" >
+<!ENTITY   100  "Kunst" >
+<!ENTITY   128  "Astronomie" >
+<!ENTITY   147  "Audio en visueel" >
+<!ENTITY   125  "Business" >
+<!ENTITY   146  "Diensten voor bedrijven" >
+<!ENTITY   101  "Auto's" >
+<!ENTITY   102  "Fans van sterren" >
+<!ENTITY   130  "Kleding" >
+<!ENTITY   103  "Verzamelingen" >
+<!ENTITY   104  "Computers" >
+<!ENTITY   105  "Cultuur" >
+<!ENTITY   122  "Ecologie" >
+<!ENTITY   139  "Amusement" >
+<!ENTITY   138  "Financiën en bedrijven" >
+<!ENTITY   106  "Fitness" >
+<!ENTITY   142  "Gezondheid en schoonheid" >
+<!ENTITY   108  "Hobby's" >
+<!ENTITY   150  "Domotica" >
+<!ENTITY   144  "Huishoudproducten" >
+<!ENTITY   107  "Spelletjes" >
+<!ENTITY   124  "Overheid" >
+<!ENTITY   109  "ICQ Help" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Lifestyle" >
+<!ENTITY   145  "Postordercatalogus" >
+<!ENTITY   143  "Media" >
+<!ENTITY   112  "Film en TV" >
+<!ENTITY   113  "Muziek" >
+<!ENTITY   126  "Mystiek" >
+<!ENTITY   123  "Nieuw en media" >
+<!ENTITY   114  "Outdoor" >
+<!ENTITY   115  "Ouderschap" >
+<!ENTITY   131  "Fuiven" >
+<!ENTITY   116  "Huisdieren en dieren" >
+<!ENTITY   149  "Uitgeverij" >
+<!ENTITY   117  "Godsdienst" >
+<!ENTITY   141  "Kleinhanden" >
+<!ENTITY   118  "Wetenschap" >
+<!ENTITY   119  "Vaardigheden" >
+<!ENTITY   133  "Sociale wetenschappen" >
+<!ENTITY   129  "Ruimtevaart" >
+<!ENTITY   148  "Sport en atletiek" >
+<!ENTITY   120  "Sport" >
+<!ENTITY   127  "Reizen" >
+<!ENTITY   121  "Webdesign" >
+<!ENTITY   132  "Vrouwen" >
+<!ENTITY   0  	" Niet gespecificeerd" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,48 @@
+<!-- Strings which are dynamically loaded by the Xtra controller -->
+
+<!ENTITY XtraController.InvitationReceived "&lt;B&gt;&#37;s&lt;/B&gt; vám poslal pozvanie do &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationSent "Odoslali ste užívateľovi &lt;B&gt;&#37;s&lt;/B&gt; pozvanie do &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationAccepted "Používateľ &lt;B&gt;&#37;s&lt;/B&gt; prijal vaše pozvanie do &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationAcceptedReciever "Prijali ste pozvanie od používateľa &lt;B&gt;&#37;s&lt;/B&gt; do &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationCanceled "Zrušili ste pozvanie od používateľa &lt;B&gt;&#37;s's&lt;/B&gt; do &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationCanceledReciever "Zmeškali ste pozvanie od používateľa &lt;B&gt;&#37;s&lt;/B&gt; do &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationRejected "Používateľ &lt;B&gt;&#37;s&lt;/B&gt; odmietol vaše pozvanie do &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationRejectedReciever "Odmietli ste pozvanie od používateľa &lt;B&gt;&#37;s&lt;/B&gt; do &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.MessageReceived "Používateľ &lt;B&gt;&#37;s&lt;/B&gt; vám odoslal &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.MessageSent "Odoslali ste &lt;B&gt;&#37;s&lt;/B&gt; používateľovi &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationToasterTitle "ICQ Xtra">
+<!ENTITY XtraController.MessageToasterTitle "ICQ Xtra">
+
+<!ENTITY XtraController.XtraNotAvailable "Doplnok Xtra nie je k dispozícii">
+<!ENTITY XtraController.DesktopShortcutPrompt "Chcete umiestniť zástupcu &#37;s na plochu?">
+<!ENTITY XtraController.DefaultDesktopShortcutName "ICQ Xtra">
+
+<!ENTITY XtraController.ActionAccept "Prijať">
+<!ENTITY XtraController.ActionDecline "Odmietnuť">
+<!ENTITY XtraController.ActionOpen "Otvoriť">
+<!ENTITY XtraController.ActionDiscard "Zahodiť">
+<!ENTITY XtraController.ActionCancel "Zrušiť">
+<!ENTITY XtraController.ActionResend "Znovu odoslať">
+
+<!ENTITY XtraController.Accept_AccelKey "P">
+<!ENTITY XtraController.Decline_AccelKey "O">
+<!ENTITY XtraController.Open_AccelKey "t">
+<!ENTITY XtraController.Discard_AccelKey "Z">
+<!ENTITY XtraController.Cancel_AccelKey "Esc">
+<!ENTITY XtraController.Resend_AccelKey "n">
+
+<!ENTITY XtraController.Accept_AccelText "Alt + P">
+<!ENTITY XtraController.Decline_AccelText "Alt + O">
+<!ENTITY XtraController.Open_AccelText "Alt + T">
+<!ENTITY XtraController.Discard_AccelText "Alt + Z">
+<!ENTITY XtraController.Cancel_AccelText "Esc">
+<!ENTITY XtraController.Resend_AccelText "Alt + N">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraController.dtd">
+%englishFallbackDTD;

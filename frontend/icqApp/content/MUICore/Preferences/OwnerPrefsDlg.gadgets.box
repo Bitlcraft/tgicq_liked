@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- OwnerPrefsDlg.gadgets.box -->
+
+<?import href="box://icqApp/theme/MUICore/Preferences/OwnerPrefsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+	
+	
+	<gadget id="icqPrefTab" type="control">
+	   <attributes selectableMode="item" focusMode="defer" accRole="pageTab" autoToolTip="label"/>
+    <parts>
+      <box:hbox id="tab" blockEvents="false" inherits="focused,selected,label,icon,context">
+        <box:image id="icon" inherits="iconId" />
+        <box:aolLabel id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText,$width=width" ornament="true"/>
+			</box:hbox>
+		</parts>
+	</gadget>
+
+	<!-- ****************************************************************************
+		Bordered box grouping controls
+	****************************************************************************  -->
+		
+	<gadget id="icqPrefsGroupBox" type="box">
+		<parts>
+			<box:vbox id="mainVbox">
+				<box:hbox id="titleHbox">
+					<box:text id="title" inherits="value=title" />
+				</box:hbox>
+				<box:vbox id="contentVbox">
+					<box:content id="contentArea" />
+				</box:vbox>
+			</box:vbox>
+		</parts>
+	</gadget>    
+
+</library>
+

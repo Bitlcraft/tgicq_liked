@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelPrivacy.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OwnerPrefsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+  <linearGradientBrush id="profilePrivacySliderGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#D3EEDB"/>
+            <gradientStop offset="100%" color="#9CD35C"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+ <bitmap id="bmp.slider.slider-button" src="../../images/Preferences/slider-button.png"/>
+ <bitmap id="bmp.slider.slider-track" src="../../images/Preferences/slider-track.png"/>
+ <bitmap id="bmp.slider.slider-lines" src="../../images/Preferences/slider-lines.png"/>
+
+ <style id="leftImgSlider" fill="url(#bmp.slider.slider-lines)" width="5" height="60"  margin="7 0 0 0"/>
+ <style id="rightImgSlider" fill="url(#bmp.slider.slider-lines)" width="5" height="60" margin="7 0 0 0"/>
+ <style id="CenterImgSlider" width="20" marginLeft="4"/>
+
+  <style tag="aolSlider" id="profilePrivacyLevelStyle" margin="0 -5 0 0"  fill="url(#bmp.slider.slider-track)" minWidth="20" minHeight="69">
+        <attribute name="axis" value="x" maxHeight="6*" minHeight="6*" orient="horizontal"/>
+        <attribute name="axis" value="y" maxWidth="6*" minWidth="6*" orient="vertical"/>
+        <part name="paging" fill="none" />
+        <part name="thumb" layer="above" vAlign="center" hAlign="center" margin="0" padding="0">
+            <attribute name="axis" value="x" offsetTop="-3"/>
+            <attribute name="axis" value="y" offsetLeft="-9"/>
+            <part name="gripper" layer="above" fill="url(#bmp.slider.slider-button)" minWidth="24" minHeight="15">
+                <state name="pressed" />
+                <state name="hovered" colorAdd="none" animate="none" animateExit="none" />
+            </part>
+        </part>
+    </style>
+   <style id="PrivacyProfileDesc" tag="PrivacyProfileDesc" >
+    <part name="header" fontBold="true" maxWidth="316" crop="right"/>
+    <part name="contentArea" paddingLeft="0"/>
+  </style>
+
+  <style id="PrivacyProfileDescItem" tag="PrivacyProfileDescItem" >
+    <part name="bullet" fill="url(#image.toggler.toggleUp)"/>
+    <part name="text" maxwidth="316" crop="right"/>
+  </style>
+
+  <style id="icqOPrefsPanelPrivacy" tag="icqOPrefsPanelPrivacy" >
+    <part name="idProfilePrivacyLevel" height="50" maxHeight="50" marginLeft="5" />
+    <part name="idProfilePrivacyDesc" flex="1" height="50" width="auto" paddingLeft="20" />
+  </style>
+  <style id="changePassword" padding="5 0 0 0" maxWidth="358" crop="right" flex="1"/>
+  <style id="contProfilePrivacyLevel" padding="10 0 0 0" />
+
+</library>

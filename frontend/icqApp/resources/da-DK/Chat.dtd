@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Du anmodede &#37;s om at starte chat med &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"Du tilføjede &#37;s til denne chat">
+<!ENTITY Chat.IncomingMsgFormat			"Du har modtaget en chat-invitation fra &#37;s">
+<!ENTITY Chat.JoinChatFormat			"Du er tilføjet til en chat af &#37;s">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s har afvist din chat-invitation">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Du har afvist en chat-invitation fra &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s har accepteret din chat-invitation">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Du deltager i en chat med &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Du har annulleret din chat-invitation til &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s har annulleret hans chat-invitation">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Tilslutning til chatroom&lt;br&gt;&#37;s mislykkedes. Prøv venligst igen.">
+
+
+<!ENTITY Chat.ActionAccept				"Accepter">
+<!ENTITY Chat.ActionReject				"Afvis">
+<!ENTITY Chat.ActionCancel				"Annuller">
+<!ENTITY Chat.ActionDontWait			"Start chat nu">
+<!ENTITY Chat.ActionOpenChat			"Klik her for at deltage i chatten">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Start chat nu">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Chat">
+<!ENTITY Chat.SessionEnded				"Chat-sessionen er afsluttet">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

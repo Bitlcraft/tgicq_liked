@@ -1,0 +1,15 @@
+<!ENTITY EditPhoneDlg.Title "Редактиране на телефона">
+<!ENTITY EditPhoneDlg.InvalidNumber "Посоченият телефонен номер е невалиден">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+	<!ENTITY detailsDlg.OK_toolTip "OK">
+	<!ENTITY detailsDlg.OK_accessKey "О">
+
+<!ENTITY detailsDlg.cancel "Отмени">
+	<!ENTITY detailsDlg.cancel_toolTip "Отмени">
+	<!ENTITY detailsDlg.cancel_accessKey "т">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,303 @@
+<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Opţiuni">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"minute">
+<!ENTITY ownerPrefsDlg.setPerContact						"Setare pentru fiecare contact">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"Setările dumneavoastră specifice pentru contacte vor fi resetate. Sunteţi sigur că doriţi să continuaţi?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"Pentru a aplica modificările, va trebui să reporniţi ICQ. Doriţi să reporniţi ICQ acum?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"Pentru a aplica modificările, va trebui să reporniţi ICQ. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"Trebuie să introduceţi un număr.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"Numărul &#37;d este incorect.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Opţiuni generale">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"Lansează ICQ la pornire">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"o">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Afişează ecranul de Bun venit când este lansat ICQ">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"s">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"ICQ mereu deasupra">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"I">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Lista de contacte">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"a">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Afişează miniprofilul contactelor mele">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"m">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Memorează istoricul căutărilor mele pe web">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"l">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"Când fac dublu-clic pe Lista de contacte">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"d">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Deschide un mesaj">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"h">
+<!ENTITY ownerPrefsDlg.general.startACall					"Lansează un apel">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"z">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Opţiuni privind status-ul">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"u">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"Afişează-mi status-ul &quot;Plecat&quot; când sunt inactiv timp de">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"P">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"Afişează-mi status-ul &quot;Indisponibil&quot; când sunt inactiv timp de">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"f">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"Afişează-mi status-ul &quot;Ocupat&quot; când rulez aplicaţii pe tot ecranul">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"O">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Blochează anunţurile din tavă şi respinge automat invitaţiile când am status-ul &quot;Ocupat&quot;">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"B">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Trimite mesajele mai departe către telefonul meu mobil când sunt 'Indisponibil' sau offline">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "j">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Modifică numărul">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Activează modul Şef folosind">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"v">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Faţete">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Selectaţi faţeta:">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"Mai multe faţete">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"Mai multe faţete (Alt+I)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"i">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Limbi">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"b">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Selectaţi limba:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"Mai multe limbi">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"Mai multe limbi (Alt+T)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"t">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Sunete">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"u">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Selectaţi modul de sunet:">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Selectaţi sunetele:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"Mai multe sunete">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"Mai multe sunete (Alt+S)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"s">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Faţetă standard">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"F">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Anunţuri">
+<!ENTITY ownerPrefsDlg.notifications.show					"Afişează anunţurile când:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"Fereastra mesajului nu este deschisă">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"Fereastra mesajului este deschisă dar nu este deasupra">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"e">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"Primesc un mesaj">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"m">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"Primesc un mesaj de la utilizatori care nu sunt în lista mea">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"r">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"Cineva mă apelează">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"p">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"Cineva mă adaugă pe listă">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"d">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"Primesc fişiere">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"c">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"Primesc o invitaţie pentru Xtraz">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"Primesc alerte info">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"a">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Afişează anunţul atunci când un contact:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"Se conectează">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"z">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"Se deconectează">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"o">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Rezumatul necitit">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Afişează rezumatul necitit:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Indicaţii referitoare la lista de contacte">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Afişează indicatorul când primesc actualizări de contact">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"Când mă conectez la ICQ">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"Q">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"Când revin din starea de &quot;Plecat&quot;, &quot;Indisponibil&quot;, &quot;Ocupat&quot;">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"v">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Reaminteşte-mi o dată la">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"t">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Afişarea mesajelor">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Afişează emoticon-uri">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"z">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Afişează emoticon-uri personalizate">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"p">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"Rulează tZer automat">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Ignoră setările de mesaj ale contactului">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"n">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Afişează ora pentru fiecare mesaj">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"u">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Grupează mesajele trimise sau primite la aceeaşi oră">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"G">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Opţiuni generale">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Afişează conversaţiile:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"În aceeaşi fereastră">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"f">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"În ferestre separate">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"e">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Fişiere">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Acceptă automat fişierele de la contactele mele">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"o">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Continuă transferul de fişiere când închid conversaţia">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"t">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Salvează fişierele în:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Salvează fişierele în folderul unui anumit contact">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"r">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Folder personalizat">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "s">
+<!ENTITY ownerPrefsDlg.message.browse						"Localizare">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Localizare (Alt+L)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"L">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"Istoric">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Întreţinerea istoricului">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Salvează istoricul">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "S">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"Contactele care nu sunt în lista mea">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"r">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Salvează istoricul pentru:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Mesajele text (mesaje directe, SMS &amp; tZer)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"t">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Apeluri">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"e">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Invitaţiile pentru Xtra">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"X">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Fişiere">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"F">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Alertele info">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"i">
+<!ENTITY ownerPrefsDlg.history.other						"Altele">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"l">
+<!ENTITY ownerPrefsDlg.history.chat							"Conversaţie">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"v">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Salvează istoricul pentru:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 săptămână">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 lună">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 luni">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 luni">
+<!ENTITY ownerPrefsDlg.history.Forever						"Totdeauna">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Demarează operaţiunile de întreţinere a istoricului acum!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Demarează operaţiunile de întreţinere a istoricului acum! (Alt+D)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"D">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Reaminteşte-mi să realizez întreţinerea">
+<!ENTITY ownerPrefsDlg.history.every						"o dată la">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"a">
+<!ENTITY ownerPrefsDlg.history.months						"luni">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Opţiuni private">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Acceptă mesaje doar de la contacte">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"r">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Nu accepta mesaje de la utilizatorii web">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"w">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Acceptă apeluri doar de la contacte">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"u">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Permite altora să vadă de cât timp sunt inactiv">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"v">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Anunţă-i pe ceilalţi când părăsesc o conversaţie">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"n">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Arată status-ul meu utilizatorilor ICQ şi web">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"s">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Profilul meu privat">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Discreţie scăzută">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"-Arată tuturor detaliile mele">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Discreţie medie">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- Arată contactelor mele numărul meu de telefon şi adresa de e-mail">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- Arată celelalte detalii tuturor">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Discreţie ridicată">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Arată detaliile mele doar contactelor mele">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Controlul corespondenţei nesolicitate">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Întreabă-mă înainte de a afişa mesaje de la persoane pe care nu le cunosc">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"d">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"Activează filtrul ICQ Anti-Spam pentru a respinge corespondenţa nesolicitată">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"e">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Parola">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Modifică parola">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Modifică parola (Alt+P)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"p">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"Semnătura SMS">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"PC-telefon">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Modifică semnătura:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Semnătură implicită">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Semnătură implicită (Alt+I)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"i">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Previzualizare semnătură:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Setări conexiune">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Setări automate ale conexiunii">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"r">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Setări manuale">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"m">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"Server ICQ:">
+<!ENTITY ownerPrefsDlg.connection.host						"Gazda:">
+<!ENTITY ownerPrefsDlg.connection.port						"Portul:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Definiţi serverul de proxy:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Niciunul">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Necesită autentificare">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"u">
+<!ENTITY ownerPrefsDlg.connection.userName					"Nume utilizator:">
+<!ENTITY ownerPrefsDlg.connection.password					"Parola:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Revenire la setările implicite">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Revenire la setările implicite (Alt+R)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"R">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Introduceţi o adresă de server validă.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Introduceţi un număr de port valid.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Liste discrete">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Contactele mele:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Blochează accesul">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Invizibil">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Vizibil">
+<!ENTITY ownerPrefsDlg.lists.notInList				"Contactele care nu sunt în lista mea:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Adăugare contact">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Faceţi clic aici pentru a adăuga un contact care nu este în Lista de contacte pe una dintre listele discrete (Alt+A)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"F">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"Acest contact se află deja în Lista de contacte.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Opţiuni avansate privind mesajele">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Afişează automat legăturile web ca hiperlegături">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"r">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Arată doar ultimul">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"u">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"mesaj dintr-o conversaţie">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Închide conversaţia după trimiterea unui mesaj">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"i">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Deschide şi minimizează mesajele primite">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"z">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Trimite un mesaj când apăs tasta Enter">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"E">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Converteşte automat textul la Zlango">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"Activează Serviciul de căutări de vârf">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"A">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Pachete">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Dezinstalează pachetele">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"D">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Dezinstalează pachetele (Alt+D)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"Pentru a aplica modificările, va trebui să reporniţi ICQ. Doriţi să ca ICQ să repornească acum? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Tastatură">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Activează tastele rapide">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"p">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Opţiuni generale">
+<!ENTITY OwnerPrefsDlg.Skin				"Personalizare">
+<!ENTITY OwnerPrefsDlg.Notifications	"Anunţuri">
+<!ENTITY OwnerPrefsDlg.Message			"Mesaje &amp; Fişiere">
+<!ENTITY OwnerPrefsDlg.History			"Istoric">
+<!ENTITY OwnerPrefsDlg.Privacy			"Discreţie">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS &amp; Telefon">
+<!ENTITY OwnerPrefsDlg.Connection		"Conexiune">
+<!ENTITY OwnerPrefsDlg.Lists			"Liste discrete">
+<!ENTITY OwnerPrefsDlg.Advanced			"Opţiuni avansate">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Personalizare">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Discreţie &amp; Securitate">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Opţiuni avansate">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

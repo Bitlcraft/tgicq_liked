@@ -1,0 +1,31 @@
+﻿<!ENTITY SMS.StatusFailed "Tekstiviestin lähetys epäonnistui">
+<!ENTITY SMS.StatusSending "Lähetys...">
+<!ENTITY SMS.SentByText "Tekstiviestin lähetti  ">
+<!ENTITY SMS.ActionResend "Lähetä uudelleen">
+
+<!ENTITY SMS.BalanceText "Sinulla on &#37;d tekstiviestiä jäljellä">
+<!ENTITY SMS.URLDefineNumber "Anna henkilön &#37;s matkapuhelinumero">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Anna matkapuhelinnumero ">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "Lisätietoja">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Osta lisää">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Napsauta tästä">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Napsauta tästä aktivoidaksesi tilisi">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Napsauta tästä ostaaksesi tekstiviestejä">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Rekisteröidy nyt.">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Napsauta tästä syöttääksesi tilin tiedot">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Napsauta tästä">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Napsauta tästä">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

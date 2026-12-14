@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Verificare ortografică mesaj ICQ">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Nu se află în dicţionar:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Modifică la:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Sugestii:">
+<!ENTITY SpellCheckerDlg.Close					"Închide">
+<!ENTITY SpellCheckerDlg.Help					"Ajutor">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignoră">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Ignoră-le pe toate">
+<!ENTITY SpellCheckerDlg.Change					"Modifică">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Modifică-le pe toate">
+<!ENTITY SpellCheckerDlg.Add					"Adaugă">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Nu s-a găsit nicio greşeală de ortografie.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

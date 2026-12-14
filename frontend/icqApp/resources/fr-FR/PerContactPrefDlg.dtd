@@ -1,0 +1,18 @@
+﻿<!ENTITY perContactPrefDlg.title									"Configurer par contact">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Activer">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Désactiver">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Enregistrer l'historique">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Ne pas enregistrer l'historique">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Acceptation automatique">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Ne pas accepter automatiquement">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Afficher une notification">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Ne pas afficher de notification">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Afficher une notification">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Ne pas afficher de notification">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,13 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "Покажи профила">
+  <!ENTITY user.contact.UserDetails_accessKey "П">
+<!ENTITY user.contact.History "Покажи хронологията">
+  <!ENTITY user.contact.History_accessKey "х">
+<!ENTITY user.contact.Files "Покажи файловете">
+  <!ENTITY user.contact.Files_accessKey "ф">
+<!ENTITY user.contact.moreXtraz "Още...">
+  <!ENTITY user.contact.moreXtraz_accessKey "щ">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

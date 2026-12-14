@@ -1,0 +1,17 @@
+﻿<!ENTITY  0 " " >
+<!ENTITY  1 "Január" >
+<!ENTITY  2 "Február" >
+<!ENTITY  3 "Március" >
+<!ENTITY  4 "Április" >
+<!ENTITY  5 "Május" >
+<!ENTITY  6 "Június" >
+<!ENTITY  7 "Július" >
+<!ENTITY  8 "Augusztus" >
+<!ENTITY  9 "Szeptember" >
+<!ENTITY  10 "Október" >
+<!ENTITY  11 "November" >
+<!ENTITY  12 "December" >		
+	
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigMonths.dtd">
+%englishFallbackDTD;

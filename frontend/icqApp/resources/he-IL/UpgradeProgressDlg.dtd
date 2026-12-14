@@ -1,0 +1,9 @@
+<!-- Upgrade progress dialog strings -->
+
+<!ENTITY UpgradeProgressDlg.Title "מוריד גירסה חדשה">
+<!ENTITY UpgradeProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY UpgradeProgressDlg.Cancel "ביטול">
+<!ENTITY UpgradeProgressDlg.AbortDownload "האם אתה בטוח שברצונך לעצור את הורדת הגירסה החדשה?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeProgressDlg.dtd">
+%englishFallbackDTD;

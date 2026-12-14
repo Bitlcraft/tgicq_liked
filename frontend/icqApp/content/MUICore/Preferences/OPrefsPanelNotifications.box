@@ -1,0 +1,99 @@
+<!-- ICQ6 Owner Details Notifications Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelNotifications.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqOPrefsPanelNotifications" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes disableOwner="false" />
+		<parts>
+			<box:vbox s:flex="1">
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">			
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.notifications.headers.notifications;">
+						<box:aolLabel value="&ownerPrefsDlg.notifications.show;" style="prefsGroupLable" />
+						<box:vbox id="idShowWhenVBox">
+              <box:hbox>
+                <box:vbox style="middleNotificationBox">
+					<box:aolCheckButton id="idKnownUserMsgArrrived" label="&ownerPrefsDlg.notifications.knownUserMsgArrrived;" style="sGlbaolCheckButtonPref-7" accessKey="&ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey;"/>
+					<box:aolCheckButton id="idReceiveFiles" label="&ownerPrefsDlg.notifications.receiveFiles;" style="sGlbaolCheckButtonPref-7" accessKey="&ownerPrefsDlg.notifications.receiveFiles_accessKey;"/>
+					<box:aolCheckButton id="idXtrazInvitation" label="&ownerPrefsDlg.notifications.xtrazInvitation;" style="sGlbaolCheckButtonPref-7" accessKey="&ownerPrefsDlg.notifications.xtrazInvitation_accessKey;"/>
+                </box:vbox>
+                <box:vbox>
+					<box:aolCheckButton id="idSomeoneCalls" label="&ownerPrefsDlg.notifications.someoneCalls;" style="sGlbaolCheckButtonPref-7" accessKey="&ownerPrefsDlg.notifications.someoneCalls_accessKey;"/>
+					<box:aolCheckButton id="idSomeoneAddsMe" label="&ownerPrefsDlg.notifications.someoneAddsMe;" style="sGlbaolCheckButtonPref-7" accessKey="&ownerPrefsDlg.notifications.someoneAddsMe_accessKey;"/>-->
+					<box:aolCheckButton id="idReceiveAlert" label="&ownerPrefsDlg.notifications.receiveAlert;" style="sGlbaolCheckButtonPref-7" accessKey="&ownerPrefsDlg.notifications.receiveAlert_accessKey;"/>
+                </box:vbox>
+              </box:hbox>
+              <box:aolCheckButton id="idUnknownUserMsgArrrived" label="&ownerPrefsDlg.notifications.unknownUserMsgArrrived;" style="sGlbaolCheckButtonPref-10" accessKey="&ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey;"/>
+              <box:aolCheckButton id="idMsgWindowNotInFocus" label="&ownerPrefsDlg.notifications.msgWindowNotInFocus;" style="sGlbaolCheckButtonPref-10" accessKey="&ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey;"/>
+						</box:vbox>
+						<box:aolLabel value="&ownerPrefsDlg.notifications.showWhen;" style="prefsGroupLable" />
+						<box:vbox id="idShowWhenVBox">
+							<box:hbox style="NotifyCheckAlign">
+								<box:icqTriStateCheckButton id="idContactOnline" label="&ownerPrefsDlg.notifications.contactOnline;" style="sGlbaolCheckButtonPref-8" accessKey="&ownerPrefsDlg.notifications.contactOnline_accessKey;"/>
+								<box:aolTextButton id="idNotifyOnlineSetPerContact" label="&ownerPrefsDlg.setPerContact;" toolTip="&ownerPrefsDlg.setPerContact;" style="sGlbMaxWidth_100" s:flex="1"/>
+							</box:hbox>
+							<box:hbox style="NotifyCheckAlign">
+								<box:icqTriStateCheckButton id="idContactOffline" label="&ownerPrefsDlg.notifications.contactOffline;" style="sGlbaolCheckButtonPref-8" accessKey="&ownerPrefsDlg.notifications.contactOffline_accessKey;"/>
+								<box:aolTextButton id="idNotifyOfflineSetPerContact" label="&ownerPrefsDlg.setPerContact;" toolTip="&ownerPrefsDlg.setPerContact;" style="sGlbMaxWidth_100" s:flex="1"/>
+							</box:hbox>						
+						</box:vbox>							
+					</box:icqPrefsGroupBox>
+					<box:icqSeparator style="prefIcqSeparator" />
+					<!--<box:hbox s:height="10"/>-->
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.notifications.headers.summary;" style="notSumBox" >
+						<box:aolLabel id="idShowSummary" value="&ownerPrefsDlg.notifications.showSummary;" style="notSumLab"/>
+						<box:vbox id="idShowSummaryVBox">
+							<box:aolCheckButton id="idSignIn" label="&ownerPrefsDlg.notifications.signIn;" style="sGlbaolCheckButtonPref-10" accessKey="&ownerPrefsDlg.notifications.signIn_accessKey;"/>
+							<box:aolCheckButton id="idReturnFromNotOnline" label="&ownerPrefsDlg.notifications.returnFromNotOnline;" style="sCropText"  collapsed="true" disabled="true" accessKey="&ownerPrefsDlg.notifications.returnFromNotOnline_accessKey;"/>
+							<box:hbox style="NotifyCheckAlign">
+								<box:aolCheckButton id="idSummaryRemindMeEvery" label="&ownerPrefsDlg.notifications.summaryRemindMeEvery;" style="sGlbaolCheckButtonPref-9" accessKey="&ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey;">
+									<box:binding elementSource="_gadget" targetProperty="toggled" path="RemindSummaryToggled" method="twoWay" />
+								</box:aolCheckButton>
+								<box:aolEditableCombobox id="idInputRemindMeEvery" filter="toolkit:numeric" maxlength="3" listHeight="100" style="sPrefEditCombo">
+									<box:aolMenuItem label="5" />
+									<box:aolMenuItem label="10" />
+									<box:aolMenuItem label="20" />
+									<box:aolMenuItem label="30" />	
+									<box:binding elementSource="_gadget" targetProperty="disabled" path="RemindSummaryToggled" sourceTransformer="toolkit:not" method="oneWay" />					
+								</box:aolEditableCombobox>
+								<box:aolLabel value="&ownerPrefsDlg.minutes;" style="sLabelSpace" />							
+							</box:hbox>
+						</box:vbox>
+					</box:icqPrefsGroupBox>		
+					
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.notifications.headers.CLIndications;" style="notSumBox" >
+						<box:vbox id="idCLNotificationsVBox">
+							<box:hbox style="NotifyCheckAlign1">
+								<box:aolCheckButton id="idShowCLIndications" label="&ownerPrefsDlg.notifications.showCLIndications;" style="sGlbaolCheckButtonPref-6"/>
+							</box:hbox>
+						</box:vbox>
+					</box:icqPrefsGroupBox>		
+					
+					
+					<!--
+					<box:icqSeparator style="prefIcqSeparator" />	
+					<box:aolTextButton id="idChangeFeeds" label="&ownerPrefsDlg.notifications.changeFeeds;" toolTip="&ownerPrefsDlg.notifications.changeFeeds_tooltip;" style="sGlbMaxWidth_100" s:flex="1"/>
+					-->
+
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>					
+			</box:vbox>
+		</parts>      
+    </gadget>
+
+</library>

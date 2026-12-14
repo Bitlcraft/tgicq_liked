@@ -1,0 +1,7 @@
+<!-- Application prefences Strings -->
+
+<!-- temporary users group name -->
+<!ENTITY CL.DefaultTempGroupName "Не находится в списке">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AppPrefs.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,53 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"Инсталиране на ICQ пакет  ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Какво искате да инсталирате с пакета &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Направи &#37;s моя търсеща машина по подразбиране">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Направи &#37;s моя начална страница по подразбиране">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Инсталирай лентата с инструменти &#37;s">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Сваляне на новата версия">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Сигурни ли сте, че искате да спрете свалянето на новата версия?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"В ход">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Пакетът &#37;s е вече инсталиран. Желаете ли да инсталирате отново?">
+<!ENTITY InstallPackage.LspExistWarning		"Понастоящем ICQ се изпълнява с пакета &#37;s. Ако изберете да продължите, ICQ ще инсталира &#37;s. Желаете ли да продължите?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Сваляне на актуализации...">
+<!ENTITY InstallPackage.DownloadToolBar		"Сваляне на лента с инструменти...">
+<!ENTITY InstallPackage.Completed			"Инсталирането завърши">
+<!ENTITY InstallPackage.RestartNeededMessage "За да се изпълнят промените, ICQ трябва да се рестартира. Желаете ли ICQ да рестартира сега? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Инсталиращата програма на пакета откри грешка. Операцията ще бъде отменена.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Премахни пакета">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Наистина ли искате да премахнете пакета &#37;s?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Премахни">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Възстанови">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Това действие ще премахне пакета">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Пакетът ще бъде премахнат, когато ICQ рестартира">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Рестартирай">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Наистина ли искате ICQ да рестартира сега? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"Този пакет съдържа ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Съществуващи добавки">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Всички промени, които сте направили, ще влязат в сила след рестартиране на ICQ.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Кожа">
+<!ENTITY PackageDescription.Sound		"Звук">
+<!ENTITY PackageDescription.Language	"Език">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Муцунки">
+<!ENTITY PackageDescription.Tzers		"Tzers">
+<!ENTITY PackageDescription.Dictionary	"Речник">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

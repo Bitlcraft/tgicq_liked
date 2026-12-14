@@ -1,0 +1,22 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Editare e-mail">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Modifică &#37;s la:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Introduceţi o adresă de e-mail:">
+<!ENTITY UpdateEmailDlg.EmailLabel "Adresa de e-mail:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Nu puteţi introduce aceeaşi adresă de e-mail de două ori">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "În curs de procesare...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Revocare">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Revocare">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "R">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

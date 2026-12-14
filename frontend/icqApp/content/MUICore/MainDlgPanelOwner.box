@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ICQ6 Main Dialog Owner Panel content box file -->
+
+<!-- ICQ Libraries -->
+<?import href="box://boxelyToolkit/content/listPack/listGadgets.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUIUtils/Blinker.box"?>
+<?import href="box://icqApp/content/MUIUtils/OverflowBar.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlgPanelOwner.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://icqApp/content/MUICoreLib/XtraHost.box"?>
+<?import href="box://icqApp/content/MUICore/ContactList/CL.box"?>
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/content/MUICoreLIB/SuggestBox.box"?>
+<?import href="box://icqApp/content/MUICoreLIB/AdBox.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<?import href="box://icqApp/content/MUICore/ContactList/DataBoundCL.box"?>
+
+
+<!DOCTYPE window [
+  <!ENTITY % mainDlg SYSTEM "box://icqApp/resources/MainDlg.dtd">
+  <!ENTITY % common SYSTEM "box://icqApp/resources/MainDlgEntertainment.dtd">
+  <!ENTITY % panel SYSTEM "box://icqApp/resources/MainDlgPanelOwner.dtd">
+  <!ENTITY % statusMsg 	SYSTEM "box://icqApp/resources/Moods.dtd">
+  
+  %mainDlg;
+  %common;
+  %panel;
+  %statusMsg;
+]>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd" >
+
+<gadget id="icqConnectionStatus" type="control" >
+    <attributes autoToolTip="idConnectionStatusText" cursorMode="wrap" blockEvents="true" popup="_child" accRole="buttonMenu" selectableMode="item" icon=""/>
+    <parts>
+		<box:hbox id="middleBox">
+			<box:spacer id="leftSpace"/>
+
+			<box:hbox id="middleBoxContainer">
+				<box:icqUserStatus id="userStatus" hideName="true"/>
+			</box:hbox>
+
+			<box:aolLabel id="idConnectionStatusText"/>			
+			<box:image id="dropmark" ornament="true"/>
+			<box:icqChangeStatusPopupMenu id="idChangeStatusMenu"/>
+		</box:hbox>
+    </parts>
+    <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+        <reaction event="keyPress" keyCode="SPACE" action="toolkit:Pop"/>
+    </behavior>
+</gadget>
+
+<gadget id="icqMooodStatus" type="control"> 
+    <attributes autoToolTip="idMoodText" cursorMode="wrap" blockEvents="true" popup="_child" accRole="buttonMenu" selectableMode="item" icon=""/>
+    <parts>
+		<box:hbox id="middleBox">
+			<box:aolLabel id="idMoodText"/>			
+		</box:hbox>
+    </parts>
+</gadget>
+
+<!-- icqOwnerBar -->
+	<gadget id="icqOwnerBar" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes 
+			DisplayNameText=""
+			MyLineText=""
+		/>	
+		<parts>
+			<box:hbox s:flex="1" style="sCompactOwner" > 
+				<box:hbox id="sDevilBox">
+					<box:icqDevil id="idDevil" s:cursor="pointer" toolTip="&mainMenu.main.MyDetails;"/>
+				</box:hbox>										
+				<box:vbox id="idOwnerBarDetails" s:flex="1" >
+					<box:hbox s:flex="1">
+						<box:aolLabel id="idOwnerDisplayName" inherits="value=DisplayNameText,tooltip=ScreenName"/>
+					</box:hbox>
+					<box:icqOwnerMoodBar id="idMoodBar" style="idMoodBarStyle" />
+					<!-- -->
+					<box:hbox collapsed="true">					
+						<box:icqEditableLabel style="sMyLine" maxlength="400" id="idOwnerMyLine" autoEdit="true" inherits="value=MyLineText" />
+					</box:hbox>
+					<!-- -->				
+					<box:hbox s:flex="1" style="sMainDlgPOwner_2">
+						<box:icqConnectionStatus id="idOwnerStatus" name="connect states combo"/>
+					</box:hbox>					
+				</box:vbox>
+			</box:hbox>			
+		</parts>
+		<behavior>
+			<reaction event="initialized" action="gadget:OnOwnerBarInit();" />
+		</behavior>
+	</gadget>
+       
+<!-- icqXtrazBar -->
+	<gadget id="icqXtrazBar" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<parts>				
+			<box:icqOverflowBar id="idToolbar" fixedItems="2" buttonWidth="25" buttonHeight="25" disabled="false" inherits="tooltip">				
+				<!-- Content boxes should be loaded dynamically -->
+			</box:icqOverflowBar>
+		</parts>
+	</gadget>
+
+	 <gadget id="xtrazTab" type="control">
+	   <attributes focusMode="ignore" accRole="checkButton" toggleMode="two" accDefaultAction="Check" minTabWidth="42" selectableMode="item"/>
+	   <parts>				
+			<box:hbox id="tab" >
+				<box:image id="tab_icon" inherits="src=icon,$maxHeight=$height,$maxwidth=$width"  />
+			</box:hbox>
+        </parts>			
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+	<gadget id="icqCLXtrazContainer" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false"/>
+		<parts>
+			<box:hbox s:flex="1" s:stack="layer">
+				<box:icqXtraHost id="idXtrazHostBox" s:flex="1" s:hAlign="start"/>	
+			</box:hbox>
+		</parts>
+	</gadget>
+         
+	 
+<!-- full Owner panel gadget -->
+	<gadget id="icqOwnerPanel" type="control" language="nativeObject" code="MNObjFactory.createInstance" >
+		<attributes blockEvents="false" owBr="false" tabPressed="true"/>
+		<parts>
+			<box:vbox id="mainBox">
+				<!-- Owner Bar -->
+				<box:mainDlgBox top_collpased="true" id="idOwnerBarContainer" style="mainDlgBoxOwnerTop" translucent="false"> 
+					<box:vbox s:flex="1" style="mainDlgBoxOwnerTopCompact" >
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="owBr" method="oneWay" />
+						<box:icqSeparator id="topSeperator" col_left="false" col_right="false" style="sTopSeperator"/>						
+						<box:icqOwnerBar id="idOwnerBar" >
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="owBr" method="twoWay" />
+						</box:icqOwnerBar>
+					</box:vbox>								
+				</box:mainDlgBox>			
+				
+				<box:mainDlgBox top_collpased="true" id="idOwnerBarContainer" style="mainDlgBoxOwnerTop" translucent="false" >
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="owBr" method="oneWay" sourceTransformer="toolkit:not" />				
+				</box:mainDlgBox>	
+							
+				<box:vbox style="mainDlgSpaceContact"/>
+											
+				<!-- Xtraz Bar + Contact List + Search Bar -->
+				<box:mainDlgBox style="mainDlgBoxContacts">				
+					<box:vbox s:flex="1" style="sContactListMargin">
+						<!-- Xtraz Bar -->
+						<box:icqXtrazBar id="idXtrazBar"/>
+						<!-- Contact List -->
+						<box:icqCLborder>						
+							<box:icqSuggestBox id="idSuggest"/>
+							<box:icqSeparator id="topSeperator"  col_left="false" col_right="false"/>						
+							<box:icqCL id="idCL" />
+							<box:icqDataBoundCL id="idDataBoundCL" s:flex="1" />
+						</box:icqCLborder>	
+					</box:vbox>
+				</box:mainDlgBox>				
+			
+				<box:vbox style="mainDlgSpaceContact"/>
+				
+				
+				
+				<box:vbox id="idMainEntertainmentBox" style="mainEntertainmentBox">
+					<box:mainDlgBox id="idEntertainmentBox" style="mainDlgBoxPhone" >
+						<box:vbox id="idXtrazVbox" style="clXtraContainerStyle">
+							<box:box id="idXtraContainer" style="xtraContainerBoxStyle"/>
+							<box:hbox id="idAdContainerBox" style="adContainerBoxStyle" collapsed="true">
+								<box:icqAd id="idAdBox" style="adBoxStyle" />
+							</box:hbox>
+						</box:vbox>
+					</box:mainDlgBox>
+					<box:hbox id="idEntertainmentTabs" style="entertainmentTabs">
+						<box:radioBox id="idEntertainmentTabsRadio" />
+						<box:hbox style="idXtrazTabsPlaceHolderBorderStyle"/>
+						<box:hbox style="idXtrazTabsPlaceHolderStyle" s:flex="1"/>
+						<box:icqImageButton id="idMoreXtrazBtn" style="icqMoreXtrazButton"  popup="_child">
+							<box:menuPopup id="idXtrazPopup" blockEvents="false" on:popping="gadget:OnMoreXtraz();"  />
+	                    </box:icqImageButton>
+					</box:hbox>
+				</box:vbox>
+				
+				<!-- Entertainment Bar -->
+				<!--box:vbox style="styleOuterBar"
+					s:height="90"
+					s:margin="5 4 4 4"
+				>
+					<box:aolRow s:flex="1" s:strokeWidth="1" s:strokePattern="solid" s:stroke="black" s:strokeCornerRadius="1">
+						<box:aolLabel value="Entertainment Bar"/>
+					</box:aolRow>
+				</box:vbox-->
+			</box:vbox>
+		</parts>
+		<behavior>
+			<reaction event="presented" action="gadget:OnPresented();" />
+		</behavior>		
+	</gadget>
+		
+	
+		
+	<!-- style for internal border frame -->	
+	<gadget id="icqCLborder" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<parts>
+			<box:vbox id="sCL">
+				<box:hbox id="sCL-1" stroke="red" strokeWidth="1"/>			
+				<box:hbox id="sCL-2">
+					<box:vbox id="sCL-2-1" style="sCLzIndex"/>
+          <box:vbox id="sCL-2-2" s:zIndex="2" stroke="black" strokeWidth="1">
+            <box:content />
+          </box:vbox>
+          <box:vbox id="sCL-2-3" style="sCLzIndex"/>								
+				</box:hbox>				
+				<box:hbox id="sCL-3"/>								
+			</box:vbox>				
+		</parts>
+	</gadget>
+
+	<gadget id="icqOwnerMoodBar" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+  		<attributes blockEvents="false"/>
+		<parts>
+			<box:hbox s:flex="1">
+				<box:icqMooodStatus id="idMoodButton"/> 
+			</box:hbox>
+		</parts>
+	</gadget>
+	
+  <gadget id="icqOwnerStatusEditListItem" type="control">
+    <!-- inherits="aolListItem" -->
+    <attributes focusMode="defer" selectableMode="item" engaged="true" blockEvents="false" accRole="listItem"
+      heading="false" chosen="false" title="" />
+    <parts>
+      <box:hbox s:flex="1" id="idItem" inherits="heading">
+        <box:hbox id="preDefBitmapBox">
+          <box:hbox id="dotImageOutterBorder">
+            <box:image id="idIconCurrent" collapsed="true" src="#image.statusMsg.current">
+              <box:binding elementSource="_gadget" targetProperty="collapsed" path="chosen" sourceTransformer="toolkit:not" method="oneWay"/>
+            </box:image>
+          </box:hbox>
+          <box:aolLabel s:flex="1" id="preDefMessageLine" inherits="value=title"/>
+        </box:hbox>
+      </box:hbox>
+    </parts>
+    <!-- <behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem"/> -->
+  </gadget>
+
+</library>

@@ -1,0 +1,13 @@
+<!ENTITY Suggest.SearchWebForStyle "searchWebLabel">
+<!ENTITY Suggest.ClearHistory "Изчисти">
+<!ENTITY Suggest.SuggestSearchWebHeader "Уеб">
+<!ENTITY Suggest.SuggestHistoryHeader "Хронология">
+<!ENTITY Suggest.SearchWebFormat "Търси „&#37;s” в Интернет">
+
+<!ENTITY Suggest.HintText "Търси в потребителите, в Интернет...">
+<!ENTITY Suggest.HintTextColor "#a9d3d6">
+<!ENTITY Suggest.TextColor "#000000">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SuggestBox.dtd">
+%englishFallbackDTD;

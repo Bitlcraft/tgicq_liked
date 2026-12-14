@@ -1,0 +1,13 @@
+<!ENTITY KnockKnockController.Title "Správa">
+
+<!ENTITY KnockKnockController.MessageReceived "Používateľ &#37;s (ktorý nie je v zozname kontaktov) vám odoslal správu.">
+<!ENTITY KnockKnockController.Accepted "Správa od používateľa &#37;s bola prečítaná.">
+
+<!ENTITY KnockKnockController.Accept "Len na čítanie">
+<!ENTITY KnockKnockController.Reject "Zahodiť">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

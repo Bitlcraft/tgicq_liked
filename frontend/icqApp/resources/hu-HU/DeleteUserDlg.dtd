@@ -1,0 +1,10 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Partner törlése">
+<!ENTITY DeleteUserDlg.Message "Biztosan törölni szeretnéd &#37;s nevu partnered?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "&#37;s áthelyezése az elutasítottak listájára">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "e">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Áthelyezés az elutasítottak listájára (Alt+E)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

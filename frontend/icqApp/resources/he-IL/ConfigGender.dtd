@@ -1,0 +1,7 @@
+<!ENTITY 2 "זכר">
+<!ENTITY 1 "נקבה">		
+<!ENTITY 0 "ללא">				
+	
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigGender.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,12 @@
+<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Csoport törlése">
+<!ENTITY DeleteGroupDlg.Message "Biztosan törölni szeretnéd a(z) '&#37;s' csoportot?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Partnerek áthelyezése ide:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Összes partner törlése a(z) '&#37;s' helyrol">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Partnerek áthelyezése az elutasítottak listájára">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "e">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

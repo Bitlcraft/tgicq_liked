@@ -1,0 +1,102 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Добавяне на контакти">
+<!ENTITY UserSearchDlg.title "Търси:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ No">
+<!ENTITY UserSearchDlg.basicEmail "Имейл">
+<!ENTITY UserSearchDlg.basicNick "Прякор">
+<!ENTITY UserSearchDlg.basic1stName "Собствено име">
+<!ENTITY UserSearchDlg.basicLastName "Фамилно име">
+<!ENTITY UserSearchDlg.basicHintFormat "Въведете &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Търси:">
+<!ENTITY UserSearchDlg.btnSearch "Търси">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "Т">
+<!ENTITY UserSearchDlg.advancedTxt "Разширено търсене">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Превключване на търсенето (Alt+Е)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "е">
+<!ENTITY UserSearchDlg.basicTxt "Базово търсене">
+<!ENTITY UserSearchDlg.lblNickname "Прякор: ">
+<!ENTITY UserSearchDlg.lblFname "Собствено име:">
+<!ENTITY UserSearchDlg.lblLname "Фамилно име:">
+<!ENTITY UserSearchDlg.lblAge "Възраст:">
+<!ENTITY UserSearchDlg.lblCountry "Държава:">
+<!ENTITY UserSearchDlg.lblGender "Пол:">
+<!ENTITY UserSearchDlg.lblLanguage "Език:">
+<!ENTITY UserSearchDlg.maleBtn "Мъж">
+<!ENTITY UserSearchDlg.femaleBtn "Жена">
+<!ENTITY UserSearchDlg.lblShowOnline "Показвай само потребителите, които са онлайн">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "к">
+
+<!ENTITY UserSearchDlg.addNonIcq "Ако ваш приятел не използва ICQ, можете да:">
+<!ENTITY UserSearchDlg.addPhoneTitle "го добавите като контакт за телефон">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Добави го/я като контакт за телефон (Alt+Т)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "т">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Име:">
+<!ENTITY UserSearchDlg.lblPhone "Телефонен номер:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Група:">
+<!ENTITY UserSearchDlg.btnAdd "Добави">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "Д">
+<!ENTITY UserSearchDlg.addAolTooltip "Добави екранно име за AOL">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Добавяне на телефонен номер">
+
+<!ENTITY UserSearchDlg.addAolTitle "Добавете неговото/нейното екранно име за AOL:">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Добави неговото/нейното екранно име за AOL (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Екранно име:">
+<!ENTITY UserSearchDlg.btnAolAdd "Добави">
+    
+<!ENTITY UserSearchDlg.prevBtn "Предишен">    
+<!ENTITY UserSearchDlg.nextBtn "Следващ">    
+<!ENTITY UserSearchDlg.closeBtn "Затвори">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "З">
+<!ENTITY UserSearchDlg.addAnotherBtn "Назад">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "Н">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ номер">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Прякор">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Собствено име">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Фамилно име">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "Имейл">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Пол">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Покажи профила на &#37;s">
+
+<!ENTITY UserSearchDlg.btnAddUser "Добавяне на потребител">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "п">
+<!ENTITY UserSearchDlg.btnSendMessage "Изпращане на съобщение">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "с">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Въведете име.">
+<!ENTITY UserSearchDlg.MobileNumberError "Невалиден телефонен номер.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Контактът за телефон е добавен успешно.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Неуспешно добавяне на контакт за телефон.">
+<!ENTITY UserSearchDlg.EmptySearch "Въведете поне един критерий за търсене.">
+<!ENTITY UserSearchDlg.NotConnected "Опа-а, връзката ви с ICQ прекъсна.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s вече е във вашия списък с контакти">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Този телефонен номер вече съществува за &#37;s.Искате ли въпреки това да добавите този контакт за телефон?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Въведете валидно екранно име за AOL.">
+<!ENTITY UserSearchDlg.AimUserAdded "Екранното име за AOL е добавено успешно.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Неуспешно добавяне на AOL контакт.">
+<!ENTITY UserSearchDlg.InsertError "Опа-а, нещо не е наред. &#37;s не беше добавен към вашия списък с контакти">
+<!ENTITY UserSearchDlg.GroupError "Опа-а, нещо не е наред. #USER# беше добавен към общата група.">
+<!ENTITY UserSearchDlg.SearchError "Опа-а, вашето търсене не беше изпълнено. Опитайте отново по-късно.">
+<!ENTITY UserSearchDlg.Male "Мъж">
+<!ENTITY UserSearchDlg.Female "Жена">
+<!ENTITY UserSearchDlg.EmptyResults "Съжаляваме, но не можахме да намерим потребители, които да отговарят на зададените параметри при търсенето. Ограничете обхвата на търсенето и опитайте отново.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Резултатите от вашето ново търсене ще се запишат върху резултатите от предишното търсене. Желаете ли да продължите?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Сортирай по състояние">
+<!ENTITY UserSearchDlg.SortByScreenName "Сортирай по UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Сортирай по прякор">
+<!ENTITY UserSearchDlg.SortByFirstName "Сортирай по собствено име">
+<!ENTITY UserSearchDlg.SortByLastName "Сортирай по фамилно име">
+<!ENTITY UserSearchDlg.SortByEmail "Сортирай по имейл">
+<!ENTITY UserSearchDlg.SortByGender "Сортирай по пол">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

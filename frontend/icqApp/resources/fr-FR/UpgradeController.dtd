@@ -1,0 +1,22 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Une mise à niveau d'ICQ est disponible">
+<!ENTITY UpgradeController.DownloadingUpgrade "Téléchargement de la mise à jour d'ICQ en cours...">
+<!ENTITY UpgradeController.UpgradeAvailable "Une nouvelle version d'ICQ est disponible. Souhaitez-vous l'installer maintenant ?">
+<!ENTITY UpgradeController.DownloadStarted "La nouvelle version d'ICQ est téléchargée. Cliquez ici pour afficher la progression du téléchargement.">
+<!ENTITY UpgradeController.DownloadFinished "La nouvelle version d'ICQ a été téléchargée. Cliquez ici pour fermer ICQ et l'installer à présent.">
+<!ENTITY UpgradeController.DownloadFailed "Le téléchargement de la nouvelle version d'ICQ a échoué.">
+<!ENTITY UpgradeController.ClosingICQ "Arrêt d'ICQ en cours...">
+<!ENTITY UpgradeController.InstallationPrompt "La nouvelle version d'ICQ a été téléchargée. Souhaitez-vous fermer ICQ et l'installer maintenant ?">
+<!ENTITY UpgradeController.InstallationFailed "L'installation de la nouvelle version d'ICQ a échoué.">
+
+<!ENTITY UpdateController.MessageTitle "Mise à jour d'ICQ">
+<!ENTITY UpdateController.DownloadingFiles "Téléchargement des mises à jour d'ICQ en cours...">
+<!ENTITY UpdateController.DownloadFinished "Mises à jour d'ICQ téléchargées.">
+<!ENTITY UpdateController.DownloadFailed "Echec du téléchargement des mises à jour d'ICQ.">
+<!ENTITY UpdateController.VersionUpdated "L'ICQ est à jour.">
+<!ENTITY UpdateController.InstallationPrompt "Une mise à jour d'ICQ a été téléchargée. Cliquez ici pour fermer ICQ et l'installer à présent.">
+<!ENTITY UpdateController.ClosingICQ "Arrêt d'ICQ en cours...">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

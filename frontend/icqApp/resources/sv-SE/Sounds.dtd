@@ -1,0 +1,53 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Standard">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Alla ljud">
+  <!ENTITY SoundMode.All_accessKey						"A">
+<!ENTITY SoundMode.Standard					"Standard">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Tyst">
+  <!ENTITY SoundMode.Silent_accessKey					"T">
+<!ENTITY SoundMode.Custom					"Eget">
+  <!ENTITY SoundMode.Custom_accessKey					"E">
+<!ENTITY SoundMode.None						"Inget">
+<!ENTITY SoundMode.None_accessKey						"I">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Online-underrättelse">
+<!ENTITY SoundAlias.ContactSignOut			"Offline-underrättelse">
+<!ENTITY SoundAlias.ContactAdded			"Lägger till kontakt">
+<!ENTITY SoundAlias.AddedByContact			"Du har lagts till">
+<!ENTITY SoundAlias.IncomingIM				"Tar emot meddelanden">
+<!ENTITY SoundAlias.IncomingSMS				"Tar emot SMS-meddelanden">
+<!ENTITY SoundAlias.IncomingChat			"Inbjudan till chatt">
+<!ENTITY SoundAlias.IncomingTzer			"Tar emot tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Inbjudan till Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Tar emot fil">
+<!ENTITY SoundAlias.IncomingMail			"Tar emot e-postmeddelande">
+<!ENTITY SoundAlias.IncomingAlert			"Tar emot informationsmeddelanden">
+<!ENTITY SoundAlias.OutgoingIM				"Skickar meddelande">
+<!ENTITY SoundAlias.TypingIM				"Skriver">
+<!ENTITY SoundAlias.OutgoingSMS				"Skickar SMS-meddelande">
+<!ENTITY SoundAlias.FileTransferDone		"Avslutad filöverföring">
+<!ENTITY SoundAlias.FileTransferFailed		"Misslyckad filöverföring">
+<!ENTITY SoundAlias.UserSignIn				"Loggar in">
+<!ENTITY SoundAlias.UserSignOut				"Loggar ut">
+<!ENTITY SoundAlias.IncomingCall			"Telefonsamtal">
+<!ENTITY SoundAlias.DigitsPressed			"Knappsats">
+<!ENTITY SoundAlias.CallRinging				"Ringer...">
+<!ENTITY SoundAlias.CallBusy				"Upptaget">
+<!ENTITY SoundAlias.CallWaiting				"Samtal väntar">
+<!ENTITY SoundAlias.CallOnHold				"Samtal pausat">
+<!ENTITY SoundAlias.CallHangup				"Samtal avslutat">
+<!ENTITY SoundAlias.CallError				"Samtalsfel">
+<!ENTITY SoundAlias.System					"Allmänt fel">
+<!ENTITY SoundAlias.BirthdayReminder		"Födelsedagspåminnelse">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Knapp nedtryckt">
+<!ENTITY SoundAlias.CallConnected			"Samtal väntar på uppkoppling">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

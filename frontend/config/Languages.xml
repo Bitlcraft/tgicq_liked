@@ -1,0 +1,81 @@
+<r>
+	<fs>	
+		<f name="Code"	type="int" alias="c" index="true" />
+		<f name="Description" type="string" alias="d" localize="true" sortIndex="true"/>
+	</fs>
+	<is>
+		<i c="0"		d=" No answer"/>	
+		<i c="1"		d="Arabic"/>
+		<i c="2"		d="Bhojpuri"/>
+		<i c="3"		d="Bulgarian"/>
+		<i c="4"		d="Burmese"/>
+		<i c="5"		d="Cantonese"/>
+		<i c="6"		d="Catalan"/>
+		<i c="7"		d="Chinese"/>
+		<i c="8"		d="Croatian"/>
+		<i c="9"		d="Czech"/>
+		<i c="10"		d="Danish"/>
+		<i c="11"		d="Dutch"/>
+		<i c="12"		d="English"/>
+		<i c="13"		d="Esperanto"/>
+		<i c="14"		d="Estonian"/>
+		<i c="15"		d="Farsi"/>
+		<i c="16"		d="Finnish"/>
+		<i c="17"		d="French"/>
+		<i c="18"		d="Gaelic"/>
+		<i c="19"		d="German"/>
+		<i c="20"		d="Greek"/>
+		<i c="21"		d="Hebrew"/>
+		<i c="22"		d="Hindi"/>
+		<i c="23"		d="Hungarian"/>
+		<i c="24"		d="Icelandic"/>
+		<i c="25"		d="Indonesian"/>
+		<i c="26"		d="Italian"/>
+		<i c="27"		d="Japanese"/>
+		<i c="28"		d="Khmer"/>
+		<i c="29"		d="Korean"/>
+		<i c="30"		d="Lao"/>
+		<i c="31"		d="Latvian"/>
+		<i c="32"		d="Lithuanian"/>
+		<i c="33"		d="Malay"/>
+		<i c="34"		d="Norwegian"/>
+		<i c="35"		d="Polish"/>
+		<i c="36"		d="Portuguese"/>
+		<i c="37"		d="Romanian"/>
+		<i c="38"		d="Russian"/>
+		<i c="39"		d="Serbian"/>
+		<i c="40"		d="Slovak"/>
+		<i c="41"		d="Slovenian"/>
+		<i c="42"		d="Somali"/>
+		<i c="43"		d="Spanish"/>
+		<i c="44"		d="Swahili"/>
+		<i c="45"		d="Swedish"/>
+		<i c="46"		d="Tagalog"/>
+		<i c="47"		d="Tatar"/>
+		<i c="48"		d="Thai"/>
+		<i c="49"		d="Turkish"/>
+		<i c="50"		d="Ukrainian"/>
+		<i c="51"		d="Urdu"/>
+		<i c="52"		d="Vietnamese"/>
+		<i c="53"		d="Yiddish"/>
+		<i c="54"		d="Yoruba"/>
+		<i c="55"		d="Afrikaans"/>
+		<i c="56"		d="Bosnian"/>
+		<i c="57"		d="Persian"/>
+		<i c="58"		d="Albanian"/>
+		<i c="59"		d="Armenian"/>
+		<i c="60"		d="Punjabi"/>
+		<i c="61"		d="Chamorro"/>
+		<i c="62"		d="Mongolian"/>
+		<i c="63"		d="Mandarin"/>
+		<i c="64"		d="Taiwanese"/>
+		<i c="65"		d="Macedonian"/>
+		<i c="66"		d="Sindhi"/>
+		<i c="67"		d="Welsh"/>
+		<i c="68"		d="Azerbaijani"/>
+		<i c="69"		d="Kurdish"/>
+		<i c="70"		d="Gujarati"/>
+		<i c="71"		d="Tamil"/>
+		<i c="72"		d="Belorussian"/>			
+	</is>
+</r>

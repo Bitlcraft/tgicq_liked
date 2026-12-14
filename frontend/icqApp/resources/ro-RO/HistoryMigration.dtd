@@ -1,0 +1,10 @@
+﻿<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Istoricul de mesaje ICQ">
+<!ENTITY HistoryMigration.MessageBody					"Faceţi clic aici pentru a vedea istoricul mesajelor dumneavoastră de până acum în noua versiune ICQ.">
+<!ENTITY HistoryMigration.FinishPrompt					"Istoricul a fost transferat. Doriţi să ştergeţi vechile fişiere din istoric?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Istoricul a fost transferat, cu excepţia câtorva fişiere. Doriţi să ştergeţi vechile fişiere din istoric?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Ne pare rău, nu am putut şterge fişierele din istoricul dumneavoastră.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

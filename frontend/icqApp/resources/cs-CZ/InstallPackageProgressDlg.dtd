@@ -1,0 +1,21 @@
+﻿<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Stahování nové verze">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Opravdu chcete ukončit stahování nové verze?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Probíhá">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Balíček uživatele &#37;s je již nainstalován. Chcete jej přenistalovat?">
+<!ENTITY InstallPackage.LspExistWarning		"Aplikace ICQ je momentálně spuštěná v aplikaci LSP uživatele &#37;s. Pokud budete pokračovat, aplikace ICQ odinstaluje &#37;s. Chcete pokračovat?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Stahování aktualizací...">
+<!ENTITY InstallPackage.DownloadToolBar		"Stahování panelu nástrojů...">
+<!ENTITY InstallPackage.Completed			"Instalace dokončena">
+<!ENTITY InstallPackage.RestartNeededMessage "Změny se provedou po restartování aplikace ICQ. Chcete aplikaci ICQ nyní restartovat? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Instalační balíček zjistil chybu. Balíček bude odebrán.">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

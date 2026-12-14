@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: SaveSMSContactDlg.style.box -->
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/PromptDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+	<style id="sSaveSMSContactDlg" inherits="#icqPromptDlgStyle" width="345" height="250" />
+	<style id="sSaveSMSContact.Label" width="55" maxWidth="55" />
+	<style id="sSaveSMSContact.nickName" width="120" maxWidth="120" />
+	<style id="sSaveSMSContact.groupBox" paddingTop="5" vAlign="center" />
+	<style id="sSaveSMSContact.groupCombo" width="130" maxWidth="130" />
+	
+	
+</library>

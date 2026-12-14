@@ -1,0 +1,58 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Позвонить (Alt+Г)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "Г">
+<!ENTITY AvSessionPanel.Redial_tooltip "Повтор вызова (Alt+Г)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Перевести разговор в режим ожидания (Alt+Г)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Вывести разговор из режима ожидания (Alt+Г)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Разорвать соединение (Alt+Р)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "р">
+<!ENTITY AvSessionPanel.Accept_tooltip "Ответить на звонок (Alt+Г)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Отклонить звонок (Alt+О)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Переключиться на ожидающий вызов (Alt+Г)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Отменить звонок (Alt+Р)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Отключить микрофон (Alt+Т)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "т">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Отключить динамики (Alt+К)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "к">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Вновь включить микрофон (Alt+Т)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Вновь включить динамики (Alt+К)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Отрегулировать громкость (Alt+Ь)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "ь">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Видеокамера не подключена или не работает">
+
+<!ENTITY AvSessionPanel.Record "Запись">
+<!ENTITY AvSessionPanel.MuteMic "Отключить звук">
+<!ENTITY AvSessionPanel.MuteSpeaker "Отключить звук">
+
+<!ENTITY AvSessionPanel.CallInitiated "Вызов...">
+<!ENTITY AvSessionPanel.CallReceived "Входящий звонок ">
+<!ENTITY AvSessionPanel.CallWaiting "Ожидающий звонок ">
+<!ENTITY AvSessionPanel.CallConnecting "Идет соединение...">
+<!ENTITY AvSessionPanel.CallRejected "Вызов отклонен">
+<!ENTITY AvSessionPanel.CallCanceled "Вызов отменен">
+<!ENTITY AvSessionPanel.CallTimeout "Нет ответа на вызов">
+<!ENTITY AvSessionPanel.CallBusy "Пользователь занят">
+
+<!ENTITY AvSessionPanel.CallMissed "Вызов пропущен">
+<!ENTITY AvSessionPanel.CallFailed "Сбой вызова">
+<!ENTITY AvSessionPanel.CallConnected "Соединен ">
+<!ENTITY AvSessionPanel.CallDisconnected "Вызов завершен   ">
+<!ENTITY AvSessionPanel.CallPaused "Вызов в режиме ожидания">
+
+<!ENTITY AvSessionPanel.CallDuration "Говорит: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s долгое время находится в режиме ожидания. Завершить этот разговор?">
+<!ENTITY AvSessionPanel.VideoDevices "Выберите камеру">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Посмотреть данные">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "Ф">
+<!ENTITY AvSessionPartyMenu.Mute "Отключить звук">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "Р">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Захватить кадр">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Настройки видео ">
+<!ENTITY AvSessionPartyMenu.FullScreen "На весь экран">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

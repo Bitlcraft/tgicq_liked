@@ -1,0 +1,10 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Затварянето на този прозорец ще приключи текущия разговор. Наистина ли искате това?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Групирай (Alt+Г)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "Г">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

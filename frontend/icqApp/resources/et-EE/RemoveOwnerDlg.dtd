@@ -1,0 +1,25 @@
+﻿<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Eemalda konto">
+
+<!ENTITY removeOwnerDlg.basicRemove "Lihtne eemaldamine: ">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Eemaldada konto registreeritud kontode nimekirjast.">
+<!ENTITY removeOwnerDlg.fullRemove "Täielik eemaldamine:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Eemalda kõik kontoga seotud detailid sellest arvutist.">
+<!ENTITY removeOwnerDlg.passwordLabel "Konto parool:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Sisesta konto parool">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Tühista (Alt+T)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "T">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Parooli verifitseerimine...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Kontot ei olenud võimalik eemaldada">
+<!ENTITY RemoveOwnerDlg.Header	  "Eemalda">
+<!ENTITY RemoveOwnerDlg.Header_2  "sellest arvutist:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Palun sisesta parool">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Vigane parool">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

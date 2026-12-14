@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelConnection.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+
+    <style id="icqOPrefsPanelConnection" tag="icqOPrefsPanelConnection" >
+		<part name="idManualConnectionVBox" paddingLeft="0" maxWidth="345"/>
+		<part name="idIcqServer" vAlign="center" height="23" paddingLeft="20" />
+		<part name="idIcqServerInfoHBox" vAlign="center" height="23" paddingLeft="20" />
+		<part name="labelBox-1" width="60"  />
+		<part name="labelBox-2" width="60" halign="end" paddingRight="5" />
+		<part name="label" maxWidth="55" />
+		<part name="inputBox" width="90"  />
+		<part name="idIcqServerHost" minWidth="80" width="80" />
+		<part name="idIcqServerPort" minWidth="80" width="80" />
+		<part name="idProxyDefinitionBox" width="235" />
+		<part name="idProxyDefinitionLabel" maxWidth="250"/>
+		<part name="idProxyDefinition" vAlign="center" height="23" paddingLeft="20" />
+		<part name="idProxyConnectionType" minWidth="88" width="88" />
+		<part name="idProxyServerVBox" />
+		<part name="idProxyServerInfoHBox" vAlign="center" height="23" paddingLeft="20"/>
+		<part name="idAuthenticationRequired" vAlign="center" height="15" padding="0 0 0 17" />
+		<part name="idProxyServerHost" minWidth="80" width="80" />
+		<part name="idProxyServerPort" minWidth="80" width="80" />
+		<part name="idAuthDataHBox" vAlign="center" height="28" paddingLeft="20" />
+		<part name="idUserName" minWidth="80" width="80" />		
+		<part name="idPassword" minWidth="80" width="80" />	
+		<part name="idRestoreDefault" paddingLeft="20" />	
+		
+	</style>
+	
+	<style tag="aolRadioButton" id="connectionRadioButton" inherits="#control" padding="2" hSpace="2" vSpace="2" fontSize="16px" stroke__="none" maxWidth="362" crop="right">
+        <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+        <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+        <state name="focused" stroke="url(#Brush.sGlbButtonFocus.Stroke)" strokeWidth="1" strokeCornerRadius="0 2 0 2" strokePattern="dotted" animate__="url(#checkRadioStrokeFadeIn)" animateExit__="url(#checkRadioStrokeFadeOut)" width="auto"/>
+	</style>
+
+  <style id="sDefineProxy" maxWidth="88"/>
+  <style id="connectionObjectWidth" maxWidth="348" crop="right"/>
+  <style id="textFieldHeaders" maxWidth="83" crop="right"/>
+  <style id="textFieldHeadersRight" inherits="#textFieldHeaders" marginLeft="10"/>
+</library>

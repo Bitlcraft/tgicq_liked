@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "Deschide ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "Q">
+<!ENTITY trayPopupMenu.minimize "Minimizare">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Autentificare">
+  <!ENTITY trayPopupMenu.signIn_accessKey "u">
+<!ENTITY trayPopupMenu.signOut "Deconectare">
+  <!ENTITY trayPopupMenu.signOut_accessKey "D">
+<!ENTITY trayPopupMenu.exit "Ieşire">
+<!ENTITY trayPopupMenu.open "Deschide">
+<!ENTITY trayPopupMenu.accept "Acceptă">
+<!ENTITY trayPopupMenu.decline "Refuză">
+<!ENTITY trayPopupMenu.openAll "Deschide-le pe toate">
+<!ENTITY trayPopupMenu.discard "Ştergere">
+<!ENTITY trayPopupMenu.discardAll "Şterge-le pe toate">
+<!ENTITY TrayIcon.OpenMessage "Deschide mesajul">
+<!ENTITY TrayIcon.DiscardMessage "Şterge mesajul">
+<!ENTITY trayPopupMenu.statusMenu "Modificare status">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "a">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Mesaj necitit">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d mesaje necitite">
+
+<!ENTITY TrayIcon.LoginTooltip "Intrare în contul ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - Online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Plecat">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Ocupat">
+<!ENTITY TrayIcon.NaTooltip "ICQ - Indisponibil">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Urmează-mă">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s v-a trimis ceva">
+<!ENTITY TrayIcon.ConnectingTooltip "În curs de autentificare...">
+<!ENTITY TrayIcon.StandbyTooltip "În aşteptare......">
+<!ENTITY TrayIcon.WaitingTooltip "În curs de reconectare...">
+<!ENTITY TrayIcon.BirthdayTooltip "&#37;s îşi serbează ziua de naştere">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Invizibil">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,19 @@
+﻿<!ENTITY perContactPrefDlg.title									"Kontakti seaded">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Luba">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Keela">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Salvesta ajalugu">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Ära salvesta ajalugu">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Automaatne aktsepteerimine">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Ära aktsepteeri automaatselt">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Näita teavitust">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Ära näita teavitust">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Näita teavitust">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Ära näita teavitust">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

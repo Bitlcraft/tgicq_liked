@@ -1,0 +1,303 @@
+<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Beállítások">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"perc">
+<!ENTITY ownerPrefsDlg.setPerContact						"Állítsd be partnerenként">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"A program alaphelyzetbe állítja a különbözo partnerbeállításokat. Biztosan folytatni szeretnéd?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"A módosítások életbe léptetéséhez újra kell indítani az ICQ-t. Újraindítod most?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"A módosítások életbe léptetéséhez újra kell indítani az ICQ-t. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"Adj meg egy számot.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"A(z) &#37;d szám nem érvényes.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Általános">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"Induljon el az ICQ rendszerindításkor">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"o">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Jelenjen meg az üdvözlooldal az ICQ indításakor">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"s">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"Az ICQ mindig elotérben legyen">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"l">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Partnerlista">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"e">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Partnerek miniprofiljának megjelenítése">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"t">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Internetes keresések tárolása">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"k">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"Ha duplán kattintok a partnerlistára">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"d">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Üzenet megnyitása">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"z">
+<!ENTITY ownerPrefsDlg.general.startACall					"Hívás indítása">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"v">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Állapotbeállítások">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"b">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"'Nem vagyok a gépnél' állapot megjelenítése ennyi ido után:">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"j">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"'Nem elérheto' állapot megjelenítése ennyi ido után:">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"h">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"'Elfoglalt' állapot megjelenítési teljes képernyos alkalmazások futtatásakor">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"y">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Tálcaüzenetek letiltása és meghívások automatikus elutasítása 'Elfoglalt' állapotnál">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"u">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Továbbítsa az üzeneteket a mobiltelefonomra, ha nem elérheto vagy offline állapotban vagyok.">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "f">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Szám módosítása">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Fonök mód aktiválása a következovel:">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"m">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Felületek">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Felület kiválasztása:">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"További felületek">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"További felületek (Alt+F)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"f">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Nyelvek">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"l">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Nyelv kiválasztása:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"További nyelvek">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"További nyelvek (Alt+N)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"n">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Hangok">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"H">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Hangmód kiválasztása:">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Hangok kiválasztása:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"További hangok">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"További hangok (Alt+K)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"k">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Alap felület">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"A">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Értesítések">
+<!ENTITY ownerPrefsDlg.notifications.show					"Értesítések megjelenítése a következo esetekben:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"Ha az üzenetablak nincs nyitva">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"Ha az üzenetablak meg van nyitva, de nincs felül">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"H">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"Üzenet érkezik">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"t">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"Üzenet érkezik a listámban nem szereplo felhasználótól">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"z">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"Valaki hív">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"v">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"Valaki hozzáad">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"d">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"Fájlokat kapok">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"F">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"Meghívót kapok az Xtraz-ba">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"Figyelmeztetés érkezik">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"g">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Értesítés megjelenítése, ha egy partner:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"Kapcsolódik">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"i">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"Bontja a kapcsolatot">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"c">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Olvasatlan összegzés">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Olvasatlan összegzés megjelenítése:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Partnerlistára vonatkozó jelzések">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Jelenjen meg jelzés, ha frissülnek valamelyik partner adatai">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"Az ICQ-ba való bejelentkezéskor">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"o">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"A 'Nincs a gépnél', 'Nem elérheto' és 'Elfoglalt' állapotokból való visszatéréskor">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"N">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Emlékeztetések közötti ido:">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"l">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Üzenetablak">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Hangulatjelek megjelenítése">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"s">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Egyéni hangulatjelek megjelenítése">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"E">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"tZer-ek automatikus lejátszása">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Partner üzenetbeállításainak felülbírálása">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"k">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Idopont megjelenítése minden üzenet mellett">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"d">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Az egy idoben küldött vagy fogadott üzenetek csoportosítása">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"c">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Általános">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Beszélgetések megjelenítése:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"Ugyanabban az ablakban">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"U">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"Külön ablakokban">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"b">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Fájlok">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Fájlok automatikus fogadása a partnerektol">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"a">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Fájlátvitel folytatása a beszélgetés lezárása után">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"F">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Fájlok mentésének helye:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Fájlok mentése a partnerhez tartozó mappába">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"z">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Egyéni mappa">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "m">
+<!ENTITY ownerPrefsDlg.message.browse						"Tallózás">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Tallózás (Alt+T)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"T">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"Elozmények">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Elozmények karbantartása">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Elozmények mentése">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "s">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"A listában nem szereplo partnerek">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"z">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Elozmények mentése a következo idotartamra:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Szöveges üzenetek (azonnali üzenetek, SMS-ek és tZer-ek)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"g">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Hívások">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"H">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Xtra meghívók">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"X">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Fájlok">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"F">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Figyelmezteto üzenetek">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"l">
+<!ENTITY ownerPrefsDlg.history.other						"Egyéb">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"y">
+<!ENTITY ownerPrefsDlg.history.chat							"Csevegés">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"v">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Elozmények mentése a következo idotartamra:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 hét">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 hónap">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 hónap">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 hónap">
+<!ENTITY ownerPrefsDlg.history.Forever						"Minden">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Elozménykarbantartás elvégzése most">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Elozménykarbantartás elvégzése most (Alt+E)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"E">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Emlékeztessen a karbantartás elvégzésére">
+<!ENTITY ownerPrefsDlg.history.every						"Minden">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"i">
+<!ENTITY ownerPrefsDlg.history.months						". hónapban">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Adatvédelmi beállítások">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Csak a partnerektol fogadjon üzeneteket">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"a">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Webes felhasználóktól ne fogadjon üzeneteket">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"W">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Csak a partnerektol fogadjon hívásokat">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"f">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Mások láthatják, mióta vagyok inaktív">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"j">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Kapjanak értesítést a többiek, amikor kilépek a beszélgetésbol">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"t">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Az ICQ-s és webes felhasználók láthatják az állapotom">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"Q">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Adatvédelmi beállítások profilja">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Alacsony">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- Mindenki láthatja az adataim">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Közepes">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- A telefonszámom és e-mail címem csak a partnerek láthatják">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- A többi adatom bárki láthatja">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Magas">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Csak a partnereim láthatják az adataim">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Spam szabályozása">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Jelenjen meg kérdés az ismeretlenek által küldött üzenetek megjelenítése elott">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"z">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"Az ICQ spam ellenes szurojének bekapcsolása a spamok kiszurése érdekében">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"e">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Jelszó">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Jelszó módosítása">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Jelszó módosítása (Alt+J)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"J">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"SMS-aláírás">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"PC-2-Phone">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Aláírás módosítása:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Alapértelmezett aláírás">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Alapértelmezett aláírás (Alt+L)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"l">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Aláírás elonézete:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Kapcsolat beállításai">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Automatikus csatlakozási beállítások">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"A">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Kézi beállítások">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"e">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"ICQ-kiszolgáló:">
+<!ENTITY ownerPrefsDlg.connection.host						"Állomás:">
+<!ENTITY ownerPrefsDlg.connection.port						"Port:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Add meg a proxykiszolgálót:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Nincs">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Kért hitelesítés:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"h">
+<!ENTITY ownerPrefsDlg.connection.userName					"Felhasználónév:">
+<!ENTITY ownerPrefsDlg.connection.password					"Jelszó:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Alapértelmezett beállítások visszaállítása">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Alapértelmezett beállítások visszaállítása (Alt+L)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"l">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Érvényes kiszolgálócímet adj meg.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Érvényes portszámot adj meg.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Adatvédelmi listák">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Partnereim:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Letiltás">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Kapcsolódás elrejtése">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Kapcsolódás mutatása">
+<!ENTITY ownerPrefsDlg.lists.notInList				"A listában nem szereplo partnerek:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Partner felvétele">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Ide kattintva hozzáadhatsz egy, a partnerlistában nem szereplo partnert az adatvédelmi listákhoz (Alt+P)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"a">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"Ez a partner már a partnerlistában van.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Speciális üzenetbeállítások">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Internetcímek automatikus megjelenítése hiperhivatkozásként">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"a">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Csak az utolsót mutassa">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"s">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"egy beszélgetés üzenetei">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Beszélgetés bezárása üzenet küldése után">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"n">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Beérkezett üzenetek megnyitása és tálcára helyezése">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"m">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Üzenet elküldése az Enter megnyomásakor">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"z">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Szöveg automatikus konvertálása Zlangoba">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"k">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"A Top Searches szolgáltatás aktiválása">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"e">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Csomagok">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Csomagok eltávolítása">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"g">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Csomagok eltávolítása (Alt+C)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"A módosítások életbe léptetéséhez újra kell indítani az ICQ-t. Újraindítod most? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Billentyuzet">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Billentyuparancsok engedélyezése">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"B">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Általános">
+<!ENTITY OwnerPrefsDlg.Skin				"Az ICQ testreszabása">
+<!ENTITY OwnerPrefsDlg.Notifications	"Értesítések">
+<!ENTITY OwnerPrefsDlg.Message			"Üzenetek és fájlok">
+<!ENTITY OwnerPrefsDlg.History			"Elozmények">
+<!ENTITY OwnerPrefsDlg.Privacy			"Adatvédelem">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS és telefon">
+<!ENTITY OwnerPrefsDlg.Connection		"Kapcsolat">
+<!ENTITY OwnerPrefsDlg.Lists			"Adatvédelmi listák">
+<!ENTITY OwnerPrefsDlg.Advanced			"Speciális">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Testreszabás">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Adatvédelem és biztonság">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Speciális">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

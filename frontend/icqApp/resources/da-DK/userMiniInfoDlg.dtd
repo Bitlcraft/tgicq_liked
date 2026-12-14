@@ -1,0 +1,12 @@
+﻿<!ENTITY userMiniInfo.text   	"Ha' en go' dag">
+<!ENTITY userMiniInfo.text1   	"I øjeblikket er jeg ikke...">
+<!ENTITY userMiniInfo.text2   	"Login er ikke aktiveret:">
+<!ENTITY userMiniInfo.text3   	"Sidste login:">
+<!ENTITY userMiniInfo.lable  	"Om mig: ">
+<!ENTITY userMiniInfo.lable1  	"Notat om bruger: ">
+<!ENTITY userMiniInfo.lable2  	"Ingen e-mail fundet">
+<!ENTITY userMiniInfo.lable3  	"Ingen telefon tilføjet">
+<!ENTITY userMiniInfo.link 		"Se hele profilen"> 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

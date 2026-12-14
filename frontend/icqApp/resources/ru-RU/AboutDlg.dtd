@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "О программе ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Перейти на сайт ICQ">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Условия обслуживания">
+<!ENTITY AboutDlg.icqLegal_toolTip "Условия обслуживания">
+
+<!ENTITY AboutDlg.Label "Версия ICQ:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, логотип ICQ, эмблема цветка, а также другие знаки (см. условия обслуживания ICQ Terms Of Service на сайте http://www.icq.com/legal/) являются товарными знаками компании ICQ Inc.&lt;br&gt;&lt;br&gt;Остальные названия компаний, продуктов, служб и торговых марок являются товарными знаками или зарегистрированными товарными знаками соответствующих владельцев.&lt;br&gt;Ссылки на товарные знаки других фирм не означают какого-либо согласований или юридических связей с этой программой или службой ICQ.">
+
+<!ENTITY AboutDlg.TextLineSecond "Данная версия ICQ содержит Adobe&#174; Flash&#174; Проигрыватель Adobe Systems Incorporated, © &#169; 1995-2006 Adobe Macromedia Software LLC. Все права защищены. Adobe и Flash являются товарными знаками компании Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Звуковое сопровождение этой версии предоставлено и подготовлено компанией Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Всегда проверяйте уточненные условия обслуживания, доступные на сайте или через: ">
+
+
+<!ENTITY AboutDlg.TextBuild "Сборка: ">
+<!ENTITY AboutDlg.TextLicenseVer "Версия лицензии: Апрель 2006 г. ">
+<!ENTITY AboutDlg.TextRights "Все права защищены">
+<!ENTITY AboutDlg.TextCopyRights "Компания &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Эта программа защищена патентом США. Патент 6,449,344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "ОК">
+<!ENTITY AboutDlg.OK_toolTip "ОК">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

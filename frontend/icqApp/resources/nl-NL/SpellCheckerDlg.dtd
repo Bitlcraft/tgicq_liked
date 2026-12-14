@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Spellingcontrole ICQ-berichten">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Niet in woordenboek:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Wijzigen in:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Suggesties:">
+<!ENTITY SpellCheckerDlg.Close					"Sluiten">
+<!ENTITY SpellCheckerDlg.Help					"Help">
+<!ENTITY SpellCheckerDlg.Ignore					"Negeren">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Alles negeren">
+<!ENTITY SpellCheckerDlg.Change					"Wijzigen">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Alles wijzigen?">
+<!ENTITY SpellCheckerDlg.Add					"Toevoegen">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Niet spelfouten gevonden.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

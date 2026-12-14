@@ -1,0 +1,307 @@
+﻿<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Možnosti">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"min.">
+<!ENTITY ownerPrefsDlg.setPerContact						"Nast. jednotlivé kontakty">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"Vlastní nastavení kontaktů budou resetována. Opravdu chcete pokračovat?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"Změny se provedou po restartování aplikace ICQ. Chcete aplikaci ICQ nyní restartovat?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"Změny se provedou po restartování aplikace ICQ. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"Musíte zadat číslo.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"Číslo &#37;d není platné.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Obecné">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"Spustit aplikaci ICQ při spuštení systému">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"p">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Zobrazit při spuštení aplikace ICQ uvítací okno">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"u">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"Aplikace ICQ vždy nahoře">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"n">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Seznam kontaktů">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"k">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Zobrazit kontakty v malém profilu">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"m">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Ukládat historii hledání na webu">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"h">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"Při poklepání na seznam kontaktu">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"l">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Otevřít zprávu">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"O">
+<!ENTITY ownerPrefsDlg.general.startACall					"Zahájit volání">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"v">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Možnosti stavu">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"ž">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"Nastavit stav Nepřítomen při nečinnosti po ">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"í">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"Nastavit stav Nejsem k dispozici při nečinnosti po ">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"j">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"Nast. Zaneprázdněn při spuštění aplikace v celoobrazovkovém režimu">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"š">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Blokovat oznámení na hl. panelu a automat. odmítat pozvání, pokud jsem zaneprázdněn(a)">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"B">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Předat zprávy do mobilu, pokud je můj stav N/A nebo offline.">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "y">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Změnit číslo">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Aktivovat režim Boss Mode">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"e">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Vzhledy">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Vybrat vzhled:">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"Další vzhledy">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"Další vzhledy (Alt+Z)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"z">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Jazyky">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"J">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Vybrat jazyk:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"Další jazyky">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"Další jazyky (Alt+A)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"a">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Zvuky">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"Z">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Vybrat zvukový režim:">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Vybrat zvuky:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"Další zvuky">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"Další zvuky (Alt+V)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"v">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Standardní vzhled">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"S">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Oznámení">
+<!ENTITY ownerPrefsDlg.notifications.show					"Zobrazit oznámení v tomto případě:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"Pokud není otevřeno okno se zprávou">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"Okno se zprávou je otevreno, ale není na popředí">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"O">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"Obdržím zprávu">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"z">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"Obdržím zprávu od uživatele, který není na mém seznamu">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"d">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"Někdo mi volá">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"v">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"Byl jsem přidán">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"k">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"Přijímám soubory">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"P">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"Obdržím pozvání na web Xtraz">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"Přijímám informační upozornění">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"u">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Zobrazit oznámení v těchto případech:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"Kontakt přejde do stavu online">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"l">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"Kontakt přejde do stavu offline">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"f">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Nepřečtené souhrnné informace">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Zobrazit nepřečtené souhrnné informace:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Označení seznamu kontaktu">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Zobrazit indikátor při aktualizacích kontaktů">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"Když se přihlásím do aplikace ICQ">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"Q">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"Když se vrátím ze stavu Nepřítomen, Nejsem k dispozici, Zaneprázdněn">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"c">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Připomenout každých">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"ý">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Zobrazení zpráv">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Zobrazit emotikony">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"e">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Zobrazit vlastní emotikony">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"v">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"Přehrávat animace tZers automaticky">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Potlačit nastavení zpráv kontaktu">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"n">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Zobrazovat časový údaj pro každou zprávu">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"c">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Seskupovat zprávy, které byly odeslány nebo přijaty ve stejnou dobu">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"S">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Obecné">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Zobrazit konverzace:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"Ve stejném okne">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"t">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"V samostatném okně">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"m">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Soubory">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Automaticky přijmout soubory od mých kontaktů">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"A">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Pokračovat v přenosu souboru i po ukončení konverzace">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"r">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Uložit soubory do:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Uložit soubory do vybrané složky kontaktu">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"U">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Vlastní složka">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "i">
+<!ENTITY ownerPrefsDlg.message.browse						"Procházet">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Procházet (Alt+P)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"P">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"Historie">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Údržba historie">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Uložit historii">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "U">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"Kontakty, které nejsou v seznamu kontaktů">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"K">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Uložit historii pro:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Textové zprávy (IM, SMS a animace tZer)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"T">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Hovory ">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"H">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Pozvání Xtra">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"X">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Soubory">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"S">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Informační upozornění">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"u">
+<!ENTITY ownerPrefsDlg.history.other						"Ostatní">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"O">
+<!ENTITY ownerPrefsDlg.history.chat							"Chat">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"C">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Uložit historii pro:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 týden">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 mesíc">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 mesíce">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 mesícu">
+<!ENTITY ownerPrefsDlg.history.Forever						"Bez omezení">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Provést údržbu historie!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Provést údržbu historie! (Alt+P)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"P">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Připomenout provedení údržby">
+<!ENTITY ownerPrefsDlg.history.every						"Každých">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"d">
+<!ENTITY ownerPrefsDlg.history.months						"měsícu">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Soukromí – možnosti">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Přijímat zprávy jen od kontaktu">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"j">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Nepřijímat zprávy od webových uživatelů">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"w">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Přijímat volání jen od kontaktů">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"v">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Umožnit ostatním zjistit dobu mé nečinnosti">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"n">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Informovat ostatní, když ukončím konverzaci">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"I">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Sdílet můj stav s uživateli aplikace ICQ a webu">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"S">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Ochrana soukromí – profil">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Nízký">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- Sdílet mé údaje s každým">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Střední">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- Sdílet telefonní císlo a e-mail s mými kontakty">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- Sdílet ostatní údaje s každým">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Vysoký">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Sdílet údaje jen s mými kontakty">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Ochrana pred nevyžádanými zprávami">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Dotázat se před zobrazením zpráv od neznámých uživatelů">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"D">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"Povolit antispamový modul aplikace ICQ pro odfiltrování spamu">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"m">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Heslo">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Změnit heslo">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Změnit heslo (Alt+H)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"H">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"Podpis zprávy SMS">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"PC-2-Phone">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Změnit podpis:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Výchozí podpis">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Výchozí podpis (Alt+p)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"R">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Náhled podpisu:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Nastavení připojení">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Automatické nastavení připojení">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"A">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Ruční nastavení">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"R">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"Server ICQ:">
+<!ENTITY ownerPrefsDlg.connection.host						"Hostitel:">
+<!ENTITY ownerPrefsDlg.connection.port						"Port:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Určit server proxy:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Žádné">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Je požadováno oveření:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"o">
+<!ENTITY ownerPrefsDlg.connection.userName					"Jméno uživatele:">
+<!ENTITY ownerPrefsDlg.connection.password					"Heslo:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Obnovit výchozí nastavení">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Obnovit výchozí nastavení (Alt+O)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"O">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Zadejte platnou adresu serveru.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Zadejte platné číslo portu.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Seznamy ochrany soukromí">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Moje kontakty:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Blokovat">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Neviditelný">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Viditelný">
+<!ENTITY ownerPrefsDlg.lists.notInList				"Kontakty, které nejsou v seznamu kontaktu:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Přidat kontakt">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Klepnutím zde přidáte kontakt, který není v seznamu kontaktu, do některého seznamu ochrany soukromí (Alt+A)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"A">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"Tento kontakt je již v seznamu kontaktu.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Možnosti zpráv – upřesnit">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Automaticky zobrazit webové odkazy jako hypertextové odkazy">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"A">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Zobrazit jen posledních">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"p">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"zpráv z konverzace">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Po odeslání zprávy zavřít konverzaci">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"o">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Otevřít a minimalizovat přijaté zprávy">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"m">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Odeslat zprávu stisknutím klávesy Enter">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"E">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Automaticky převést text na Zlango">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"Aktivovat službu hledání od začátku">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"k">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Balíčky">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Odinstalovat balíčky">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"O">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Odinstalovat balícky (Alt+O)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"Změny se provedou po restartování aplikace ICQ. Chcete aplikaci ICQ nyní restartovat? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Klávesnice">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Povolit klávesové zkratky">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"y">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Obecné">
+<!ENTITY OwnerPrefsDlg.Skin				"Personalizace ICQ">
+<!ENTITY OwnerPrefsDlg.Notifications	"Oznámení">
+<!ENTITY OwnerPrefsDlg.Message			"Zprávy a soubory">
+<!ENTITY OwnerPrefsDlg.History			"Historie">
+<!ENTITY OwnerPrefsDlg.Privacy			"Soukromí">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS a telefon">
+<!ENTITY OwnerPrefsDlg.Connection		"Připojení">
+<!ENTITY OwnerPrefsDlg.Lists			"Seznamy ochrany soukromí">
+<!ENTITY OwnerPrefsDlg.Advanced			"Upřesnit">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Přizpůsobení">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Soukromí a zabezpečení">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Upřesnit">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

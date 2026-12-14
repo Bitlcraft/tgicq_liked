@@ -1,0 +1,18 @@
+﻿<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Migratie berichtgeschiedenis">
+<!ENTITY HistoryMigrationDlg.Header						"U hebt een geschiedenis uit vorige versies. Klik op start om de geschiedenis naar uw nieuwe versie van ICQ te migreren:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Naam: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Contact: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Resterende tijd: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Maand: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Dit kan enkele minuten duren">
+<!ENTITY HistoryMigrationDlg.Start						"Starten">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Mij niet meer vragen">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d contacten zijn gemigreerd.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d contacten zijn gemigreerd. Sommige bestanden konden niet gemigreerd worden.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Weet u zeker dat u wilt afsluiten?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" U zult uw geschiedenis later niet verder kunnen migreren. Weet u zeker dat u wilt afsluiten?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

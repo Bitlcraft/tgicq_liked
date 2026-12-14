@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: CountriesFlags.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+    <!-- Countries flags <bitmaps -->
+	<bitmap id="i.I_100" src="../images/Common/IcqIcons/IcqInterests/interest-01.png"/> 
+	<bitmap id="i.I_101" src="../images/Common/IcqIcons/IcqInterests/interest-02.png"/> 
+	<bitmap id="i.I_102" src="../images/Common/IcqIcons/IcqInterests/interest-03.png"/> 
+	<bitmap id="i.I_103" src="../images/Common/IcqIcons/IcqInterests/interest-04.png"/> 
+	<bitmap id="i.I_104" src="../images/Common/IcqIcons/IcqInterests/interest-05.png"/> 
+	<bitmap id="i.I_105" src="../images/Common/IcqIcons/IcqInterests/interest-06.png"/> 
+	<bitmap id="i.I_106" src="../images/Common/IcqIcons/IcqInterests/interest-07.png"/> 
+	<bitmap id="i.I_107" src="../images/Common/IcqIcons/IcqInterests/interest-08.png"/> 
+	<bitmap id="i.I_108" src="../images/Common/IcqIcons/IcqInterests/interest-09.png"/> 
+	<bitmap id="i.I_109" src="../images/Common/IcqIcons/IcqInterests/interest-10.png"/> 
+	<bitmap id="i.I_110" src="../images/Common/IcqIcons/IcqInterests/interest-11.png"/> 
+	<bitmap id="i.I_111" src="../images/Common/IcqIcons/IcqInterests/interest-12.png"/> 
+	<bitmap id="i.I_112" src="../images/Common/IcqIcons/IcqInterests/interest-13.png"/> 
+	<bitmap id="i.I_113" src="../images/Common/IcqIcons/IcqInterests/interest-14.png"/> 
+	<bitmap id="i.I_114" src="../images/Common/IcqIcons/IcqInterests/interest-15.png"/> 
+	<bitmap id="i.I_115" src="../images/Common/IcqIcons/IcqInterests/interest-16.png"/> 
+	<bitmap id="i.I_116" src="../images/Common/IcqIcons/IcqInterests/interest-17.png"/> 
+	<bitmap id="i.I_117" src="../images/Common/IcqIcons/IcqInterests/interest-18.png"/> 
+	<bitmap id="i.I_118" src="../images/Common/IcqIcons/IcqInterests/interest-19.png"/> 
+	<bitmap id="i.I_119" src="../images/Common/IcqIcons/IcqInterests/interest-20.png"/> 
+	<bitmap id="i.I_120" src="../images/Common/IcqIcons/IcqInterests/interest-21.png"/> 
+	<bitmap id="i.I_121" src="../images/Common/IcqIcons/IcqInterests/interest-22.png"/> 
+	<bitmap id="i.I_122" src="../images/Common/IcqIcons/IcqInterests/interest-23.png"/> 
+	<bitmap id="i.I_123" src="../images/Common/IcqIcons/IcqInterests/interest-24.png"/> 
+	<bitmap id="i.I_124" src="../images/Common/IcqIcons/IcqInterests/interest-25.png"/> 
+	<bitmap id="i.I_125" src="../images/Common/IcqIcons/IcqInterests/interest-26.png"/>
+	<bitmap id="i.I_126" src="../images/Common/IcqIcons/IcqInterests/interest-27.png"/> 
+	<bitmap id="i.I_127" src="../images/Common/IcqIcons/IcqInterests/interest-28.png"/> 
+	<bitmap id="i.I_128" src="../images/Common/IcqIcons/IcqInterests/interest-29.png"/> 
+	<bitmap id="i.I_129" src="../images/Common/IcqIcons/IcqInterests/interest-30.png"/> 
+	<bitmap id="i.I_130" src="../images/Common/IcqIcons/IcqInterests/interest-31.png"/> 
+	<bitmap id="i.I_131" src="../images/Common/IcqIcons/IcqInterests/interest-32.png"/> 
+	<bitmap id="i.I_132" src="../images/Common/IcqIcons/IcqInterests/interest-33.png"/> 
+	<bitmap id="i.I_133" src="../images/Common/IcqIcons/IcqInterests/interest-34.png"/> 
+	<bitmap id="i.I_134" src="../images/Common/IcqIcons/IcqInterests/interest-35.png"/> 
+	<bitmap id="i.I_135" src="../images/Common/IcqIcons/IcqInterests/interest-36.png"/> 
+	<bitmap id="i.I_136" src="../images/Common/IcqIcons/IcqInterests/interest-37.png"/> 
+	<bitmap id="i.I_137" src="../images/Common/IcqIcons/IcqInterests/interest-38.png"/> 
+	<bitmap id="i.I_138" src="../images/Common/IcqIcons/IcqInterests/interest-39.png"/> 
+	<bitmap id="i.I_139" src="../images/Common/IcqIcons/IcqInterests/interest-40.png"/> 
+	<bitmap id="i.I_140" src="../images/Common/IcqIcons/IcqInterests/interest-41.png"/> 
+	<bitmap id="i.I_141" src="../images/Common/IcqIcons/IcqInterests/interest-42.png"/> 
+	<bitmap id="i.I_142" src="../images/Common/IcqIcons/IcqInterests/interest-43.png"/> 
+	<bitmap id="i.I_143" src="../images/Common/IcqIcons/IcqInterests/interest-44.png"/> 
+	<bitmap id="i.I_144" src="../images/Common/IcqIcons/IcqInterests/interest-45.png"/> 
+	<bitmap id="i.I_145" src="../images/Common/IcqIcons/IcqInterests/interest-46.png"/> 
+	<bitmap id="i.I_146" src="../images/Common/IcqIcons/IcqInterests/interest-47.png"/> 
+	<bitmap id="i.I_147" src="../images/Common/IcqIcons/IcqInterests/interest-48.png"/> 
+	<bitmap id="i.I_148" src="../images/Common/IcqIcons/IcqInterests/interest-49.png"/> 
+	<bitmap id="i.I_149" src="../images/Common/IcqIcons/IcqInterests/interest-50.png"/> 
+	<bitmap id="i.I_150" src="../images/Common/IcqIcons/IcqInterests/interest-51.png"/> 
+	<bitmap id="i.I_151" src="../images/Common/IcqIcons/IcqInterests/interest-52.png"/> 
+
+</library>

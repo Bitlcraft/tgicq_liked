@@ -1,0 +1,19 @@
+﻿<!ENTITY  2 "Agriculture">
+<!ENTITY  3 "Arts">
+<!ENTITY  4 "Construction">
+<!ENTITY  5 "Consumer Goods">
+<!ENTITY  6 "Corporate Services">
+<!ENTITY  7 "Education">
+<!ENTITY  8 "Finance">
+<!ENTITY  9 "Government">
+<!ENTITY  10 "High Tech">
+<!ENTITY  11 "Legal">
+<!ENTITY  12 "Manufacturing">
+<!ENTITY  13 "Media">
+<!ENTITY  14 "Medical &amp; Health Care">
+<!ENTITY  15 "Non-Profit Organization Management">
+<!ENTITY  16 "Recreation, Travel & Entertainment">
+<!ENTITY  17 "Service Industry">
+<!ENTITY  18 "Transportation">
+<!ENTITY  19 "Other">				
+<!ENTITY  0 " Not specified">					

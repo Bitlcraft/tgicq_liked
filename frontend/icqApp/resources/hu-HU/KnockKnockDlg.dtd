@@ -1,0 +1,12 @@
+﻿<!ENTITY KnockKnockController.Title "Üzenet">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (nincs a listában) üzenetet küldött.">
+<!ENTITY KnockKnockController.Accepted "&#37;s üzenetét elolvasták.">
+
+<!ENTITY KnockKnockController.Accept "Olvasás">
+<!ENTITY KnockKnockController.Reject "Eldobás">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

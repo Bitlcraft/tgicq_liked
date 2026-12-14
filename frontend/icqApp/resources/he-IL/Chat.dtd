@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"ביקשת מ-&#37;s לפתוח בצ'אט עם &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"הוספת את &#37;s לצ'אט הנוכחי">
+<!ENTITY Chat.IncomingMsgFormat			"קיבלת הזמנה לצ'אט מאת &#37;s">
+<!ENTITY Chat.JoinChatFormat			"&#37;s הוסיף אותך לצ'אט">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s דחה את הזמנתך לצ'אט">
+<!ENTITY Chat.IncomingMsgRejectFormat	"דחית הזמנה לצ'אט מאת &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s קיבל את הזמנתך לצ'אט">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"הצטרפת לצ'אט עם &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"ביטלת את ההזמנה שלך לצ'אט אל &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s ביטל את הזמנתו להצטרף לצ'אט">
+
+<!ENTITY Chat.FailToGetSessionFormat	"החיבור לחדר הצ'אט&lt;br&gt;&#37;s נכשל. אנא נסה שוב.">
+
+
+<!ENTITY Chat.ActionAccept				"קבל">
+<!ENTITY Chat.ActionReject				"דחה">
+<!ENTITY Chat.ActionCancel				"ביטול">
+<!ENTITY Chat.ActionDontWait			"התחל בצ'אט עכשיו">
+<!ENTITY Chat.ActionOpenChat			"לחץ כאן כדי להיכנס לצ'אט">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"התחל בצ'אט עכשיו">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"צ'אט">
+<!ENTITY Chat.SessionEnded				"הפעלת הצ'אט הסתיימה">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

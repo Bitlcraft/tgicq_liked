@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!-- ICQ6 Edit Phone dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/EditPhoneDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/content/MUICoreLib/PhoneNumberInput.box"?>
+<?import href="box://icqApp/content/MUICoreLib/Prompt.box"?>
+<?import href="box://icqApp/theme/MUICore/EditPhoneDlg.style.box"?>
+
+<icqWindow 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        id="window" 
+        translucent="false" 
+        chromeless="true"
+        resizable="false"
+        minimizable="false"
+    	maximizable="false"
+		title="&EditPhoneDlg.Title;" 
+		style="icqPromptDlgStyle" 
+		icon="#image.icqWindow.win-default-icon">
+
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+
+	<icqPrompt>
+		<vbox style="PhoneEntryGroup">
+			<icqPhoneNumberInput id="PhoneNumberInput"/>			
+		</vbox>
+	</icqPrompt>	
+	
+</icqWindow>

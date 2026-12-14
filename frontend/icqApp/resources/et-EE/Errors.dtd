@@ -1,0 +1,116 @@
+﻿
+<!ENTITY ErrorBalloon.Title   "Oih, ICQ-l on probleem!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Klõpsake siia oma ühenduse seadete täiustamiseks.">
+
+<!ENTITY Error.ErrorGeneric		"Üldviga (&#37;x) ">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Te ei saa rohkem gruppe- või kasutajaid oma kontaktide nimekirja lisada.">
+<!ENTITY Error.0x80040201   "Vabandust, aga teie sõnum on liiga pikk. Kirjutage lühem sõnum.">
+<!ENTITY Error.0x80040202   "Vabandust, me ei saa teie päringut teostada.">
+<!ENTITY Error.0x80040203   "Oih, midagi läks valesti. Proovige hiljem uuesti.">
+<!ENTITY Error.0x80040204   "Vabandust, me ei saa teie päringut teostada.">
+<!ENTITY Error.0x80040205   "Vabandust, me ei saa teie päringut teostada.">
+<!ENTITY Error.0x80040210   "Vabandust, te olete püüdnud seda tegevust sooritada liiga palju kordi. Palun proovige hiljem uuesti.">
+<!ENTITY Error.0x80040211   "Teie päringut ei saa teostada, kuna ühendus ICQ-ga on katkenud.">
+<!ENTITY Error.0x80040213   "Vale parool või ICQ konto.">
+<!ENTITY Error.0x80040214   "Vabandust, me ei saa teie päringut teostada.">
+<!ENTITY Error.0x80040215   "Vabandust, me ei saa teie päringut teostada.">
+<!ENTITY Error.0x80040218   "Vestluse avamine: Hetkekasutajal ei ole lubatud seda tegevust sooritada.">
+<!ENTITY Error.0x80040220   "Faili, mida soovite saata, ei ole võimalik leida.">
+<!ENTITY Error.0x80040221   "Faili ei olnud võimalik salvestada.">
+<!ENTITY Error.0x80040222   "Vale parool või ICQ konto.">
+<!ENTITY Error.0x80040223   "Faili vastuvõtmine ebaõnnestus.">
+<!ENTITY Error.0x80040224   "Teie vastuvõetud fail on rikutud.">
+<!ENTITY Error.0x80040225   "Vabandust, te ei saa sõnumeid saata.">
+<!ENTITY Error.0x80040226   "Vabandust, kõne teostamine ebaõnnestus.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Oih, midagi läks valesti. Palun proovige uuesti.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "Serverile esitatud hostinimi on vigane. ">
+<!ENTITY Error.0x80040231   "Ei olnud võimalik serveriga ühendada.">
+<!ENTITY Error.0x80040232   "Proksile esitatud hostinimi on vigane.">
+<!ENTITY Error.0x80040233   "Ei olnud võimalik proksiga ühendada.">
+<!ENTITY Error.0x80040234   "Vigane proksiserveri kasutajanimi või parool.">
+<!ENTITY Error.0x80040235   "HTTP tunnelile esitatud hostinimi on vigane.">
+<!ENTITY Error.0x80040236   "Ei olnud võimalik HTTP tunneliga ühendada."> 
+<!ENTITY Error.0x80040237   "Keegi on teie kontosse sisse loginud teisest arvutist.">
+<!ENTITY Error.0x8004023f   "Ühendus ICQ võrguga on katkenud."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Te ei saa sisse logida, kuna teie konto on seisatud.">
+<!ENTITY Error.0x80040241   "Vabandust, sisselogimiseks peate allalaadima ICQ viimase versiooni.">
+<!ENTITY Error.0x80040242   "Teie SecureID number on vigane."> 
+<!ENTITY Error.0x80040243   "Vabandust, vanusepiirangud ei luba sisselogimist.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "Vestluse avamine: Seanss on täis, rohkem kasutajaid ei saa lisada."> 
+<!ENTITY Error.0x80040254   "Vestluse avamine: Selle seansi kasutamiseks esitatud nimi on vigane."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "Vestluse avamine: Loetletud külastaja on teie poolt blokeeritud.">
+<!ENTITY Error.0x80040261   "Vabandust, näib, et teie kontakt ei toeta seda funktsiooni.">
+<!ENTITY Error.0x80040262   "Sellel kontaktil ei ole võimalik offlainsõnumeid vastu võtta.">
+<!ENTITY Error.0x80040263   "Vabandust, me ei saa teie päringut teostada kontakti vanemakontrolli piirangute tõttu.">
+<!ENTITY Error.0x80040267   "Spämmijaid saab ette kanda ainult siis, kui nad on teile sõnumi saatnud.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Kontakt on teie kutsest keeldunud.">
+<!ENTITY Error.0x80040271   "Kontakt on eemal, seetõttu ei saa teie kutset vastu võtta.">
+<!ENTITY Error.0x80040272   "Vabandust, me ei saa teie päringut teostada.">
+<!ENTITY Error.0x80040273   "Vabandust, me ei saa teie päringut teostada.">
+<!ENTITY Error.0x80040274   "Kontakt on hõivatud ning seetõttu ei saa teie kutset vastu võtta.">
+<!ENTITY Error.0x80040278   "Kutse tühistatud. Palun esitage sellele kontaktile kutse uuesti.">
+<!ENTITY Error.0x80040279   "Teie kutse on aegunud.">
+<!ENTITY Error.0x8004027a   "Vabandust, me ei saa teie päringut teostada."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "Ava häälvestlus: Seanss suleti selle omaniku poolt.">
+<!ENTITY Error.0x80040281   "Ava häälvestlus: Seanss on ajapiirangu ületanud.">
+<!ENTITY Error.0x80040282   "Ava häälvestlus: Seanss lõppes, kuna server on maha võetud.">
+<!ENTITY Error.0x80040283   "Ava häälvestlus: Osaleja sunniti lahkuma teise kasutaja poolt.">
+<!ENTITY Error.0x8004028f   "Teie päringut ei saa teostada, seanssi püütakse hetkel ühendada, palun proovige hiljem uuesti.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Veenduge, et mikrofon ja/või kaamera on korralikult installitud.">
+<!ENTITY Error.0x80040324   "Multimeediaseade on kasutuses teise programmi poolt."> 
+<!ENTITY Error.0x80042006   "Vabandust, meil ei olnud võimalik teie kõnet teostada."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Vabandust, me ei saanud kontakti juurde lisada.">
+<!ENTITY Error.0x80040628   "Iseennast te oma kontaktide nimekirja lisada ei saa.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Vabandust, ICQ eelvateversiooni ligipääs on suletud. Te peate olema kutsutud või võimaluse korral registreeruge.">
+<!ENTITY Error.0x80040901   "Kontakt on eemal, seetõttu ei saa teie kutset vastu võtta.">
+<!ENTITY Error.0x80040902   "Paistab, et teie internetiühendus on katkenud.">
+<!ENTITY Error.0x80040903   "Selle tunnuse kasutamiseks peaks Flash'i laadima. Flash`i allalaadimiseks kohe &lt;a href=http://www.macromedia.com&gt;Klõpsa siia&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"See e-post on juba kasutuses teise ICQ numbri poolt.">
+<!ENTITY Error.0x80040941	"Palun sisestage õige e-posti aadress.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Teil on ainult #&#37;s SMS-sõnumit veel saata.">
+<!ENTITY Error.0x80040951   "Palun sisestage õige mobiiltelefoninumber.">
+<!ENTITY Error.0x80040952   "Te ei saa hetkel saata SMS-sõnumeid sellesse riiki või mobiilvõrku.">
+<!ENTITY Error.0x80040953   "Te ei saa täna rohkem SMS-sõnumeid saata.  Tulge homme tagasi.">
+<!ENTITY Error.0x80040954   "SMS-sõnumite saatmiseks peate aktiveerima oma konto.">
+<!ENTITY Error.0x80040955   "Te ei saa rohkem SMS-sõnumeid saata.">
+<!ENTITY Error.0x80040956   "Te peate ennast registreerima SMS-sõnumite saatmise teenusega.">
+<!ENTITY Error.0x80040957   "SMS-sõnumite saatmiseks peate sisestama oma konto detailid.">
+<!ENTITY Error.0x80040958   "Teie konto on ajutiselt seisatud.">
+<!ENTITY Error.0x80040959   "Te ei saa rohkem SMS-sõnumeid saata.">
+<!ENTITY Error.0x80040960   "SMS-sõnumite saatmiseks peate sisestama oma konto detailid.">
+<!ENTITY Error.0x80040961   "Te ei saa rohkem SMS-sõnumeid saata.">
+<!ENTITY Error.0x80040962   "SMS-sõnumite saatmiseks peate sisestama mobiilinumbri.">
+<!ENTITY Error.0x00040951   "SMS-sõnumite saatmiseks ei jätku krediiti. Tasu nõutakse HK$0.8.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Xtra laadimine ebaõnnestus.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

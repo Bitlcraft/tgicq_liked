@@ -1,0 +1,24 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Poista tili">
+
+<!ENTITY removeOwnerDlg.basicRemove "Yksinkertainen poisto:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Poista tili sisäänkirjautuneiden tilien luettelosta.">
+<!ENTITY removeOwnerDlg.fullRemove "Täydellinen poisto:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Poista kaikki tilin merkinnät tältä tietokoneelta.">
+<!ENTITY removeOwnerDlg.passwordLabel "Tilin salasana:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Kirjoita tilin salasana">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Peruuta (Alt+P)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "P">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Tarkistetaan salasanaa...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Tiliä ei voitu poistaa">
+<!ENTITY RemoveOwnerDlg.Header	  "Poista">
+<!ENTITY RemoveOwnerDlg.Header_2  "tältä tietokoneelta:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Kirjoita salasana">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Virheellinen salasana">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

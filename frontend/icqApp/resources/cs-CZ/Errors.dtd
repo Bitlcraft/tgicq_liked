@@ -1,0 +1,119 @@
+﻿
+<!ENTITY ErrorBalloon.Title   "V aplikaci ICQ došlo k problému.">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Klepněte sem, chcete-li zadat rozšířené nastavení připojení.">
+
+<!ENTITY Error.ErrorGeneric		"Obecná chyba(&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Do seznamu kontaktů již nelze přidat žádné další skupiny ani uživatele.">
+<!ENTITY Error.0x80040201   "Vaše zpráva je příliš dlouhá. Napište kratší zprávu.">
+<!ENTITY Error.0x80040202   "Váš požadavek nelze bohužel vyřídit.">
+<!ENTITY Error.0x80040203   "Došlo k chybě. Opakujte akci později.">
+<!ENTITY Error.0x80040204   "Váš požadavek nelze bohužel vyřídit.">
+<!ENTITY Error.0x80040205   "Váš požadavek nelze bohužel vyřídit.">
+<!ENTITY Error.0x80040210   "Pokusili jste se provést tuto akci příliš mnohokrát. Opakujte akci později.">
+<!ENTITY Error.0x80040211   "Jste odpojeni od serveru ICQ, proto jsme váš požadavek nemohli vyřídit.">
+<!ENTITY Error.0x80040213   "Nesprávné heslo nebo účet ICQ.">
+<!ENTITY Error.0x80040214   "Váš požadavek nelze bohužel vyřídit.">
+<!ENTITY Error.0x80040215   "Váš požadavek nelze bohužel vyřídit.">
+<!ENTITY Error.0x80040218   "Release Chat: Aktuální uživatel nemá oprávnění provést tuto akci.">
+<!ENTITY Error.0x80040220   "Soubor, který se pokoušíte odeslat, nelze najít.">
+<!ENTITY Error.0x80040221   "Soubor se nepodařilo uložit.">
+<!ENTITY Error.0x80040222   "Nesprávné heslo nebo účet ICQ.">
+<!ENTITY Error.0x80040223   "Soubor se nepodařilo přijmout.">
+<!ENTITY Error.0x80040224   "Přijatý soubor je pravděpodobně poškozen.">
+<!ENTITY Error.0x80040225   "Nemůžete odesílat zprávy.">
+<!ENTITY Error.0x80040226   "Volání nebylo možné uskutečnit.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Došlo k chybě. Opakujte akci později.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "Zadaný název hostitele serveru je neplatný. ">
+<!ENTITY Error.0x80040231   "Připojení k serveru se nezdařilo.">
+<!ENTITY Error.0x80040232   "Zadaný název hostitele serveru proxy je neplatný.">
+<!ENTITY Error.0x80040233   "Připojení k serveru proxy se nezdařilo.">
+<!ENTITY Error.0x80040234   "Neplatné uživatelské jméno nebo heslo pro připojení k serveru proxy.">
+<!ENTITY Error.0x80040235   "Zadaný název hostitele pro tunel HTTP je neplatný.">
+<!ENTITY Error.0x80040236   "Připojení k tunelu HTTP se nezdařilo."> 
+<!ENTITY Error.0x80040237   "K vašemu účtu je někdo přihlášen z jiného počítače.">
+<!ENTITY Error.0x8004023f   "Připojení k síti ICQ bylo ztraceno."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Nemůžete se přihlásit, protože platnost vašeho účtu byla pozastavena.">
+<!ENTITY Error.0x80040241   "Chcete-li se přihlásit, stáhněte si nejnovější verzi aplikace ICQ.">
+<!ENTITY Error.0x80040242   "Číslo SecureId je neplatné"> 
+<!ENTITY Error.0x80040243   "Z důvodu věkového omezení není přihlášení možné.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "Release Chat: Relace je plná, již nelze přidat žádné další uživatele."> 
+<!ENTITY Error.0x80040254   "Release Chat: Jméno zadané pro tuto relaci je neplatné."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "Release Chat: Zadaná pozvaná osoba je vámi blokována.">
+<!ENTITY Error.0x80040261   "Kontakt bohužel nejspíše nepodporuje tuto funkci.">
+<!ENTITY Error.0x80040262   "Tento kontakt nemůže přijímat zprávy offline.">
+<!ENTITY Error.0x80040263   "Váš požadavek nemohl být vyřízen z důvodu rodičovské ochrany omezení kontaktu.">
+<!ENTITY Error.0x80040267   "Šiřitele nevyžádané pošty můžete nahlásit, jen pokud jste od nich přijali nevyžádanou poštu.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Kontakt odmítl vaše pozvání.">
+<!ENTITY Error.0x80040271   "Kontakt není přítomen, proto nemůže vaše pozvání přijmout.">
+<!ENTITY Error.0x80040272   "Váš požadavek nelze bohužel vyřídit.">
+<!ENTITY Error.0x80040273   "Váš požadavek nelze bohužel vyřídit.">
+<!ENTITY Error.0x80040274   "Kontakt je zaneprázdněn, proto nemůže vaše pozvání přijmout.">
+<!ENTITY Error.0x80040278   "Pozvání bylo zrušeno. Pozvěte tento kontakt znovu.">
+<!ENTITY Error.0x80040279   "Časový limit vašeho pozvání vypršel.">
+<!ENTITY Error.0x8004027a   "Váš požadavek nelze bohužel vyřídit."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "Release Voice Chat: Relace byla uzavřena vlastníkem.">
+<!ENTITY Error.0x80040281   "Release Voice Chat: Časový limit relace vypršel.">
+<!ENTITY Error.0x80040282   "Release Voice Chat: Relace skončila, protože byl server relace odpojen.">
+<!ENTITY Error.0x80040283   "Release Voice Chat: Účastník byl zamítnut jiným uživatelem.">
+<!ENTITY Error.0x8004028f   "Váš požadavek nelze provést, probíhá připojování relace, zkuste to prosím později.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Ověřte správnost instalace mikrofonu a kamery.">
+<!ENTITY Error.0x80040324   "Multimediální zařízení je používáno jinou aplikací."> 
+<!ENTITY Error.0x80042006   "Volání nebylo možné uskutečnit."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Přidání kontaktu se nezdařilo.">
+<!ENTITY Error.0x80040628   "Do vlastního seznamu kontaktů nemůžete přidat sami sebe.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Litujeme, ale přístup k verzi ICQ Preview byl zavřen. Musíte být pozváni, případně se zaregistrujte, jakmile to bude možné.">
+<!ENTITY Error.0x80040901   "Kontakt není přítomen, proto nemůže vaše pozvání přijmout.">
+<!ENTITY Error.0x80040902   "Zdá, že internetové připojení bylo přerušeno.">
+<!ENTITY Error.0x80040903   "Pokud chcete používat tuto funkci, musíte mít nainstalovaný přehrávač Flash. Chcete-li stáhnout přehrávač Flash &lt;a href=http://www.macromedia.com&gt;, klepněte zde&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Tuto e-mailovou adresu již používá jiný uživatel ICQ.">
+<!ENTITY Error.0x80040941	"Zadejte platnou e-mailovou adresu.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Můžete odeslat pouze &#37;s SMS zpráv.">
+<!ENTITY Error.0x80040951   "Zadejte platné číslo mobilního telefonu.">
+<!ENTITY Error.0x80040952   "Posílání zpráv SMS tomuto mobilnímu operátorovi nebo do této země není v současné době možné.">
+<!ENTITY Error.0x80040953   "Dnes již nemůžete poslat žádnou zprávu SMS. Zkuste to znovu zítra.">
+<!ENTITY Error.0x80040954   "Pokud chcete odesílat zprávy SMS, musíte aktivovat svůj účet.">
+<!ENTITY Error.0x80040955   "Již nemůžete poslat žádnou zprávu SMS.">
+<!ENTITY Error.0x80040956   "Chcete-li odesílat zprávy SMS, musíte se zaregistrovat u související služby.">
+<!ENTITY Error.0x80040957   "Pokud chcete odesílat zprávy SMS, musíte zadat údaje svého účtu.">
+<!ENTITY Error.0x80040958   "Váš účet je v tuto chvíli pozastaven.">
+<!ENTITY Error.0x80040959   "Již nemůžete poslat žádnou zprávu SMS.">
+<!ENTITY Error.0x80040960   "Pokud chcete odesílat zprávy SMS, musíte zadat údaje svého účtu.">
+<!ENTITY Error.0x80040961   "Již nemůžete poslat žádnou zprávu SMS.">
+<!ENTITY Error.0x80040962   "Pokud chcete odesílat zprávy SMS, musíte zadat číslo mobilního telefonu.">
+<!ENTITY Error.0x00040951   "Nemáte další zprávy SMS. Bylo zaúčtováno 0.8 HK$.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Načtení služby Xtra se nezdařilo.">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/content/dialog/sheetTintedBackgroundStyle.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   sheetTintedBackgroundStyle.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+<?import href="box://boxelyToolkit/theme/toolkit.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+    <style id="sheetWindowStyle" minHeight="0" minWidth="0" height="0" width="0"
+           maxWidth="auto" maxHeight="auto" padding="0" margin="0" fill="#00FFFFFF"
+           stroke="none" strokeWidth="1" />
+
+    <style id="tintedBackground" minWidth="0" minHeight="0" opacity="0" fill="#1B4E83" position="fixed" layer="above" zIndex="1">
+        <attribute name="doStartupAnimation" animate="url(#ani.sheetBG.opacityFadeIn)" animateExit="url(#ani.sheetBG.opacityFadeOut)"/>
+    </style>
+
+    <animation id="ani.sheetBG.opacityFadeIn">
+        <animate name="opacity" type="style" from="before" to="displayOpacity" begin="0ms" end="200" />
+    </animation>
+    <animation id="ani.sheetBG.opacityFadeOut">
+        <animate name="opacity" type="style" from="before" to="after" begin="0ms" end="100ms" />
+    </animation>
+
+
+</library>
+
+

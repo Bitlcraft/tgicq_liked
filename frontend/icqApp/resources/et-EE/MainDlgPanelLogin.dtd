@@ -1,0 +1,62 @@
+﻿<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Konto:">
+<!ENTITY loginDlg.passwordLabel "Parool: ">
+
+<!ENTITY loginDlg.savePassword "Salvesta minu parool">
+<!ENTITY loginDlg.savePassword_toolTip "Pea minu parool meeles ICQ järjekordsel käivitamisel">
+<!ENTITY loginDlg.savePassword_accessKey "P">
+<!ENTITY loginDlg.autoLogin "Automaatne sisselogimine">
+<!ENTITY loginDlg.autoLogin_toolTip "Logi mind automaatselt sisse ICQ järjekordsel käivitamisel">
+<!ENTITY loginDlg.autoLogin_accessKey "L">
+<!ENTITY loginDlg.guest "Ära jäta mind meelde">
+<!ENTITY loginDlg.guest_toolTip "Ära salvesta minu mistahes detaile ega ajalugu">
+<!ENTITY loginDlg.guest_accessKey "n">
+<!ENTITY loginDlg.startICQ "Ava käivitamisel">
+<!ENTITY loginDlg.startICQ_toolTip "Ava ICQ, kui Windows käivitub">
+<!ENTITY loginDlg.startICQ_accessKey "A">
+<!ENTITY loginDlg.connectAs "Logi sisse">
+<!ENTITY loginDlg.connectAs_toolTip "Logi ICQ-sse sisse">
+<!ENTITY loginDlg.connectAs_accessKey "s">
+<!ENTITY loginDlg.cancel "Tühista">
+<!ENTITY loginDlg.cancel_toolTip "Tühista">
+<!ENTITY loginDlg.cancel_accessKey "h">
+
+<!ENTITY loginDlg.newAccount "Hangi uus konto">
+<!ENTITY loginDlg.newAccount_toolTip "Kui teil ei ole ICQ kontot, klõpsake siia, et registreeruda.">
+<!ENTITY loginDlg.removeAccount_toolTip "Eemalda konto">
+<!ENTITY loginDlg.retrievePassword "Unustasin oma parooli">
+<!ENTITY loginDlg.retrievePassword_toolTip "Klõpsake siia, kui olete unustanud oma konto detailid või parooli.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s eemaldati teie arvutist edukalt">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Vali ICQ konto">
+<!ENTITY loginDlg.password_toolTip "Trüki oma ICQ parool">
+<!ENTITY loginDlg.loginStatus_toolTip "Vali olek">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Saadaval on uus versioon. ICQ-sse sisselogimiseks peab selle allalaadima.  Kas te soovite selle installida praegu?">
+<!ENTITY LoginDlgError.EmptyPassword		"Palun sisesta parool.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Palun vali või sisesta konto.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Palun vali või sisesta kehtiv konto.">
+<!ENTITY LoginDlgError.InvalidPassword		"Teie konto- või parooli detailid on vigased.">
+<!ENTITY LoginDlgError.SignInFailed			"Oih, midagi läks valesti. Palun proovi uuesti sisse logida.">
+
+<!ENTITY ConnectionStatus.Connecting		"Ühendan...">
+<!ENTITY ConnectionStatus.Challenging		"Ühendan...">
+<!ENTITY ConnectionStatus.Discovering		"Ühendan...">
+<!ENTITY ConnectionStatus.Validating		"Kinnitan...">
+<!ENTITY ConnectionStatus.Transferring		"Käivitub...">
+<!ENTITY ConnectionStatus.Negotiating		"Käivitub...">
+<!ENTITY ConnectionStatus.Starting			"Käivitub...">
+<!ENTITY ConnectionStatus.Online			"Kontaktide laadimine...">
+<!ENTITY ConnectionStatus.Disconnected		"Ühendus katkestatud">
+<!ENTITY ConnectionStatus.Standby			"Ooterežiim">
+<!ENTITY ConnectionStatus.Waiting			"Ootel...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Ühendan uuesti &#37;d-e sekundi pärast">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Ühendan uuesti &#37;s-e minuti pärast">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Andmete värskendamine &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

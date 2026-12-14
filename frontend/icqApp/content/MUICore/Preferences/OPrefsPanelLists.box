@@ -1,0 +1,199 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelLists.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<gadget id="icqCheckCell" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false"/>
+        <parts>
+            <box:aolCheckButton id="check" label="">
+				<box:binding elementSource="_gadget" targetProperty="toggled" path="value" method="twoWay" />
+				<box:binding elementSource="_gadget" targetProperty="disabled" path="isDisabled" />
+            </box:aolCheckButton>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable" >
+			<reaction event="presented" action="gadget:OnPresented();"/>
+			<reaction event="attributeSet" attributeName="value" action="gadget:OnValueSet();"/>
+        </behavior>
+	</gadget>
+
+    <gadget id="icqContactsCheckGrid" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" accRole="list" rightMouseMode="cursor"
+				cellRow="-1" cellColumn="-1" cellValue=""/>
+		<parts>
+			<box:aolListBox id="idContactsList" view="datagrid" style="sListBoxBg">
+				<box:columns id="idColumns" header="false" s:maxWidth="auto"> <!-- style="idColumnsStyle" -->
+					<box:aolColumn id="idColumnStatusIcon" style="sColumnStatusIcon" /> <!-- style="sHisGridColumn" -->
+					<box:aolColumn id="idColumnDisplayName" style="sColumnDisplayName" s:flex="1" /> <!-- style="sHisGridColumn" -->
+					<box:aolColumn id="idColumnIgnore" style="sColumnCheckCell" /> <!-- style="sHisGridColumn" -->
+					<box:aolColumn id="idColumnInvisible" style="sColumnCheckCell" /> <!-- style="sHisGridColumn" -->
+					<box:aolColumn id="idColumnVisible" style="sColumnCheckCell" /> <!-- style="sHisGridColumn" -->
+				</box:columns>
+				<box:rows id="idRows">
+					<box:binding collectionSource="_DataSource" targetProperty="content" method="oneWay" replication="lazy">
+						<box:template>
+							<box:aolListItem style="rowContainer" blockEvents="false" targetBoxId="{0_TargetBoxId}" rowIndex="{1_RowIndex}" >
+								<box:image style="flowerImagePadding" src="{2_StatusIcon}"/>
+								<box:aolCell style="sListName1" value="{3_DisplayName}" s:flex="1"/>
+								<!-- <box:icqCheckCell value="{shared} columnIndex="{sharedIndex}" /> -->
+								<box:icqCheckCell value="{4_Ignore}" columnIndex="{5_IgnoreIndex}" isDisabled="{10_IsDisabled}" style="sColumnCheckboxPadding"/>
+								<box:icqCheckCell value="{6_Invisible}" columnIndex="{7_InvisibleIndex}" isDisabled="{10_IsDisabled}" style="sColumnCheckboxPadding"/>
+								<box:icqCheckCell value="{8_Visible}" columnIndex="{9_VisibleIndex}" isDisabled="{10_IsDisabled}" style="sColumnCheckboxPadding"/>
+								<box:hbox style="scrollSeparatorBox"/>
+							</box:aolListItem>
+						</box:template>
+					</box:binding>
+				</box:rows>
+			</box:aolListBox>
+			<box:vbox s:width="16" s:fill="#FFFFFF" s:margin="0" s:padding="1">
+				<!-- Temp Code block (SAMKe) -->
+				<box:binding elementSource="gadget:idContactsList" targetProperty="collapsed" path="overflowed" />
+        <box:vbox style="scrollBarUpButton"/>
+        <box:vbox style="scrollBarBody" s:flex="1"/>
+				<box:vbox style="scrollBarDownButton"/>
+			</box:vbox>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable" >
+			<reaction event="attributeSet" attributeName="cellValue" action="gadget:OnCellValueSet();"/>
+		</behavior>
+    </gadget>
+
+	<gadget id="icqOPrefsPanelLists" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes disableOwner="false" />
+		<parts>
+			<box:vbox style="sContactTop">
+				<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />			
+				<box:vbox style="sContactBorder">
+					<box:icqSeparator col_left="true" col_right="false"/>		
+				</box:vbox>
+				<box:vbox style="mainContainer">
+          <box:icqPrefsGroupBox title="&ownerPrefsDlg.lists.title;" style="icqPrivacyListHeader"/>
+            <box:vbox s:flex="1">
+              <!-- inherits="collapsed=disableOwner" -->
+              <box:text value="&ownerPrefsDlg.lists.headers.settings;" />
+              <box:aolLabel value="&ownerPrefsDlg.lists.contactList;" style="sGlbMaxWidth_300"/>
+              <box:vbox flex="1">
+                <box:vbox style="sTopList">
+					<!--This is the beginning of the header-->
+					<box:hbox style="listHeaderTopBox">
+						<box:hbox style="listHeaderTopSpacing">
+							<box:text value="" />
+						</box:hbox>
+						<box:hbox>
+							<box:aolLabel value="&ownerPrefsDlg.lists.headerTitleIgnore;" style="headerTitleIgnoreStyle"/>
+						</box:hbox>
+						<box:hbox style="listSeparatorStyle"/>
+						<box:hbox>
+							<box:aolLabel value="&ownerPrefsDlg.lists.headerTitleInvisible;" style="headerTitleInvisibleStyle"/>
+						</box:hbox>
+						<box:hbox style="listSeparatorStyle"/>
+						<box:hbox>
+							<box:aolLabel value="&ownerPrefsDlg.lists.headerTitleVisible;" style="headerTitleVisibleStyle"/>
+						</box:hbox>
+						<box:hbox style="headerBottomStyle"/>
+					</box:hbox>
+					<!--This is the end of the header-->
+					<!--In List Grid-->
+					<box:vbox style="sFirstGrid">
+						<box:icqContactsCheckGrid id="idInList" style="sResultGrid2"/>
+					</box:vbox>
+					<!--End of In List Grid-->
+				</box:vbox>
+			</box:vbox>
+			
+			<box:aolSplitter axis="x" style="aolSplitterStyle"/>
+			
+			<!--Not In List Grid Header-->
+			<box:vbox style="sBottomList">
+				<box:hbox s:padding="6 0 2 0">
+					<box:aolLabel value="&ownerPrefsDlg.lists.notInList;" style="notInListTitle" />
+					<box:aolTextButton label="&ownerPrefsDlg.lists.addUser;" toolTip="&ownerPrefsDlg.lists.addUser_toolTip;" accessKey="&ownerPrefsDlg.lists.addUser_accessKey;" s:flex="1" style="sGlbMaxWidth_80"
+						inherits="disabled=disableOwner" on:command="gadget:OnAddUserToNotInList();" />
+				</box:hbox>
+					<box:vbox style="sBottomListInnerBox">
+						<box:hbox style="listHeaderBottomBox">
+							<box:hbox style="listHeaderTopSpacing">
+								<box:text value="" />
+							</box:hbox>
+							<box:hbox>
+								<box:aolLabel value="&ownerPrefsDlg.lists.headerTitleIgnore;" style="headerTitleIgnoreStyle"/>
+							</box:hbox>
+							<box:hbox style="bottomListSeparatorStyle"/>
+							<box:hbox>
+								<box:aolLabel value="&ownerPrefsDlg.lists.headerTitleInvisible;" style="headerTitleInvisibleStyle"/>
+							</box:hbox>
+							<box:hbox style="bottomListSeparatorStyle"/>
+							<box:hbox >
+								<box:aolLabel value="&ownerPrefsDlg.lists.headerTitleVisible;" style="headerTitleVisibleStyle"/>
+							</box:hbox>
+							<box:hbox style="headerBottomStyle"/>
+						</box:hbox>
+					<!--Not In List Grid-->
+					<box:vbox style="sLastGrid">
+					  <box:icqContactsCheckGrid id="idNotInList" style="sResultGrid"/>
+					</box:vbox>
+				</box:vbox>              
+              </box:vbox>
+              <!--End of Not In List Grid-->
+            </box:vbox>
+          </box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />
+				</box:vbox>
+			</box:vbox>
+		</parts>
+	</gadget>
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+<!-- Input data box -->
+<vbox s:flex="1">
+  <hbox style="sTabsAndDlg">
+    <vbox style="sMainArea" >
+      <vbox style="sTabTop"></vbox>
+      <vbox id="idTabsContainer" style="sTabsYBox" >
+        <vbox id="idArea_Customization" active="false"  style="customizationTabBoxStyle" >
+          <aolLabel value="&OwnerPrefsDlg.TabGroups.Customization;" style="tabLabel" />
+          <icqTabs id="idTabs_Customization" panels="idPanelsDeck_Customization" axis="y" style="customizationTabStyle" />
+        </vbox>
+        <vbox id="idArea_Privacy" active="false"  style="privacyTabBoxStyle" >
+          <aolLabel value="&OwnerPrefsDlg.TabGroups.Privacy;" style="tabLabel" />
+          <icqTabs id="idTabs_Privacy" panels="idPanelsDeck_Privacy" axis="y"  style="privacyTabStyle"/>
+        </vbox>
+        <vbox id="idArea_Advanced" active="false"  style="advancedTabBoxStyle">
+          <aolLabel value="&OwnerPrefsDlg.TabGroups.Advanced;" style="tabLabel" />
+          <icqTabs id="idTabs_Advanced" panels="idPanelsDeck_Advanced" axis="y"  style="advancedTabStyle"/>
+        </vbox>
+      </vbox>
+      <vbox style="sTabsBottom">
+        <hbox style="sTabsBottom1"/>
+        <!--				<hbox style="sTabsBottom2"/>-->
+      </vbox>
+    </vbox>
+    <vbox id="idPanelDecksContainer" s:flex="1">
+      <aolTabPanels id="idPanelsDeck_Customization" style="sDeckPanels" collapsed="true"/>
+      <aolTabPanels id="idPanelsDeck_Privacy" style="sDeckPanels" collapsed="true"/>
+      <aolTabPanels id="idPanelsDeck_Advanced" style="sDeckPanels" collapsed="true"/>
+    </vbox>
+  </hbox>
+  <!-- Buttons -->
+  <hbox style="icqGroupBoxEx">
+    <icqPushButton id="idOK" label="&common.dialog.ok;" tooltip="" accessKey="" style="okButtStyle"/>
+    <spacer style="spacerStyle"/>
+    <icqPushButton id="idCancel" label="&common.dialog.cancel;" tooltip="" accessKey="" style="cancelButtStyle"/>
+  </hbox>
+  <hbox style="sBgFlowerBox">
+    <hbox style="sBgFlower"/>
+  </hbox>
+</vbox>
+
+</library>

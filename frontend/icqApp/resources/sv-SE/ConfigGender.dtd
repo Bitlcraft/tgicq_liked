@@ -1,0 +1,8 @@
+<!ENTITY 2 "Man">
+<!ENTITY 1 "Kvinna">		
+<!ENTITY 0 "Inget">				
+	
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigGender.dtd">
+%englishFallbackDTD;

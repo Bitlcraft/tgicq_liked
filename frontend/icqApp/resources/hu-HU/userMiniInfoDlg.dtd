@@ -1,0 +1,12 @@
+﻿<!ENTITY userMiniInfo.text   	"Szép napot mindenkinek!">
+<!ENTITY userMiniInfo.text1   	"Most nem vagyok...">
+<!ENTITY userMiniInfo.text2   	"Tétlen bejelentkezés:">
+<!ENTITY userMiniInfo.text3   	"Utolsó bejelentkezés:">
+<!ENTITY userMiniInfo.lable  	"Adataim: ">
+<!ENTITY userMiniInfo.lable1  	"Megjegyzés a felhasználóról: ">
+<!ENTITY userMiniInfo.lable2  	"Nem található e-mail">
+<!ENTITY userMiniInfo.lable3  	"Nincs telefonszám hozzáadva">
+<!ENTITY userMiniInfo.link 		"A teljes profil megtekintése"> 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

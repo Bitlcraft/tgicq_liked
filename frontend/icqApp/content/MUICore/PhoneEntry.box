@@ -1,0 +1,43 @@
+<!-- Phone Entry gadgets content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/PhoneNumberInput.box"?>
+<?import href="box://icqApp/theme/MUICore/PhoneEntry.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+        
+			     
+    <gadget id="icqPhoneEntry" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+	<attributes Index="0" IsEmpty="false" EnableDefault="false" ReadOnly="false" CallButtonCollapsed="true" AddPhoneEntryCollapsed="true"/>
+	<parts>
+		<box:hbox id="PhoneEntryArea">
+			<box:hbox id="AddPhoneArea" style="sPhoneEntry" inherits="collapsed=AddPhoneEntryCollapsed">
+				<box:aolTextButton style="sPhoneEntry" id="AddPhoneButton" label="&detailsDlg.AddPhoneEntry;" toolTip="&detailsDlg.AddPhoneEntry_toolTip;" accessKey="&detailsDlg.AddPhoneEntry_accessKey;"/>
+			</box:hbox>						
+			<box:hbox inherits="collapsed=ReadOnly" s:flex="1" topIndex="0" id="PhoneInPlace">																												
+				<box:hbox id="EditPhoneArea">		    	        
+					<box:icqPhoneNumberInput id="PhoneNumberInput"/>
+				</box:hbox>		        
+			</box:hbox>
+			
+			<box:hbox >				
+				<box:hbox id="DisplayPhoneArea"> 
+					<box:aolImageButton id="PhoneTypeImage"/>
+					<box:aolInput readonly="true" id="PhoneNumberLabelW" style="PhoneNumberLabelW"/>
+	        	</box:hbox>								
+			</box:hbox>
+			<box:hbox id="CallPhoneArea">
+				<box:icqImageCheckButton id="CallNumberButton" inherits="collapsed=CallButtonCollapsed" style="sPhoneEntry_1" on:command="gadget:OnCallNumber();"/>
+			</box:hbox>
+      <box:aolButton id="DeleteNumberButton" toolTip="&detailsDlg.RemovePhoneEntry_toolTip;"/>
+		</box:hbox> 
+	</parts>      
+    </gadget>
+
+</library>

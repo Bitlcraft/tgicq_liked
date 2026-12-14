@@ -1,0 +1,34 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Hymiöden hallinta...">
+	<!ENTITY emoticons.OpenManager_accessKey "m">
+<!ENTITY emoticons.Download "Lataa hymiöitä...">
+	<!ENTITY emoticons.Download_accessKey "L">
+<!ENTITY emoticons.ShowCustomEmoticons "Näytä muokatut hymiöt">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "N">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Omien hymiöiden hallinta">
+<!ENTITY emoticonsManager.mainTitle "Hymiöden hallinta">
+<!ENTITY emoticonsManager.download "Hae lisää hymiöitä...">
+	<!ENTITY emoticonsManager.download_accessKey "H">
+<!ENTITY emoticonsManager.browse "Etsi hymiöitä...">
+	<!ENTITY emoticonsManager.browse_accessKey "E">
+<!ENTITY emoticonsManager.emoticonTitle "Hymiön nimi:">
+<!ENTITY emoticonsManager.emoticonShortcut "Pikanäppäin:">
+<!ENTITY emoticonsManager.addEmoticon "Lisää hymiö">
+<!ENTITY emoticonsManager.deleteEmoticon "Poista tämä hymiö">
+<!ENTITY EmoticonsManager.browseDialogTitle "Valitse kuva">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Kaikki tiedostot (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Anna hymiön pikavalinta">
+<!ENTITY EmoticonsManager.emptyTitle "Anna hymiön nimi">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Sinulla ei tällä hetkellä ole yhtään hymiötä">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Jos haluat ladata, etsiä tai lisätä hymiöitä, napsauta viestipaneelia hiiren kakkospainikkeella" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Tämä hymiökokoelma on osa pakettia. Sitä ei voi poistaa!">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

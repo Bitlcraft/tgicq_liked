@@ -1,0 +1,11 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ-paketin asennus">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Mitä haluat asentaa paketin &#37;s kanssa?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Aseta &#37;s oletushakukoneeksi">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Aseta &#37;s oletuskotisivuksi">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Asenna &#37;s -työkalurivi">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

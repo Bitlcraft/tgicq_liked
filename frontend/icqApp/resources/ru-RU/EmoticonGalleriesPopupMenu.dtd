@@ -1,0 +1,31 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Управление смайликами...">
+	<!ENTITY emoticons.OpenManager_accessKey "Р">
+<!ENTITY emoticons.Download "Загрузить смайлики...">
+	<!ENTITY emoticons.Download_accessKey "Р">
+<!ENTITY emoticons.ShowCustomEmoticons "Показать нестандартные смайлики">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "С">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Управление моими смайликами">
+<!ENTITY emoticonsManager.mainTitle "Управление вашими смайликами">
+<!ENTITY emoticonsManager.download "Показать еще смайлики...">
+	<!ENTITY emoticonsManager.download_accessKey "Р">
+<!ENTITY emoticonsManager.browse "Поиск смайликов...">
+	<!ENTITY emoticonsManager.browse_accessKey "Н">
+<!ENTITY emoticonsManager.emoticonTitle "Название смайлика:">
+<!ENTITY emoticonsManager.emoticonShortcut "Быстрая клавиша:">
+<!ENTITY emoticonsManager.deleteEmoticon "Удалить смайлик">
+<!ENTITY EmoticonsManager.browseDialogTitle "Выбрать изображение">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Все файлы (*.*)|*.*||">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Сейчас у вас нет смайликов">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Для загрузки /поиска/добавления смайликов щелкните правой кнопкой мыши по панели сообщений " >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Галерея смайликов является частью пакета и не подлежит удалению!">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,32 @@
+<!-- ICQ6 Owner/User Details UGC Panel content box file -->
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/XtraHost.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqOUDPanelUgc" type="box" language="nativeObject" code="MNObjFactory.createInstance" s:layer="stack" s:fill="none">	
+		<parts>
+			<box:vbox s:flex="1">
+				<box:vbox style="sContactBorder">
+					<box:icqSeparator col_left="true" col_right="false" />
+				</box:vbox>
+				
+				<box:vbox style="sGeneralBox">
+					<box:icqXtraHost id="idXtraHost" s:flex="1" />
+				</box:vbox>
+				
+				<box:vbox style="sContactBorder">
+					<box:icqSeparator col_left="true" col_right="false" />
+				</box:vbox>
+			</box:vbox>
+		</parts>
+    </gadget>
+
+</library>

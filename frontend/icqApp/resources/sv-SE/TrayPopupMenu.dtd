@@ -1,0 +1,41 @@
+<!ENTITY trayPopupMenu.openIcq "Öppna ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "p">
+<!ENTITY trayPopupMenu.minimize "Minimera">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Logga in">
+  <!ENTITY trayPopupMenu.signIn_accessKey "L">
+<!ENTITY trayPopupMenu.signOut "Logga ut">
+  <!ENTITY trayPopupMenu.signOut_accessKey "u">
+<!ENTITY trayPopupMenu.exit "Avsluta">
+<!ENTITY trayPopupMenu.open "Öppna">
+<!ENTITY trayPopupMenu.accept "Acceptera">
+<!ENTITY trayPopupMenu.decline "Avvisa">
+<!ENTITY trayPopupMenu.openAll "Öppna alla">
+<!ENTITY trayPopupMenu.discard "Ignorera">
+<!ENTITY trayPopupMenu.discardAll "Ignorera alla">
+<!ENTITY TrayIcon.OpenMessage "Öppna meddelande">
+<!ENTITY TrayIcon.DiscardMessage "Ignorera meddelande">
+<!ENTITY trayPopupMenu.statusMenu "Ändra min status">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "s">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Oläst meddelande">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d olästa meddelanden">
+
+<!ENTITY TrayIcon.LoginTooltip "Logga in till ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - borta">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - upptagen">
+<!ENTITY TrayIcon.NaTooltip "ICQ - ej tillgänglig">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - följ mig">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s har skickat något till dig">
+<!ENTITY TrayIcon.ConnectingTooltip "Loggar in...">
+<!ENTITY TrayIcon.StandbyTooltip "Väntar...">
+<!ENTITY TrayIcon.WaitingTooltip "Återansluter...">
+<!ENTITY TrayIcon.BirthdayTooltip "&#37;s har födelsedag idag">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - osynlig">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

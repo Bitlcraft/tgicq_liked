@@ -1,0 +1,52 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Standard">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Alle lyde">
+  <!ENTITY SoundMode.All_accessKey						"A">
+<!ENTITY SoundMode.Standard					"Standard">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Stille">
+  <!ENTITY SoundMode.Silent_accessKey					"i">
+<!ENTITY SoundMode.Custom					"Tilpasset">
+  <!ENTITY SoundMode.Custom_accessKey					"T">
+<!ENTITY SoundMode.None						"Ingen">
+<!ENTITY SoundMode.None_accessKey						"g">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Online-meddelelse">
+<!ENTITY SoundAlias.ContactSignOut			"Offline-meddelelse">
+<!ENTITY SoundAlias.ContactAdded			"Tilføjelse af en kontakt">
+<!ENTITY SoundAlias.AddedByContact			"Du er tilføjet">
+<!ENTITY SoundAlias.IncomingIM				"Modtager meddelelse">
+<!ENTITY SoundAlias.IncomingSMS				"Modtager SMS-meddelelse">
+<!ENTITY SoundAlias.IncomingChat			"Invitation til chat">
+<!ENTITY SoundAlias.IncomingTzer			"Modtager tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Invitation til Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Modtager fil">
+<!ENTITY SoundAlias.IncomingMail			"Modtager mail-meddelelse">
+<!ENTITY SoundAlias.IncomingAlert			"Modtager info-alarmer">
+<!ENTITY SoundAlias.OutgoingIM				"Sender meddelelse">
+<!ENTITY SoundAlias.TypingIM				"Skriver">
+<!ENTITY SoundAlias.OutgoingSMS				"Sender SMS-meddelelse">
+<!ENTITY SoundAlias.FileTransferDone		"Afsluttet filoverførsel">
+<!ENTITY SoundAlias.FileTransferFailed		"Mislykket filoverførsel">
+<!ENTITY SoundAlias.UserSignIn				"Logger på">
+<!ENTITY SoundAlias.UserSignOut				"Logger af">
+<!ENTITY SoundAlias.IncomingCall			"Telefonopkald">
+<!ENTITY SoundAlias.DigitsPressed			"Nummertastatur">
+<!ENTITY SoundAlias.CallRinging				"Ringer op...">
+<!ENTITY SoundAlias.CallBusy				"Optaget">
+<!ENTITY SoundAlias.CallWaiting				"Opkald venter">
+<!ENTITY SoundAlias.CallOnHold				"Opkald pauseret">
+<!ENTITY SoundAlias.CallHangup				"Opkald afsluttet">
+<!ENTITY SoundAlias.CallError				"Opkaldsfejl">
+<!ENTITY SoundAlias.System					"Generel fejl">
+<!ENTITY SoundAlias.BirthdayReminder		"Fødselsdagsreminder">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Nummertast nedtrykket">
+<!ENTITY SoundAlias.CallConnected			"Opkald tilsluttes">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

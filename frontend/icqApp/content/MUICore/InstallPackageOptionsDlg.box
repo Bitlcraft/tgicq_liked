@@ -1,0 +1,55 @@
+<!-- ICQ6 User Details dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % cpDlg SYSTEM "box://icqApp/resources/InstallPackageOptionsDlg.dtd">
+  %common;
+  %cpDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/InstallPackageOptionsDlg.style.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" 
+	translucent="false"
+	chromeless="true"
+	minimizable="false" 
+	resizable="false" 
+	maximizable="false"
+	name="dialog"
+	defaultButton="idOK" 
+	title="&InstallPackageOptionsDlg.title;" style="sInstallPackageDlg" icon="#image.icqWindow.win-default-icon">
+	
+<keyGroup>
+	<key key="ENTER" command="cmdOK" />
+</keyGroup>
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+
+
+<!-- Input data box -->
+<vbox style="instPkgMainBox" s:flex="1">	
+	<hbox style="instPkgLabelStyle">
+		<aolLabel id="idLblText" value="&InstallPackageOptionsDlg.explenation;" />
+	</hbox>
+	<vbox style="instPkgSecBox">
+        <vbox><aolCheckButton id="idDefaultSearch" toggled="true" label="&InstallPackageOptionsDlg.DefaultSearch;" accessKey="" />   </vbox>
+        <vbox><aolCheckButton id="idDefaultHomePage" toggled="true" label="&InstallPackageOptionsDlg.DefaultHomePage;" accessKey="" /></vbox>
+        <vbox><aolCheckButton id="idInstallToolbar" toggled="true" label="&InstallPackageOptionsDlg.InstallToolbar;" accessKey="" /></vbox>
+    </vbox>
+	<hbox style="instPkgBoxSeparator">
+		 <icqSeparator style="icqSeparator" inherits="#instPkgBottomLine"/>
+	</hbox>
+</vbox>	
+<hbox style="pkgOptionsButtonSpace">		
+		<icqPushButton id="idOK" label="&common.dialog.ok;" accessKey=""/>
+		<icqPushButton id="idCancel" label="&common.dialog.cancel;" tooltip="" accessKey="" style="instPkgCancelButton"/>						
+</hbox>
+</icqWindow>

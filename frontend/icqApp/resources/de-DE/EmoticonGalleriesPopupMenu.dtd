@@ -1,0 +1,34 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Emoticons verwalten...">
+	<!ENTITY emoticons.OpenManager_accessKey "V">
+<!ENTITY emoticons.Download "Emoticons downloaden...">
+	<!ENTITY emoticons.Download_accessKey "D">
+<!ENTITY emoticons.ShowCustomEmoticons "Eigene Emoticons anzeigen">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "E">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Eigene Emoticons bearbeiten">
+<!ENTITY emoticonsManager.mainTitle "Bearbeite Deine eigenen Emoticons">
+<!ENTITY emoticonsManager.download "Mehr Emoticons holen...">
+	<!ENTITY emoticonsManager.download_accessKey "D">
+<!ENTITY emoticonsManager.browse "Emoticons suchen...">
+	<!ENTITY emoticonsManager.browse_accessKey "S">
+<!ENTITY emoticonsManager.emoticonTitle "Emoticons-Titel:">
+<!ENTITY emoticonsManager.emoticonShortcut "Tastenkombination:">
+<!ENTITY emoticonsManager.addEmoticon "Emoticon hinzufügen">
+<!ENTITY emoticonsManager.deleteEmoticon "Dieses Emoticon löschen">
+<!ENTITY EmoticonsManager.browseDialogTitle "Bild auswählen">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Alle Dateien (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Tastenkombination für Emoticon angeben:">
+<!ENTITY EmoticonsManager.emptyTitle "Namen für Emoticon angeben:">
+<!ENTITY emoticonsManager.emptyGalleryTitle "In Deiner eigenen Galerie ist sind zur Zeit keine Emoticons">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Emoticons (durch Kicken mit der rechten Maustaste) im Nachrichtenfenster DOWNLOADEN, SUCHEN oder HINZUFÜGEN" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Diese Emoticon-Galerie ist Bestandteil eines Paketes und kann nicht gelöscht werden!">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

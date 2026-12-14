@@ -1,0 +1,121 @@
+<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Puhelin: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Anna kelvollinen syntymäpäivä.">
+<!ENTITY DetailsDialog.WWWInputError "Anna kelvollinen nettiosoite.">
+<!ENTITY DetailsDialog.NoteInputError "Viestisi kontaktille on liian pitkä.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Tämä puhelinnumero on jo olemassa.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Tämä puhelinnumero on jo olemassa.">
+<!ENTITY DetailsDialog.DialogIsDirty "Haluatko tallentaa muutokset?">
+<!ENTITY DetailsDialog.InvalidNickName "Sinun täytyy syöttää lempinimi.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Vinkki! Sinulla on erilaisia yksityisyystasoja, joiden avulla voit jakaa joitakin tietoja (sähköposti, puhelinnumerot jne.) vain kontaktiesi kanssa. Napsauta Alku &gt; Asetukset &gt; Yksityisyys, jos haluat muuttaa yksityisyystasoa.&lt;BR&gt;Huomaa, että jollet muuta asetusta, antamasi tiedot julkaistaan ICQ-hakemistossa ja muut voivat katsella niitä. Käyttäjät pystyvät suorittamaan hakuja näitä tietoja käyttämällä.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Haluatko varmasti poistaa omat tietosi ICQ:sta?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Yleistä">
+<!ENTITY DetailsDialog.ContactPanel "Yhteydenotto">
+<!ENTITY DetailsDialog.PersonalPanel "Henkilökohtainen">
+<!ENTITY DetailsDialog.UgcPanel "Oma show">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Oma profiili #&#37;s">
+<!ENTITY detailsDlg.UserDetails "Henkilön &#37;s profiili #&#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "Henkilön &#37;s profiili">
+<!ENTITY detailsDlg.changeOwnerDevil "Muuta Oma Devil">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Yleiset tiedot">
+<!ENTITY DetailsDlg.EmailLabel "Sähköposti:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Uusi sähköposti:">
+<!ENTITY DetailsDlg.UpdateEmail "Muokkaa">
+<!ENTITY DetailsDlg.AddEmail "Lisää">
+<!ENTITY DetailsDlg.EmptyEmail "Ei tietoja">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Muokkaa tai muuta sähköpostiosoitettasi (Alt+M)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "M">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "Lähetä sähköposti uudelleen">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Napsauta tästä lähettääksesi varmistussähköpostin uudelleen tähän osoitteeseen (Alt+V)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "N">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Lähetys...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "Tarkistussähköposti lähetettiin osoitteeseen &#37;s. Noudata sähköpostin ohjeita todentaaksesi osoitteesi.">
+
+<!ENTITY detailsDlg.NameLabel "Nimi: ">
+<!ENTITY detailsDlg.FirstNameLabel "Etunimi:">
+<!ENTITY detailsDlg.LastNameLabel "Sukunimi:">
+<!ENTITY detailsDlg.NickNameLabel "Lempinimi:">
+<!ENTITY detailsDlg.ScreenNameLabel "ICQ#:">
+<!ENTITY detailsDlg.DisplayNameLabel "Näyttönimi:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Puhelin: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Lisää">
+<!ENTITY detailsDlg.AddPhoneEntry "Lisää puhelinnumero">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Poista puhelinnumero">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "r">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Lisää puhelinnumero (Alt+L)">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "L">
+
+<!ENTITY detailsDlg.GenderLabel "Sukupuoli:">
+<!ENTITY detailsDlg.BirhdayLabel "Syntymäpäivä:">
+<!ENTITY detailsDlg.DayLabel "Päivä">
+<!ENTITY detailsDlg.MonthLabel "Kuukausi">
+<!ENTITY detailsDlg.YearLabel "Vuosi">
+<!ENTITY detailsDlg.AgeLabel "Ikä: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "vuotta vanha)">
+
+<!ENTITY detailsDlg.AboutMeLabel "Tietoja: ">
+<!ENTITY detailsDlg.NoteLabel "Huomautus kontaktista:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Kotiosoite:">
+<!ENTITY detailsDlg.StreetAddressLabel "Katu:">
+<!ENTITY detailsDlg.CityLabel "Paikkakunta:">
+<!ENTITY detailsDlg.StateLabel "Osavaltio:">
+<!ENTITY detailsDlg.CountryLabel "Maa:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Olen alun perin kotoisin:">
+
+<!ENTITY detailsDlg.WorkHealine "Työ:">
+<!ENTITY detailsDlg.CompanyLabel "Yritys:">
+<!ENTITY detailsDlg.OcupationLabel "Ammatti:">
+<!ENTITY detailsDlg.PositionLabel "Työtehtävä:">
+<!ENTITY detailsDlg.WebSiteLabel "Nettisivu:">
+
+<!ENTITY detailsDlg.IcqPage "Oma sivu:">
+<!ENTITY detailsDlg.MyIcqPage "Oma sivuni ICQ-nettisivulla (Alt+U)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "u">
+<!ENTITY detailsDlg.MoreWebContent "Lisää web-sisältöä >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Näytä lisää web-sisältöä">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Puhutut kielet: ">
+<!ENTITY detailsDlg.InterestsLabel "Harrastukset: ">
+<!ENTITY detailsDlg.HomePageLabel "Kotisivu: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Koti">
+<!ENTITY detailsDlg.Work "Työ">
+<!ENTITY detailsDlg.Mobile "Matkapuhelin">
+<!ENTITY detailsDlg.Other "Muu">
+<!ENTITY detailsDlg.Default "Oletus">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Peruuta">
+<!ENTITY detailsDlg.cancel_toolTip "Peruuta">
+<!ENTITY detailsDlg.cancel_accessKey "P">
+
+<!ENTITY detailsDlg.Delete "Poista omat tietoni">
+<!ENTITY detailsDlg.Delete_toolTip "Poista omat tietoni">
+<!ENTITY detailsDlg.Delete_accessKey "o">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

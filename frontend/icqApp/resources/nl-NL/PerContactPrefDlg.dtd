@@ -1,0 +1,18 @@
+﻿<!ENTITY perContactPrefDlg.title									"Instellen per contact">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Inschakelen">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Uitschakelen">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Geschiedenis opslaan">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Geschiedenis niet opslaan">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Automatisch aanvaarden">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Niet automatisch aanvaarden">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Melding tonen">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Melding niet tonen">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Melding tonen">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Melding niet tonen">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

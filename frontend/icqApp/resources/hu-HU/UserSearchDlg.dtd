@@ -1,0 +1,101 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Partnerek felvétele">
+<!ENTITY UserSearchDlg.title "Keresett elem:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "E-mail">
+<!ENTITY UserSearchDlg.basicNick "Becenév">
+<!ENTITY UserSearchDlg.basic1stName "Keresztnév">
+<!ENTITY UserSearchDlg.basicLastName "Vezetéknév">
+<!ENTITY UserSearchDlg.basicHintFormat "&#37;s beírása...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Keresett elem:">
+<!ENTITY UserSearchDlg.btnSearch "Keresés">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "K">
+<!ENTITY UserSearchDlg.advancedTxt "Speciális keresés">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Keresésváltás (Alt+E)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "e">
+<!ENTITY UserSearchDlg.basicTxt "Alap keresés">
+<!ENTITY UserSearchDlg.lblNickname "Becenév: ">
+<!ENTITY UserSearchDlg.lblFname "Keresztnév:">
+<!ENTITY UserSearchDlg.lblLname "Vezetéknév:">
+<!ENTITY UserSearchDlg.lblAge "Életkor:">
+<!ENTITY UserSearchDlg.lblCountry "Ország:">
+<!ENTITY UserSearchDlg.lblGender "Nem:">
+<!ENTITY UserSearchDlg.lblLanguage "Nyelv:">
+<!ENTITY UserSearchDlg.maleBtn "Férfi">
+<!ENTITY UserSearchDlg.femaleBtn "No">
+<!ENTITY UserSearchDlg.lblShowOnline "Csak on-line felhasználók">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "o">
+
+<!ENTITY UserSearchDlg.addNonIcq "Ha barátod nem használ ICQ-t, a következok közül választhatsz:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Felvétel telefonos partnerként">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Felvétel telefonos partnerként (Alt+P)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "p">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Név:">
+<!ENTITY UserSearchDlg.lblPhone "Telefonszám:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Csoport:">
+<!ENTITY UserSearchDlg.btnAdd "Hozzáadás">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "a">
+<!ENTITY UserSearchDlg.addAolTooltip "AOL megjelenített név felvétele">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Telefonos partner felvétele">
+
+<!ENTITY UserSearchDlg.addAolTitle "A partner AOL megjelenített nevének felvétele">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "A partner AOL megjelenített nevének felvétele (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Megjelenített név:">
+<!ENTITY UserSearchDlg.btnAolAdd "Hozzáadás">
+    
+<!ENTITY UserSearchDlg.prevBtn "Vissza">    
+<!ENTITY UserSearchDlg.nextBtn "Tovább">    
+<!ENTITY UserSearchDlg.closeBtn "Bezárás">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "B">
+<!ENTITY UserSearchDlg.addAnotherBtn "Vissza">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "V">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ-szám">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Becenév">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Keresztnév">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Vezetéknév">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "E-mail">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Nem">
+<!ENTITY UserSearchDlg.UserInfoTooltip "&#37;s profiljának megtekintése">
+
+<!ENTITY UserSearchDlg.btnAddUser "Felhasználó hozzáadása">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "h">
+<!ENTITY UserSearchDlg.btnSendMessage "Üzenet küldése">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "d">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Írj be egy nevet.">
+<!ENTITY UserSearchDlg.MobileNumberError "Érvénytelen telefonszám.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "A telefonos partner hozzáadása sikerült.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "A telefonos partner hozzáadása nem sikerült.">
+<!ENTITY UserSearchDlg.EmptySearch "Adj meg legalább egy keresési feltételt.">
+<!ENTITY UserSearchDlg.NotConnected "Megszakadt a kapcsolat az ICQ-val.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s már szerepel a partnerlistán">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Ez a telefonszám már hozzá van rendelve &#37;s partneredhez. Hozzá szeretnéd adni a telefonos kapcsolatot ettol függetlenül?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Írj be egy érvényes AOL megjelenítendo nevet.">
+<!ENTITY UserSearchDlg.AimUserAdded "Az AOL megjelenítendo név hozzáadása sikerült.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Az AOL partner hozzáadása nem sikerült.">
+<!ENTITY UserSearchDlg.InsertError "Valamibe hiba csúszott. &#37;s nem lett felvéve a partnerlistára.">
+<!ENTITY UserSearchDlg.GroupError "Valamibe hiba csúszott. #USER# hozzá lett adva az Általános csoporthoz.">
+<!ENTITY UserSearchDlg.SearchError "A keresést nem sikerült elvégezni. Próbáld újra késobb.">
+<!ENTITY UserSearchDlg.Male "Férfi">
+<!ENTITY UserSearchDlg.Female "No">
+<!ENTITY UserSearchDlg.EmptyResults "Nem találtunk a keresési feltételeknek megfelelo felhasználót. Pontosítsd a keresést, majd próbáld újra.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Az új kereséssel törlöd az utolsó keresés eredményeit. Kívánod folytatni?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Rendezés állapot szerint">
+<!ENTITY UserSearchDlg.SortByScreenName "Rendezés UIN szerint">
+<!ENTITY UserSearchDlg.SortByNickname "Rendezés becenév szerint">
+<!ENTITY UserSearchDlg.SortByFirstName "Rendezés keresztnév szerint">
+<!ENTITY UserSearchDlg.SortByLastName "Rendezés vezetéknév szerint">
+<!ENTITY UserSearchDlg.SortByEmail "Rendezés e-mail cím szerint">
+<!ENTITY UserSearchDlg.SortByGender "Rendezés nem szerint">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

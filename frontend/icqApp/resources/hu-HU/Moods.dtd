@@ -1,0 +1,27 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Írd be az üzeneted&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Az üzenet túl hosszú.">
+<!ENTITY MoodEditDlg.UnknownError "Belso hiba.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Kattints az &#34;&#37;s&#34; elemre a szerkesztés folytatásához &#10;, vagy az &#34;&#37;s&#34; elemre a módosítások elvetéséhez.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Biztosan el szeretnéd távolítani ezt a személyes állapotot?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Adj meg személyes állapotot, amelyet bárki láthat.&lt;br&gt; Válaszd ki azt az ikont, amely legjobban jelképezi a hangulatod,&lt;br&gt;és/vagy írj be egy üzenetet, amit mindenki láthat.">
+<!ENTITY MoodEditDlg.title "Személyes állapot kezeloje">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Állapotikon kijelölése">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "Szabványos ICQ ikon">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ alapértelmezés">
+<!ENTITY Moods.EmptyMoodMenuItem "Nincs üzenet">
+<!ENTITY Moods.EmptyMoodButtonTitle "Üzenet írása...">
+
+<!ENTITY MoodsGallery.DownloadIcons "További ikonok letöltése...">
+<!ENTITY MoodsGallery.LSPTitle "&#37;s hangulatjelei">
+<!ENTITY MoodsGallery.SponsoredTitle "Támogató: &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

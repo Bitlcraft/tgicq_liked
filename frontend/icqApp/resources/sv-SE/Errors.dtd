@@ -1,0 +1,116 @@
+
+<!ENTITY ErrorBalloon.Title   "Det har uppstått ett problem med ICQ">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Klicka här för att finjustera dina anslutningsinställningar.">
+
+<!ENTITY Error.ErrorGeneric		"Allmänt fel (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Du kan inte lägga till fler grupper eller användare i din kontaktlista.">
+<!ENTITY Error.0x80040201   "Meddelandet är för långt. Skriv ett kortare meddelande.">
+<!ENTITY Error.0x80040202   "Det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040203   "Ett fel har inträffat. Försök igen senare.">
+<!ENTITY Error.0x80040204   "Det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040205   "Det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040210   "Du försökte utföra åtgärden för många gånger. Det gick inte att hämta den nya versionen. Försök igen senare.">
+<!ENTITY Error.0x80040211   "Du är nedkopplad från ICQ, så det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040213   "Felaktigt lösenord eller ICQ-konto.">
+<!ENTITY Error.0x80040214   "Det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040215   "Det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040218   "ReleaseChat: Den aktuella användaren har inte behörighet att utföra denna åtgärd.">
+<!ENTITY Error.0x80040220   "Det går inte att hitta filen du försöker skicka.">
+<!ENTITY Error.0x80040221   "Det gick inte att spara filen.">
+<!ENTITY Error.0x80040222   "Felaktigt lösenord eller ICQ-konto.">
+<!ENTITY Error.0x80040223   "Det gick inte att ta emot filen.">
+<!ENTITY Error.0x80040224   "Filen du tog emot verkar vara skadad.">
+<!ENTITY Error.0x80040225   "Du kan inte skicka meddelanden.">
+<!ENTITY Error.0x80040226   "Det gick inte att upprätta samtalet.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Ett fel har inträffat. Försök igen.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "Ogiltigt värdnamn specificerat för servern. ">
+<!ENTITY Error.0x80040231   "Det gick inte att ansluta till servern.">
+<!ENTITY Error.0x80040232   "Ogiltigt värdnamn specificerat för proxyn.">
+<!ENTITY Error.0x80040233   "Det gick inte att ansluta till proxyn.">
+<!ENTITY Error.0x80040234   "Ogiltigt användarnamn eller lösenord för proxyservern.">
+<!ENTITY Error.0x80040235   "Ogiltigt värdnamn specificerat för HTTP-tunneln.">
+<!ENTITY Error.0x80040236   "Det gick inte att ansluta till HTTP-tunneln."> 
+<!ENTITY Error.0x80040237   "Någon har loggat in till ditt konto från en annan dator.">
+<!ENTITY Error.0x8004023f   "Anslutningen till ICQ-nätverket har gått förlorad."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Du kan inte logga in. Ditt konto har stängts av.">
+<!ENTITY Error.0x80040241   "Du måste hämta den senaste ICQ-versionen för att kunna logga in.">
+<!ENTITY Error.0x80040242   "Ditt SecureID-nummer är ogiltigt."> 
+<!ENTITY Error.0x80040243   "Åldersrestriktioner hindrar dig från att logga in.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "ReleaseChat: Sessionen är full. Det går inte att lägga till fler användare."> 
+<!ENTITY Error.0x80040254   "ReleaseChat: Namnet som specificerades för denna session var ogiltigt."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "ReleaseChat: Den specificerade inbjudna personen har blockerats av dig.">
+<!ENTITY Error.0x80040261   "Det verkar som att din kontakt inte stöder denna funktion.">
+<!ENTITY Error.0x80040262   "Denna kontakt kan inte ta emot offline-meddelanden.">
+<!ENTITY Error.0x80040263   "Vi kan inte utföra din begäran p.g.a. kontaktens föräldrakontrollbegränsningar.">
+<!ENTITY Error.0x80040267   "Du kan endast anmäla spammare som har skickat meddelanden till dig.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Kontakten har avvisat din inbjudan.">
+<!ENTITY Error.0x80040271   "Kontakten är borta och kan därför inte acceptera din inbjudan.">
+<!ENTITY Error.0x80040272   "Det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040273   "Det går inte att utföra det du begärde.">
+<!ENTITY Error.0x80040274   "Kontakten är upptagen och kan därför inte acceptera din inbjudan.">
+<!ENTITY Error.0x80040278   "Inbjudan avbruten. Bjud in denna kontakt igen.">
+<!ENTITY Error.0x80040279   "Timeout har inträffat i din inbjudan.">
+<!ENTITY Error.0x8004027a   "Det går inte att utföra det du begärde."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "ReleaseVoiceChat: Denna session stängdes av dess ägare.">
+<!ENTITY Error.0x80040281   "ReleaseVoiceChat: Sessionen överskred tidsgränsen.">
+<!ENTITY Error.0x80040282   "ReleaseVoiceChat: Sessionen avslutades eftersom servern håller på att stängas av.">
+<!ENTITY Error.0x80040283   "ReleaseVoiceChat: Deltagaren kastades ut av en annan användare.">
+<!ENTITY Error.0x8004028f   "Det går inte att utföra den begäran, eftersom sessionen håller på att kopplas upp. Försök igen senare.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Se till att mikrofonen och kameran är installerade korrekt.">
+<!ENTITY Error.0x80040324   "Multimediaenheten används av ett annat program."> 
+<!ENTITY Error.0x80042006   "Det gick inte att upprätta ditt samtal."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Det gick inte att lägga till kontakten.">
+<!ENTITY Error.0x80040628   "Du kan inte lägga till dig själv i din kontaktlista.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Portarna till ICQ-provversionen är stängda. Du måste bli inbjuden eller registrera dig.">
+<!ENTITY Error.0x80040901   "Kontakten är borta och kan därför inte acceptera din inbjudan.">
+<!ENTITY Error.0x80040902   "Det verkar som att du har tappat din Internet-anslutning.">
+<!ENTITY Error.0x80040903   "Du måste ha Flash installerat för att kunna använda denna funktion. Hämta Flash nu genom att &lt;a href=http://www.adobe.com&gt;klicka här&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Denna e-postadress används redan av ett annat ICQ-nummer.">
+<!ENTITY Error.0x80040941	"Ange en giltig e-postadress.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Du har endast &#37;s SMS-meddelanden kvar att skicka.">
+<!ENTITY Error.0x80040951   "Ange ett giltigt mobiltelefonnummer.">
+<!ENTITY Error.0x80040952   "Du kan för närvarande inte skicka SMS-meddelanden till detta land eller mobilnätverk.">
+<!ENTITY Error.0x80040953   "Du kan inte skicka fler SMS-meddelanden idag. Kom tillbaka i morgon.">
+<!ENTITY Error.0x80040954   "Du måste aktivera ditt konto för att kunna skicka SMS-meddelanden.">
+<!ENTITY Error.0x80040955   "Du kan inte skicka fler SMS-meddelanden.">
+<!ENTITY Error.0x80040956   "Du måste registrera dig för tjänsten för att kunna skicka SMS-meddelanden.">
+<!ENTITY Error.0x80040957   "Du måste ange din kontoinformation för att kunna skicka SMS-meddelanden.">
+<!ENTITY Error.0x80040958   "Ditt konto är avstängt för närvarande.">
+<!ENTITY Error.0x80040959   "Du kan inte skicka fler SMS-meddelanden.">
+<!ENTITY Error.0x80040960   "Du måste ange din kontoinformation för att kunna skicka SMS-meddelanden.">
+<!ENTITY Error.0x80040961   "Du kan inte skicka fler SMS-meddelanden.">
+<!ENTITY Error.0x80040962   "Du måste ange ett mobilnummer för att kunna skicka SMS-meddelanden.">
+<!ENTITY Error.0x00040951   "Slut på SMS-meddelanden. 0,8 HKD har debiterats.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Det gick inte att läsa in Xtra-funktionen.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

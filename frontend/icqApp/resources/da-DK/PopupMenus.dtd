@@ -1,0 +1,103 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Vis/skjul">
+  <!ENTITY popup.ShowOrHide_accessKey "j">
+
+<!ENTITY contacts.showHide.ShowGroups "Grupper">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "p">
+<!ENTITY contacts.showHide.ShowOffline "Offline kontakter">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "e">
+
+<!ENTITY contacts.showHide.ShowContactLine "Kvik-adgang">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "K">
+<!ENTITY contacts.showHide.ShowContactDevil "Devils">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Sorter efter">
+    <!ENTITY popup.SortContacts_accessKey   "o">
+
+<!ENTITY contacts.sortContacts.ByName   "Navn">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "n">
+<!ENTITY contacts.sortContacts.ByStatus   "Status">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "S">
+<!ENTITY contacts.sortContacts.ByPopularity   "Popularitet">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Helt ny kontakt">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Helt ny kontakt">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Private lister">
+  <!ENTITY popup.PrivacyLists_accessKey   "P">
+<!ENTITY contacts.privacyLists.AddToVisible				"Tilføj til min synlige liste">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"T">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Fjern fra min synlige liste">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"F">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Tilføj til min ikke-synlige liste">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"j">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Fjern fra min ikke-synlige liste">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"s">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Tilføj til min blok-liste">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"o">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Fjern fra min blok-liste">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"k">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Tilføj til min kontaktliste">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Tilføj til min blok-liste">
+<!ENTITY contacts.notInList.ReportAsSpam				"Rapporter som spam">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Ændr Min status">
+  <!ENTITY status.ChangeStatus_accessKey   "n">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Starter...">
+  <!ENTITY popup.CommTools_accessKey  "S">
+<!ENTITY user.commTools.IM "Meddelelse">
+  <!ENTITY user.commTools.IM_accessKey "e">
+<!ENTITY user.commTools.SMS "SMS-meddelelser">
+  <!ENTITY user.commTools.SMS_accessKey "m">
+<!ENTITY user.commTools.VoiceCall "Stemmeopkald">
+  <!ENTITY user.commTools.VoiceCall_accessKey "p">
+<!ENTITY user.commTools.VideoCall "Videoopkald">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Telefonopkald">
+  <!ENTITY user.commTools.PhoneCall_accessKey "o">
+<!ENTITY user.commTools.FileTransfter "Filoverførsel">
+  <!ENTITY user.commTools.FileTransfter_accessKey "i">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Slet">
+  <!ENTITY user.contact.Delete_accessKey "e">
+<!ENTITY user.contact.Rename "Omdøb">
+  <!ENTITY user.contact.Rename_accessKey "O">
+<!ENTITY user.contact.MoveToGroup "Flyt">
+  <!ENTITY user.contact.MoveToGroup_accessKey "F">
+<!ENTITY user.contact.RequestAuthorization "Hent status">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "t">
+<!ENTITY user.contact.AddNotInListUser "Tilføj til min kontaktliste">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "k">
+<!ENTITY user.contact.ReportAsSpam "Rapporter som spam">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "p">
+
+<!ENTITY user.receivePendingEvent "Åbn meddelelser">
+<!ENTITY user.ignorePendingEvent "Slet meddelelser">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Grupper">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Opret en ny gruppe">
+  <!ENTITY groups.NewGroup_accessKey "n">
+<!ENTITY groups.CloseAll "Klap alle grupper sammen">
+  <!ENTITY groups.CloseAll_accessKey "a">
+<!ENTITY groups.OpenAll "Udvid alle grupper">
+  <!ENTITY groups.OpenAll_accessKey "e">
+<!ENTITY groups.Rename "Omdøb">
+  <!ENTITY groups.Rename_accessKey "O">
+<!ENTITY groups.Delete "Slet">
+  <!ENTITY groups.Delete_accessKey "S">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

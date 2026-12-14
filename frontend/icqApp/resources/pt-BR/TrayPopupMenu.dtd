@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "Abrir ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "A">
+<!ENTITY trayPopupMenu.minimize "Minimizar">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Iniciar a seção">
+  <!ENTITY trayPopupMenu.signIn_accessKey "I">
+<!ENTITY trayPopupMenu.signOut "Finalizar a seção ">
+  <!ENTITY trayPopupMenu.signOut_accessKey "F">
+<!ENTITY trayPopupMenu.exit "Sair">
+<!ENTITY trayPopupMenu.open "Abrir">
+<!ENTITY trayPopupMenu.accept "Aceitar">
+<!ENTITY trayPopupMenu.decline "Recusar">
+<!ENTITY trayPopupMenu.openAll "Abrir todas">
+<!ENTITY trayPopupMenu.discard "Descartar">
+<!ENTITY trayPopupMenu.discardAll "Descartar todas">
+<!ENTITY TrayIcon.OpenMessage "Abrir mensagens">
+<!ENTITY TrayIcon.DiscardMessage "Descartar mensagens">
+<!ENTITY trayPopupMenu.statusMenu "Alterar Meu status">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "t">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Mensagem não lida">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d mensagens não lidas">
+
+<!ENTITY TrayIcon.LoginTooltip "Iniciar seção do ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - On-line">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Ausente">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Ocupado">
+<!ENTITY TrayIcon.NaTooltip "ICQ - N/D">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Off-line">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Siga-me">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s lhe enviou algo">
+<!ENTITY TrayIcon.ConnectingTooltip "Iniciando a seção...">
+<!ENTITY TrayIcon.StandbyTooltip "Stand-by (Em espera)...">
+<!ENTITY TrayIcon.WaitingTooltip "Reconectando...">
+<!ENTITY TrayIcon.BirthdayTooltip "&#37;s faz aniversário">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Invisível">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

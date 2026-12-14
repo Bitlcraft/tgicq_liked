@@ -1,0 +1,65 @@
+﻿<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Účet:">
+<!ENTITY loginDlg.passwordLabel "Heslo:">
+
+<!ENTITY loginDlg.savePassword "Uložit heslo">
+<!ENTITY loginDlg.savePassword_toolTip "Pamatovat heslo při dalším spuštení aplikace ICQ">
+<!ENTITY loginDlg.savePassword_accessKey "P">
+<!ENTITY loginDlg.autoLogin "Automaticky přihlásit">
+<!ENTITY loginDlg.autoLogin_toolTip "Přihlásit automaticky při dalším spuštení aplikace ICQ">
+<!ENTITY loginDlg.autoLogin_accessKey "a">
+<!ENTITY loginDlg.guest "Neukládat">
+<!ENTITY loginDlg.guest_toolTip "Neukládat nic z podrobností ani historie">
+<!ENTITY loginDlg.guest_accessKey "N">
+<!ENTITY loginDlg.startICQ "Spustit při spuštení systému">
+<!ENTITY loginDlg.startICQ_toolTip "Spustit aplikaci ICQ při spuštení systému Windows">
+<!ENTITY loginDlg.startICQ_accessKey "C">
+<!ENTITY loginDlg.connectAs "Přihlásit">
+<!ENTITY loginDlg.connectAs_toolTip "Přihlásit se k aplikaci ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "Q">
+<!ENTITY loginDlg.cancel "Storno">
+<!ENTITY loginDlg.cancel_toolTip "Storno">
+<!ENTITY loginDlg.cancel_accessKey "S">
+
+<!ENTITY loginDlg.newAccount "Vytvořit nový účet">
+<!ENTITY loginDlg.newAccount_toolTip "Pokud nemáte účet ICQ a chcete jej vytvořit, klepněte sem.">
+<!ENTITY loginDlg.removeAccount_toolTip "Odebrat účet">
+<!ENTITY loginDlg.retrievePassword "Zapomněl(-a) jsem heslo">
+<!ENTITY loginDlg.retrievePassword_toolTip "Klepněte sem, pokud jste zapomněli podrobnosti o účtu nebo heslo.">
+<!ENTITY loginDlg.ownerRemoved "Účet &#37;s byl úspešne odstraněný z počítače">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Vybrat účet ICQ">
+<!ENTITY loginDlg.password_toolTip "Zadat heslo ICQ">
+<!ENTITY loginDlg.loginStatus_toolTip "Vybrat stav">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Je k dispozici nová verze. Chcete-li se přihlásit do aplikace ICQ, musíte ji nainstalovat. Chcete ji nyní nainstalovat?">
+<!ENTITY LoginDlgError.EmptyPassword		"Zadejte heslo.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Vyberte nebo zadejte účet.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Vyberte nebo zadejte platný účet.">
+<!ENTITY LoginDlgError.InvalidPassword		"Podrobnosti o účtu nebo heslo nejsou správné.">
+<!ENTITY LoginDlgError.SignInFailed			"Došlo k chybě. Zkuste se přihlásit znovu">
+
+<!ENTITY ConnectionStatus.Connecting		"Připojování...">
+<!ENTITY ConnectionStatus.Challenging		"Připojování...">
+<!ENTITY ConnectionStatus.Discovering		"Připojování...">
+<!ENTITY ConnectionStatus.Validating		"Probíhá oveřování platnosti...">
+<!ENTITY ConnectionStatus.Transferring		"Spouštení...">
+<!ENTITY ConnectionStatus.Negotiating		"Spouštení...">
+<!ENTITY ConnectionStatus.Starting			"Spouštení...">
+<!ENTITY ConnectionStatus.Online			"Načítání kontaktu...">
+<!ENTITY ConnectionStatus.Disconnected		"Odpojeno">
+<!ENTITY ConnectionStatus.Standby			"Připojuje se...">
+<!ENTITY ConnectionStatus.Waiting			"Systém čeká...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Pokus o opětovné připojení za &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Pokus o opětovné připojení za &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Aktualizace dat &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,72 @@
+<r>
+	<fs>
+		<f name="DummyIndex"	type="int"		alias="i" index="true" />
+		<f name="BalanceGroup"	type="string"	alias="g" />
+		<f name="ErrorCode"		type="string"	alias="e" />
+		<f name="XtraID"		type="string"	alias="x" default=""/>
+		<f name="XtraParams"	type="string"	alias="p" default=""/>
+		<f name="ActionLink"	type="string"	alias="u" default=""/>
+	</fs>
+	<is>
+		<!-- PCCW -->
+		<!-- M_CORE_E_SMS_NOT_REGISTERED-->
+		<i i="1" g="852" e="0x80040956" x="pccw_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;11&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_E_SMS_NO_BALANCE-->
+		<i i="2" g="852" e="0x80040955" x="pccw_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;12&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_E_SMS_PAY_AS_YOU_GO-->
+		<i i="3" g="852" e="0x80040957" x="pccw_pay_gmib" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;13&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_E_SMS_ENTER_PASS-->
+		<i i="4" g="852" e="0x80040960" x="pccw_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;11&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_E_SMS_ACCOUNT_LIMIT-->
+		<i i="5" g="852" e="0x80040961" x="pccw_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;12&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_S_SMS_PAY_AS_YOU_GO_NO_BALANCE-->
+		<i i="6" g="852" e="0x00040951" x="pccw_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;12&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		
+		
+		<!-- RAMBLER -->
+		<!-- M_CORE_E_SMS_NOT_REGISTERED-->
+		<!--i i="7" g="7" e="0x80040956" x="icq2sms" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;14&lt;/xtrazprams&gt;&lt;/root&gt;" /-->
+		<!-- M_CORE_E_SMS_NO_BALANCE-->
+		<!--i i="8" g="7" e="0x80040955" x="icq2sms" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;10&lt;/xtrazprams&gt;&lt;/root&gt;" /-->
+		
+		
+		<!-- PROSIEBEN -->
+		<!-- M_CORE_E_SMS_NOT_REGISTERED-->
+		<i i="9" g="49" e="0x80040956" x="p7_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;15&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_E_SMS_NO_BALANCE-->
+		<i i="10" g="49" e="0x80040955" x="p7_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;13&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_E_SMS_LOW_BALANCE-->
+		<i i="11" g="49" e="0x00040950" x="p7_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;10&lt;/xtrazprams&gt;&lt;/root&gt;" />
+		<!-- M_CORE_E_SMS_ACCOUNT_BLOCKED-->
+		<i i="12" g="49" e="0x80040958" x="p7_billing" p="&lt;root&gt;&lt;opener&gt;billingSrv&lt;/opener&gt;&lt;xtrazprams&gt;14&lt;/xtrazprams&gt;&lt;/root&gt;" />
+
+
+		<!-- CELLCOM - PELEPHONE - ORANGE -->
+		<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED-->
+		<i i="13" g="972" e="0x80040954" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;972&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;" />
+		<i i="14" g="972" e="0x00000000" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;972&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;" />
+
+
+		<!-- BIG MIR -->
+		<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED-->
+		<i i="15" g="380" e="0x80040954" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;380&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;" />
+		<i i="16" g="380" e="0x00000000" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;380&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;"  />
+
+
+		<!-- ATLAS -->
+		<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED-->
+		<i i="17" g="420" e="0x80040954" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;420&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;" />
+		<i i="18" g="420" e="0x00000000" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;420&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;"  />
+
+
+		<!-- ZOZNAM -->
+		<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED-->
+		<i i="19" g="421" e="0x80040954" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;421&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;" />
+		<i i="20" g="421" e="0x00000000" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;421&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;"  />
+ 		
+		<!--  RAMBLER   --> 
+		<!--  M_CORE_E_SMS_USER_NOT_ACTIVATED  --> 
+		<i i="21" g="7" e="0x80040954" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;7&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;" />
+		<i i="22" g="7" e="0x00000000" x="sms_activation" p="&lt;data&gt;&lt;ccode&gt;7&lt;/ccode&gt;&lt;step&gt;reg&lt;/step&gt;&lt;/data&gt;"  />
+	</is>
+</r>

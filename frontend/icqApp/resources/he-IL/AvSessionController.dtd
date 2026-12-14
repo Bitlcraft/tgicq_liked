@@ -1,0 +1,48 @@
+﻿
+<!ENTITY AvSessionController.VoiceCall "שיחה קולית">
+<!ENTITY AvSessionController.VideoCall "שיחת וידאו">
+<!ENTITY AvSessionController.PhoneCall "שיחת טלפון">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "אתה כבר בשיחה עם &#37;s האם ברצונך לבצע שיחה חדשה?">
+<!ENTITY AvSessionController.EndCallWarning "אתה כבר מקיים שיחה עם &#37;s האם ברצונך לסיים שיחה זו?">
+<!ENTITY AvSessionController.FatalError "השיחה נכשלה. לנסות שנית?">
+
+<!ENTITY AvSessionController.CallInitiated "מתקשר אל &#37;s...">
+<!ENTITY AvSessionController.CallReceived "&#37;s מתקשר...">
+<!ENTITY AvSessionController.CallWaiting "שיחה ממתינה מאת &#37;s...">
+<!ENTITY AvSessionController.CallConnecting "מקשר את השיחה אל &#37;s...">
+<!ENTITY AvSessionController.CallConnected "אתה משוחח כעת עם &#37;s">
+<!ENTITY AvSessionController.CallDisconnected "השיחה של עם &#37;s הסתיימה &#37;s">
+<!ENTITY AvSessionController.CallRejected "&#37;s דחה את השיחה שלך">
+<!ENTITY AvSessionController.CallDeclined "דחית שיחה מאת &#37;s">
+<!ENTITY AvSessionController.CallCanceled "ביטלת שיחה עם &#37;s">
+<!ENTITY AvSessionController.CallTimeout "השיחה שלך אל &#37;s לא נענתה">
+<!ENTITY AvSessionController.CallBusy "&#37;s עסוק ולא יכול לענות לשיחה שלך">
+<!ENTITY AvSessionController.CallMissed "שיחה שלא נענתה מאת &#37;s">
+<!ENTITY AvSessionController.CallFailed "השיחה שלך אל &#37;s נכשלה">
+
+<!ENTITY AvSessionController.Call "שיחה חוזרת">
+<!ENTITY AvSessionController.Retry "חיוג חוזר">
+<!ENTITY AvSessionController.Accept "ענה">
+<!ENTITY AvSessionController.Reject "דחה">
+<!ENTITY AvSessionController.Switch "עבור">
+<!ENTITY AvSessionController.Cancel "ביטול">
+<!ENTITY AvSessionController.Hangup "סיים">
+
+<!ENTITY AvSessionController.Call_AccelKey "ב">
+<!ENTITY AvSessionController.Accept_AccelKey "ע">
+<!ENTITY AvSessionController.Reject_AccelKey "ד">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "ס">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + ב">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + ק">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + ש">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + ס">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s ב-&#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "ציין את המספר שאתה מעוניין להתקשר אליו">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

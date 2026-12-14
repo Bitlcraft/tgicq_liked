@@ -1,0 +1,35 @@
+﻿
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Halda emotikone...">
+	<!ENTITY emoticons.OpenManager_accessKey "m">
+<!ENTITY emoticons.Download "Lae emotikonid alla...">
+	<!ENTITY emoticons.Download_accessKey "d">
+<!ENTITY emoticons.ShowCustomEmoticons "Kuva omatehtud emotikone">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "K">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Halda minu emotikone">
+<!ENTITY emoticonsManager.mainTitle "Halda oma emotikone">
+<!ENTITY emoticonsManager.download "Hangi emotikone juurde...">
+	<!ENTITY emoticonsManager.download_accessKey "d">
+<!ENTITY emoticonsManager.browse "Otsi emotikone...">
+	<!ENTITY emoticonsManager.browse_accessKey "O">
+<!ENTITY emoticonsManager.emoticonTitle "Emotikoni tiitel:">
+<!ENTITY emoticonsManager.emoticonShortcut "Otsetee:">
+<!ENTITY emoticonsManager.addEmoticon "Lisa emotikon">
+<!ENTITY emoticonsManager.deleteEmoticon "Kustuta käesolev emotikon">
+<!ENTITY EmoticonsManager.browseDialogTitle "Vali kujutis">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Kõik failid (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Palun lisa emotikoni otsetee">
+<!ENTITY EmoticonsManager.emptyTitle "Palun lisa emotikoni nimi">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Hetkel ei ole teil ühtegi emotikoni">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Emotikonide allalaadimiseks/otsimiseks/lisamiseks tehke paremklõps oma sõnumipaneelil" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Käesolev emotikoni-galerii on tarkvarapaketi osa ja seda ei saa kustutada!">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

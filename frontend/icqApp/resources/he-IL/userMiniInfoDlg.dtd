@@ -1,0 +1,11 @@
+<!ENTITY userMiniInfo.text   	"יום טוב לכולם">
+<!ENTITY userMiniInfo.text1   	"כרגע אני לא...">
+<!ENTITY userMiniInfo.text2   	"כניסה לא פעילה:">
+<!ENTITY userMiniInfo.text3   	"כניסה אחרונה:">
+<!ENTITY userMiniInfo.lable  	"אודותיי: ">
+<!ENTITY userMiniInfo.lable1  	"אודות המשתמש: ">
+<!ENTITY userMiniInfo.lable2  	"לא נמצא דואר אלקטרוני">
+<!ENTITY userMiniInfo.lable3  	"לא התווסף טלפון">
+<!ENTITY userMiniInfo.link 		"עיין בפרופיל המלא"> 
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

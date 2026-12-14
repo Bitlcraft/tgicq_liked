@@ -1,0 +1,12 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "IMMETTI">
+<!ENTITY InstallPackageOptionsDlg.title				"Installazione pacchetto ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Cosa vuoi installare con il pacchetto &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Rendi &#37;s la mia ricerca predefinita">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Rendi &#37;s la mia home page predefinita">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Installa la barra degli strumenti &#37;s">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

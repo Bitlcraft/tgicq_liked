@@ -1,0 +1,59 @@
+<!-- ICQ6 toaster dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/ToasterDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUICore/ToasterDlg.gadgets.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/ToasterDlg.style.box"?>
+
+<icqToasterWindow style="icqToasterWindow"
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" style="sSummaryDlg" 
+	translucent="true" chromeless="true"
+	title="&detailsDlg.UserPhoneContactDetails;"
+	minimizable="false" maximizable="false" resizable="false"
+	hidden="true"
+	name="dialog"	
+	alwaysOnTop="true"
+	icon="#image.ToasterDlg.icon" floating="true">
+
+<code id="nobj" language="nativeObject" src="ee://aol/icqApp/MNativeObject" name="code link" />
+
+<!-- Input data box -->
+
+	<vbox style="summary" >
+			<hbox style="summary-1" >
+				<icqDevil id="UserDevil" style="toaster-1-1"/>
+				<dhtml id="DhtmlMessage" readonly="false" wordwrap="1" hScrollable="0" vScrollable="0"
+						mshtmlExtensions="true" style="summary-1-2"/>									
+			</hbox>
+			<hbox style="summary-2">
+				<hbox style="summary-2-1" >
+					<summaryInput id="MessageText"/>
+					<toasterButton id="Send" label="&ToasterDlg.Send;" tooltip="&ToasterDlg.Send_toolTip;" 
+						  accessKey="&detailsDlg.Send_accessKey;" >	
+						<binding elementSource="MessageText" targetProperty="inputFocused" path="focused" method="oneWay" />
+					</toasterButton>
+				</hbox>							
+				<hbox style="summary-2-2">	
+					<summaryPrevBut id="PrevButton" style="summary-2-2-1" label="&ToasterDlg.Prev;" tooltip="&ToasterDlg.Prev_toolTip;"
+						accessKey="&ToasterDlg.Prev_accessKey;"/>
+					<hbox style="summary-2-2-2">
+						<aolLabel id="CurrentPage" style="summary-2-2-2-1-b" />
+						<aolLabel value="/" style="summary-2-2-2-1" />
+						<aolLabel id="TotalPages" style="summary-2-2-2-1" />
+					</hbox>
+					<summaryNextBut id="NextButton" style="summary-2-2-1" label="&ToasterDlg.Next;" tooltip="&ToasterDlg.Next_toolTip;" 
+						accessKey="&detailsDlg.Next_accessKey;"/>
+				</hbox>	
+			</hbox>		
+		</vbox>
+			
+</icqToasterWindow>

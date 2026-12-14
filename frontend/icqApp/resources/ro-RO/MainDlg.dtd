@@ -1,0 +1,91 @@
+<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Meniul principal">
+	<!ENTITY mainMenu.Main_accessKey "M">
+
+	<!ENTITY mainMenu.main.MyDetails "Editare profil">
+	<!ENTITY mainMenu.main.ViewMyDetails "Vizualizare profil">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "E">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Modificare demon">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "a">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Modificare status">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "s">
+
+	<!ENTITY mainMenu.main.Options "Opţiuni">
+    <!ENTITY mainMenu.main.Options_accessKey "p">
+
+<!ENTITY mainMenu.main.Customize "Personalizare">
+  <!ENTITY mainMenu.main.Customize_accessKey "z">
+
+<!ENTITY mainMenu.main.Dock "Încadrare fereastră">
+  <!ENTITY mainMenu.main.Dock_accessKey "c">
+
+		<!ENTITY mainMenu.main.DockLeft "La stânga">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "n">
+
+		<!ENTITY mainMenu.main.DockRight "La dreapta">
+      <!ENTITY mainMenu.main.DockRight_accessKey "d">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Bun venit la ICQ">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "Q">
+
+	<!ENTITY mainMenu.Help "Ajutor">
+		<!ENTITY mainMenu.Help_accessKey "j">
+		<!ENTITY mainMenu.help.IcqHelp "Ajutor ICQ">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "I">
+		<!ENTITY mainMenu.help.AboutIcq "Despre ICQ">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "r">
+
+	<!ENTITY mainMenu.main.SwitchUser "Alte conturi">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "r">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Ieşire">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "e">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Deconectare &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "o">
+
+	<!ENTITY mainMenu.Contacts "Contacte">
+  	<!ENTITY mainMenu.Contacts_accessKey "A">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Adăugare contacte">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Trimiteţi o invitaţie ICQ">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "Q">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Importare/Exportare contacte">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "E">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Importare dintr-un fişier">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "f">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Exportare către un fişier">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "x">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Sortare grupuri">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "g">
+
+	<!ENTITY mainMenu.contacts.History "Istoric">
+    <!ENTITY mainMenu.contacts.History_accessKey "I">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "În curs de deconectare">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "r">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "Trebuie să aveţi cel puţin un grup în Lista de contacte. Sugestie - puteţi alege să ascundeţi grupurile din meniul de Contacte.">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Ascundere detalii proprii (Alt+U)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "u">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Afişare detalii proprii (Alt+D)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "d">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

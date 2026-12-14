@@ -1,0 +1,11 @@
+<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "הזמן איש קשר">
+<!ENTITY MultiChat.Select "הוסף">
+<!ENTITY MultiChat.Cancel "ביטול">
+<!ENTITY MultiChat.ClearAll "נקה הכל">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SelectUsersDlg.dtd">
+%englishFallbackDTD;

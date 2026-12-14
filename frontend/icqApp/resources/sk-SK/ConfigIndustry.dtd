@@ -1,0 +1,23 @@
+<!ENTITY  2 "Poľnohospodárstvo">
+<!ENTITY  3 "Umenie">
+<!ENTITY  4 "Stavebníctvo">
+<!ENTITY  5 "Spotrebný tovar">
+<!ENTITY  6 "Podnikové služby">
+<!ENTITY  7 "Školstvo">
+<!ENTITY  8 "Financie">
+<!ENTITY  9 "Štátna správa">
+<!ENTITY  10 "Špičkové technológie">
+<!ENTITY  11 "Právo">
+<!ENTITY  12 "Výroba">
+<!ENTITY  13 "Médiá">
+<!ENTITY  14 "Zdravotníctvo">
+<!ENTITY  15 "Vedenie neziskovej organizácie">
+<!ENTITY  16 "Rekreačný, cestovný a zábavný priemysel">
+<!ENTITY  17 "Služby">
+<!ENTITY  18 "Doprava">
+<!ENTITY  19 "Iné">				
+<!ENTITY  0 " (neurčené)">					
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

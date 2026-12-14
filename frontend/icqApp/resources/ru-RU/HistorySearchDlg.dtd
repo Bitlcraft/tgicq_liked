@@ -1,0 +1,54 @@
+﻿<!ENTITY HistorySearchDlg.lblHeaderTitle "История">
+
+<!ENTITY HistorySearchDlg.title "Поиск сообщений, вызовов, файлов и других событий:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Поиск">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "П">
+<!ENTITY HistorySearchDlg.advancedTxt "Расширенный поиск">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "И">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Включение поиска (Alt+и)">
+<!ENTITY HistorySearchDlg.basicTxt "Основной поиск">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Данные не найдены. Уточните критерии поиска и повторите попытку.">
+<!ENTITY HistorySearchDlg.lblFromTo "Контакт:"> 
+<!ENTITY HistorySearchDlg.lblType "Тип:">
+<!ENTITY HistorySearchDlg.lblDirection "Искать в:">
+<!ENTITY HistorySearchDlg.lblFrom "От даты:">
+<!ENTITY HistorySearchDlg.lblUntil "До даты:">
+<!ENTITY HistorySearchDlg.lblFreeText "Найти:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Все">
+
+<!ENTITY HistorySearchDlg.direction.From "Входящие">
+<!ENTITY HistorySearchDlg.direction.To "Исходящие">
+<!ENTITY HistorySearchDlg.direction.Both "Все">
+
+<!ENTITY HistorySearchDlg.msgType.All "Все">
+<!ENTITY HistorySearchDlg.msgType.IM "Сообщения">
+<!ENTITY HistorySearchDlg.msgType.SMS "SMS-сообщения ">
+<!ENTITY HistorySearchDlg.msgType.Call "Вызовы">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Авторизации">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Авторизации">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Файлы">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Приглашения в Xtraz ">
+<!ENTITY HistorySearchDlg.msgType.Alert "Уведомления">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+   
+<!ENTITY HistorySearchDlg.closeBtn "Закрыть">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "З">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Тип">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Входящие/ Исходящие">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Контакт ">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Дата &amp; Время">
+<!ENTITY HistorySearchDlg.Columns.Preview "Предварительный просмотр сообщения">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Вы действительно хотите удалить все выбранные данные?">
+<!ENTITY HistorySearchDlg.resultsFormat "найдено &#37;d">
+<!ENTITY HistorySearchDlg.singleResult "найден 1 набор данных">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Просмотр истории разговоров между вами и &#37;s">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

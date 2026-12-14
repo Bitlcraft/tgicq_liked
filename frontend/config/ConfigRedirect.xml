@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<r>
+
+	<redir>
+		<country id="420" />
+		<file name="adConfig.xml" path="adConfigCz.xml"/>
+	</redir>
+	<redir>
+		<country id="42" />
+		<file name="adConfig.xml" path="adConfigCz.xml"/>
+	</redir>
+	<redir>
+		<country id="49" />
+		<file name="adConfig.xml" path="adConfigDeu.xml"/>
+		<file name="resetDetails.xml" path="resetDetailsEnabled.txt"/>
+	</redir>
+	<redir>
+		<country id="43" />
+		<file name="adConfig.xml" path="adConfigAus.xml"/>
+	</redir>
+	<redir>
+		<country id="359" />
+		<file name="adConfig.xml" path="adConfigBul.xml"/>
+	</redir>
+	<redir>
+		<country id="421" />
+		<file name="adConfig.xml" path="adConfigSlv.xml"/>
+	</redir>
+
+	<redir>
+		<country id="972" />
+		<file name="adConfig.xml" path="adConfigIsr.xml"/>
+	</redir>
+	<redir>
+		<country id="1" />
+		<file name="adConfig.xml" path="adConfigUs.xml"/>
+	</redir>
+	<redir>
+		<country id="39" />
+		<file name="adConfig.xml" path="adConfigIt.xml"/>
+	</redir>
+	<redir>
+		<country id="45" />
+		<file name="adConfig.xml" path="adConfigDen.xml"/>
+	</redir>
+	<redir>
+		<country id="7" />
+		<file name="adConfig.xml" path="adConfigRus.xml"/>
+	</redir>
+	<redir>
+		<country id="90" />
+		<file name="adConfig.xml" path="adConfigTurk.xml"/>
+	</redir>
+	<redir>
+		<country id="86" />
+		<file name="adConfig.xml" path="adConfigCh.xml"/>
+	</redir>
+	<redir>
+		<country id="47" />
+		<file name="adConfig.xml" path="adConfigNor.xml"/>
+	</redir>	
+	<redir>
+		<country id="852" />
+		<file name="adConfig.xml" path="adConfigHk.xml"/>
+	</redir>	
+	<redir>
+		<country id="44" />
+		<file name="adConfig.xml" path="adConfigUk.xml"/>
+	</redir>	
+	<redir>
+		<country id="380" />
+		<file name="adConfig.xml" path="adConfigUkr.xml"/>
+	</redir>	
+
+
+
+</r>

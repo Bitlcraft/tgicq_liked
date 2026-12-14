@@ -1,0 +1,56 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"Instalace balíčku aplikace ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Co chcete nainstalovat s balíčkem &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Nastavit &#37;s pro výchozí prohledávání">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Nastavit &#37;s jako výchozí domovskou stránku">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Nainstalovat panel nástrojů &#37;s">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Stahování nové verze">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Opravdu chcete ukončit stahování nové verze?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Probíhá">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Balíček &#37;s již je nainstalován. Would you like to reinstall?">
+<!ENTITY InstallPackage.LspExistWarning		"Aplikace ICQ je momentálně spuštěna s balíčkem &#37;s. Pokud zvolíte pokračovat, ICQ odinstaluje &#37;s. Přejete si pokračovat?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Stahování aktualizací...">
+<!ENTITY InstallPackage.DownloadToolBar		"Stahování panelu nástrojů...">
+<!ENTITY InstallPackage.Completed			"Instalace dokončena">
+<!ENTITY InstallPackage.RestartNeededMessage "Změny se provedou po restartování aplikace ICQ. Chcete aplikaci ICQ nyní restartovat? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Instalační balíček zjistil chybu. Operace bude zrušena.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Odebrat balíček">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Opravdu chcete odebrat balíček &#37;s?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Odstranit">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Obnovit">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Touto akcí odeberete balíček">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Balíček bude odebrán při restartování aplikace ICQ">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Restartovat">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Opravdu chcete nyní restartovat aplikaci ICQ? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"Tento balíček zahrnuje ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Existující doplňky">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Všechny provedené změny budou použity po restartování aplikace ICQ.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Vzhled">
+<!ENTITY PackageDescription.Sound		"Zvuk">
+<!ENTITY PackageDescription.Language	"Jazyk">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Emotikony">
+<!ENTITY PackageDescription.Tzers		"Tzers">
+<!ENTITY PackageDescription.Dictionary	"Slovník">
+
+
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

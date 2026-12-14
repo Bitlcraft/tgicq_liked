@@ -1,0 +1,23 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Напишите примечание&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Текст сообщения слишком длинный.">
+<!ENTITY MoodEditDlg.UnknownError "Внутренняя ошибка">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Щелкните &#34;&#37;s&#34; чтобы продолжить редактирование &#10;или &#34;&#37;s&#34; для отклонения изменений.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Вы действительно хотите удалить этот личный статус?">
+
+<!ENTITY MoodEditDlg.buttonSave "ОК">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "О">
+<!ENTITY MoodEditDlg.headerEnterMessage "Создайте свой личный статус.&lt;br&gt; Выберите иконку, отражающую ваше настроение&lt;br&gt;и добавьте сообщение к статусу.">
+<!ENTITY MoodEditDlg.title "Редактор личного статуса">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Выбрать иконку статуса">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ Стандартные">
+<!ENTITY Moods.EmptyMoodMenuItem "Примечание отсутствует">
+<!ENTITY Moods.EmptyMoodButtonTitle "Написать сообщение...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Скачать иконки...">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

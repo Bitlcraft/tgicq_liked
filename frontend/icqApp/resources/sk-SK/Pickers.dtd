@@ -1,0 +1,17 @@
+<!-- Color picker strings -->
+<!ENTITY pickers.Color.MenuItemText "Nastaviť vlastné farby...">
+<!ENTITY pickers.Color.tooltip "Zmeniť farbu písma">
+<!ENTITY pickers.Color.defaultColor "#000000">
+
+<!-- Font Face picker strings -->
+<!ENTITY pickers.FontFace.tooltip "Zmeniť písmo">
+<!ENTITY pickers.FontFace.BaseFonts "Arial,Arial Black,Comic Sans MS,Courier New,Lucida Console,Tahoma,Times New Roman,Verdana">
+<!ENTITY pickers.FontFace.DefaultFont "Arial">
+<!ENTITY pickers.FontFace.MoreFonts "Ďalšie písma">
+
+<!-- Font Size picker strings -->
+<!ENTITY pickers.FontSize.tooltip "Zmeniť veľkosť písma">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Pickers.dtd">
+%englishFallbackDTD;

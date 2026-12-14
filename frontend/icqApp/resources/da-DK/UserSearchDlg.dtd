@@ -1,0 +1,101 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Tilføj kontakter">
+<!ENTITY UserSearchDlg.title "Søg efter:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "E-mail">
+<!ENTITY UserSearchDlg.basicNick "Kælenavn">
+<!ENTITY UserSearchDlg.basic1stName "Fornavn">
+<!ENTITY UserSearchDlg.basicLastName "Efternavn">
+<!ENTITY UserSearchDlg.basicHintFormat "Indtast &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Søg efter:">
+<!ENTITY UserSearchDlg.btnSearch "Søg">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "S">
+<!ENTITY UserSearchDlg.advancedTxt "Avanceret søgning">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Skift søgning (Alt+I)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "i">
+<!ENTITY UserSearchDlg.basicTxt "Standardsøgning">
+<!ENTITY UserSearchDlg.lblNickname "Kælenavn: ">
+<!ENTITY UserSearchDlg.lblFname "Fornavn:">
+<!ENTITY UserSearchDlg.lblLname "Efternavn:">
+<!ENTITY UserSearchDlg.lblAge "Alder:">
+<!ENTITY UserSearchDlg.lblCountry "Land:">
+<!ENTITY UserSearchDlg.lblGender "Køn:">
+<!ENTITY UserSearchDlg.lblLanguage "Sprog:">
+<!ENTITY UserSearchDlg.maleBtn "Mand">
+<!ENTITY UserSearchDlg.femaleBtn "Kvinde">
+<!ENTITY UserSearchDlg.lblShowOnline "Vis kun online-brugere">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "n">
+
+<!ENTITY UserSearchDlg.addNonIcq "Hvis din ven ikke bruger ICQ, kan du:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Tilføje ham/hende som telefonkontakt">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Tilføj ham/hende som telefonkontakt (Alt+T)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "T">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Navn:">
+<!ENTITY UserSearchDlg.lblPhone "Telefonnummer:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Gruppe:">
+<!ENTITY UserSearchDlg.btnAdd "Tilføj">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "j">
+<!ENTITY UserSearchDlg.addAolTooltip "Tilføj et AOL-skærmnavn">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Tilføj en telefonkontakt">
+
+<!ENTITY UserSearchDlg.addAolTitle "Tilføj hans/hendes AOL-skærmnavn">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Tilføj hans/hendes AOL-skærmnavn (Alt+H)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "h">
+<!ENTITY UserSearchDlg.lblAol "Skærmnavn:">
+<!ENTITY UserSearchDlg.btnAolAdd "Tilføj">
+    
+<!ENTITY UserSearchDlg.prevBtn "Forrige">    
+<!ENTITY UserSearchDlg.nextBtn "Næste">    
+<!ENTITY UserSearchDlg.closeBtn "Luk">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "u">
+<!ENTITY UserSearchDlg.addAnotherBtn "Tilbage">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "e">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ-nummer">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Kælenavn">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Fornavn">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Efternavn">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "E-mail">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Køn">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Vis &#37;s's profil">
+
+<!ENTITY UserSearchDlg.btnAddUser "Tilføj bruger">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "g">
+<!ENTITY UserSearchDlg.btnSendMessage "Send meddelelse">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "m">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Indtast et navn.">
+<!ENTITY UserSearchDlg.MobileNumberError "Ugyldigt telefonnummer.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Telefonkontakt tilføjet.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Det mislykkedes at tilføje telefonkontakt.">
+<!ENTITY UserSearchDlg.EmptySearch "Indtast mindst et søgekriterium.">
+<!ENTITY UserSearchDlg.NotConnected "Ups, du er afkoblet fra ICQ.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s findes allerede på din kontaktliste">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Dette telefonnummer vises allerede for &#37;s. Ønsker du at tilføje denne telefonkontakt alligevel?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Indtast et gyldigt AOL-skærmnavn.">
+<!ENTITY UserSearchDlg.AimUserAdded "AOL-skærmnavnet er tilføjet.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Det mislykkedes at tilføje AOL-kontakt.">
+<!ENTITY UserSearchDlg.InsertError "Ups, noget gik galt. &#37;s blev ikke tilføjet i din kontaktliste.">
+<!ENTITY UserSearchDlg.GroupError "Ups, der var et eller andet, der gik galt. #BRUGER# er tilføjet til Generel gruppe.">
+<!ENTITY UserSearchDlg.SearchError "Ups, din søgning blev ikke udført. Forsøg igen senere.">
+<!ENTITY UserSearchDlg.Male "Mand">
+<!ENTITY UserSearchDlg.Female "Kvinde">
+<!ENTITY UserSearchDlg.EmptyResults "Desværre, vi kunne ikke finde brugere, der passede til din søgning. Indsnævr søgningen, og forsøg igen.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Din nye søgning vil tilsidesætte de aktuelle søgeresultater. Ønsker du at fortsætte?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Sorter efter status">
+<!ENTITY UserSearchDlg.SortByScreenName "Sorter efter UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Sorter efter kælenavn">
+<!ENTITY UserSearchDlg.SortByFirstName "Sorter efter fornavn">
+<!ENTITY UserSearchDlg.SortByLastName "Sorter efter efternavn">
+<!ENTITY UserSearchDlg.SortByEmail "Sorter efter e-mail">
+<!ENTITY UserSearchDlg.SortByGender "Sorter efter køn">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,14 @@
+<!ENTITY CLSuggest.SearchICQFor "Hľadať používateľa &#37;s v sieti ICQ">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Volať používateľovi &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Odoslať správu SMS používateľovi &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Hľadať na webe používateľa &#37;s">
+<!ENTITY CLSuggest.SuggestHistoryHeader "História">
+<!ENTITY CLSuggest.ClearHistory "Vymazať históriu">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Nové služby Xtraz- centrum hier, láska, priateľstvo, mobilné a ďalšie.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

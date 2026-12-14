@@ -1,0 +1,16 @@
+<!-- Color picker strings -->
+<!ENTITY pickers.Color.MenuItemText "קבע צבע מותאם אישית...">
+<!ENTITY pickers.Color.tooltip "שנה צבע גופן">
+<!ENTITY pickers.Color.defaultColor "#000000">
+
+<!-- Font Face picker strings -->
+<!ENTITY pickers.FontFace.tooltip "שנה גופן">
+<!ENTITY pickers.FontFace.BaseFonts "Arial,Arial Black,Comic Sans MS,Courier New,Lucida Console,Tahoma,Times New Roman,Verdana">
+<!ENTITY pickers.FontFace.DefaultFont "Arial">
+<!ENTITY pickers.FontFace.MoreFonts "עוד גופנים">
+
+<!-- Font Size picker strings -->
+<!ENTITY pickers.FontSize.tooltip "שנה גודל גופן">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Pickers.dtd">
+%englishFallbackDTD;

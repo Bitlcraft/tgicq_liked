@@ -1,0 +1,101 @@
+﻿<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Добавить контакты">
+<!ENTITY UserSearchDlg.title "Найти:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "Электронная почта">
+<!ENTITY UserSearchDlg.basicNick "Ник">
+<!ENTITY UserSearchDlg.basic1stName "Имя">
+<!ENTITY UserSearchDlg.basicLastName "Фамилия">
+<!ENTITY UserSearchDlg.basicHintFormat "Ввести  &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Найти:">
+<!ENTITY UserSearchDlg.btnSearch "Поиск">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "П">
+<!ENTITY UserSearchDlg.advancedTxt "Расширенный поиск">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Включение поиска (Alt+з)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "з">
+<!ENTITY UserSearchDlg.basicTxt "Основной поиск">
+<!ENTITY UserSearchDlg.lblNickname "Ник: ">
+<!ENTITY UserSearchDlg.lblFname "Имя:">
+<!ENTITY UserSearchDlg.lblLname "Фамилия:">
+<!ENTITY UserSearchDlg.lblAge "Возраст:">
+<!ENTITY UserSearchDlg.lblCountry "Страна:">
+<!ENTITY UserSearchDlg.lblGender "Пол:">
+<!ENTITY UserSearchDlg.lblLanguage "Язык:">
+<!ENTITY UserSearchDlg.maleBtn "Мужской">
+<!ENTITY UserSearchDlg.femaleBtn "Женский">
+<!ENTITY UserSearchDlg.lblShowOnline "Показать только пользователей в сети">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "к">
+
+<!ENTITY UserSearchDlg.addNonIcq "Если ваш друг не пользуется ICQ, вы можете:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Добавить его в телефонную книгу">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Добавить его в телефонную книгу (Alt+щ)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "щ">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Имя:">
+<!ENTITY UserSearchDlg.lblPhone "Телефон:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Группа:">
+<!ENTITY UserSearchDlg.btnAdd "Добавить">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "И">
+<!ENTITY UserSearchDlg.addAolTooltip "Добавить имя в AOL">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Добавить в телефонную книгу">
+
+<!ENTITY UserSearchDlg.addAolTitle "Добавить его/ее имя в AOL">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Добавить его/ее имя в AOL (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Имя в AOL:">
+<!ENTITY UserSearchDlg.btnAolAdd "Добавить">
+    
+<!ENTITY UserSearchDlg.prevBtn "Предыдущий">    
+<!ENTITY UserSearchDlg.nextBtn "Далее">    
+<!ENTITY UserSearchDlg.closeBtn "Закрыть">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "С">
+<!ENTITY UserSearchDlg.addAnotherBtn "Назад">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "Н">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "Номер ICQ">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Ник">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Имя">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Фамилия">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "Электронная почта">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Пол">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Посмотреть данные &#37;s">
+
+<!ENTITY UserSearchDlg.btnAddUser "Добавить пользователя">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "п">
+<!ENTITY UserSearchDlg.btnSendMessage "Отправить сообщение">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "Р">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Введите имя.">
+<!ENTITY UserSearchDlg.MobileNumberError "Неправильный номер телефона.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Пользователь успешно добавлен в телефонную книгу.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Сбой при добавлении в телефонную книгу.">
+<!ENTITY UserSearchDlg.EmptySearch "Введите по меньшей мере один критерий поиска.">
+<!ENTITY UserSearchDlg.NotConnected "Вы отсоединены от сети ICQ.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s уже есть в списке контактов">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Данный номер телефона уже внесен для &#37;s. Все равно добавить этого пользователя в телефонную книгу?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Введите правильное имя пользователя AOL.">
+<!ENTITY UserSearchDlg.AimUserAdded "Имя пользователя AOL успешно добавлено.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Сбой при добавлении имени AOL.">
+<!ENTITY UserSearchDlg.InsertError "Произошла ошибка. &#37;s не добавлен в список контактов.">
+<!ENTITY UserSearchDlg.GroupError "Произошла ошибка. #USER# добавлен в общую группу.">
+<!ENTITY UserSearchDlg.SearchError "Не удалось произвести поиск. Повторите попытку позже.">
+<!ENTITY UserSearchDlg.Male "Мужской">
+<!ENTITY UserSearchDlg.Female "Женский">
+<!ENTITY UserSearchDlg.EmptyResults "Не найдено пользователей, отвечающих заданным критериям. Уточните критерии поиска и повторите попытку.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Новый поиск заменит результаты текущего поиска. Продолжить?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "По статусу">
+<!ENTITY UserSearchDlg.SortByScreenName "По UIN">
+<!ENTITY UserSearchDlg.SortByNickname "По нику">
+<!ENTITY UserSearchDlg.SortByFirstName "По имени">
+<!ENTITY UserSearchDlg.SortByLastName "По фамилии">
+<!ENTITY UserSearchDlg.SortByEmail "По e-Mail">
+<!ENTITY UserSearchDlg.SortByGender "По полу">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

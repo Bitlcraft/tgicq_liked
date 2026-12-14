@@ -1,0 +1,27 @@
+<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Schrijf uw bericht&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "De tekst van uw bericht is te lang.">
+<!ENTITY MoodEditDlg.UnknownError "Interne fout.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Klik op &#34;&#37;s&#34; om verder te gaan met bewerken &#10;of &#34;&#37;s&#34; om de wijzigingen ongedaan te maken.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Weet u zeker dat u deze persoonlijke status wilt verwijderen?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK   ">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Maak een persoonlijke status die iedereen kan zien!&lt;br&gt; Kies het pictogram dat uw stemming het beste vertolkt&lt;br&gt;en/of schrijf een bericht dat iedereen mag zien">
+<!ENTITY MoodEditDlg.title "Persoonlijke status beheren">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Een statuspictogram selecteren ">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "ICQ standaardpictogram">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ standaard">
+<!ENTITY Moods.EmptyMoodMenuItem "Geen bericht">
+<!ENTITY Moods.EmptyMoodButtonTitle "Schrijf een berichtje...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Meer pictogrammen downloaden...">
+<!ENTITY MoodsGallery.LSPTitle "Moods van &#37;s">
+<!ENTITY MoodsGallery.SponsoredTitle "Gesponsord door &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

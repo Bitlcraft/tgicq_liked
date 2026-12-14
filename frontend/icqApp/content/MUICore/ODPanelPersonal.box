@@ -1,0 +1,131 @@
+<!-- ICQ6 Owner Details Personal Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataLabel.box"?>
+<?import href="box://icqApp/content/MUICoreLib/CountryCombo.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqODPanelPersonal" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+	<parts>
+		<box:vbox s:flex="1">
+			<box:vbox style="sContactBorder">
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>		
+			<box:vbox style="sOwContactBox">
+				<box:vbox style="sOwPersonalRowFrame" >
+					<box:hbox style="sOwPersonalRow">
+						<box:hbox style="sOwPersonalRow_3">
+							<box:aolLabel id="HomePageLabel" value="&detailsDlg.HomePageLabel;"/>
+						</box:hbox>
+						<box:hbox s:flex="1">							
+							<box:aolInput id="HomePageInput" style="sOwPersonalRow_4"/>
+						</box:hbox>
+					</box:hbox>
+          
+					<!--<box:hbox style="sOwPersonalRow" s:stroke="red" s:strokeWidth="1">					
+						<box:aolLabel id="SpokenLanguagesLabel" value="&detailsDlg.SpokenLanguagesLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_135"/>
+					</box:hbox>
+					<box:hbox style="sOwPersonalRow">
+						<box:hbox s:flex="1">
+							<box:icqConfigDataCombo id="Language1Combo" dataFile="Languages" keyField="Code" valueField="Description" style="sOwPersonalLangCmb" listHeight="150"/>
+						</box:hbox>				
+						<box:hbox s:flex="1">									
+							<box:icqConfigDataCombo id="Language2Combo" dataFile="Languages" keyField="Code" valueField="Description" style="sOwPersonalLangCmb" listHeight="150"/>
+						</box:hbox>				
+						<box:hbox s:flex="1">													
+							<box:icqConfigDataCombo id="Language3Combo" dataFile="Languages" keyField="Code" valueField="Description" style="sOwPersonalLangCmb" listHeight="150"/>
+						</box:hbox>				
+					</box:hbox>-->
+			<box:vbox style="sContactsSeperatorBox">
+				<box:icqSeparator col_left="false" col_right="false" />
+			</box:vbox>
+		
+          <box:hbox style="sOwPersonalRowBtm_2_2">
+              <box:aolLabel id="InterestsLabel" s:hAlign="left" value="&detailsDlg.InterestsLabel;"/>
+            </box:hbox>
+            <box:hbox style="sOwPersonalRow">
+              <box:hbox style="sOwPersonalRow_1">
+                <box:icqCountryCombo id="Interest1Combo" maxWidthLabel="82" dataFile="Interest" keyField="Code" valueField="Description" style="sOwPersonalRow_1_1" listHeight="150"/>
+              </box:hbox>
+              <box:hbox>
+                <box:aolInput id="Interest1Input" style="sOwPersonalRow_2"/>
+              </box:hbox>
+            </box:hbox>
+            <box:hbox style="sOwPersonalRow">
+              <box:hbox style="sOwPersonalRow_1">
+                <box:icqCountryCombo id="Interest2Combo" maxWidthLabel="82" dataFile="Interest" keyField="Code" valueField="Description" style="sOwPersonalRow_1_1" listHeight="150"/>
+              </box:hbox>
+              <box:hbox>
+                <box:aolInput id="Interest2Input" style="sOwPersonalRow_2"/>
+              </box:hbox>
+            </box:hbox>
+            <box:hbox style="sOwPersonalRow">
+              <box:hbox style="sOwPersonalRow_1">
+                <box:icqCountryCombo maxWidthLabel="82"  id="Interest3Combo" dataFile="Interest" keyField="Code" valueField="Description" style="sOwPersonalRow_1_1"  listHeight="150"/>
+              </box:hbox>
+              <box:hbox>
+                <box:aolInput id="Interest3Input" style="sOwPersonalRow_2"/>
+              </box:hbox>
+            </box:hbox>
+            <box:hbox style="sOwPersonalRow">
+              <box:hbox style="sOwPersonalRow_1">
+                <box:icqCountryCombo id="Interest4Combo" maxWidthLabel="82" dataFile="Interest" keyField="Code" valueField="Description" style="sOwPersonalRow_1_1" listHeight="150"/>
+              </box:hbox>
+              <box:hbox>
+                <box:aolInput id="Interest4Input" style="sOwPersonalRow_2"/>
+              </box:hbox>
+            </box:hbox>
+
+            <!--<box:hbox style="sOwPersonalRowBtm" s:stroke="red" s:strokeWidth="1">				
+						<box:hbox style="sOwPersonalRowBtm_1" s:stroke="blue" s:strokeWidth="1">							
+							<box:aolLabel id="AboutMeLabel"  s:stroke="green" s:strokeWidth="1" value="&detailsDlg.AboutMeLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_40"/>
+						</box:hbox>
+            <box:hbox s:stroke="red" s:strokeWidth="purple">
+							<box:aolMultilineInput id="AboutMeInput" style="sOwPersonalRowBtm_2_1"  s:stroke="black" s:strokeWidth="1"/>	
+						</box:hbox>
+					</box:hbox>-->
+		<box:vbox style="sContactsSeperatorBox">
+			<box:icqSeparator col_left="false" col_right="false" />
+		</box:vbox>	
+				
+          <box:vbox s:marginTop="1">
+            <box:hbox style="sOwPersonalRow">
+              <box:aolLabel id="SpokenLanguagesLabel" value="&detailsDlg.SpokenLanguagesLabel;"/>
+            </box:hbox>
+            <box:hbox style="sOwPersonalRow">
+              <box:hbox s:flex="1" style="langInputSpacing">
+                <box:icqConfigDataCombo id="Language1Combo" dataFile="Languages" keyField="Code" valueField="Description" style="sOwPersonalLangCmb" listHeight="150"/>
+              </box:hbox>
+              <box:hbox s:flex="1" style="langInputSpacing">
+                <box:icqConfigDataCombo id="Language2Combo" dataFile="Languages" keyField="Code" valueField="Description" style="sOwPersonalLangCmb" listHeight="150"/>
+              </box:hbox>
+              <box:hbox s:flex="1">
+                <box:icqConfigDataCombo id="Language3Combo" dataFile="Languages" keyField="Code" valueField="Description" style="sOwPersonalLangCmb" listHeight="150"/>
+              </box:hbox>
+            </box:hbox>
+          </box:vbox>
+        
+          
+        </box:vbox>
+			</box:vbox>			
+			<box:vbox style="sContactBorder" >
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>		
+		</box:vbox>		
+	</parts>      
+    </gadget>
+
+</library>

@@ -1,0 +1,71 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "Всего разговоров: &#37;d - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Копировать">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Вырезать">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Очистить">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Вставить">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Выделить все">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Найти в интернете #PHRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Разгруппировать панель сообщений ">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Закрыть панель сообщений">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Назад">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Далее">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Другие окна переписки" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Выбрать файлы">
+<!ENTITY MsgSessionDlg.FileXferFilter "Все файлы (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Данный пользователь использует версию, не поддерживающую передачу файлов">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Отправить снова">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Не удалось отправить сообщение">
+<!ENTITY MsgSessionDlg.SendErrorColor "красный" >
+
+<!ENTITY Error.EmptyMessage "Нельзя отправлять пустое сообщение.">
+<!ENTITY Error.MessageIsTooLong "К сожалению, ваше сообщение слишком длинное. Напишите более короткое сообщение.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "При закрытии этого окна все текущие окна переписки будут закрыты">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Вы хотите продолжать передачу файлов при закрытом окне сообщений?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Заблокировать этого пользователя? Помните - вы не сможете получать сообщения от заблокированных пользователей.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Вы действительно хотите сообщить об этом пользователе?">
+
+<!-- "Отправка/получение данных о пользователях из списка контактов" (AKA "Передача данных друзьям") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Вы не можете отправлять данные о пользователях из списка контактов этому другу. Пользователь находится вне сети или использует версию, не поддерживающую передачу файлов.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Вы не можете отправлять данные о пользователе из списка контактов самому пользователю.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Вы не можете отправлять данные об этом пользователе из списка контактов.">
+<!ENTITY SendContact.MsgSucceeded "вы познакомили &#37;s с &#37;s">
+<!ENTITY SendContact.MsgFailed "знакомство &#37;s с &#37;s не состоялось">
+<!ENTITY SendContact.MsgFailedError "Сбой">
+<!ENTITY ReceiveContact.Msg "&#37;s представлен вам &#37;s">
+<!ENTITY ReceiveContact.InContactList "&#37;s есть в вашем списке контактов">
+<!ENTITY ReceiveContact.InBlockList "&#37;s находится списке заблокированных пользователей!">
+<!ENTITY ReceiveContact.ToasterTitle "Знакомство с пользователями из списка контактов">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s отправил вам данные пользователя из списка контактов">
+
+<!ENTITY SendContactLinks.Resend "Переправить данные пользователя из списка контактов">
+
+<!ENTITY ReceiveContactLinks.AddUser "Добавить пользователя">
+<!ENTITY ReceiveContactLinks.ViewProfile "Посмотреть данные">
+<!ENTITY ReceiveContactLinks.SendMsg "Отправить сообщение">
+<!ENTITY ReceiveContactLinks.OpenMsg "Прочесть">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Празднование дня рождения">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg " День рождения &#37;s!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

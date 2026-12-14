@@ -1,0 +1,87 @@
+<!-- ICQ6 Per Contact Preference dialog content box file -->
+
+<!-- ICQ6 User Details dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % cpDlg SYSTEM "box://icqApp/resources/PerContactPrefDlg.dtd">
+  %common;
+  %cpDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/listPack/listGadgets.box"?>
+<?import href="box://icqApp/theme/MUITOOLKIT/listGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/PerContactPrefDlg.style.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" translucent="false" chromeless="true"
+	s:width="350" s:height="300" minimizable="false" resizable="false" maximizable="false"
+	name="dialog"
+	headerYes="&perContactPrefDlg.headerYes.Generic;"
+	headerNo="&perContactPrefDlg.headerNo.Generic;"
+  	title="&perContactPrefDlg.title;" icon="#image.set.per.contact.Main.Icon">
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+
+	<!-- Input data box -->
+
+<vbox s:layer="stack" s:hAlign="center" s:flex="1">
+
+	<vbox s:flex="1" s:hAlign="begin" s:paddingLeft="10" s:paddingTop="10">
+		<hbox s:flex="1">
+			<vbox s:hAlign="center" s:overflow="none" s:flex="1">
+        <aolLabel s:maxWidth="130" s:crop="right" inherits="#sGlbLabel11Black">
+        	<binding elementSource="_root" targetProperty="value" path="headerYes" method="oneWay"/>
+        </aolLabel>
+        <aolListBox id="idYesListBox" style="PerContactListStyle" selectMode="multiple">
+          <aolColumn header="false" style="aolColumnStyle">
+            <column label="" s:flex="1"/>
+          </aolColumn>
+          <rows s:flex="1" s:overflow="none"/>
+        </aolListBox>
+      </vbox>
+      
+     <!-- <vbox s:vAlign="center" s:padding="0 5 0 5">
+        <icqPushButton id="idMoveToYes" style="goToShow" s:width="20" s:height="20"/>
+        <icqPushButton id="idMoveToNo" style="goToShow"/>
+      </vbox>-->
+
+      <vbox style="chevronBoxStyle">
+        <icqPushButton style="goToNotShow" id="idMoveToYes"/>
+        <icqPushButton style="goToShow" id="idMoveToNo"/>
+      </vbox>
+     
+      <vbox s:hAlign="center" >
+        <aolLabel s:maxWidth="130" s:crop="right" inherits="#sGlbLabel11Black">
+        	<binding elementSource="_root" targetProperty="value" path="headerNo" method="oneWay"/>
+        </aolLabel>
+				<aolListBox id="idNoListBox" style="PerContactListStyle" selectMode="multiple" s:overflow="scroll">
+					<aolColumn header="false" style="aolColumnStyle">
+						<column label="" s:flex="1"/>
+					</aolColumn>
+					<rows/>		
+				</aolListBox>
+			</vbox>
+		</hbox>
+	</vbox>
+	<hbox s:paddingTop="20" >
+	 	<icqSeparator style="icqSeparator" s:width="300"/>
+	 </hbox>
+	<hbox s:vAlign="end" s:hAlign="center" s:layer="stack" s:padding="15 0 0 125" s:hspace="10">
+		<icqPushButton id="idOK" label="&common.dialog.ok;" tooltip="" accessKey="&common.dialog.ok_accessKey;" s:minWidth="50" s:hAlign="right" s:fontBold="false"/>	
+		<icqPushButton id="idCancel" label="&common.dialog.cancel;" tooltip="" accessKey="&common.dialog.cancel_accessKey;" s:minWidth="50"/>						
+	</hbox>
+
+</vbox>
+	
+</icqWindow>
+

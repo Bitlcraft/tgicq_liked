@@ -1,0 +1,12 @@
+﻿<!ENTITY Suggest.SearchWebForStyle "searchWebLabel">
+<!ENTITY Suggest.ClearHistory "Limpar">
+<!ENTITY Suggest.SuggestSearchWebHeader "Web">
+<!ENTITY Suggest.SuggestHistoryHeader "Histórico">
+<!ENTITY Suggest.SearchWebFormat "Pesquisar a Internet por &#37;s'">
+
+<!ENTITY Suggest.HintText "Pesquisar usuário, web...">
+<!ENTITY Suggest.HintTextColor "#a9d3d6">
+<!ENTITY Suggest.TextColor "#000000">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SuggestBox.dtd">
+%englishFallbackDTD;

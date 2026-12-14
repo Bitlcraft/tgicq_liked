@@ -1,0 +1,9 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "При закрытии этого окна текущий разговор будет прерван. Вы действительно хотите продолжить?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Группа (Alt+Г)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "Г">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

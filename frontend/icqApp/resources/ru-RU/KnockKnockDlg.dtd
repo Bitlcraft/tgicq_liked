@@ -1,0 +1,12 @@
+<!ENTITY KnockKnockController.Title "Сообщение">
+
+<!ENTITY KnockKnockController.MessageReceived "Сообщение от &#37;s, которого нет в вашем списке контактов.">
+<!ENTITY KnockKnockController.Accepted "Сообщение от &#37;s прочитано.">
+
+<!ENTITY KnockKnockController.Accept "Прочесть">
+<!ENTITY KnockKnockController.Reject "Проигнорировать">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

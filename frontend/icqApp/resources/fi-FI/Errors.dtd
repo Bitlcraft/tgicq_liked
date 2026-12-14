@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "Oho, ICQ:ssa on ongelma!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Napsauta tästä parantaaksesi yhteysasetuksiasi.">
+
+<!ENTITY Error.ErrorGeneric		"Yleinen virhe (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Et voi lisätä enää ryhmiä tai käyttäjiä kontaktiluetteloosi.">
+<!ENTITY Error.0x80040201   "Viestisi on lian pitkä. Kirjoita lyhyempi viesti.">
+<!ENTITY Error.0x80040202   "Emme voi valitettavasti suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040203   "Oho, jokin meni pieleen. Yritä uudelleen myöhemmin.">
+<!ENTITY Error.0x80040204   "Emme voi valitettavasti suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040205   "Emme voi valitettavasti suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040210   "Olet yrittänyt suorittaa toiminnon liian monta kertaa. Yritä uudelleen myöhemmin.">
+<!ENTITY Error.0x80040211   "Yhteys ICQ:hun on katkennut, joten emme voineet suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040213   "Väärä salasana tai ICQ-tili.">
+<!ENTITY Error.0x80040214   "Emme voi valitettavasti suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040215   "Emme voi valitettavasti suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040218   "VapautaChatti: Nykyisellä käyttäjällä ei ole lupaa suorittaa tätä toimintoa.">
+<!ENTITY Error.0x80040220   "Tiedostoa, jota yrität lähettää, ei löydy.">
+<!ENTITY Error.0x80040221   "Tiedostoa ei voi tallentaa.">
+<!ENTITY Error.0x80040222   "Väärä salasana tai ICQ-tili.">
+<!ENTITY Error.0x80040223   "Tiedostoa ei voitu vastaanottaa.">
+<!ENTITY Error.0x80040224   "Vastaanottamasi tiedosto on vahingoittunut.">
+<!ENTITY Error.0x80040225   "Et voi lähettää viestejä.">
+<!ENTITY Error.0x80040226   "Puhelua ei voitu yhdistää.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Oho, jokin meni pieleen. Yritä uudelleen.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "Palvelimelle määritetty isäntänimi on virheellinen. ">
+<!ENTITY Error.0x80040231   "Yhteyttä palvelimeen ei saatu.">
+<!ENTITY Error.0x80040232   "Välityspalvelimelle määritetty isäntänimi on virheellinen.">
+<!ENTITY Error.0x80040233   "Yhteyttä välityspalvelimeen ei saatu.">
+<!ENTITY Error.0x80040234   "Virheellinen välityspalvelimen käyttäjänimi tai salasana.">
+<!ENTITY Error.0x80040235   "HTTP-tunneli määritetty isäntänimi on virheellinen.">
+<!ENTITY Error.0x80040236   "Yhteyttä HTTP-tunneliin ei saatu."> 
+<!ENTITY Error.0x80040237   "Joku on kirjautunut tiliisi toiselta tietokoneelta.">
+<!ENTITY Error.0x8004023f   "Yhteys ICQ-verkkoon katosi."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Et voi kirjautua sisään, koska tilisi käyttö on estetty.">
+<!ENTITY Error.0x80040241   "Sinun tulee ladata uusin ICQ-versio, jotta voit kirjautua sisään.">
+<!ENTITY Error.0x80040242   "SecureID-numerosi on virheellinen."> 
+<!ENTITY Error.0x80040243   "Ikärajoitusten takia et valitettavasti pysty kirjautumaan sisään.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "VapautaChatti: Istunto on täynnä, lisää käyttäjiä ei voida ottaa."> 
+<!ENTITY Error.0x80040254   "VapautaChatti: Tälle istunnolle määritetty nimi oli virheellinen."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "VapautaChatti: Olet blokannut määrittämäsi kutsutun henkilön.">
+<!ENTITY Error.0x80040261   "Näyttää siltä, että kontaktisi ei tue tätä ominaisuutta.">
+<!ENTITY Error.0x80040262   "Tämä kontakti ei voi vastaanottaa offline-viestejä.">
+<!ENTITY Error.0x80040263   "Emme voi suorittaa pyyntöäsi kontaktin vanhempien asettamien rajoitusten vuoksi.">
+<!ENTITY Error.0x80040267   "Voit raportoida roskapostinlähettäjiä vain jos he lähettävät sinulle viestin.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Kontakti on hylännyt kutsusi.">
+<!ENTITY Error.0x80040271   "Kontakti on poissa eikä voi siksi hyväksyä kutsuasi.">
+<!ENTITY Error.0x80040272   "Emme voi valitettavasti suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040273   "Emme voi valitettavasti suorittaa pyyntöäsi.">
+<!ENTITY Error.0x80040274   "Kontakti on varattu eikä voi siksi hyväksyä kutsuasi.">
+<!ENTITY Error.0x80040278   "Kutsu peruttu. Kutsu tämä kontakti uudelleen.">
+<!ENTITY Error.0x80040279   "Kutsusi on aikakatkaistu.">
+<!ENTITY Error.0x8004027a   "Emme voi valitettavasti suorittaa pyyntöäsi."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "VapautaVoiceChat: Omistaja sulki tämän istunnon.">
+<!ENTITY Error.0x80040281   "VapautaVoiceChat: Istunto on ylittänyt aikarajan.">
+<!ENTITY Error.0x80040282   "VapautaVoiceChat: Istunto päättyi, koska palvelin on poissa käytöstä.">
+<!ENTITY Error.0x80040283   "VapautaVoiceChat: Toinen käyttäjä poisti osallistujan.">
+<!ENTITY Error.0x8004028f   "Pyyntöäsi ei voida suorittaa, istuntoa yhdistetään juuri. Yritä uudelleen myöhemmin.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Varmista, että mikrofoni tai kamera on asennettu oikein.">
+<!ENTITY Error.0x80040324   "Toinen sovellus käyttää multimedialaitetta."> 
+<!ENTITY Error.0x80042006   "Emme voineet yhdistää puheluasi."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Emme voineet lisätä kontaktia.">
+<!ENTITY Error.0x80040628   "Et voi lisätä itseäsi omaan kontaktiluetteloosi.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "ICQ-esikatseluversion portit on suljettu. Sinulla tulee olla kutsu tai sinun tulee rekisteröityä, kun se on mahdollista.">
+<!ENTITY Error.0x80040901   "Kontakti on poissa eikä voi siksi hyväksyä kutsuasi.">
+<!ENTITY Error.0x80040902   "Internet-yhteytesi katosi.">
+<!ENTITY Error.0x80040903   "Jotta voit käyttää tätä ominaisuutta, sinulla tulee olla Flash asennettuna. &lt;a href=http://www.macromedia.com&gt;Napsauta tästä&lt;/a&gt; ladataksesi Flashin saman tien.">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Toinen ICQ-numero käyttää jo tätä sähköpostia.">
+<!ENTITY Error.0x80040941	"Anna kelvollinen sähköpostiosoite.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Sinulla on jäljellä vain #&#37;s tekstiviestiä lähetettäväksi.">
+<!ENTITY Error.0x80040951   "Anna kelvollinen matkapuhelimen numero.">
+<!ENTITY Error.0x80040952   "Et voi tällä hetkellä lähettää tekstiviestejä tähän maahan tai matkaviestinverkkoon.">
+<!ENTITY Error.0x80040953   "Et voi enää lähettää tekstiviestejä tänään. Tule takaisin huomenna.">
+<!ENTITY Error.0x80040954   "Sinun tulee aktivoida tilisi, jotta voit lähettää tekstiviestejä.">
+<!ENTITY Error.0x80040955   "Et voi enää lähettää tekstiviestejä.">
+<!ENTITY Error.0x80040956   "Sinun tulee rekisteröityä palveluun, jotta voit lähettää tekstiviestejä.">
+<!ENTITY Error.0x80040957   "Sinun tulee syöttää tilisi tiedot, jotta voit lähettää tekstiviestejä.">
+<!ENTITY Error.0x80040958   "Tilisi käyttö on tällä hetkellä estetty.">
+<!ENTITY Error.0x80040959   "Et voi enää lähettää tekstiviestejä.">
+<!ENTITY Error.0x80040960   "Sinun tulee syöttää tilisi tiedot, jotta voit lähettää tekstiviestejä.">
+<!ENTITY Error.0x80040961   "Et voi enää lähettää tekstiviestejä.">
+<!ENTITY Error.0x80040962   "Sinun tulee syöttää matkapuhelimen numero, jotta voit lähettää tekstiviestejä.">
+<!ENTITY Error.0x00040951   "Ei tekstiviestejä jäljellä. HK$0.8 on veloitettu.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Xtraa ei voitu ladata.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

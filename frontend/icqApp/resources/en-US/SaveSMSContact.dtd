@@ -1,0 +1,9 @@
+<!ENTITY SaveSMSContactDlg.windowTitle "Save SMS Contact">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Would you like to save this user in your contact list?">
+<!ENTITY SaveSMSContact.Nickname "Name:">
+<!ENTITY SaveSMSContact.Group "Group:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Never ask to save SMS contacts">
+<!ENTITY SaveSMSContact.Yes "Yes">
+<!ENTITY SaveSMSContact.No "No">

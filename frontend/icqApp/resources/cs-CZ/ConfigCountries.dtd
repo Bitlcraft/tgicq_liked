@@ -1,0 +1,249 @@
+﻿<!ENTITY 0 " (neurčeno)">
+<!ENTITY 1 "USA">
+<!ENTITY 101 "Anguilla">
+<!ENTITY 1021 "Antigua a Barbuda">
+<!ENTITY 103 "Bahamy">
+<!ENTITY 104 "Barbados">
+<!ENTITY 105 "Bermudy">
+<!ENTITY 106 "Britské panenské ostrovy">
+<!ENTITY 107 "Kanada">
+<!ENTITY 108 "Kajmanské ostrovy">
+<!ENTITY 109 "Dominika">
+<!ENTITY 110 "Dominikánská republika">
+<!ENTITY 111 "Grenada">
+<!ENTITY 112 "Jamajka">
+<!ENTITY 113 "Montserrat">
+<!ENTITY 114 "Nevis">
+<!ENTITY 115 "Svatý Kryštof">
+<!ENTITY 1141 "Svatý Kryštof a Nevis">
+<!ENTITY 116 "Svatý Vincent a Grenadiny">
+<!ENTITY 117 "Trinidad a Tobago">
+<!ENTITY 118 "Turks a Caicos">
+<!ENTITY 120 "Barbuda">
+<!ENTITY 121 "Portoriko">
+<!ENTITY 122 "Svatá Lucie">
+<!ENTITY 123 "Americké panenské ostrovy">
+<!ENTITY 178 "Kanárské ostrovy">
+<!ENTITY 20 "Egypt">
+<!ENTITY 212 "Maroko">
+<!ENTITY 213 "Alžírsko">
+<!ENTITY 216 "Tunisko">
+<!ENTITY 218 "Libyjská arabská džamáhírija">
+<!ENTITY 220 "Gambie">
+<!ENTITY 221 "Senegal">
+<!ENTITY 222 "Mauritánie">
+<!ENTITY 223 "Mali">
+<!ENTITY 224 "Guinea">
+<!ENTITY 226 "Burkina Faso">
+<!ENTITY 227 "Niger">
+<!ENTITY 228 "Togo">
+<!ENTITY 229 "Benin">
+<!ENTITY 230 "Mauricius">
+<!ENTITY 231 "Libérie">
+<!ENTITY 232 "Sierra Leone">
+<!ENTITY 233 "Ghana">
+<!ENTITY 234 "Nigérie">
+<!ENTITY 235 "C- Čad">
+<!ENTITY 236 "Středoafrická republika">
+<!ENTITY 237 "Kamerun">
+<!ENTITY 238 "Kapverdy">
+<!ENTITY 240 "Rovníková Guinea">
+<!ENTITY 241 "Gabon">
+<!ENTITY 242 "Konžská demokratická republika">
+<!ENTITY 243 "Konžská demokratická republika">
+<!ENTITY 244 "Angola">
+<!ENTITY 246 "Diego Garcia">
+<!ENTITY 247 "Ascension">
+<!ENTITY 248 "Seychely">
+<!ENTITY 249 "Súdán">
+<!ENTITY 250 "Rwanda">
+<!ENTITY 251 "Etiopie">
+<!ENTITY 252 "Somálsko">
+<!ENTITY 253 "Džibutsko">
+<!ENTITY 254 "Kena">
+<!ENTITY 255 "Sjednocená republika Tanzánie">
+<!ENTITY 256 "Uganda">
+<!ENTITY 257 "Burundi">
+<!ENTITY 258 "Mosambik">
+<!ENTITY 260 "Zambie">
+<!ENTITY 261 "Madagaskar">
+<!ENTITY 262 "Réunion">
+<!ENTITY 263 "Zimbabwe">
+<!ENTITY 264 "Namibie">
+<!ENTITY 265 "Malawi">
+<!ENTITY 266 "Lesotho">
+<!ENTITY 267 "Botswana">
+<!ENTITY 268 "Svazijsko">
+<!ENTITY 269 "Mayotte">
+<!ENTITY 2691 "Komory">
+<!ENTITY 27 "Jižní Afrika">
+<!ENTITY 291 "Eritrea">
+<!ENTITY 297 "Aruba">
+<!ENTITY 298 "Faerské ostrovy">
+<!ENTITY 299 "Grónsko">
+<!ENTITY 30 "Recko">
+<!ENTITY 31 "Nizozemsko">
+<!ENTITY 32 "Belgie">
+<!ENTITY 33 "Francie">
+<!ENTITY 34 "S- Španelsko">
+<!ENTITY 350 "Gibraltar">
+<!ENTITY 351 "Portugalsko">
+<!ENTITY 352 "Lucembursko">
+<!ENTITY 353 "Irsko">
+<!ENTITY 354 "Island">
+<!ENTITY 355 "Albánie">
+<!ENTITY 356 "Malta">
+<!ENTITY 357 "Kypr">
+<!ENTITY 358 "Finsko">
+<!ENTITY 359 "Bulharsko">
+<!ENTITY 36 "Madarsko">
+<!ENTITY 370 "Litva">
+<!ENTITY 371 "Lotyšsko">
+<!ENTITY 372 "Estonsko">
+<!ENTITY 373 "Moldavská republika">
+<!ENTITY 374 "Arménie">
+<!ENTITY 375 "Bělorusko">
+<!ENTITY 376 "Andora">
+<!ENTITY 377 "Monako">
+<!ENTITY 378 "San Marino">
+<!ENTITY 379 "Vatikán">
+<!ENTITY 380 "Ukrajina">
+<!ENTITY 381 "Jugoslávie">
+<!ENTITY 385 "Chorvatsko">
+<!ENTITY 386 "Slovinsko">
+<!ENTITY 387 "Bosna a Hercegovina">
+<!ENTITY 39 "Itálie">
+<!ENTITY 40 "Rumunsko">
+<!ENTITY 41 "S- Švýcarsko">
+<!ENTITY 4101 "Lichtenštejnsko">
+<!ENTITY 42 "C- Česká republika">
+<!ENTITY 4201 "Slovensko">
+<!ENTITY 43 "Rakousko">
+<!ENTITY 44 "Spojené království">
+<!ENTITY 441 "Wales">
+<!ENTITY 442 "Skotsko">
+<!ENTITY 45 "Dánsko">
+<!ENTITY 46 "S- Švédsko">
+<!ENTITY 47 "Norsko">
+<!ENTITY 48 "Polsko">
+<!ENTITY 49 "Německo">
+<!ENTITY 500 "Falklandy (Malvíny)">
+<!ENTITY 501 "Belize">
+<!ENTITY 502 "Guatemala">
+<!ENTITY 503 "Salvador">
+<!ENTITY 504 "Honduras">
+<!ENTITY 505 "Nikaragua">
+<!ENTITY 506 "Kostarika">
+<!ENTITY 507 "Panama">
+<!ENTITY 509 "Haiti">
+<!ENTITY 51 "Peru">
+<!ENTITY 52 "Mexiko">
+<!ENTITY 53 "Kuba">
+<!ENTITY 54 "Argentina">
+<!ENTITY 55 "Brazílie">
+<!ENTITY 56 "Chile">
+<!ENTITY 57 "Kolumbie">
+<!ENTITY 58 "Venezuela">
+<!ENTITY 590 "Guadeloupe">
+<!ENTITY 5901 "Francouzské Antily">
+<!ENTITY 5902 "Antilles">
+<!ENTITY 591 "Bolívie">
+<!ENTITY 592 "Guayana">
+<!ENTITY 593 "Ekvádor">
+<!ENTITY 594 "Francouzská Guyana">
+<!ENTITY 595 "Paraguay">
+<!ENTITY 596 "Martinik">
+<!ENTITY 597 "Surinam">
+<!ENTITY 598 "Uruguay">
+<!ENTITY 599 "Nizozemské Antily">
+<!ENTITY 60 "Malajsie">
+<!ENTITY 61 "Austrálie">
+<!ENTITY 6102 "Kokosové ostrovy (Keeling)">
+<!ENTITY 62 "Indonésie">
+<!ENTITY 63 "Filipíny">
+<!ENTITY 64 "Nový Zéland">
+<!ENTITY 65 "Singapur">
+<!ENTITY 66 "Thajsko">
+<!ENTITY 670 "Saipan">
+<!ENTITY 6701 "Rota">
+<!ENTITY 6702 "Tinian">
+<!ENTITY 671 "Guam, území USA">
+<!ENTITY 672 "Vánocní ostrov">
+<!ENTITY 6722 "Norfolk">
+<!ENTITY 673 "Brunej">
+<!ENTITY 674 "Nauru">
+<!ENTITY 675 "Papua – Nová Guinea">
+<!ENTITY 676 "Tonga">
+<!ENTITY 677 "S- Šalamounovy ostrovy">
+<!ENTITY 678 "Vanuatu">
+<!ENTITY 679 "Fidži">
+<!ENTITY 680 "Palau">
+<!ENTITY 681 "Wallis a Futuna">
+<!ENTITY 682 "Cookovy ostrovy">
+<!ENTITY 683 "Niue">
+<!ENTITY 684 "Samoa">
+<!ENTITY 685 "Západní Samoa">
+<!ENTITY 686 "Kiribati">
+<!ENTITY 687 "Nová Kaledonie">
+<!ENTITY 688 "Tuvalu">
+<!ENTITY 689 "Francouzská Polynésie">
+<!ENTITY 690 "Tokelau">
+<!ENTITY 691 "Mikronéské federativní státy">
+<!ENTITY 692 "Marshallovy ostrovy">
+<!ENTITY 7 "Rusko">
+<!ENTITY 705 "Kazachstán">
+<!ENTITY 706 "Kyrgyzstán">
+<!ENTITY 708 "Tádžikistán">
+<!ENTITY 709 "Turkmenistán">
+<!ENTITY 711 "Uzbekistán">
+<!ENTITY 81 "Japonsko">
+<!ENTITY 82 "Korejská republika">
+<!ENTITY 84 "Vietnam">
+<!ENTITY 852 "Hongkong – zvláštní správní oblast ČLR">
+<!ENTITY 853 "Macao">
+<!ENTITY 855 "Kambodža">
+<!ENTITY 86 "C- Čína">
+<!ENTITY 880 "Bangladéš">
+<!ENTITY 886 "Tchaj-wan">
+<!ENTITY 90 "Turecko">
+<!ENTITY 91 "Indie">
+<!ENTITY 92 "Pákistán">
+<!ENTITY 93 "Afghánistán">
+<!ENTITY 94 "Srí Lanka">
+<!ENTITY 95 "Myanmar">
+<!ENTITY 960 "Maledivy">
+<!ENTITY 961 "Libanon">
+<!ENTITY 962 "Jordánsko">
+<!ENTITY 963 "Syrská arabská republika">
+<!ENTITY 964 "Irák">
+<!ENTITY 965 "Kuvajt">
+<!ENTITY 966 "Saúdská Arábie">
+<!ENTITY 967 "Jemen">
+<!ENTITY 968 "Omán">
+<!ENTITY 971 "Spojené arabské emiráty">
+<!ENTITY 972 "Israel">
+<!ENTITY 973 "Bahrajn">
+<!ENTITY 974 "Katar">
+<!ENTITY 975 "Bhútán">
+<!ENTITY 976 "Mongolsko">
+<!ENTITY 977 "Nepál">
+<!ENTITY 98 "Islámská republika Írán">
+<!ENTITY 994 "Azerbájdžán">
+<!ENTITY 995 "Gruzie">
+<!ENTITY 225 "Pobreží slonoviny">
+<!ENTITY 239 "Svatý Tomáš a Princuv ostrov">
+<!ENTITY 245 "Guinea-Bissau">
+<!ENTITY 290 "Svatá Helena">
+<!ENTITY 3811 "Jugoslávie - (YU)">
+<!ENTITY 382 "Jugoslávie - (YU)">
+<!ENTITY 389 "Makedonie (bývalá republika Jugoslávie)">
+<!ENTITY 508 "Svatý Pierre a Miquelon">
+<!ENTITY 850 "Korejská lidove demokratická republika">
+<!ENTITY 856 "Laos">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigCountries.dtd">
+%englishFallbackDTD;

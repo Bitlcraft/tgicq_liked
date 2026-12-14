@@ -1,0 +1,62 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Revocare">
+  <!ENTITY common.dialog.cancel_accessKey "R">
+
+<!ENTITY common.dialog.yes "Da">
+  <!ENTITY common.dialog.yes_accessKey "D">
+
+<!ENTITY common.dialog.no "Nu">
+  <!ENTITY common.dialog.no_accessKey "N">
+
+<!ENTITY common.dialog.set "Setează">
+  <!ENTITY common.dialog.set_accessKey "S">
+
+<!ENTITY common.dialog.apply "Aplică">
+<!ENTITY common.dialog.apply_accessKey "A">
+
+<!ENTITY ConnectAs.OnLine "Online">
+<!ENTITY ConnectAs.Away "Plecat">
+<!ENTITY ConnectAs.NotAvailable "Indisponibil">
+<!ENTITY ConnectAs.Busy "Ocupat">
+<!ENTITY ConnectAs.OffLine "Deconectare">
+<!ENTITY ConnectAs.Waiting "În aşteptare">
+<!ENTITY ConnectAs.Standby "Standby">
+<!ENTITY ConnectAs.NoConnection "Deconectare">
+<!ENTITY ConnectAs.Connecting "În curs de conectare">
+<!ENTITY ConnectAs.AutoSMS "Urmaţi-mă">
+<!ENTITY ConnectAs.AutoSmsPrompt "Toate mesajele vor fi trimise mai departe către acest număr de telefon mobil:">
+
+<!ENTITY ConnectInvisibility.NotActive "Inactiv">
+<!ENTITY ConnectInvisibility.Active "Activ">
+
+<!ENTITY ConnectMood.Standard "Setări implicite ICQ">
+<!ENTITY ConnectMenu.MoodsMenu "Stări personale">
+<!ENTITY ConnectMenu.VisibilityMenu "Mod invizibil">
+<!ENTITY ConnectMenu.MoodsManager "Administrator Stare Personală">
+
+<!ENTITY Error.PhoneDisabled "În ICQ 6 Beta nu se pot face apeluri telefonice.">
+
+<!ENTITY Authorization.ReRequestSent "A fost trimisă o cerere de stare către &#37;s">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Nu puteţi trimite fişiere către această persoană. Această persoană nu este conectată sau foloseşte o versiune ce nu permite transferul de fişiere">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Introduceţi un număr de telefon valid:">
+
+<!ENTITY Time.OneMinute "1 minut">
+<!ENTITY Time.Minutes "minute">
+<!ENTITY Time.OneHour "1 oră">
+<!ENTITY Time.Hours "ore">
+<!ENTITY Time.OneDay "1 zi">
+<!ENTITY Time.Days "zile">
+
+<!ENTITY ExternalCommand.OfflineUser "Acţiunea nu poate fi finalizată. Trebuie să vă autentificaţi pentru a intra în contul ICQ.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

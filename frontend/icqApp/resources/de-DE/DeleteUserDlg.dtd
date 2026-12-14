@@ -1,0 +1,10 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Kontakt löschen">
+<!ENTITY DeleteUserDlg.Message "Möchtest Du &#37;s wirklich löschen?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "&#37;s in die Liste &quot;Ignorieren&quot; verschieben">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "V">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "In Deine Liste &quot;Ignorieren&quot; verschieben (ALT + V)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

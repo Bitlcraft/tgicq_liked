@@ -1,0 +1,6 @@
+<!-- Details screen strings -->
+<!ENTITY ConnectionErrorDlg.Title "ICQ">
+<!ENTITY ConnectionErrorDlg.ConnectionSettings "הגדרות התקשרות">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConnectionErrorDlg.dtd">
+%englishFallbackDTD;

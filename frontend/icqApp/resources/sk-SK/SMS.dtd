@@ -1,0 +1,32 @@
+<!ENTITY SMS.StatusFailed "Odoslanie SMS zlyhalo">
+<!ENTITY SMS.StatusSending "Odosielanie…">
+<!ENTITY SMS.SentByText "Správa SMS bola odoslaná používateľom ">
+<!ENTITY SMS.ActionResend "Znovu odoslať">
+
+<!ENTITY SMS.BalanceText "Môžete odoslať ešte &#37;d SMS správ">
+<!ENTITY SMS.URLDefineNumber "Zadajte číslo mobilného telefónu pre &#37;s">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Zadajte číslo mobilného telefónu">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "Ďalšie informácie">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Zakúpiť ďalšie">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Kliknite sem">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Kliknutím sem aktivujte svoj účet">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Kliknutím sem zakúpite kredit na odoslanie SMS správ">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Registrovať sa">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Kliknutím sem môžete zadať údaje o účte">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Kliknite sem">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Kliknite sem">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

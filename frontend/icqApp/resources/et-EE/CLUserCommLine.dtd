@@ -1,0 +1,13 @@
+﻿<!ENTITY UserCommLine.tooltip.im "Saada kiirsõnum">
+<!ENTITY UserCommLine.tooltip.sms "Saatke SMS sõnum">
+<!ENTITY UserCommLine.tooltip.voice "Alusta häälkõnet">
+<!ENTITY UserCommLine.tooltip.video "Alusta videokõnet">
+<!ENTITY UserCommLine.tooltip.phone "Alusta telefonikõnet">
+<!ENTITY UserCommLine.tooltip.filetransfer "Saada fail">
+<!ENTITY UserCommLine.tooltip.moreTools "Veel &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Alusta tippimist QuickIM'i saatmiseks">
+<!ENTITY UserCommLine.tooltip.feed "Vaadake selle kontakti uusi toiteid">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

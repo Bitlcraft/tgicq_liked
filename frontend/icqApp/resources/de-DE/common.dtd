@@ -1,0 +1,62 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Abbrechen">
+  <!ENTITY common.dialog.cancel_accessKey "B">
+
+<!ENTITY common.dialog.yes "Ja">
+  <!ENTITY common.dialog.yes_accessKey "J">
+
+<!ENTITY common.dialog.no "Nein">
+  <!ENTITY common.dialog.no_accessKey "N">
+
+<!ENTITY common.dialog.set "Festlegen">
+  <!ENTITY common.dialog.set_accessKey "F">
+
+<!ENTITY common.dialog.apply "Übernehmen">
+<!ENTITY common.dialog.apply_accessKey "E">
+
+<!ENTITY ConnectAs.OnLine "Online">
+<!ENTITY ConnectAs.Away "Abwesend">
+<!ENTITY ConnectAs.NotAvailable "Nicht verfügbar">
+<!ENTITY ConnectAs.Busy "Beschäftigt">
+<!ENTITY ConnectAs.OffLine "Getrennt">
+<!ENTITY ConnectAs.Waiting "Wartend">
+<!ENTITY ConnectAs.Standby "Standby">
+<!ENTITY ConnectAs.NoConnection "Getrennt">
+<!ENTITY ConnectAs.Connecting "Verbindungsaufbau">
+<!ENTITY ConnectAs.AutoSMS "Weiterleitung">
+<!ENTITY ConnectAs.AutoSmsPrompt "Alle Nachrichten werden an diese Handy-Nummer weitergeleitet:">
+
+<!ENTITY ConnectInvisibility.NotActive "Nicht aktiv">
+<!ENTITY ConnectInvisibility.Active "Aktiv">
+
+<!ENTITY ConnectMood.Standard "ICQ-Standard">
+<!ENTITY ConnectMenu.MoodsMenu "Persönliche Stati">
+<!ENTITY ConnectMenu.VisibilityMenu "Modus Unsichtbar">
+<!ENTITY ConnectMenu.MoodsManager "Persönlicher Statusmanager">
+
+<!ENTITY Error.PhoneDisabled "Telefon-Anrufe sind in ICQ 6 Beta nicht verfügbar.">
+
+<!ENTITY Authorization.ReRequestSent "Eine Statusanfrage wurde an &#37;s gesendet">
+
+<!-- Drag'N'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Du kannst an diesen Kontakt keine Dateien senden. Dieser Kontakt ist offline oder benutzt eine Version, die keine Dateiübertragung unterstützt.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Bitte gib eine gültige Telefon-Nummer ein:">
+
+<!ENTITY Time.OneMinute "1 Minute">
+<!ENTITY Time.Minutes "Minuten">
+<!ENTITY Time.OneHour "1 Stunde">
+<!ENTITY Time.Hours "Stunden">
+<!ENTITY Time.OneDay "1 Tag">
+<!ENTITY Time.Days "Tage">
+
+<!ENTITY ExternalCommand.OfflineUser "Aktion kann nicht abgeschlossen werden. Du musst Dich bei ICQ anmelden.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

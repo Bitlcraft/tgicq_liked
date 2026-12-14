@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Info über ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Zur ICQ-Website">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Service-Bedingungen">
+<!ENTITY AboutDlg.icqLegal_toolTip "Service-Bedingungen">
+
+<!ENTITY AboutDlg.Label "ICQ-Version:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, das ICQ-Logo, das Blumensymbol sowie weitere Marken (siehe &quot;ICQ Terms of Service&quot; unter http://www.icq.com/legal/) sind Marken von ICQ, Inc.&lt;br&gt;&lt;br&gt;Alle anderen Firmen-, Marken- und Produktnamen sowie Dienstleistungsbezeichungen sind Marken oder eingetragene Marken ihrer jeweiligen Inhaber.&lt;br&gt;ICQ übernimmt keine Verantwortung für Marken von Drittherstellern, auf die in dieser Software ggf. hingewiesen wird.">
+
+<!ENTITY AboutDlg.TextLineSecond "Diese ICQ-Version enthält Adobe&#174; Flash&#174; Player-Software von Adobe Systems Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Alle Rechte vorbehalten. Adobe und Flash sind Warenzeichen von Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Die Sounds für diese Version wurden von Infected Mushroom bereit gestellt und erzeugt.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Prüfe immer die neuesten Service-Bedingungen, verfügbar auf oder durch ">
+
+
+<!ENTITY AboutDlg.TextBuild "Build: ">
+<!ENTITY AboutDlg.TextLicenseVer "Lizenzversion: August 2006*">
+<!ENTITY AboutDlg.TextRights "Alle Rechte vorbehalten.">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Diese Software ist geschützt durch das US- Patent 6.449.344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

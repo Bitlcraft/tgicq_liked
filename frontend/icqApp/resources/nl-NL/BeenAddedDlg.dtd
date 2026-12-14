@@ -1,0 +1,43 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "U bent toegevoegd">
+<!ENTITY BeenAddedDlg.Header "&#37;s heeft u toegevoegd aan zijn/haar lijst van contactpersonen.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profiel">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Een bericht verzenden">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "b">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Wat moet ik doen?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Toevoegen aan mijn lijst van contactpersonen">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Toevoegen aan mijn lijst van contactpersonen">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Mijn status delen">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Blokkeren">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Dit contact blokkeren en van mijn lijst van contactpersonen verwijderen">
+
+<!ENTITY BeenAddedDlg.Discard "Verwijderen">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Spam rapporteren">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s is toegevoegd aan uw lijst van contactpersonen">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s is toegevoegd aan uw zwarte lijst ">
+
+<!ENTITY AuthorizationController.ReceivedTitle "U bent toegevoegd">
+<!ENTITY AuthorizationController.SelfAddedTitle "U bent toegevoegd">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) heeft u toegevoegd">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) heeft u toegevoegd">
+
+<!ENTITY AuthorizationController.AcceptedToaster "U hebt &#37;s toegevoegd">
+<!ENTITY AuthorizationController.IgnoredToaster "U hebt &#37;s geblokkeerd">
+<!ENTITY AuthorizationController.DiscardToaster "U hebt &#37;s verwijderd">
+
+<!ENTITY AuthorizationController.Add "Toevoegen">
+<!ENTITY AuthorizationController.Share "Delen">
+<!ENTITY AuthorizationController.Accept "Toevoegen">
+<!ENTITY AuthorizationController.Ignore "Blokkeren">
+<!ENTITY AuthorizationController.Discard "Verwijderen">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

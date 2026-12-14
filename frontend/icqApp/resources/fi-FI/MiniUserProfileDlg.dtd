@@ -1,0 +1,20 @@
+﻿<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "AOL-nimi:">
+
+<!ENTITY miniUserDetails.idleLogin "Joutilas: ">
+
+<!ENTITY miniUserDetails.lastLogin "Online: ">
+
+<!ENTITY miniUserDetails.moodTitle "Henkilökohtainen tila:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Näytä koko profiili">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Liitä ICQ-numeroon">
+
+<!ENTITY miniUserDetails.autoSmsLine "Kaikki viestit välitetään tekstiviestinä">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

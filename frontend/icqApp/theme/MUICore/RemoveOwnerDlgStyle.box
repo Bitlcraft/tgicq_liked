@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+
+<style id="inputArea" minHeight="120" layer="stack" flex="1" paddingLeft="10"/>
+<style id="inputAreaHedear" paddingTop="5"/>
+<style id="inputAreaHedear_1" padding="0 3"/>
+<style id="inputAreaHedear_2" crop="right" maxWidth="90"/>
+<style id="sGlbTitleBlue" maxWidth="260" crop="right" flex="1"/>
+<style id="radioBoxStyle" width="100%" padding="5 0 0 12"/>
+<style id="radioBoxStyle_1"  paddingBottom="5" minWidth="200"/>
+<style tag="aolRadioButton" id="radioBoxStyle_1_1" inherits="#control" padding="2" hSpace="2" vSpace="2" fontSize="16px" stroke="none" width="258" maxWidth="258" crop="right">
+        <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+        <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+        <state name="focused" stroke="none" strokeWidth="0" animate="none" animateExit="none"/>
+</style>
+<style id="radioBoxStyle_1_2" padding="-2 0 0 20" fontSize="10px" width="238" maxWidth="238" crop="right" height="30"/>
+<style id="radioBoxStyle_2"  minWidth="200"/>
+<style id="AccountPasswordBoxStyle" paddingBottom="10" flex="1" />
+<style id="AccountPasswordBoxStyle_1" padding="10 0 0 32" width="95" maxWidth="95" marginRight="3" crop="right"/>
+<style id="AccountPasswordBoxStyle_2"  flex="1" paddingRight="20" paddingTop="7"/>
+<style id="AccountPasswordBoxStyle_2_1" width="133" maxWidth="133"/>
+
+<style id="confirmation" minHeight="120" layer="stack"/>
+<style id="confirmation_1" padding="5 0 15 10" />
+<style id="confirmation_2" padding="5 20 0 20" />
+<style id="animation" minHeight="120" layer="stack"/>
+<style id="animation_2" hAlign="center" padding="0 0 10 0"/>
+<style id="icqSeparator" padding="10 0 0 0"/>
+<style id="buttons" hAlign="center" layer="stack" paddingLeft="10"/>
+<style id="buttons_1"/>
+<style id="buttons_1_1"  minWidth="45" />
+
+</library>

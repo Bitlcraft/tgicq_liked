@@ -1,0 +1,11 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Elimina contatto">
+<!ENTITY DeleteUserDlg.Message "Desideri eliminare &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Sposta &#37;s nel tuo elenco ignorati">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "S">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Sposta nel tuo elenco ignorati (Alt+S)">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

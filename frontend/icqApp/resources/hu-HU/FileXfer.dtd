@@ -1,0 +1,94 @@
+
+<!ENTITY FileXfer.IncomingSingle "&#37;s küldött egy fájlt">
+<!ENTITY FileXfer.IncomingMulti "&#37;s küldött &#37;d fájlt (&#37;d kB)">
+<!ENTITY FileXfer.OutgoingSingle "Fájlt küldtél &#37;s számára">
+<!ENTITY FileXfer.OutgoingMulti "&#37;d fájlt küldtél &#37;s számára (&#37;d kB)">
+<!ENTITY FileXfer.ToasterTitle "Bejövo fájl">
+
+<!ENTITY FileXfer.Elapsed "Elküldve">
+<!ENTITY FileXfer.Remaining "Hátra van">
+<!ENTITY FileXfer.BytesText " bájt">
+<!ENTITY FileXfer.KbText " KB">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/mp">
+
+<!ENTITY FileXfer.ActionCancel "Mégse">
+<!ENTITY FileXfer.ActionAccept "Rendben">
+<!ENTITY FileXfer.ActionReject "Inkább nem">
+<!ENTITY FileXfer.ActionSaveAs "Mentés másként">
+<!ENTITY FileXfer.ActionResend "Újraküldés">
+<!ENTITY FileXfer.ActionOpenFile "Megnyitás">
+<!ENTITY FileXfer.ActionOpenFolder "Tallózás">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Tallózás">
+<!ENTITY FileXfer.ActionCopyTo "Mentés másként">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Fájl küldése">
+<!ENTITY FileXfer.BeforeSendTitleMulti "&#37;d fájl küldése">
+<!ENTITY FileXfer.BeforeSendTotal "Összes">
+<!ENTITY FileXfer.BeforeSendStatus "Várakozás...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Bejövo fájl">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "&#37;d bejövo fájl">
+<!ENTITY FileXfer.BeforeRecvTotal "Összes">
+<!ENTITY FileXfer.BeforeRecvStatus "Várakozás...">
+
+<!ENTITY FileXfer.NewFileSend "&#37;d / &#37;d. fájl küldése">
+<!ENTITY FileXfer.NewFileRecv "&#37;d / &#37;d. fájl fogadása">
+<!ENTITY FileXfer.NewFileTotal "Összes">
+<!ENTITY FileXfer.NewFileStatusSend "Sebesség ">
+<!ENTITY FileXfer.NewFileStatusRecv "Sebesség ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d fájl elküldve">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d fájl elküldve">
+<!ENTITY FileXfer.DoneSendTotal "Összes">
+<!ENTITY FileXfer.DoneSendStatus "Kész">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d fájl érkezett">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d fájl érkezett">
+<!ENTITY FileXfer.DoneRecvTotal "Összes">
+<!ENTITY FileXfer.DoneRecvStatus "Kész">
+
+<!ENTITY FileXfer.CanceledSendTitle "A fájlátvitelt megszakították">
+<!ENTITY FileXfer.CanceledSendStatus "Megszakítva">
+
+<!ENTITY FileXfer.CanceledRecvTitle "A fájlátvitelt megszakították">
+<!ENTITY FileXfer.CanceledRecvStatus "Megszakítva">
+
+<!ENTITY FileXfer.RejectedSendTitle "A fájlátvitelt elutasították">
+<!ENTITY FileXfer.RejectedSendStatus "Elutasítva">
+
+<!ENTITY FileXfer.RejectedRecvTitle "A fájlátvitelt elutasították">
+<!ENTITY FileXfer.RejectedRecvStatus "Elutasítva">
+
+<!ENTITY FileXfer.FailedSendTitle "Nem sikerült elküldeni a fájlokat">
+<!ENTITY FileXfer.FailedSendStatus "Nem sikerült">
+
+<!ENTITY FileXfer.FailedRecvTitle "Nem sikerült fogadni a fájlokat">
+<!ENTITY FileXfer.FailedRecvStatus "Nem sikerült">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Fájlok küldésének elokészítése">
+<!ENTITY FileXfer.ConnectingSendStatus "Várakozás...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Fájlok fogadásának elokészítése">
+<!ENTITY FileXfer.ConnectingRecvStatus "Várakozás...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Fájl érkezett &#37;s partneredtol">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "&#37;d fájl érkezett &#37;s partneredtol">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Fájlt küldtél &#37;s számára">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "&#37;d fájl küldtél &#37;s partnerednek">
+<!ENTITY FileXfer.XferCompleteTitle "Bejövo fájl">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Az elérési út nem található">
+<!ENTITY FileXfer.AcceptedFileUnknown "A számítógépeden nincs program társítva ehhez a fájltípushoz.">
+<!ENTITY FileXfer.VirusWarning "Biztosan tudod, hogy egyes fájlok ártalmasak lehetnek a számítógépedre.&lt;br&gt;A fájlok elfogadása elott gyozodj meg arról, hogy a feladó biztosan az, akinek gondolod.&lt;br&gt;Javasoljuk, hogy a fájlokat csak akkor nyisd meg, ha rendelkezel víruskereso programmal.">
+
+<!ENTITY XferCollision.Skip "Kihagyás">
+<!ENTITY XferCollision.Replace "Csere">
+<!ENTITY XferCollision.Rename "Átnevezés">
+<!ENTITY XferCollision.ApplyToAllFiles "Minden fájlra vonatkozzon">
+<!ENTITY XferCollision.Prompt "'&#37;s' nevu fájl már létezik, de más a tartalma. Mi történjen?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

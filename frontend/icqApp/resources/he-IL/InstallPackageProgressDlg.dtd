@@ -1,0 +1,17 @@
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "מוריד גירסה חדשה">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "האם אתה בטוח שברצונך לעצור את הורדת הגירסה החדשה?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"בביצוע">
+<!ENTITY InstallPackage.AlreadyExistWarning	"החבילה &#37;s כבר מותקנת. האם ברצונך להתקין מחדש?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ מופעל כרגע תחת &#37;s LSP. אם תבחר להמשיך, ICQ יסיר את התקנת &#37;s. האם ברצונך להמשיך?">
+<!ENTITY InstallPackage.DownloadingUpdates	"מוריד עדכונים...">
+<!ENTITY InstallPackage.DownloadToolBar		"מוריד סרגל כלים...">
+<!ENTITY InstallPackage.Completed			"ההתקנה הושלמה">
+<!ENTITY InstallPackage.RestartNeededMessage "כדי להחיל את השינויים, עליך להפעיל מחדש את ICQ. האם ברצונך להפעיל את ICQ מחדש כעת? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "מתקין החבילה זיהה שגיאה. פעולה זאת תבוטל.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

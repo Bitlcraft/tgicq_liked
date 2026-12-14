@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?boxely version="1.0"?>
+
+<!--
+******************************************************************************
+*
+*     File Name:    accListGadgetStyles.box
+*
+******************************************************************************
+*   C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+**********************************************************************
+*
+*      Copyright (c) 2004-2005 America Online, Inc.  All rights reserved.
+*      This software contains valuable confidential and proprietary
+*      information of America Online, Inc. and is subject to applicable
+*      licensing agreements.  Unauthorized reproduction, transmission or
+*      distribution of this file and its contents is a violation of
+*      applicable laws.
+*
+*            A M E R I C A   O N L I N E   C O N F I D E N T I A L
+*
+**********************************************************************
+-->
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+<!--
+********************************
+    accAolColumnStyle
+********************************    
+--> 
+<style 
+    id="accAolColumnStyle" 
+    accStyleFor="aolColumnStyle"
+    minWidth="40">
+    
+    <part name="name" flex="1" maxWidth="auto" margin="0 -1" hAlign="start" minWidth="5"
+            padding="2 10 0 5" fill="sysColor3dface" strokeCornerRadius="0" stroke="sysColorWindowText" strokeWidth="2" clip="0 1">
+        <attribute name="toggled" value="true" fill="url(#comboBoxGradientPressed)"/>
+        <state name="pressed">
+            <part name="label" margin="1 1 0 0" />
+        </state>
+        <state name="popped">
+            <part name="label" margin="1 1 0 0" />
+        </state>
+        <part name="label" hAlign="start" flex="1" minWidth="0" textColor="sysColorWindowText"/>
+    </part>
+    <part name="image" icon="">
+        <attribute name="sortIcon" value="ascending" icon="url(#bmp.sortArrowUp)"/>
+        <attribute name="sortIcon" value="descending" icon="url(#bmp.sortArrowDown)"/>
+    </part>
+
+    <part name="splitter" stroke="#C4CAD0" strokeWidth="1" clip="0 1" minWidth="2" margin="0 -1" padding="1" fillSlice="15" hAlign="center" opacity="100" layer="above">
+        <part name="icon" icon="url(#bmp.columnHeaderDiv)" width="2"/>
+        <attribute name="axis" value="y" hAlign="center" fill="url(#bmp.columnHeaderDiv)" fillSize="both" width="2"/>
+    </part>
+</style>
+
+<!--
+********************************
+    accAolListItemStyle
+********************************    
+-->  
+<style 
+    id="accAolListItemStyle" 
+    accStyleFor="aolListItem"
+    fill="sysColorWindow">
+    
+    <state name="selected" fill="sysColorItemHighlight"/>
+    <state name="focused" stroke="sysColorItemHighlightText" strokeWidth="2" strokeLayer="above" strokePattern="dotted"/>
+</style>
+
+<!--
+********************************
+    accAolTreeRowStyle
+********************************    
+-->  
+<style 
+    id="accAolTreeRowStyle" 
+    accStyleFor="aolTreeRow"    
+    strokeWidth="1" fill="sysColorWindow">
+    <attribute name="rowStroke" value="true" stroke="#DADADA" clipTop="1" clipLeft="1" clipRight="1" />
+    <state name="selected" fill="sysColorItemHighlight"/>
+    <state name="focused" stroke="sysColorItemHighlightText" strokeWidth="2" strokeLayer="above" strokePattern="dotted">
+        <attribute name="rowStroke" value="true" strokeLayer="above" strokeWidth="1" clipTop="0" top="1"/>
+    </state>
+</style>
+
+<!--
+********************************
+    accGroupRowStyle
+********************************    
+-->  
+<style 
+    id="accGroupRowStyle"
+    accStyleFor="aolGroupRowStyle"
+    marginBottom="2" marginTop="2" vAlign="center">
+    
+    <part name="twistyBox" vAlign="center" padding="0 0 4 0" >
+        <part name="twistyKnob"/>
+        <part name="aolTwistyBoxLabel" fontFamily="Tahoma" fontBold="true" fontSize="12" textColor="#0860A8"/>
+    </part>
+    
+    <state name="selected" fill="url(#brush.rowSelected)"/>
+    
+    <state name="focused" stroke="sysColorItemHighlightText" strokeWidth="2" strokeLayer="above" strokePattern="dotted">
+        <state name="selected" fill="url(#rowSelectGradient)" />
+    </state>
+</style>
+
+<!--
+********************************
+    accSpanSpacers
+********************************    
+-->  
+<style 
+    id="accSpanSpacers" 
+    accStyleFor="spanSpacers"
+    height="1" fill="sysColorButtonText">
+</style>
+
+<!--
+********************************
+    accAolSpanRowStyle
+********************************    
+-->  
+<style 
+    id="accAolSpanRowStyle"
+    accStyleFor="aolSpanRowStyle">
+    
+    <part name="span" vAlign="center" hAlign="center" flex="1" padding="0 20 0 20"  />
+    <part name="topLine" inherits="#spanLines"/>
+    <part name="spacer1" inherits="#spanSpacers"/>
+    <part name="spacer2" inherits="#spanSpacers" fill="none"/>
+    <part name="spacer3" inherits="#spanSpacers"/>
+    <part name="text" flex="1" textColor="sysColorButtonText" fontSize="11" width="auto" hAlign="center" marginTop="1" marginBottom="1" padding="3" crop="none" />
+    <part name="bottomLine" inherits="#spanLines"/>
+    <part name="spacer4" inherits="#spanSpacers"/>
+    <part name="spacer5" inherits="#spanSpacers" fill="none"/>
+    <part name="spacer6" inherits="#spanSpacers"/>
+</style>
+
+<!--
+********************************
+    accAolSubGroupStyle
+********************************    
+-->  
+<style 
+    id="accAolSubGroupStyle" 
+    accStyleFor="aolSubGroupStyle"
+    clip="0" fill="sysColorWindow" 
+    marginBottom="1" vAlign="center">
+    
+    <part name="twistyBox" vAlign="center" padding="2 0 4 4">
+        <part name="twistyKnob" inherits="#accSubGroupTwistyStyle"/>
+        <part name="aolTwistyBoxLabel" fontFamily="Tahoma" fontBold="true"  fontSize="11" textColor="sysColorWindowText">
+            <attribute name="itemSelected" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText"/>
+        </part>
+    </part>
+    <state name="selected" fill="sysColorItemHighlight"/>
+    <state name="focused" stroke="sysColorButtonText" strokeLayer="above" strokeWidth="3" strokePattern="solid">
+         <state name="selected" fill="sysColorItemHighlight" />
+    </state>
+</style>
+
+<!--
+********************************
+    accSuperGroupTwistyBoxLabel
+********************************
+-->  
+<style     
+    id="accSuperGroupTwistyBoxLabel" 
+    accStyleFor="superGroupTwistyBoxLabel"
+    fontFamily="Tahoma" fontBold="true" fontSize="15" 
+    textColor="sysColorWindowText" textShadowColor="black" 
+    textShadowOffsetX="0" textShadowOffsetY="1">
+    
+    <attribute name="itemSelected" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText"/>
+</style>
+
+<!--
+********************************
+    accAolSuperGroupStyle
+********************************    
+-->  
+<style 
+    id="accAolSuperGroupStyle" 
+    accStyleFor="aolSuperGroupStyle"
+    clip="0" fill="sysColorWindow" stroke="sysColorButtonText" strokeWidth="1" 
+    margin="0" fontBold="true" fontSize="15" textColor="sysColorWindowText">
+    
+    <part name="twistyBox" inherits="#superGroupTwistyBoxStyle">
+        <part name="twistyKnob" inherits="#accSuperGroupTwistyStyle"/>
+        <part name="aolTwistyBoxLabel" inherits="#accSuperGroupTwistyBoxLabel"/>
+    </part>
+    <state name="focused" stroke="sysColorButtonText" strokeLayer="above" strokeWidth="3" strokePattern="solid">
+         <state name="selected" fill="sysColorItemHighlight" />
+    </state>
+</style>
+
+<!--
+********************************
+    accSubGroupTwistyStyle
+********************************    
+-->  
+<style 
+    id="accSubGroupTwistyStyle" 
+    accStyleFor="subGroupTwistyStyle"
+    fill="OSTheme(treeview,twisty,closed)">
+    
+    <state name="toggled" fill="OSTheme(treeview,twisty,open)"/>
+</style>
+
+<!--
+********************************
+    accSuperGroupTwistyStyle
+********************************    
+-->  
+<style 
+    id="accSuperGroupTwistyStyle"     
+    accStyleFor="superGroupTwistyStyle"
+    fill="OSTheme(treeview,twisty,closed)">
+    
+    <state name="toggled" fill="OSTheme(treeview,twisty,open)"/>
+</style>
+
+<!--
+********************************
+    accAolCellStyle
+********************************    
+-->  
+<style 
+    id="accAolCellStyle" 
+    accStyleFor="aolCellStyle"
+    inherits="#accBaseText" 
+    padding="2 10 2 1" crop="right" 
+    fill="#00C3DDEE" textHighlight="url(#brush.searchHilight)"
+    maxWidth="auto" overflow="hidden">
+    
+    <state name="selected">
+       <state name="hovered" fill="#000000"/>
+    </state>
+    
+    <attribute name="hoverFill" value="true" fill="#C3DDEE" />
+    <attribute name="hoverSelectFill" value="true" fill="#C3DDEE" />
+    <attribute name="itemSelected" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText"/>
+</style>
+
+<!--
+********************************
+    accAolTreeStyle
+********************************    
+-->
+<style 
+    id="accAolTreeStyle" 
+    accStyleFor="aolTreeStyle"
+    fill="sysColorWindow" padding="0" maxHeight="auto">
+</style>
+
+<!--
+********************************
+    accAolListBoxStyle
+********************************    
+-->
+<style 
+    id="accAolListBoxStyle" 
+    accStyleFor="aolListBoxStyle"
+    fill="sysColorWindow">
+</style>
+
+<!--
+********************************
+    accTextCellStyle
+********************************    
+-->  
+<style 
+    id="accTextCellStyle"
+    accStyleFor="aolTextCellStyle"
+    orient="vertical" overflow="hidden" 
+    maxWidth="auto" flex="1">
+    
+    <part name="container" vAlign="center" flex="1"/>
+    
+    <part 
+        name="aolTextCell_label" inherits="#baseText"
+        padding="1" crop="right" maxWidth="auto" 
+        flex="1" textColor="sysColorWindowText" 
+        fontSize="11px" textHighlight="url(#brush.searchHilight)">
+        
+        <attribute name="itemSelected" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText"/>
+    </part>
+</style>
+
+<!--
+********************************
+    accAolTreeCell
+********************************    
+-->  
+<style 
+    id="accAolTreeCell" 
+    accStyleFor="aolTreeCellStyle"
+    vAlign="center" padding="0 0 0 10"
+    marginTop="2" marginBottom="3" 
+    flex="1" top="0" bottom="0">
+    
+    <part name="labelBox" vAlign="center" flex="1" maxWidth="auto" overflow="hidden"/>
+    <part name="twistyKnob" marginRight="4"/>
+    <part name="icon" marginRight="4" maxWidth="auto"/>
+    <part name="selectedIcon" marginRight="4"/>
+    <part name="checkbutton" padding="0 0 0 0" margin="0 0 0 0" minHeight="0"/>
+    
+    <part name="aolTreeCell_label" textColor="sysColorWindowText" padding="0 0" fontBold="none" fontSize="11px" flex="1" maxWidth="auto" crop="right">
+        <attribute name="itemSelected" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText"/>
+    </part>
+</style>
+
+<!--
+********************************
+    accAolTwistyStyle
+********************************    
+-->
+<style 
+    id="accAolTwistyStyle" 
+    accStyleFor="aolTwistyStyle"
+    marginRight="4" width="10" height="10" 
+    top="middle" fill="OSTheme(treeview,twisty,closed)">
+    
+    <state name="toggled" fill="OSTheme(treeview,twisty,open)"/>
+    
+    <attribute name="small" value="true" fill="OSTheme(treeview,twisty,closed)">
+        <state name="toggled" fill="OSTheme(treeview,twisty,open)"/>
+    </attribute>
+</style>
+
+<!--
+********************************
+    accAolTwistyBoxStyle
+********************************    
+-->
+<style 
+    id="accAolTwistyBoxStyle"
+    accStyleFor="aolTwistyBoxStyle"
+    orient="vertical" vAlign="center" margin="0">
+    
+    <part name="labelBox" vAlign="center" padding="0" hSpace="5"/>
+    
+    <part name="aolTwistyBoxLabel" padding="0" margin="0">
+         <attribute name="itemSelected" value="true" fill="sysColorItemHighlight" textColor="sysColorItemHighlightText"/>
+    </part>
+    <state name="selected" fill="sysColorItemHighlight" />
+</style>
+   
+</library>

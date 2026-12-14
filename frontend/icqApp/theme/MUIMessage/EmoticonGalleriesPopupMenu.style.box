@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: EmoticonGalleriesPopupMenu.style.box -->
+<?import href="box://icqApp/theme/MUIToolkit/mainBaseStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/tabGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<bitmap id="image.emoticons.removeGallery" src="../images/Common/IcqOverWriteElem/delete-icon.png" />
+	<bitmap id="image.emoticons.customGallery" src="../IMAGES/Common/IcqIcons/SpecificIcons/Emoticons/add-to-custom.png"/>
+	<bitmap id="image.emoticons.downloadGallery" src="../IMAGES/Common/IcqIcons/SpecificIcons/Emoticons/download-gallery.png"/>
+	
+  	<style tag="icqGalleryMenuItem" id="icqGalleryMenuItemStyle" fill="none" vAlign="center">
+        <part name="leftGutter" width="auto" vAlign="center" hAlign="center"/>
+		<part name="mainIcon" paddingLeft="2" paddingRight="4"/>
+		<part name="radio" width="9" height="9" margin="9 4 8 4">
+            <attribute name="toggled" value="true" fill="#1C6166" mask="url(#mask.Icqmenuradio.on)">
+                <attribute name="current" value="true" fill="#1C6166" mask="url(#mask.Icqmenuradio.on)">
+                    <state name="disabled" fill="#1C6166" mask="url(#mask.Icqmenuradio.on)"/>
+                </attribute>
+            </attribute>
+            <attribute name="current" value="true"/>
+		    <attribute name="current" value="false">
+				<state name="hovered" value="true" />
+			</attribute>        	
+        </part>
+        <part name="menuLabel" inherits="#controlTextNoFocus" fontSize="10" hAlign="start" flex="1" crop="right" overflow="hidden" maxWidth="350" marginLeft="7">
+            <attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver" >
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+            <attribute name="current" value="true"/>
+		    <attribute name="current" value="false">
+				<state name="hovered" value="true" />
+			</attribute>        	
+        </part>
+        <part name="acceleratorText" inherits="#controlTextNoFocus" fontSize="10">
+            <attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+            <attribute name="current" value="true"/>
+		    <attribute name="current" value="false">
+				<state name="hovered" value="true" />
+			</attribute>        	
+            
+        </part>
+        
+        <part name="idRemoveGallery" opacity="0%" padding="2 3 0 30" >		
+            <attribute name="current" value="true" opacity="100%"/>
+            <attribute name="current" value="false">
+				<state name="hovered" value="true" opacity="100%"/>
+			</attribute>        	
+        </part>
+
+        <attribute name="current" value="true" fill="url(#menuGradient)" />
+        <attribute name="current" value="false">
+			<state name="hovered" value="true" fill="url(#menuGradient)" />
+        </attribute>
+
+    </style>
+
+	<style tag="icqCheckMenuIconItem" id="icqCheckMenuIconItemStyle" inherits="#aolMenuItem">
+		<part name="leftGutter" width="auto" vAlign="center" hAlign="center" />
+		<part name="mainIcon" marginLeft="4" marginRight="11"/>
+		<part name="checkmark" width="7" height="6">
+			<attribute name="toggled" value="true" fill="#1C6166" mask="url(#mask.aolmenucheckmark.on)">
+				<attribute name="current" value="true" fill="#1C6166" mask="url(#mask.aolmenucheckmark.on)">
+					<state name="disabled" fill="#1C6166" mask="url(#mask.aolmenucheckmark.on)"/>
+				</attribute>
+			</attribute>
+		</part>
+		<part name="menuLabel" inherits="#controlTextNoFocus" fontSize="10" hAlign="start" flex="1" crop="right" overflow="hidden" maxWidth="350">
+			<attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver" >
+				<state name="disabled" textColor="#6a6a6a"/>
+			</attribute>
+		</part>
+		<part name="acceleratorText" inherits="#controlTextNoFocus" fontSize="10">
+			<attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver">
+				<state name="disabled" textColor="#6a6a6a"/>
+			</attribute>
+		</part>
+		<attribute name="current" value="true" fill="url(#menuGradient)"/>
+	</style>
+
+
+	<style id="icqEmoticonGalleriesPopupMenu" tag="icqEmoticonGalleriesPopupMenu">
+		<part name="idShowCustomEmoticons">
+			<part name="leftGutter" marginLeft="1"/>
+			<part name="mainIcon" vAlign="center" marginTop="5" marginBottom="5"/>
+			<part name="menuLabel"/>
+			<part name="acceleratorText"/>
+		</part>
+		<part name="idDownloadEmoticons">
+		</part>
+	</style>
+	   
+</library>

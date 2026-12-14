@@ -1,0 +1,7 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Delete Contact">
+<!ENTITY DeleteUserDlg.Message "Are you sure you want to delete &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Move &#37;s to your ignore list">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "M">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Move to your ignore list (Alt+M)">
+

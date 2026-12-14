@@ -1,0 +1,22 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "ICQ-opgradering er tilgængelig">
+<!ENTITY UpgradeController.DownloadingUpgrade "Downloader ICQ-opgradering...">
+<!ENTITY UpgradeController.UpgradeAvailable "Der er en ny version af ICQ tilgængelig. Ønsker du at installere den nu?">
+<!ENTITY UpgradeController.DownloadStarted "Den nye version af ICQ er ved at blive downloadet. Klik her for at se download-forløbet.">
+<!ENTITY UpgradeController.DownloadFinished "Den nye version af ICQ er downloadet. Klik her for at lukke ICQ og installere den nu.">
+<!ENTITY UpgradeController.DownloadFailed "Download af den nye version af ICQ mislykkedes.">
+<!ENTITY UpgradeController.ClosingICQ "Lukker ICQ...">
+<!ENTITY UpgradeController.InstallationPrompt "Den nye version af ICQ er downloadet. Ønsker du at lukke ICQ og installere den nu?">
+<!ENTITY UpgradeController.InstallationFailed "Installation af den nye version af ICQ mislykkedes.">
+
+<!ENTITY UpdateController.MessageTitle "ICQ-opdatering">
+<!ENTITY UpdateController.DownloadingFiles "Downloader ICQ-opdateringer...">
+<!ENTITY UpdateController.DownloadFinished "ICQ-opdateringer er downloadet.">
+<!ENTITY UpdateController.DownloadFailed "Det mislykkedes at downloade ICQ-opdateringer.">
+<!ENTITY UpdateController.VersionUpdated "ICQ er opdateret.">
+<!ENTITY UpdateController.InstallationPrompt "En opdatering til ICQ er downloadet. Klik her for at lukke ICQ og installere den nu.">
+<!ENTITY UpdateController.ClosingICQ "Lukker ICQ...">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

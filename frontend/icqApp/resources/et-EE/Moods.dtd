@@ -1,0 +1,28 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Kirjutage oma märkus&lt;/div&gt; ">
+<!ENTITY MoodEditDlg.BodyTooLong "Teie märkuse tekst on liiga pikk.">
+<!ENTITY MoodEditDlg.UnknownError "Sisemine viga.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Kl?psake &#34;&#37;s&#34; redigeerimise jätkamiseks &#10;v?i &#34;&#37;s&#34; oma muutustest loobumiseks.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Kas olete kindel, et soovite käesoleva personaaloleku eemaldada?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Loo kõigile nähtav personaalolek!&lt;br&gt; Valige ikoon, mis kõige paremini kirjeldab teie meeleolu&lt;br&gt;ja/või sisestage märkus, mida te soovite, et kõik näeksid">
+<!ENTITY MoodEditDlg.title "Personaaloleku haldur">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Valige oleku ikoon">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "ICQ standartne ikoon">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ Standard">
+<!ENTITY Moods.EmptyMoodMenuItem "Märkus puudub">
+<!ENTITY Moods.EmptyMoodButtonTitle "Kirjuta sõnum...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Lae alla lisaikoonid...">
+<!ENTITY MoodsGallery.LSPTitle "&#37;s-i meeleolud">
+<!ENTITY MoodsGallery.SponsoredTitle "Sponsoriks on &#37;s ">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

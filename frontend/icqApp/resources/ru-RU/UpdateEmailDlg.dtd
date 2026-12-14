@@ -1,0 +1,22 @@
+﻿<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Редактировать e-Mail">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Изменить &#37;s на:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Ввести адрес электронной почты:">
+<!ENTITY UpdateEmailDlg.EmailLabel "e-Mail:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Вы не можете дважды ввести один и тот адрес электронной почты">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Идет обработка...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "ОК">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "ОК">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "Т">
+
+<!ENTITY UpdateEmailDlg.Cancel "Отмена">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Отмена">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "С">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

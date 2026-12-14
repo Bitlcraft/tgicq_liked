@@ -1,0 +1,178 @@
+<!-- ICQ6 Main Dialog Login Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MainDlgPanelLogin.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlgPanelLogin.style.box"?>
+<?import href="box://icqApp/content/MUICore/MainDlgPanelOwner.box"?>
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		States button with drop down gadget
+	****************************************************************************  -->
+    <gadget id="icqConnectStateComboLogin" type="control" name="Connect State gadget">
+        <attributes cursorMode="wrap" blockEvents="true" popup="_child" accRole="buttonMenu" selectableMode="item" icon="" />
+        <parts>			
+			  <box:hbox id="middleBox">
+				<box:hbox id="middleBoxContainer">
+					<box:icqUserStatus id="userStatus" hideName="true"/>
+				</box:hbox>
+	            <box:image id="dropmark" ornament="true"/>
+	            <box:box id="preLightLayer" inherits="focused,defaultButton" ornament="true"/>
+	           	<box:icqChangeStatusPopupMenu id="statusPopup"/>
+			</box:hbox>
+			
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" keyCode="SPACE" action="toolkit:Pop"/>
+            <reaction event="keyUp" keyCode="DOWN" action="toolkit:Pop"/>
+        </behavior>
+    </gadget>   
+    
+	<!-- ****************************************************************************
+		Gadget used for showing an owner row in the list control
+	****************************************************************************  -->    
+    <gadget id="icqOwnerItem" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+        <attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true" wantEnter="true"/>
+        <parts>
+            <box:box id="leftGutter">
+                <box:image id="icon" inherits="src=icon"/>
+            </box:box>
+            <box:text id="idNickName"  inherits="plaintext,$fontFamily=fontFamily,accelChar=accessKey" overflow="hidden">
+				<box:binding elementSource="_gadget" targetProperty="value" path="nickName" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="$fontBold" path="boldNick" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideNick" method="oneWay" />
+            </box:text>
+			<box:box id="idSeperator"/>
+			<box:text id="idScreenName" inherits="plaintext,$fontFamily=fontFamily,accelChar=accessKey" overflow="hidden">
+				<box:binding elementSource="_gadget" targetProperty="value" path="screenName" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideScreenName" method="oneWay" />
+            </box:text>           
+			<box:box id="idSeperator"/>                             
+              <box:text id="idEmail"  inherits="plaintext,$fontFamily=fontFamily,accelChar=accessKey" overflow="hidden">
+				<box:binding elementSource="_gadget" targetProperty="value" path="email" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideMail" method="oneWay" />
+            </box:text>   
+            <box:aolImageButton id="idRemoveAccount" toolTip="&loginDlg.removeAccount_toolTip;" icon="#image.Login.removeAccount" on:command="gadget:OnRemoveAccount();">
+				<box:binding elementSource="_gadget" targetProperty="value" path="value" method="bothWay" />
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideRemove" method="oneWay" />
+				<behavior>
+					<reaction event="keyPress" keyCode="DELETE" action="gadget:OnRemoveAccount();" />
+				</behavior>				
+            </box:aolImageButton>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem">
+			<reaction event="keyPress" keyCode="DELETE" action="gadget:OnRemoveAccount();" />
+			<!-- Enter key must be handled within keyDown and not keyPress -->
+			<reaction event="keyDown" keyCode="ENTER" action="gadget:OnSelectOwner();" />
+        </behavior>
+    </gadget>
+    
+	
+	<gadget id="icqLoginButton" type="control" >
+        <attributes accRole="pushButton" hideLabel="false" hideIcon="false"  hideContentArea="false"/>
+        <parts>
+	       <box:image id="iconCenter"/>
+           <box:text id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText,$width=width"  ornament="true"/>
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+		</parts>
+		 <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+  </gadget>
+	
+	<gadget id="icqCheckButton" type="control">
+        <attributes toggleMode="two" axis="x" accRole="checkButton" autoHighlight="default" hideLabel="false" hideContentArea="false"/>
+        <parts>
+       		<box:hbox s:flex="1">
+	            <box:checkmark id="checkmark"/>
+	            <box:aolLabel id="label" s:flex="1" inherits="value=label,icon,collapsed=hideLabel,accelChar=accessKey" s:crop="right" s:width="95" s:maxWidth="auto"/>
+	            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+	                <box:content/>
+	            </box:hbox>
+			</box:hbox>
+
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#checkbutton"/>
+    </gadget>
+	
+    <gadget id="icqTextButton" type="control">
+        <attributes accRole="pushButton"/>
+        <parts>
+            <box:aolLabel id="text" inherits="value=label,disabled,$fontBold=fontBold,$fontSize=fontSize,$fontFamily=fontFamily,$textColor=textColor,$overflow=overflow,plainText">
+                <box:binding elementSource="_gadget" targetProperty="$flex" path="$flex"/>
+                <box:binding elementSource="_gadget" targetProperty="$crop" path="$crop"/>
+            </box:aolLabel>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+	
+   	<!-- ****************************************************************************
+		Full login gadget
+	****************************************************************************  -->
+	<gadget id="icqLoginPanel" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" focusMode="ignore" marginLeft="20" />
+		<parts>		
+		<box:mainDlgBox top_collpased="true" style="mainDlgBoxLogin"  bottom_collpased="true" loginBottom_collapsed="false">
+			<box:vbox id="mainGadgetHBox" s:flex="1">
+				<box:icqSeparator id="icqSeparator" col_left="false" col_right="false"/>
+				<box:vbox id="container" s:flex="1" s:maxWidth="auto">
+	                <box:binding elementSource="_gadget" targetProperty="$marginLeft" path="marginLeft"/>
+					<box:vbox> 
+						<box:icqFlashPlayerTransparent id="idLoginFlash" focusMode="ignore" />
+					</box:vbox>						
+					<box:vbox id="mainInputArea" name="Main input group">	
+						<box:vbox id="mainInputVbox" s:flex="1" s:maxWidth="auto" >
+							<box:vbox id="accountArea">
+								<box:aolLabel id="accountLabel" value="&loginDlg.accountLabel;" name="ICQ Account label" style="sGlbMaxWidth_120"/>
+								<box:icqSearchInput id="screenName" tabIndex="1" icon="" s:minWidth="112" maxlength="40" listHeight="200" />
+								<box:aolTextButton id="newAccount" tabIndex="9" label="&loginDlg.newAccount;" tooltip="&loginDlg.newAccount_toolTip;"/>
+              				</box:vbox>
+              				<box:vbox id="passwordArea">
+                				<box:aolLabel id="passwordLabel" value="&loginDlg.passwordLabel;" name="ICQ Password label" focusMode="ignore" style="sGlbMaxWidth_120" />
+                				<box:aolPasswordInput id="passwordInput" tabIndex="2" />
+                				<box:aolTextButton id="retrievePassword" tabIndex="10" label="&loginDlg.retrievePassword;" tooltip="&loginDlg.retrievePassword_toolTip;" style="aolTextButtonLogin"/>
+							</box:vbox>
+							<box:vbox id="checkArea" >
+								<box:icqCheckButton id="savePassword" tabIndex="3" name="save password" label="&loginDlg.savePassword;" tooltip="&loginDlg.savePassword_toolTip;" accessKey="&loginDlg.savePassword_accessKey;" style="sGlbLabel11Black" />
+								<box:icqCheckButton id="autoLogin" tabIndex="4" name="auto login" label="&loginDlg.autoLogin;" tooltip="&loginDlg.autoLogin;" accessKey="&loginDlg.autoLogin_accessKey;" style="sGlbLabel11Black" />
+								<box:icqCheckButton id="guest" tabIndex="5" name="guest" label="&loginDlg.guest;" tooltip="&loginDlg.guest_toolTip;" accessKey="&loginDlg.guest_accessKey;" style="sGlbLabel11Black" disabled="true" />
+								<box:icqCheckButton s:margin="0" id="runOnStartup" tabIndex="6" name="Start ICQ on startup" label="&loginDlg.startICQ;" tooltip="&loginDlg.startICQ_toolTip;" accessKey="&loginDlg.startICQ_accessKey;" style="sGlbLabel11Black" />
+							</box:vbox>
+							<box:hbox s:flex="1" s:hAlign="left">
+								<box:icqSeparator col_left="false" col_right="false" s:paddingTop="12" />
+							</box:hbox>	
+							<box:vbox id="connectAsArea">
+								<box:hbox>
+									<box:icqConnectStateComboLogin id="loginState" tabIndex="7" name="connect states combo" tooltip="&loginDlg.loginStatus_toolTip;"/>
+									<box:icqLoginButton id="loginButton" tabIndex="8" name="connect as" label="&loginDlg.connectAs;" tooltip="&loginDlg.connectAs_toolTip;" defaultButton="true" fontBold="true" />
+								</box:hbox>
+							</box:vbox>							
+							<box:hbox id="loginArea" hidden="true">
+								<box:aolLabel id="connectionStatus" name="connection status" value="generated from code" />
+							</box:hbox>								
+						</box:vbox>											
+					</box:vbox>
+				</box:vbox>				
+			</box:vbox>					
+		</box:mainDlgBox>					
+		</parts>
+		<behavior>
+			<reaction event="keyPress" keyCode="ENTER" action="gadget:OnLogin();" />
+			<reaction event="presented" action="gadget:OnPresented();" />
+			<reaction event="layout" action="gadget:OnLayout();" />
+		</behavior>
+	</gadget>
+    
+</library>

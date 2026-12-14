@@ -1,0 +1,52 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "INTRODUCEŢI">
+<!ENTITY InstallPackageOptionsDlg.title				"Instalare pachet ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Ce doriţi să instalaţi împreună cu pachetul &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Setează &#37;s drept căutare implicită.">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Setează &#37;s drept pagina de start implicită.">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Instalează bara de instrumente &#37;s">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Noua versiune este în curs de descărcare">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Sunteţi sigur că doriţi să opriţi descărcarea noii versiuni?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"În curs">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Pachetul &#37;s este deja instalat. Doriţi să reinstalaţi?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ rulează în prezent cu pachetul &#37;s. Dacă alegeţi să continuaţi, ICQ va dezinstala &#37;s. Doriţi să continuaţi?">
+<!ENTITY InstallPackage.DownloadingUpdates	"În curs de descărcare a actualizărilor...">
+<!ENTITY InstallPackage.DownloadToolBar		"În curs de descărcare a barei de instrumente...">
+<!ENTITY InstallPackage.Completed			"Instalare finalizată">
+<!ENTITY InstallPackage.RestartNeededMessage "Pentru a aplica modificările, va trebui să reporniţi ICQ. Doriţi să ca ICQ să repornească acum? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Aplicaţia de instalare a pachetelor a detectat o eroare. Operaţia va fi anulată.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Şterge pachetul">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Sunteţi sigur că doriţi să ştergeţi pachetul &#37;s?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Elimină">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Restabilire">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Această acţiune va duce la ştergerea pachetului">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Pachetul va fi şters la repornirea ICQ">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Repornire">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Sunteţi sigur că doriţi ca ICQ să repornească acum? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"Acest pachet cuprinde ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Completări existente">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Toate modificările pe care le-aţi făcut vor fi aplicate după repornirea ICQ.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Faţetă">
+<!ENTITY PackageDescription.Sound		"Sunet">
+<!ENTITY PackageDescription.Language	"Limba">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Emoticonuri">
+<!ENTITY PackageDescription.Tzers		"Tzer">
+<!ENTITY PackageDescription.Dictionary	"Dicţionar">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

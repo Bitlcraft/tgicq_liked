@@ -1,0 +1,51 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"ברירת מחדל">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"כל הצלילים">
+  <!ENTITY SoundMode.All_accessKey						"צ">
+<!ENTITY SoundMode.Standard					"רגיל">
+  <!ENTITY SoundMode.Standard_accessKey					"ר">
+<!ENTITY SoundMode.Silent					"שקט">
+  <!ENTITY SoundMode.Silent_accessKey					"ש">
+<!ENTITY SoundMode.Custom					"מותאם אישית">
+  <!ENTITY SoundMode.Custom_accessKey					"מ">
+<!ENTITY SoundMode.None						"ללא">
+<!ENTITY SoundMode.None_accessKey						"ל">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"דיווח על התחברות">
+<!ENTITY SoundAlias.ContactSignOut			"דיווח על התנתקות">
+<!ENTITY SoundAlias.ContactAdded			"מוסיף איש קשר">
+<!ENTITY SoundAlias.AddedByContact			"הפרטים שלך התווספו">
+<!ENTITY SoundAlias.IncomingIM				"מקבל הודעה">
+<!ENTITY SoundAlias.IncomingSMS				"מקבל הודעת SMS">
+<!ENTITY SoundAlias.IncomingChat			"הזמנה לצ'אט">
+<!ENTITY SoundAlias.IncomingTzer			"מקבל tZer">
+<!ENTITY SoundAlias.IncomingXtra			"הזמנה ל-Xtra">
+<!ENTITY SoundAlias.IncomingFile			"מקבל קובץ">
+<!ENTITY SoundAlias.IncomingMail			"מקבל הודעה">
+<!ENTITY SoundAlias.IncomingAlert			"מקבל התראות מידע">
+<!ENTITY SoundAlias.OutgoingIM				"שולח הודעה">
+<!ENTITY SoundAlias.TypingIM				"מקליד">
+<!ENTITY SoundAlias.OutgoingSMS				"שולח הודעת SMS">
+<!ENTITY SoundAlias.FileTransferDone		"העברת הקבצים הושלמה">
+<!ENTITY SoundAlias.FileTransferFailed		"העברת הקבצים נכשלה">
+<!ENTITY SoundAlias.UserSignIn				"נכנס">
+<!ENTITY SoundAlias.UserSignOut				"מתנתק">
+<!ENTITY SoundAlias.IncomingCall			"שיחת טלפון">
+<!ENTITY SoundAlias.DigitsPressed			"לוח חיוג">
+<!ENTITY SoundAlias.CallRinging				"מתקשר...">
+<!ENTITY SoundAlias.CallBusy				"תפוס">
+<!ENTITY SoundAlias.CallWaiting				"שיחה ממתינה">
+<!ENTITY SoundAlias.CallOnHold				"שיחה מושהית">
+<!ENTITY SoundAlias.CallHangup				"השיחה הסתיימה">
+<!ENTITY SoundAlias.CallError				"שגיאה בשיחה">
+<!ENTITY SoundAlias.System					"שגיאה כללית">
+<!ENTITY SoundAlias.BirthdayReminder		"תזכורת יום הולדת">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"לחיצה על לחצן חיוג">
+<!ENTITY SoundAlias.CallConnected			"השיחה מקושרת">
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

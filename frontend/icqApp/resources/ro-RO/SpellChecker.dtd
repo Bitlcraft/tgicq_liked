@@ -1,0 +1,17 @@
+﻿<!ENTITY SpellCheckerLang.EnglishUS		"Engleză (SUA)">
+<!ENTITY SpellCheckerLang.EnglishUK		"Engleză (Regatul Unit)">
+<!ENTITY SpellCheckerLang.French		"Franceză">
+<!ENTITY SpellCheckerLang.German		"Germană">
+<!ENTITY SpellCheckerLang.Spanish		"Spaniolă">
+<!ENTITY SpellCheckerLang.Italian		"Italiană">
+<!ENTITY SpellCheckerLang.Danish		"Daneză">
+<!ENTITY SpellCheckerLang.Dutch			"Olandeză">
+<!ENTITY SpellCheckerLang.Finnish		"Finlandeză">
+<!ENTITY SpellCheckerLang.Norwegian		"Norvegiană">
+<!ENTITY SpellCheckerLang.Portuguese	"Portugheză">
+<!ENTITY SpellCheckerLang.PortugueseBr	"Portugheză (Brazilia)">
+<!ENTITY SpellCheckerLang.Swedish		"Suedeză">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellChecker.dtd">
+%englishFallbackDTD;

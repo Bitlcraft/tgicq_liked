@@ -1,0 +1,9 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Az ablak bezárásával bontod az aktuális hívást. Biztosan folytatni szeretnéd?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Csoport (Alt+C)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "C">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,13 @@
+﻿<!ENTITY CLSuggest.SearchICQFor "Søg i ICQ efter &#37;s">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Ring til &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Send SMS til &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Søg på internettet efter &#37;s">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Historik">
+<!ENTITY CLSuggest.ClearHistory "Slet historik">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz-tjenester, spil, kærlighed, venskab, mobil m.m.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

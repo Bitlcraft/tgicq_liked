@@ -1,0 +1,18 @@
+﻿<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Transferul istoricului de mesaje">
+<!ENTITY HistoryMigrationDlg.Header						"Aveţi un istoric din versiunile anterioare. Faceţi clic pe start pentru a transfera istoricul la noua versiune de ICQ:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Nume: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Contact: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Timp rămas: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Luna: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* S-ar putea să dureze câteva minute">
+<!ENTITY HistoryMigrationDlg.Start						"Start">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Nu mai solicita aceasta">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"Au fost transferate &#37;d contacte.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"Au fost transferate &#37;d contacte. Unele fişiere nu au putut fi transferate">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Sunteţi sigur că doriţi să ieşiţi?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Nu veţi putea continua transferul istoricului mai târziu. Sunteţi sigur că doriţi să ieşiţi?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Tili:">
+<!ENTITY loginDlg.passwordLabel "Salasana:">
+
+<!ENTITY loginDlg.savePassword "Tallenna salasanani">
+<!ENTITY loginDlg.savePassword_toolTip "Muista salasanani seuraavalla kerralla, kun ICQ käynnistyy">
+<!ENTITY loginDlg.savePassword_accessKey "M">
+<!ENTITY loginDlg.autoLogin "Automaattinen kirjautuminen sisään">
+<!ENTITY loginDlg.autoLogin_toolTip "Automaattinen kirjautuminen sisään seuraavalla kerralla, kun ICQ käynnistyy">
+<!ENTITY loginDlg.autoLogin_accessKey "A">
+<!ENTITY loginDlg.guest "Älä muista minua">
+<!ENTITY loginDlg.guest_toolTip "En muista tietojani tai historiaa">
+<!ENTITY loginDlg.guest_accessKey "E">
+<!ENTITY loginDlg.startICQ "Avaa käynnistettäessä">
+<!ENTITY loginDlg.startICQ_toolTip "Avaa ICQ, kun käynnistän Windowsin">
+<!ENTITY loginDlg.startICQ_accessKey "V">
+<!ENTITY loginDlg.connectAs "Kirjaudu sisään">
+<!ENTITY loginDlg.connectAs_toolTip "Kirjaudu sisään ICQ:hun">
+<!ENTITY loginDlg.connectAs_accessKey "s">
+<!ENTITY loginDlg.cancel "Peruuta">
+<!ENTITY loginDlg.cancel_toolTip "Peruuta">
+<!ENTITY loginDlg.cancel_accessKey "P">
+
+<!ENTITY loginDlg.newAccount "Luo uusi tili">
+<!ENTITY loginDlg.newAccount_toolTip "Jos sinulla ei ole ICQ-tiliä, napsauta tästä rekisteröityäksesi.">
+<!ENTITY loginDlg.removeAccount_toolTip "Poista tili">
+<!ENTITY loginDlg.retrievePassword "Unohdin salasanani">
+<!ENTITY loginDlg.retrievePassword_toolTip "Napsauta tästä, jos unohdit tilisi tiedot tai salasanan.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s poistettiin onnistuneesti tietokoneeltasi">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Valitse ICQ-tili">
+<!ENTITY loginDlg.password_toolTip "Kirjoita ICQ-salasanasi">
+<!ENTITY loginDlg.loginStatus_toolTip "Valitse tila">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Uusi versio on saatavissa. Sinun täytyy asentaa se, jotta voit kirjautua sisään ICQ:hun. Haluatko asentaa sen nyt?">
+<!ENTITY LoginDlgError.EmptyPassword		"Kirjoita salasana.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Valitse tai kirjoita tili.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Valitse tai kirjoita oikea tili.">
+<!ENTITY LoginDlgError.InvalidPassword		"Tilisi tai salasanasi tiedot ovat väärin.">
+<!ENTITY LoginDlgError.SignInFailed			"Oho, jokin meni pieleen. Yritä kirjautua sisään uudelleen.">
+
+<!ENTITY ConnectionStatus.Connecting		"Yhdistetään...">
+<!ENTITY ConnectionStatus.Challenging		"Yhdistetään...">
+<!ENTITY ConnectionStatus.Discovering		"Yhdistetään...">
+<!ENTITY ConnectionStatus.Validating		"Vahvistetaan...">
+<!ENTITY ConnectionStatus.Transferring		"Käynnistetään...">
+<!ENTITY ConnectionStatus.Negotiating		"Käynnistetään...">
+<!ENTITY ConnectionStatus.Starting			"Käynnistetään...">
+<!ENTITY ConnectionStatus.Online			"Ladataan kontakteja...">
+<!ENTITY ConnectionStatus.Disconnected		"Yhteys katkesi">
+<!ENTITY ConnectionStatus.Standby			"Valmiustila">
+<!ENTITY ConnectionStatus.Waiting			"Odottaa...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Yhdistetään uudelleen &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Yhdistetään uudelleen &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Päivitetään tiedot &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

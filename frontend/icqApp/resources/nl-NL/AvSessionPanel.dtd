@@ -1,0 +1,57 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Iemand bellen (Alt+B)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "b">
+<!ENTITY AvSessionPanel.Redial_tooltip "Opnieuw bellen (Alt+O)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Een oproep in wacht zetten (Alt+W)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Een oproep uit wacht nemen (Alt+U)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Ophangen (Alt+H)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "h">
+<!ENTITY AvSessionPanel.Accept_tooltip "Oproep beantwoorden (Alt+A)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Oproep weigeren (Alt+W)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Naar een wachtende oproep schakelen (Alt+S)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Oproep annuleren (Alt+N)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Microfoon uitschakelen (Alt+M)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "M">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Luidsprekers uitschakelen (Alt+L)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "L">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Microfoon inschakelen (Alt+I)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Luidsprekers inschakelen (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Volume regelen (Alt+V)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "V">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Videocamera is niet aangesloten of werkt niet goed">
+
+<!ENTITY AvSessionPanel.Record "Opnemen">
+<!ENTITY AvSessionPanel.MuteMic "Geluid uitschakelen">
+<!ENTITY AvSessionPanel.MuteSpeaker "Geluid uitschakelen">
+
+<!ENTITY AvSessionPanel.CallInitiated "Belt...">
+<!ENTITY AvSessionPanel.CallReceived "Inkomend gesprek">
+<!ENTITY AvSessionPanel.CallWaiting "Wachtende oproep">
+<!ENTITY AvSessionPanel.CallConnecting "Verbinding wordt gemaakt...">
+<!ENTITY AvSessionPanel.CallRejected "Oproep geweigerd">
+<!ENTITY AvSessionPanel.CallCanceled "Oproep geannuleerd">
+<!ENTITY AvSessionPanel.CallTimeout "Oproep niet beantwoord">
+<!ENTITY AvSessionPanel.CallBusy "Gebruiker is bezig">
+<!ENTITY AvSessionPanel.CallMissed "Oproep gemist">
+<!ENTITY AvSessionPanel.CallFailed "Oproep mislukt">
+<!ENTITY AvSessionPanel.CallConnected "Verbonden">
+<!ENTITY AvSessionPanel.CallDisconnected "Oproep beëindigd">
+<!ENTITY AvSessionPanel.CallPaused "Oproep in wacht">
+
+<!ENTITY AvSessionPanel.CallDuration "In gesprek met: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s wacht al lang Wilt u deze oproep beëindigen?">
+<!ENTITY AvSessionPanel.VideoDevices "Camera selecteren">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Profiel bekijken">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "v">
+<!ENTITY AvSessionPartyMenu.Mute "Geluid uitschakelen">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "G">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Frame opnemen">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Video-instellingen">
+<!ENTITY AvSessionPartyMenu.FullScreen "Volledig scherm">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

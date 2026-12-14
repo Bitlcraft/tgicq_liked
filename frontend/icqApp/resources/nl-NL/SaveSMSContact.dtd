@@ -1,0 +1,12 @@
+﻿<!ENTITY SaveSMSContactDlg.windowTitle "SMS-contact opslaan">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Wilt u deze gebruiker in uw lijst van contactpersonen bewaren?">
+<!ENTITY SaveSMSContact.Nickname "Naam:">
+<!ENTITY SaveSMSContact.Group "Groep:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Nooit vragen om SMS-contacten op te slaan">
+<!ENTITY SaveSMSContact.Yes "Ja">
+<!ENTITY SaveSMSContact.No "Nee">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

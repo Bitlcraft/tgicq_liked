@@ -1,0 +1,68 @@
+<!-- ICQ6 User Search Dialog gadgets box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/InstallPackages.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/listGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/behaviors.box"?>
+<?import href="box://icqApp/theme/MUICore/UnInstallPackagesDlg.style.box"?>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	
+	<gadget id="icqPackagePropertiesRow"> 
+			<attributes />	
+		<parts>
+			<box:vbox id="PackageRow">
+				<box:hbox id="PackageRowImageNameBox">
+						<box:aolImageButton id="icon" icon="#image.SearchUsers.userInfo" inherits="tooltip=vInfoTooltip"/> 
+						<!-- box:aolImageButton id="typeIcon" inherits="icon=vPackageTypeIcon"/ --> 
+						<box:aolLabel id="idItemLabel" inherits="value=vPackageName"/>		
+						<box:hbox id="idItemFailed" inherits="collapsed=vUninstalled"/>						
+				</box:hbox>
+				
+				<box:hbox id="PackageRowInfo">
+					<box:hbox id="PackageRowInfoText"> 
+						<box:aolLabel id="idDescription" inherits="value=vDescription" wordwrap="true"/>
+					</box:hbox>
+					<box:hbox id="PackageRowInfoButton">
+						<box:icqPushButton id="idUninstallText" inherits="label=vUninstallBtnText,collapsed=vHideButton" accessKey="" style="icqPushButtonInUn"/>	
+					</box:hbox>				
+				</box:hbox>
+			</box:vbox>			
+		</parts>
+	</gadget>	
+	
+	
+	<gadget id="icqInstalledPackagesGrid" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" accRole="list"  rightMouseMode="cursor" vscrollable="true"/>
+		<parts>
+				<box:aolListBox id="idPackagesGrid" view="datagrid" disableSort="true" on:doubleClick="gadget:OnRowDoubleClicked();"  on:click="gadget:OnRowClicked();" on:select="gadget:OnSelectedIndexChanged();" selectMode="single" >
+					<box:columns id="idColumns" header="true">
+						<box:hbox style="nameCol">
+			                <!-- box:aolComboBox id="idSortCombo" style="sortCombo" on:command="gadget:OnSortResults();" inherits="disabled=disableSort">
+			                    <box:aolMenuItem label="Sort A" value="1" selected="true"/>
+			                    <box:aolMenuItem label="Sort B" value="2"/>
+			                    <box:aolMenuItem label="Sort C" value="3"/>			                    
+			                </box:aolComboBox -->
+						</box:hbox>	
+					</box:columns>
+					<box:rows id="idRows">
+						<box:binding collectionSource="_DataSource" targetProperty="content" method="oneWay" replication="full">
+							<box:template>
+								<box:aolListItem id="idItem" style="rowContainer" mapId="{rowId}" packageId="{packageId}" blockEvents="false">
+									<box:hbox id="idRowsGrid" s:flex="1">							
+										<box:icqPackagePropertiesRow id="icqPackagePropertiesRowGrid" s:flex="1" vHideButton="{hideButton}" vUninstalled="{isUninstalled}" vPackageTypeIcon="{packageType}"  vPackageName="{packageName}" vUninstallBtnText="{UninstallBtnText}" vDescription="{description}" vInfoTooltip="{infoTooltip}"/>
+									</box:hbox>
+								</box:aolListItem>
+							</box:template>
+						</box:binding>
+					</box:rows>
+				</box:aolListBox>
+		</parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="gadget:OnRowDoubleClicked();" />
+        </behavior>
+	</gadget>
+</library>

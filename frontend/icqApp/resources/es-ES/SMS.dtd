@@ -1,0 +1,31 @@
+<!ENTITY SMS.StatusFailed "El envío de SMS ha fallado">
+<!ENTITY SMS.StatusSending "Enviando...">
+<!ENTITY SMS.SentByText "SMS enviado por ">
+<!ENTITY SMS.ActionResend "Reenviar">
+
+<!ENTITY SMS.BalanceText "Te quedan &#37;d mensajes de SMS">
+<!ENTITY SMS.URLDefineNumber "Escribe un número de móvil para &#37;s">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Escribe un número de móvil">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "Más info">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Comprar más">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Pincha aquí">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Pincha aquí para activar tu cuenta">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Pincha aquí para comprar mensajes de SMS">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Inscríbete ahora">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Pincha aquí para ingresar los datos de tu cuenta">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Pincha aquí">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Pincha aquí">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

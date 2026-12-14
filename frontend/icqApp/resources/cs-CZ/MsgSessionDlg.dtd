@@ -1,0 +1,75 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Konverzace - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopírovat">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Vyjmout">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Smazat">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Delete">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Vložit">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Vybrat vše">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Hledat na webu výskyt slova #PHRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Oddělit panel zpráv">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Zavřít panel zpráv">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Zpět">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Další">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Další konverzace" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Vybrat soubory">
+<!ENTITY MsgSessionDlg.FileXferFilter "Všechny soubory (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Tento kontakt používá verzi nepodporující přenos souborů">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Znovu odeslat">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Nepodařilo se odeslat zprávu">
+<!ENTITY MsgSessionDlg.SendErrorColor "červená" >
+
+<!ENTITY Error.EmptyMessage "Nelze odeslat prázdnou zprávu">
+<!ENTITY Error.MessageIsTooLong "Vaše zpráva je příliš dlouhá. Napište kratší zprávu.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Pokud zavřete toto okno, zavřou se všechny probíhající konverzace">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Chcete pokračovat s přenosem souboru i přesto, že je okno se zprávami zavřeno?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Opravdu si přejete blokovat tento kontakt? Nezapomeňte, že od blokovaných kontaktů vám nebudou doručeny žádné události.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Opravdu chcete nahlásit tohoto uživatele?">
+
+<!-- "Odeslat/Prijmout kontakt" (AKA "Sdílení s kamarády") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Tomuto kamarádovi nelze odesílat kontakty. Kamarád je offline nebo používá verzi, která nepodporuje sdílení kontaktů.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Nemůžete odeslat kontakt na uživatele jemu samému.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Tento kontakt nelze odeslat uživateli.">
+<!ENTITY SendContact.MsgSucceeded "představili jste uživatele &#37;s uživateli &#37;s">
+<!ENTITY SendContact.MsgFailed "Představení uživatele &#37;s uživateli &#37;s se nezdařilo">
+<!ENTITY SendContact.MsgFailedError "Operace se nezdařila">
+<!ENTITY ReceiveContact.Msg "Uživatel &#37;s vám představuje uživatele &#37;s">
+<!ENTITY ReceiveContact.InContactList "Kontakt uživatele &#37;s je ve vašem seznamu kontaktu">
+<!ENTITY ReceiveContact.InBlockList "Kontakt &#37;s je na seznamu blokovaných kontaktů!">
+<!ENTITY ReceiveContact.ToasterTitle "Představení kontaktu">
+<!ENTITY ReceiveContact.ToasterBody "Uživatel &#37;s vám odeslal kontakt">
+
+<!ENTITY SendContactLinks.Resend "Znovu odeslat kontakt">
+
+<!ENTITY ReceiveContactLinks.AddUser "Přidat uživatele">
+<!ENTITY ReceiveContactLinks.ViewProfile "Zobrazit profil">
+<!ENTITY ReceiveContactLinks.SendMsg "Odeslat zprávu">
+<!ENTITY ReceiveContactLinks.OpenMsg "Číst">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Oslava narozenin">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Uživatel &#37;s má narozeniny!">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

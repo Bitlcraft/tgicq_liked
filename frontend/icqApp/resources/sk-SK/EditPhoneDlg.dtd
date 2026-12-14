@@ -1,0 +1,15 @@
+<!ENTITY EditPhoneDlg.Title "Upraviť telefón">
+<!ENTITY EditPhoneDlg.InvalidNumber "Zadané telefóne číslo je neplatné">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+	<!ENTITY detailsDlg.OK_toolTip "OK">
+	<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Zrušiť">
+	<!ENTITY detailsDlg.cancel_toolTip "Zrušiť">
+	<!ENTITY detailsDlg.cancel_accessKey "Z">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

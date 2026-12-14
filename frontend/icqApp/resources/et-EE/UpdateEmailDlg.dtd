@@ -1,0 +1,23 @@
+﻿<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Redigeeri e-posti">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Muuda &#37;s:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Sisesta e-posti aadress:">
+<!ENTITY UpdateEmailDlg.EmailLabel "E-post:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Samasugust e-posti aadressi ei saa kaks korda sisestada">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Töötleb...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Tühista">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Tühista">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "T">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

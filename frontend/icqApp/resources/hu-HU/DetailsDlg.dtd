@@ -1,0 +1,121 @@
+<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Telefonszám: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Írj be érvényes születési idopontot.">
+<!ENTITY DetailsDialog.WWWInputError "Adj meg érvényes internetcímet.">
+<!ENTITY DetailsDialog.NoteInputError "A partnerre vonatkozó megjegyzés túl hosszú.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Ez a telefonszám már létezik.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Ez a telefonszám már létezik.">
+<!ENTITY DetailsDialog.DialogIsDirty "Mented a módosításokat?">
+<!ENTITY DetailsDialog.InvalidNickName "Meg kell adnod egy becenevet.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Tipp Megadhatod, hogy személyes adataid (e-mail cím, telefonszámok stb.) csak partnereid láthassák. Kattints a Fomenü &gt; Beállítások &gt; Adatvédelem elemre az adatvédelem beállításához.&lt;BR&gt;Ha nem adsz meg más beállítást, adataid megjelennek az ICQ adattárában, ahol mások is láthatják oket. A felhasználók ezen adatok alapján találhatnak rád.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Biztosan törölni szeretnéd személyi adataid az ICQ-ból?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Általános">
+<!ENTITY DetailsDialog.ContactPanel "Partner">
+<!ENTITY DetailsDialog.PersonalPanel "Személyes">
+<!ENTITY DetailsDialog.UgcPanel "Saját bemutató">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Saját profil #&#37;s">
+<!ENTITY detailsDlg.UserDetails "&#37;s profilja #&#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "&#37;s profilja">
+<!ENTITY detailsDlg.changeOwnerDevil "Avatar módosítása">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Általános adatok">
+<!ENTITY DetailsDlg.EmailLabel "E-mail cím:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Új e-mail cím:">
+<!ENTITY DetailsDlg.UpdateEmail "Szerkesztés">
+<!ENTITY DetailsDlg.AddEmail "Hozzáadás">
+<!ENTITY DetailsDlg.EmptyEmail "Nincs adat">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "E-mail cím szerkesztése vagy módosítása (Alt+E)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "E">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "E-mail ismételt elküldése">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Kattints ide az ellenorzo e-mail ismételt elküldéséhez erre a címre (Alt+K)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "K">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Küldés...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "Ellenorzo e-mailt kaptunk &#37;s számára. A cím ellenorzéséhez kövesd az utasításokat.">
+
+<!ENTITY detailsDlg.NameLabel "Név: ">
+<!ENTITY detailsDlg.FirstNameLabel "Keresztnév:">
+<!ENTITY detailsDlg.LastNameLabel "Vezetéknév:">
+<!ENTITY detailsDlg.NickNameLabel "Becenév:">
+<!ENTITY detailsDlg.ScreenNameLabel "ICQ#:">
+<!ENTITY detailsDlg.DisplayNameLabel "Megjelenített név:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Telefonszám: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "További lehetoségek">
+<!ENTITY detailsDlg.AddPhoneEntry "Telefonszám hozzáadása">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Telefonszám eltávolítása">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "T">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Telefonszám hozzáadása (Alt+H)">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "h">
+
+<!ENTITY detailsDlg.GenderLabel "Nem:">
+<!ENTITY detailsDlg.BirhdayLabel "Születésnap:">
+<!ENTITY detailsDlg.DayLabel "Nap">
+<!ENTITY detailsDlg.MonthLabel "Hónap">
+<!ENTITY detailsDlg.YearLabel "Év">
+<!ENTITY detailsDlg.AgeLabel "Életkor: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "éves)">
+
+<!ENTITY detailsDlg.AboutMeLabel "Rólam: ">
+<!ENTITY detailsDlg.NoteLabel "Partnerre vonatkozó megjegyzés:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Otthoni cím:">
+<!ENTITY detailsDlg.StreetAddressLabel "Utca:">
+<!ENTITY detailsDlg.CityLabel "Város:">
+<!ENTITY detailsDlg.StateLabel "Állam:">
+<!ENTITY detailsDlg.CountryLabel "Ország:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Eredeti lakhelyem:">
+
+<!ENTITY detailsDlg.WorkHealine "Munkahely:">
+<!ENTITY detailsDlg.CompanyLabel "Cég:">
+<!ENTITY detailsDlg.OcupationLabel "Foglalkozás:">
+<!ENTITY detailsDlg.PositionLabel "Beosztás:">
+<!ENTITY detailsDlg.WebSiteLabel "Webhely:">
+
+<!ENTITY detailsDlg.IcqPage "Saját oldal:">
+<!ENTITY detailsDlg.MyIcqPage "Saját oldal az ICQ webhelyen (Alt+W)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "w">
+<!ENTITY detailsDlg.MoreWebContent "További webes tartalom >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "További webes tartalom megtekintése >>">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Beszélt nyelvek: ">
+<!ENTITY detailsDlg.InterestsLabel "Érdeklodési kör: ">
+<!ENTITY detailsDlg.HomePageLabel "Honlap: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Otthoni">
+<!ENTITY detailsDlg.Work "Munkahelyi">
+<!ENTITY detailsDlg.Mobile "Mobil">
+<!ENTITY detailsDlg.Other "Egyéb">
+<!ENTITY detailsDlg.Default "Alapértelmezett">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Mégse">
+<!ENTITY detailsDlg.cancel_toolTip "Mégse">
+<!ENTITY detailsDlg.cancel_accessKey "M">
+
+<!ENTITY detailsDlg.Delete "Adataim törlése">
+<!ENTITY detailsDlg.Delete_toolTip "Adataim törlése">
+<!ENTITY detailsDlg.Delete_accessKey "d">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

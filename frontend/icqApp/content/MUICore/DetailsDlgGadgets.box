@@ -1,0 +1,26 @@
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MsgPanel.dtd">
+
+<?import href="box://icqApp/theme/MUIMessage/MessageDlg.style.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+         
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+		 	
+	<gadget id="icqDetailsTab" type="control" language="nativeObject" code="MNObjFactory.createInstance" inherits="#aolTab">
+    <attributes autoToolTip="label" selectableMode="item" focusMode="ignore" canClose="true"/> <!---This line contained a blockEvents="false" attribute, but it was removed in order to use the autoToolTip feature-->
+		<parts>		
+			<box:hbox id="tab" blockEvents="false" inherits="focused,pressed,hovered,selected,disabled,label,icon,context">
+				<box:image id="icon" inherits="PanelName,pressed,focused,hovered,selected,disabled" />
+	            <box:aolLabel style="sGlbTitleBlueProfile" s:maxWidth="60" s:crop="right" s:flex="1" id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText,$width=width" ornament="true"/>
+			</box:hbox>
+		</parts>
+		<behavior>
+            <reaction event="command" action="gadget:OnTabXClicked();" />
+		</behavior>		
+	</gadget>
+				
+
+</library>

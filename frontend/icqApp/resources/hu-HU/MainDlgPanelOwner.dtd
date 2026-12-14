@@ -1,0 +1,13 @@
+﻿<!ENTITY CLSuggest.SearchICQFor "&#37;s keresése az ICQ-n">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "&#37;s hívása">
+<!ENTITY CLSuggest.SmsFormat "SMS küldése &#37;s számára">
+<!ENTITY CLSuggest.SearchWebFormat "&#37;s keresése az interneten">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Előzmények">
+<!ENTITY CLSuggest.ClearHistory "Előzmények törlése">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Érkeznek az Xtraz szolgáltatások: játékok, szerelem, barátság, mobil szolgáltatások és egyebek.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

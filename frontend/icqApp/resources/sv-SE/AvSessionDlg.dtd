@@ -1,0 +1,10 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Det aktuella samtalet avslutas om du stänger detta fönster. Vill du verkligen fortsätta?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Grupp (Alt+G)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "G">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

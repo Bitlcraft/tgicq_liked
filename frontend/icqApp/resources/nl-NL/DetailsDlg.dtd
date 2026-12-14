@@ -1,0 +1,121 @@
+<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Telefoon: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Voer een geldige geboortedatum in.">
+<!ENTITY DetailsDialog.WWWInputError "Voer een geldig webadres in.">
+<!ENTITY DetailsDialog.NoteInputError "Uw notitie bij het contact is te lang.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Dit telefoonnummer bestaat al.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Dit telefoonnummer bestaat al.">
+<!ENTITY DetailsDialog.DialogIsDirty "Wilt u de wijzigingen opslaan?">
+<!ENTITY DetailsDialog.InvalidNickName "U moet een bijnaam invoeren.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Tip! U hebt verschillende privacyniveaus, zodat u bepaalde gegevens (e-mail, telefoonnummers) alleen met uw contacten kunt delen. Klik op Hoofd &gt; Opties &gt; Privacy om uw privacyniveau te wijzigen.&lt;BR&gt;Als u de instellingen niet aanpast, worden alle details die u geeft in de ICQ-gids gepubliceerd en kunnen anderen ze zien. Gebruikers zullen u aan de hand van deze gegevens kunnen opzoeken.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Weet u zeker dat u uw persoonlijke gegevens uit ICQ wilt verwijderen?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Algemeen">
+<!ENTITY DetailsDialog.ContactPanel "Contact">
+<!ENTITY DetailsDialog.PersonalPanel "Persoonlijk">
+<!ENTITY DetailsDialog.UgcPanel "Mijn voorstelling">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Mijn profiel #&#37;s">
+<!ENTITY detailsDlg.UserDetails "Profiel van &#37;s #&#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "Profiel van &#37;s ">
+<!ENTITY detailsDlg.changeOwnerDevil "Mijn Devil wijzigen">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Algemene informatie">
+<!ENTITY DetailsDlg.EmailLabel "E-mail:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Nieuwe e-mail:">
+<!ENTITY DetailsDlg.UpdateEmail "Bewerken">
+<!ENTITY DetailsDlg.AddEmail "Toevoegen">
+<!ENTITY DetailsDlg.EmptyEmail "Geen gegevens">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Uw e-mailadres bewerken of wijzigen (Alt+B)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "b">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "E-mail opnieuw verzenden">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Klik hier om een e-mail ter verificatie naar dit adres te sturen (Alt+V)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "v">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Verzenden is bezig...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "Er is een e-mail ter verificatie naar &#37;s gestuurd. Volg de instructies in de e-mail om uw adres te verifiëren.">
+
+<!ENTITY detailsDlg.NameLabel "Naam: ">
+<!ENTITY detailsDlg.FirstNameLabel "Voornaam:">
+<!ENTITY detailsDlg.LastNameLabel "Familienaam:">
+<!ENTITY detailsDlg.NickNameLabel "Bijnaam:">
+<!ENTITY detailsDlg.ScreenNameLabel "ICQ#:">
+<!ENTITY detailsDlg.DisplayNameLabel "Weergavenaam:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Telefoon: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Meer">
+<!ENTITY detailsDlg.AddPhoneEntry "Een telefoonnummer toevoegen">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Telefoonnummer verwijderen">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "v">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Een telefoonnummer toevoegen (Alt+T)">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "t">
+
+<!ENTITY detailsDlg.GenderLabel "Geslacht:">
+<!ENTITY detailsDlg.BirhdayLabel "Verjaardag:">
+<!ENTITY detailsDlg.DayLabel "Dag">
+<!ENTITY detailsDlg.MonthLabel "Maand">
+<!ENTITY detailsDlg.YearLabel "Jaar">
+<!ENTITY detailsDlg.AgeLabel "Leeftijd: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "jaar oud)">
+
+<!ENTITY detailsDlg.AboutMeLabel "Over: ">
+<!ENTITY detailsDlg.NoteLabel "Opmerking over de contactpersoon:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Thuisadres:">
+<!ENTITY detailsDlg.StreetAddressLabel "Straat:">
+<!ENTITY detailsDlg.CityLabel "Stad:">
+<!ENTITY detailsDlg.StateLabel "Staat:">
+<!ENTITY detailsDlg.CountryLabel "Land:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Ik ben oorspronkelijk afkomstig van:">
+
+<!ENTITY detailsDlg.WorkHealine "Werk:">
+<!ENTITY detailsDlg.CompanyLabel "Bedrijf:">
+<!ENTITY detailsDlg.OcupationLabel "Beroep:">
+<!ENTITY detailsDlg.PositionLabel "Functie:">
+<!ENTITY detailsDlg.WebSiteLabel "Website:">
+
+<!ENTITY detailsDlg.IcqPage "Mijn pagina:">
+<!ENTITY detailsDlg.MyIcqPage "Mijn pagina op de website van ICQ (Alt+W)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "w">
+<!ENTITY detailsDlg.MoreWebContent "Meer webinhoud >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Meer webinhoud zien">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Gesproken talen: ">
+<!ENTITY detailsDlg.InterestsLabel "Interesses: ">
+<!ENTITY detailsDlg.HomePageLabel "Homepage: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Thuis">
+<!ENTITY detailsDlg.Work "Werk">
+<!ENTITY detailsDlg.Mobile "Mobiel">
+<!ENTITY detailsDlg.Other "Andere">
+<!ENTITY detailsDlg.Default "Standaard">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK   ">
+<!ENTITY detailsDlg.OK_toolTip "OK   ">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Annuleren">
+<!ENTITY detailsDlg.cancel_toolTip "Annuleren">
+<!ENTITY detailsDlg.cancel_accessKey "A">
+
+<!ENTITY detailsDlg.Delete "Mijn details verwijderen">
+<!ENTITY detailsDlg.Delete_toolTip "Mijn details verwijderen">
+<!ENTITY detailsDlg.Delete_accessKey "M">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

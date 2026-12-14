@@ -1,0 +1,9 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "La fermeture de cette fenêtre entraînera l'interruption de l'appel en cours. Etes-vous sûr de vouloir continuer ?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Groupe (Alt+G)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "G">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

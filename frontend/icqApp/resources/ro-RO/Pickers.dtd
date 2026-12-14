@@ -1,0 +1,16 @@
+﻿<!-- Color picker strings -->
+<!ENTITY pickers.Color.MenuItemText "Setare culoare personalizată...">
+<!ENTITY pickers.Color.tooltip "Modificare culoare font">
+<!ENTITY pickers.Color.defaultColor "#000000">
+
+<!-- Font Face picker strings -->
+<!ENTITY pickers.FontFace.tooltip "Modificaţi fontul">
+<!ENTITY pickers.FontFace.BaseFonts "Arial,Arial Black,Comic Sans MS,Courier New,Lucida Console,Tahoma,Times New Roman,Verdana">
+<!ENTITY pickers.FontFace.DefaultFont "Arial">
+<!ENTITY pickers.FontFace.MoreFonts "Mai multe fonturi">
+
+<!-- Font Size picker strings -->
+<!ENTITY pickers.FontSize.tooltip "Mofidifică mărimea fontului">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Pickers.dtd">
+%englishFallbackDTD;

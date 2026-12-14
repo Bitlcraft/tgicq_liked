@@ -1,0 +1,13 @@
+<!ENTITY userMiniInfo.text   	"Ha det så bra">
+<!ENTITY userMiniInfo.text1   	"Jag är för närvarande inte...">
+<!ENTITY userMiniInfo.text2   	"Inaktiv inloggning:">
+<!ENTITY userMiniInfo.text3   	"Senaste inloggning:">
+<!ENTITY userMiniInfo.lable  	"Om mig: ">
+<!ENTITY userMiniInfo.lable1  	"Anteckning om användaren: ">
+<!ENTITY userMiniInfo.lable2  	"Det finns ingen e-post">
+<!ENTITY userMiniInfo.lable3  	"Telefon ej tillagd">
+<!ENTITY userMiniInfo.link 		"Visa fullständig profil"> 
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

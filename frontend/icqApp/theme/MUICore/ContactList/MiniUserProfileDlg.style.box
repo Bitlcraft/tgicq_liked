@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: MiniUserProfileDlg.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+	<style id="sIcqMiniUserProfileWindowCorners" strokeCornerRadius="2" fillCornerRadius="2"/>
+	
+	<style id="sIcqMiniUserProfileWindow" tag="icqMiniUserProfileWindow" inherits="#sIcqMiniUserProfileWindowCorners">
+		<part name="idInnerFrame" fill="url(#sGblGradientMiniUserDetails)" inherits="#sGlbDevilBorder,#sIcqMiniUserProfileWindowCorners" strokeWidth="1" strokeLayer="above"/>
+    </style>
+	
+   	<style id="sDevilRegular" width="87" maxWidth="87" height="109" maxHeight="109" />
+   	<style id="sDevilPhone" width="55" maxWidth="55" height="66" maxHeight="66" />   
+    <style id="sIcqMiniUserProfileInnerFrame" tag="icqMiniUserProfileInnerFrame">
+		<part name="idDevil">
+			<attribute name="isPhoneType" value="false" inherits="#sDevilRegular" />
+			<attribute name="isPhoneType" value="true" inherits="#sDevilPhone" />
+		</part>
+    </style>
+	<style id="miniUserDetails.Dlg" flex="1"/>
+	<style id="miniUserDetails.devilImage">
+		<part name="idMainVBox" inherits="#sGlbDevilBorder">
+			<state name="disabled" opacity="100%" colorSaturation="0%" />
+			<state name="enabled"  opacity="100%" colorSaturation="100%"/>
+		</part>
+		<part name="idImg"/>
+	</style>	
+	<style id="miniUserDetails.mainOutterShell" width="auto" height="auto"/>
+	<style id="sMiniUserDetails.upperHalf" width="auto" height="auto" padding="10 11 9 10"/>
+	<style id="sMiniUserDetails.userDevilContainer" marginRight="8"/>
+	<style id="sMiniUserDetails.personalInfo" width="138"  marginTop="-1" maxWidth="138" maxHeight="108"/>
+	<style id="sMiniUserDetails.flower" width="16" height="16" maxWidth="16" maxHeight="16" marginRight="4"/>
+	<style id="sMiniUserDetails.nameLabel" crop="right" maxWidth="120" inherits="#sGlbLabel11BoldBlue"/>
+	<style id="sMiniUserDetails.icqNumber" marginTop="3" marginLeft="1" inherits="#sGlbLabel11BoldBlue" crop="right" maxWidth="90"/>
+	<style id="sMiniUserDetails.icqTitle" inherits="#sGlbLabel11BoldBlue" crop="right" maxWidth="40" marginRight="5"/>
+	<style id="sMiniUserDetails.icqNumber" inherits="#sGlbLabel11BoldBlue,#sGlbMaxWidth_100" paddingTop="-3"/>	
+	<style id="sminiUserDetails.autoSmsLine" inherits="#sGlbLabel11BoldBlue" marginBottom="4"/>
+	<style id="sMiniUserDetails.aolTitle" inherits="#sGlbLabel11BoldBlue" crop="right" maxWidth="80" marginRight="5"/>	
+	<style id="sMiniUserDetails.icqTitleSpacePhoneMail" flex="1" height="1" minHeight="18" maxHeight="18"/>
+	<style id="sMiniUserDetails.icqTitleSpacePhoneMailPhoneTrue" flex="1" height="14" minHeight="14" maxHeight="14"/>	
+	<style id="sMiniUserDetails.phoneMail" flex="1" marginTop="0" marginLeft="-1"/>
+	<style id="miniUserDetails.phoneMailSpacing" marginBottom="6"/>
+	<style id="miniUserDetails.phoneMailSpacingOther" marginTop="6"/>
+	<style id="miniUserDetails.phoneMailrMargin" marginRight="3"/>
+	<style id="miniUserDetails.sMail" inherits="#miniUserDetails.phoneMailrMargin" width="16" height="16"/>
+	<style id="miniUserDetails.sHome" inherits="#miniUserDetails.phoneMailrMargin" width="16" height="16"/>	
+	<style id="miniUserDetails.sMobile" inherits="#miniUserDetails.phoneMailrMargin" width="16" height="16"/>
+	<style id="miniUserDetails.sOther" inherits="#miniUserDetails.phoneMailrMargin" width="16" height="16"/>
+	<style id="preSeparatorSpacing" height="9" maxHeight="9" minHeight="9"/>
+	<style id="prefIcqSeparatorBox" marginBottom="9" paddingLeft="20" paddingRight="20"/>
+	<style id="sMiniUserDetails.lowerHalfLogin" paddingLeft="10" paddingTop="-2"/>
+	<style id="sMiniUserDetails.lowerHalfNote" marginBottom="6" paddingLeft="10" paddingTop="-2"/>
+	<style id="sMiniUserDetails.Login" inherits="#sGlbLabel10Blue,#sGlbMaxWidth_110"/>
+	<style id="sMiniUserDetails.lowerHalfIdleLogin" marginBottom="2"/>
+	<!--	<style id="sMiniUserDetails.lastLogin" inherits="#sGlbLabel10Blue,#sGlbMaxWidth_235"/>-->
+	<style id="sMiniUserDetails.moodTitleAndRemark" inherits="#sGlbLabel11BoldBlue,#sGlbMaxWidth_100" marginRight="5"/>
+	<style id="miniUserDetails.viewProfileBox" hAlign="end"/>
+	<style id="sMiniUserDetails.lowerHalfNoteBox" marginBottom="7"/>
+	<style id="sMiniUserDetails.textValues" inherits="#sGlbLabel11Black" maxWidth="140" crop="right"/>
+	<!--<style id="sIdNotifyOnlineSetPerContact" maxWidth="90" crop="right"/>-->
+	<style id="sIdNotifyOnlineSetPerContact" cursor="pointer" marginBottom="10">
+		<part name="text" padding="0" marginRight="10" inherits="#sGlbMaxWidth_235"/>
+	</style>
+	
+</library>

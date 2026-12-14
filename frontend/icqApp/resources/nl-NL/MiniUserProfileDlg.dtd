@@ -1,0 +1,20 @@
+﻿<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "Schermnaam AOL:">
+
+<!ENTITY miniUserDetails.idleLogin "Niet actief: ">
+
+<!ENTITY miniUserDetails.lastLogin "Online: ">
+
+<!ENTITY miniUserDetails.moodTitle "Persoonlijke status:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Volledig profiel bekijken">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Toevoegen aan ICQ-nummer">
+
+<!ENTITY miniUserDetails.autoSmsLine "All berichten worden doorgestuurd naar SMS">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

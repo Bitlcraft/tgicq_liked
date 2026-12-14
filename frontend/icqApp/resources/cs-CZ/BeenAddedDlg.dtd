@@ -1,0 +1,47 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Byl(-a) jste přidán(-a)">
+<!ENTITY BeenAddedDlg.Header "Uživatel &#37;s vás přidal do vlastního seznamu kontaktů.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Odeslat zprávu">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "O">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Co mám dělat?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Přidat do seznamu kontaktů">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Přidat do seznamu kontaktů">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Sdílet můj stav">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Blokovat">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Blokovat a odstranit ze seznamu kontaktů">
+
+<!ENTITY BeenAddedDlg.Discard "Zahodit">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Nahlásit nevyžádané zprávy">
+
+<!ENTITY BeenAddedDlg.UserAdded "Uživatel &#37;s byl přidán do seznamu kontaktů Došlo k chybi.">
+<!ENTITY BeenAddedDlg.UserIgnored "Uživatel &#37;s byl přidán do seznamu blokovaných">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Byl(-a) jste přidán(-a)">
+<!ENTITY AuthorizationController.SelfAddedTitle "Byl(-a) jste přidán(-a)">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) – uživatel vás přidal do seznamu">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) – uživatel vás přidal do seznamu">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Přidali jste uživatele &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Přidali jste uživatele &#37;s mezi blokované">
+<!ENTITY AuthorizationController.DiscardToaster "Odstranili jste uživatele &#37;s">
+
+<!ENTITY AuthorizationController.Add "Přidat">
+<!ENTITY AuthorizationController.Share "Sdílet">
+<!ENTITY AuthorizationController.Accept "Přidat">
+<!ENTITY AuthorizationController.Ignore "Blokovat">
+<!ENTITY AuthorizationController.Discard "Zahodit">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

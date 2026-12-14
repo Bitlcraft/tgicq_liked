@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"ICQ-viestin oikeinkirjoituksen tarkistus">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Ei löydy sanakirjasta:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Muuta:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Ehdotukset:">
+<!ENTITY SpellCheckerDlg.Close					"Sulje">
+<!ENTITY SpellCheckerDlg.Help					"Ohje">
+<!ENTITY SpellCheckerDlg.Ignore					"Ohita">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Ohita kaikki">
+<!ENTITY SpellCheckerDlg.Change					"Muuta">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Muuta kaikki">
+<!ENTITY SpellCheckerDlg.Add					"Lisää">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Kirjoitusvirheitä ei löytynyt.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

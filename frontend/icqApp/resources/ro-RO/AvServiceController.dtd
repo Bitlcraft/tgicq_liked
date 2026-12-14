@@ -1,0 +1,13 @@
+﻿<!ENTITY AvServiceController.Pc2PhoneUnavailable "Serviciul ICQ-Phone nu este încă disponibil în ţara dumneavoastră.">
+<!ENTITY AvServiceController.ProviderLabelFormat "Realizat cu sprijinul &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Soldul dumneavostră: &#37;0,2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Contul nu a putut fi interogat">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Cumpărare credit">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Detalii cont">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Evidenţă apeluri">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Preferinţe">
+<!ENTITY AvServiceAccountBar.menuItem.About "Despere ICQ-Phone">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

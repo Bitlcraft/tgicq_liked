@@ -1,0 +1,35 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Hantera uttryckssymboler...">
+	<!ENTITY emoticons.OpenManager_accessKey "H">
+<!ENTITY emoticons.Download "Hämta uttryckssymboler...">
+	<!ENTITY emoticons.Download_accessKey "u">
+<!ENTITY emoticons.ShowCustomEmoticons "Visa egna uttryckssymboler">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "V">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Hantera mina uttryckssymboler">
+<!ENTITY emoticonsManager.mainTitle "Hantera dina uttryckssymboler">
+<!ENTITY emoticonsManager.download "Hämta fler uttryckssymboler...">
+	<!ENTITY emoticonsManager.download_accessKey "f">
+<!ENTITY emoticonsManager.browse "Sök efter uttryckssymboler...">
+	<!ENTITY emoticonsManager.browse_accessKey "e">
+<!ENTITY emoticonsManager.emoticonTitle "Uttryckssymbolens titel:">
+<!ENTITY emoticonsManager.emoticonShortcut "Genväg:">
+<!ENTITY emoticonsManager.addEmoticon "Lägg till uttryckssymbol">
+<!ENTITY emoticonsManager.deleteEmoticon "Ta bort denna uttryckssymbol">
+<!ENTITY EmoticonsManager.browseDialogTitle "Välj bild">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Alla filer (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Ange en genväg för uttryckssymbolen">
+<!ENTITY EmoticonsManager.emptyTitle "Ange ett namn för uttryckssymbolen">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Du har inga uttryckssymboler för närvarande">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Hämta/sök efter/lägg till uttryckssymboler genom att högerklicka på din meddelandepanel" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Detta uttryckssymbolgalleri ingår i ett paket och kan inte tas bort!">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

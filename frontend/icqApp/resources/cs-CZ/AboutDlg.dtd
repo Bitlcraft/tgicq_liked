@@ -1,0 +1,39 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "O aplikaci ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Navštívit web ICQ">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Podmínky služby">
+<!ENTITY AboutDlg.icqLegal_toolTip "Podmínky služby">
+
+<!ENTITY AboutDlg.Label "Verze ICQ:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, logo ICQ, obrázek květiny a další značky (viz podmínky služby ICQ na webu http://www.icq.com/legal/) jsou obchodní známky společnosti ICQ Inc.&lt;br&gt;&lt;br&gt;Ostatní názvy společností, značek, produktů a služeb jsou obchodní známky nebo registrované obchodní známky nebo obchodní názvy příslušných vlastníků.&lt;br&gt;Přítomnost odkazů v tomto softwaru na obchodní známky jiných společností neznamená žádnou podporu či spojení s tímto softwarem nebo společností ICQ.">
+
+<!ENTITY AboutDlg.TextLineSecond "Tato verze aplikace ICQ obsahuje přehrávač Adobe&#174; Flash&#174; společnosti Adobe Systems Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Všechna práva vyhrazena. Adobe a Flash jsou obchodní známky společnosti Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Zvuky v této verzi jsou poskytnuty a vytvořeny společností Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Vždy kontrolovat, zda nejsou k dispozici aktualizace podmínek služeb dostupných na webu (nebo dostupných prostřednictvím webu)  ">
+
+
+<!ENTITY AboutDlg.TextBuild "Sestavení: ">
+<!ENTITY AboutDlg.TextLicenseVer "Verze licence: Duben, 2006*">
+<!ENTITY AboutDlg.TextRights "Všechna práva vyhrazena">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Tento software je chráněn americkým patentem '6 449 344'">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

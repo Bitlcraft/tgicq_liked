@@ -1,0 +1,19 @@
+﻿<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Sõnumite ajaloo migratsioon">
+<!ENTITY HistoryMigrationDlg.Header						"Teie eelmiste versioonide ajalugu on säilinud. Klõpsake nuppu &quot;Käivita&quot;, et alustada ajaloo migreerimist oma uude ICQ versiooni:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Nimi: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Kontakt: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Aega jäänud: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Kuu: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* See võib võtta paar minutit">
+<!ENTITY HistoryMigrationDlg.Start						"Käivita">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Ära enam küsi">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d kontaktid on migreeritud.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d kontaktid on migreeritud. Mõnesid faile ei olnud võimalik migreerida.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Kas olete kindel, et soovite väljuda?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Teil ei ole võimalik hiljem oma ajalugu migreerida. Kas olete kindel, et soovite väljuda?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

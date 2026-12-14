@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Проверка грамотности">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Нет в словаре">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Изменить на:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Предложения:">
+<!ENTITY SpellCheckerDlg.Close					"Закрыть">
+<!ENTITY SpellCheckerDlg.Help					"Помощь">
+<!ENTITY SpellCheckerDlg.Ignore					"Игнорировать">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Игнорировать все">
+<!ENTITY SpellCheckerDlg.Change					"Изменить ">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Изменить все">
+<!ENTITY SpellCheckerDlg.Add					"Добавить">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Грамматических ошибок не найдено.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

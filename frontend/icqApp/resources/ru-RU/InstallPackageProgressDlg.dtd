@@ -1,0 +1,17 @@
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Загрузка новой версии">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Вы хотите остановить загрузку новой версии?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"В процессе">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Пакет &#37;s уже установлен. Хотите установить его заново?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ сейчас работает с LSP &#37;s . Если вы хотите продолжить, ICQ деинсталлирует &#37;s. Хотите продолжить?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Загрузка обновлений ...">
+<!ENTITY InstallPackage.DownloadToolBar		"Загрузка инструментальной панели...">
+<!ENTITY InstallPackage.Completed			"Установка завершена">
+<!ENTITY InstallPackage.RestartNeededMessage "Чтобы увидеть изменения, необходимо перезапустить ICQ. Хотите перезапустить ICQ сейчас? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Программа установки пакета выявила ошибку. Пакет будет удален.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

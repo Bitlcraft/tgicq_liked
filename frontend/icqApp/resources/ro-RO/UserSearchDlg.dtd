@@ -1,0 +1,101 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Adăugare contacte">
+<!ENTITY UserSearchDlg.title "Caută:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "Adresa de e-mail">
+<!ENTITY UserSearchDlg.basicNick "Porecla">
+<!ENTITY UserSearchDlg.basic1stName "Prenumele">
+<!ENTITY UserSearchDlg.basicLastName "Numele de familie">
+<!ENTITY UserSearchDlg.basicHintFormat "Introduceţi &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Caută:">
+<!ENTITY UserSearchDlg.btnSearch "Căutare">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "C">
+<!ENTITY UserSearchDlg.advancedTxt "Căutare avansată">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Activează/Dezactivează căutarea (Alt+A)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "A">
+<!ENTITY UserSearchDlg.basicTxt "Căutare simplă">
+<!ENTITY UserSearchDlg.lblNickname "Porecla: ">
+<!ENTITY UserSearchDlg.lblFname "Prenumele:">
+<!ENTITY UserSearchDlg.lblLname "Numele de familie:">
+<!ENTITY UserSearchDlg.lblAge "Vârsta:">
+<!ENTITY UserSearchDlg.lblCountry "Ţara:">
+<!ENTITY UserSearchDlg.lblGender "Sexul:">
+<!ENTITY UserSearchDlg.lblLanguage "Limba:">
+<!ENTITY UserSearchDlg.maleBtn "Masculin">
+<!ENTITY UserSearchDlg.femaleBtn "Feminin">
+<!ENTITY UserSearchDlg.lblShowOnline "Afişează doar utilizatorii online">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "u">
+
+<!ENTITY UserSearchDlg.addNonIcq "Dacă prietenul/prietena dumneavoastră nu foloseşte ICQ, puteţi:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Să îl/o adăugaţi ca şi contact telefonic">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Să îl/o adăugaţi ca şi contact telefonic (Alt+T)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "t">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Nume:">
+<!ENTITY UserSearchDlg.lblPhone "Număr de telefon:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Grup:">
+<!ENTITY UserSearchDlg.btnAdd "Adaugă">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "d">
+<!ENTITY UserSearchDlg.addAolTooltip "Adaugă un nume de ecran AOL">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Adaugă un contact telefonic">
+
+<!ENTITY UserSearchDlg.addAolTitle "Adaugă numele de ecran AOL al contactului">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Adaugă numele de ecran AOL al contactului (Alt+N)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "n">
+<!ENTITY UserSearchDlg.lblAol "Numele de ecran:">
+<!ENTITY UserSearchDlg.btnAolAdd "Adaugă">
+    
+<!ENTITY UserSearchDlg.prevBtn "Anterior">    
+<!ENTITY UserSearchDlg.nextBtn "Mai departe">    
+<!ENTITY UserSearchDlg.closeBtn "Închide">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "h">
+<!ENTITY UserSearchDlg.addAnotherBtn "Înapoi">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "o">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "Numărul ICQ">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Porecla">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Prenumele">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Numele de familie">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "Adresa de e-mail">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Sexul">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Vizualizaţi profilul utilizatorului &#37;s">
+
+<!ENTITY UserSearchDlg.btnAddUser "Adaugă utilizatorul">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "z">
+<!ENTITY UserSearchDlg.btnSendMessage "Trimite mesaj">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "m">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Introduceţi un nume.">
+<!ENTITY UserSearchDlg.MobileNumberError "Număr de telefon incorect.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Contactul telefonic a fost adăugat.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Contactul telefonic nu a putut fi adăugat.">
+<!ENTITY UserSearchDlg.EmptySearch "Introduceţi cel puţin un criteriu de căutare.">
+<!ENTITY UserSearchDlg.NotConnected "Oops, aţi fost deconectat de la ICQ.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s se află deja în Lista dumneavoastră de contacte">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Acest număr de telefon apare deja pentru &#37;s. Doriţi să adăugaţi totuşi această informaţie de contact?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Introduceţi un nume de ecran AOL valid.">
+<!ENTITY UserSearchDlg.AimUserAdded "Numele de ecran AOL a fost adăugat.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Numele de ecran AOL nu a putut fi adăugat.">
+<!ENTITY UserSearchDlg.InsertError "Oops, ceva n-a mers cum trebuie. &#37;s nu a fost adăugat la Lista de contacte.">
+<!ENTITY UserSearchDlg.GroupError "Oops, s-a produs o eroare. #UTILIZATORUL# a fost adăugat la grupul General.">
+<!ENTITY UserSearchDlg.SearchError "Oops, căutarea nu s-a realizat. Încercaţi din nou mai târziu.">
+<!ENTITY UserSearchDlg.Male "Masculin">
+<!ENTITY UserSearchDlg.Female "Feminin">
+<!ENTITY UserSearchDlg.EmptyResults "Ne pare rău, dar nu am putut găsi utilizatori care să corespundă căutării dumneavoastră. Precizaţi mai exact termenii şi repetaţi căutarea.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Noua dumneavoastră căutare va avea anula rezultatele căutării curente. Doriţi să continuaţi?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Sortare în funcţie de status">
+<!ENTITY UserSearchDlg.SortByScreenName "Sortare în funcţie de UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Sortare în funcţie de poreclă">
+<!ENTITY UserSearchDlg.SortByFirstName "Sortare după prenume">
+<!ENTITY UserSearchDlg.SortByLastName "Sortare după numele de familie">
+<!ENTITY UserSearchDlg.SortByEmail "Sortare după e-mail">
+<!ENTITY UserSearchDlg.SortByGender "Sortare în funcţie de sex">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

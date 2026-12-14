@@ -1,0 +1,20 @@
+﻿<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "AOL s/n:">
+
+<!ENTITY miniUserDetails.idleLogin "Tétlen: ">
+
+<!ENTITY miniUserDetails.lastLogin "On-line: ">
+
+<!ENTITY miniUserDetails.moodTitle "Személyes állapot:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Teljes profil megtekintése">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Csatolás ICQ-számhoz">
+
+<!ENTITY miniUserDetails.autoSmsLine "Minden üzenet SMS-ben továbbítódik">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

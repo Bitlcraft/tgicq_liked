@@ -1,0 +1,28 @@
+<r>
+	<fs>	
+		<f name="Code"	type="int" alias="c" index="true" />
+		<f name="Description" type="string" alias="d"/>
+	</fs>
+	<is>
+		<i c="200" d="Alumni Org."/>
+		<i c="201" d="Charity Org."/>
+		<i c="202" d="Club/Social Org."/>
+		<i c="203" d="Community Org."/>
+		<i c="204" d="Cultural Org."/>
+		<i c="205" d="Fan Clubs"/>
+		<i c="206" d="Fraternity/Sorority"/>
+		<i c="207" d="Hobbyists Org."/>
+		<i c="208" d="International Org."/>
+		<i c="209" d="Nature and Environment Org."/>
+		<i c="210" d="Professional Org."/>
+		<i c="211" d="Scientific/Technical Org."/>
+		<i c="212" d="Self Improvement Group"/>
+		<i c="213" d="Spiritual/Religious Org."/>
+		<i c="214" d="Sports Org."/>
+		<i c="215" d="Support Org."/>
+		<i c="216" d="Trade and Business Org."/>
+		<i c="217" d="Union"/>
+		<i c="218" d="Voluntary Org."/>
+		<i c="299" d="Other"/>		
+	</is>
+</r>

@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "ICQ heeft een probleem!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Klik hier om uw verbindingsinstellingen te verbeteren.">
+
+<!ENTITY Error.ErrorGeneric		"Algemene fout (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "U kunt geen bijkomende groepen of gebruikers aan uw lijst van contactpersonen toevoegen.">
+<!ENTITY Error.0x80040201   "Sorry, de tekst van uw bericht is te lang. Schrijf een korter bericht">
+<!ENTITY Error.0x80040202   "Sorry, wij kunnen uw verzoek niet uitvoeren.">
+<!ENTITY Error.0x80040203   "Er is iets fout gegaan. Probeer later opnieuw.">
+<!ENTITY Error.0x80040204   "Sorry, wij kunnen uw verzoek niet uitvoeren.">
+<!ENTITY Error.0x80040205   "Sorry, wij kunnen uw verzoek niet uitvoeren.">
+<!ENTITY Error.0x80040210   "Sorry, u hebt deze bewerking te vaak geprobeer. Probeer later opnieuw.">
+<!ENTITY Error.0x80040211   "Uw verbinding met ICQ is verbroken, zodat wij uw verzoek niet konden uitvoeren.">
+<!ENTITY Error.0x80040213   "Verkeerd wachtwoord of verkeerde ICQ-account.">
+<!ENTITY Error.0x80040214   "Sorry, wij kunnen uw verzoek niet uitvoeren.">
+<!ENTITY Error.0x80040215   "Sorry, wij kunnen uw verzoek niet uitvoeren.">
+<!ENTITY Error.0x80040218   "ReleaseChat: De huidige gebruiker is niet gemachtigd om deze bewerking uit te voeren.">
+<!ENTITY Error.0x80040220   "Het bestand dat u probeert te verzenden is niet gevonden.">
+<!ENTITY Error.0x80040221   "Het bestand kon niet opgeslagen worden.">
+<!ENTITY Error.0x80040222   "Verkeerd wachtwoord of verkeerde ICQ-account.">
+<!ENTITY Error.0x80040223   "Het bestand kon niet ontvangen worden.">
+<!ENTITY Error.0x80040224   "Het bestand dat u ontvangen hebt, lijkt beschadigd te zijn.">
+<!ENTITY Error.0x80040225   "Sorry, u kunt geen bericht verzenden.">
+<!ENTITY Error.0x80040226   "Sorry, de oproep is mislukt.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Er is iets fout gegaan. Probeer opnieuw.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "De opgegeven host-naam voor de server is ongeldig. ">
+<!ENTITY Error.0x80040231   "Kon geen verbinding maken met de server.">
+<!ENTITY Error.0x80040232   "De opgegeven host-naam voor de proxy is ongeldig.">
+<!ENTITY Error.0x80040233   "Kon geen verbinding maken met de proxy.">
+<!ENTITY Error.0x80040234   "Ongeldige gebruikersnaam of wachtwoord voor de proxy server.">
+<!ENTITY Error.0x80040235   "De opgegeven host-naam voor de HTTP-tunnel is ongeldig.">
+<!ENTITY Error.0x80040236   "Kon geen verbinding maken met de http-tunnel."> 
+<!ENTITY Error.0x80040237   "Iemand heeft zich van op een ander computer aangemeld op uw account.">
+<!ENTITY Error.0x8004023f   "Verbinding met het ICQ-netwerk is verbroken."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "U kunt u niet aanmelden omdat uw account opgeschort is.">
+<!ENTITY Error.0x80040241   "Sorry, u moet de nieuwste versie van ICQ downloaden om u aan te melden.">
+<!ENTITY Error.0x80040242   "Uw SecurID-nummer is ongeldig."> 
+<!ENTITY Error.0x80040243   "Sorry, leeftijdsbeperkingen beletten dat u zich aanmeldt.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "ReleaseChat: De sessie is volzet, er kunnen geen gebruikers meer toegevoegd worden."> 
+<!ENTITY Error.0x80040254   "ReleaseChat: De voor deze sessie opgegeven naam is ongeldig."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "ReleaseChat: De opgegeven gast is door u geblokkeerd.">
+<!ENTITY Error.0x80040261   "Sorry, uw contact lijkt deze functie niet te ondersteunen.">
+<!ENTITY Error.0x80040262   "Dit contact kan geen offline berichten ontvangen.">
+<!ENTITY Error.0x80040263   "Sorry, wij kunnen uw verzoek niet uitvoeren vanwege beperkingen die de ouders hebben ingesteld.">
+<!ENTITY Error.0x80040267   "U kunt spammers alleen melden als zij u een bericht hebben gestuurd.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Het contact heeft uw uitnodiging geweigerd.">
+<!ENTITY Error.0x80040271   "Het contact is er niet en kan uw uitnodiging dus niet aanvaarden.">
+<!ENTITY Error.0x80040272   "Sorry, wij kunnen uw verzoek niet uitvoeren.">
+<!ENTITY Error.0x80040273   "Sorry, wij kunnen uw verzoek niet uitvoeren.">
+<!ENTITY Error.0x80040274   "Het contact is bezig en kan uw uitnodiging dus niet aanvaarden.">
+<!ENTITY Error.0x80040278   "Uitnodiging geannuleerd. Nodig dit contact opnieuw uit.">
+<!ENTITY Error.0x80040279   "Uw uitnodiging is vervallen.">
+<!ENTITY Error.0x8004027a   "Sorry, wij kunnen uw verzoek niet uitvoeren."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "ReleaseVoiceChat: De sessie is door haar eigenaar gesloten.">
+<!ENTITY Error.0x80040281   "ReleaseVoiceChat: De sessie heeft de tijdlimiet overschreden.">
+<!ENTITY Error.0x80040282   "ReleaseVoiceChat: De sessie is stopgezet omdat de server uitgeschakeld wordt.">
+<!ENTITY Error.0x80040283   "ReleaseVoiceChat: De deelnemer is voor een andere gebruiker verwijderd.">
+<!ENTITY Error.0x8004028f   "Uw verzoek kan niet uitgevoerd worden. De verbinding wordt nu hersteld, probeer later opnieuw.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Controleer of de microfoon of de camera correct geïnstalleerd zijn.">
+<!ENTITY Error.0x80040324   "Het multimedia-apparaat wordt door een andere toepassing gebruikt."> 
+<!ENTITY Error.0x80042006   "Sorry, wij konden uw oproep niet tot stand brengen."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Sorry, wij konden het contact niet aanvaarden.">
+<!ENTITY Error.0x80040628   "U kunt uzelf niet toevoegen aan uw lijst met contactpersonen.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Sorry, de kennismakingsversie van ICQ is afgesloten. U moet uitgenodigd worden of u inschrijven om in aanmerking te komen.">
+<!ENTITY Error.0x80040901   "Het contact is er niet en kan uw uitnodiging dus niet aanvaarden.">
+<!ENTITY Error.0x80040902   "Uw verbinding met het internet is verbonden.">
+<!ENTITY Error.0x80040903   "Om deze functie te gebruiken, moet u Flash installeren. Download Flash nu op lt;a href=http://www.macromedia.com&gt;Klik hier&lt;/a&gt; ">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Dit e-mailadres wordt al door een ander lid van ICQ gebruikt.">
+<!ENTITY Error.0x80040941	"Voer een geldig e-mailadres in.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "U hebt nog maar &#37;s SMS-berichten te verzenden.">
+<!ENTITY Error.0x80040951   "Voer een geldig mobiel telefoonnummer in.">
+<!ENTITY Error.0x80040952   "U kunt momenteel geen SMS-berichten naar dit land of celnetwerk verzenden.">
+<!ENTITY Error.0x80040953   "U kunt vandaag geen SMS-berichten meer verzenden. Kom morgen terug.">
+<!ENTITY Error.0x80040954   "U moet uw account activeren om SMS-berichten te verzenden.">
+<!ENTITY Error.0x80040955   "U kunt geen SMS-berichten meer verzenden.">
+<!ENTITY Error.0x80040956   "U moet zich aanmelden bij de dienst om SMS-berichten te verzenden.">
+<!ENTITY Error.0x80040957   "U moet uw accountgegevens invoeren om SMS-berichten te verzenden.">
+<!ENTITY Error.0x80040958   "Uw account is momenteel geschorst.">
+<!ENTITY Error.0x80040959   "U kunt geen SMS-berichten meer verzenden.">
+<!ENTITY Error.0x80040960   "U moet uw accountgegevens invoeren om SMS-berichten te verzenden.">
+<!ENTITY Error.0x80040961   "U kunt geen SMS-berichten meer verzenden.">
+<!ENTITY Error.0x80040962   "U moet een mobiel nummer invoeren om SMS-berichten te verzenden.">
+<!ENTITY Error.0x00040951   "Geen resterende SMS-berichten. HK$0.8 is aangerekend.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "De Xtra kon niet geladen worden.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

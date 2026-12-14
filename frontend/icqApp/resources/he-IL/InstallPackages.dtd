@@ -1,0 +1,52 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"התקנת חבילת ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"מה ברצונך להתקין עם החבילה &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"הפוך את &#37;s לחיפוש ברירת המחדל שלי">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"הפוך את &#37;s לדף הבית שלי כברירת מחדל">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"התקן את סרגל הכלים של &#37;s">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"מוריד גירסה חדשה">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"האם אתה בטוח שברצונך לעצור את הורדת הגירסה החדשה?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"בביצוע">
+<!ENTITY InstallPackage.AlreadyExistWarning	"החבילה &#37;s כבר מותקנת. האם ברצונך להתקין מחדש?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ מופעל כרגע תחת &#37;s LSP. אם תבחר להמשיך, ICQ יסיר את התקנת &#37;s. האם ברצונך להמשיך?">
+<!ENTITY InstallPackage.DownloadingUpdates	"מוריד עדכונים...">
+<!ENTITY InstallPackage.DownloadToolBar		"מוריד סרגל כלים...">
+<!ENTITY InstallPackage.Completed			"ההתקנה הושלמה">
+<!ENTITY InstallPackage.RestartNeededMessage "כדי להחיל את השינויים, עליך להפעיל מחדש את ICQ. האם ברצונך להפעיל את ICQ מחדש כעת? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "מתקין החבילה זיהה שגיאה. הפעולה תבוטל.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"הסר את החבילה">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"האם אתה בטוח שברצונך להסיר את החבילה &#37;s?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"הסר">
+<!ENTITY UnInstallPackageDlg.RestoreText			"שחזר">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"פעולה זו תגרום להסרת החבילה">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"החבילה תוסר עם ההפעלה מחדש של ICQ">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"הפעל מחדש">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"האם אתה בטוח שברצונך להפעיל את ICQ מחדש כעת? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"חבילה זו כוללת ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"תוספות קיימות">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"כל השינויים שביצעת יחולו לאחר ש-ICQ יופעל מחדש.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"מעטפת">
+<!ENTITY PackageDescription.Sound		"צליל">
+<!ENTITY PackageDescription.Language	"שפה">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"סמלי הבעה">
+<!ENTITY PackageDescription.Tzers		"טיזרים">
+<!ENTITY PackageDescription.Dictionary	"מילון">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

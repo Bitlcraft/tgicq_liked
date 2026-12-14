@@ -1,0 +1,28 @@
+<!ENTITY SMS.StatusFailed "SMS sending failed">
+<!ENTITY SMS.StatusSending "Sending...">
+<!ENTITY SMS.SentByText "SMS was sent by ">
+<!ENTITY SMS.ActionResend "Resend">
+
+<!ENTITY SMS.BalanceText "You have &#37;d SMS messages left">
+<!ENTITY SMS.URLDefineNumber "Enter a mobile number for &#37;s">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Enter a mobile number">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "More info">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Buy more">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Click here">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Click here to activate your account">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Click here to buy SMS messages">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Sign up now">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Click here to enter account details">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Click here">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Click here">

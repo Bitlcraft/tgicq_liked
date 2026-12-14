@@ -1,0 +1,12 @@
+<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "מחק קבוצה">
+<!ENTITY DeleteGroupDlg.Message "האם אתה בטוח שברצונך למחוק את הקבוצה '&#37;s'?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "העבר אנשי קשר אל:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "מחק את כל אנשי הקשר ב'&#37;s'">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "העבר את אנשי הקשר לרשימת ההתעלמות שלך">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "ה">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

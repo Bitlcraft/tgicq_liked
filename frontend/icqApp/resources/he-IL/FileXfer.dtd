@@ -1,0 +1,94 @@
+
+<!ENTITY FileXfer.IncomingSingle "&#37;s שלח לך קובץ.">
+<!ENTITY FileXfer.IncomingMulti "&#37;s שלח לך &#37;d קבצים (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "שלחת קובץ אל &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "שלחת &#37;d קבצים אל &#37;s (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "קובץ נכנס">
+
+<!ENTITY FileXfer.Elapsed "זמן שעבר">
+<!ENTITY FileXfer.Remaining "זמן שנותר">
+<!ENTITY FileXfer.BytesText " בתים">
+<!ENTITY FileXfer.KbText " KB">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "ביטול">
+<!ENTITY FileXfer.ActionAccept "קבל">
+<!ENTITY FileXfer.ActionReject "דחה">
+<!ENTITY FileXfer.ActionSaveAs "שמירה בשם">
+<!ENTITY FileXfer.ActionResend "שלח שוב">
+<!ENTITY FileXfer.ActionOpenFile "פתח">
+<!ENTITY FileXfer.ActionOpenFolder "גלוש אל">
+<!ENTITY FileXfer.ActionOpenFolderToaster "גלוש אל">
+<!ENTITY FileXfer.ActionCopyTo "שמירה בשם">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "שולח קובץ">
+<!ENTITY FileXfer.BeforeSendTitleMulti "שולח &#37;d קבצים">
+<!ENTITY FileXfer.BeforeSendTotal "סה&quot;כ">
+<!ENTITY FileXfer.BeforeSendStatus "ממתין...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "קובץ נכנס">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "&#37;d קבצים נכנסים">
+<!ENTITY FileXfer.BeforeRecvTotal "סה&quot;כ">
+<!ENTITY FileXfer.BeforeRecvStatus "ממתין...">
+
+<!ENTITY FileXfer.NewFileSend "שולח קובץ &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileRecv "מקבל קובץ &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileTotal "סה&quot;כ">
+<!ENTITY FileXfer.NewFileStatusSend "מהירות ">
+<!ENTITY FileXfer.NewFileStatusRecv "מהירות ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d קובץ נשלח">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d קבצים נשלחו">
+<!ENTITY FileXfer.DoneSendTotal "סה&quot;כ">
+<!ENTITY FileXfer.DoneSendStatus "בוצע">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "קובץ &#37;d התקבל">
+<!ENTITY FileXfer.DoneRecvTitleMulti "התקבלו &#37;d קבצים">
+<!ENTITY FileXfer.DoneRecvTotal "סה&quot;כ">
+<!ENTITY FileXfer.DoneRecvStatus "בוצע">
+
+<!ENTITY FileXfer.CanceledSendTitle "העברת הקבצים בוטלה">
+<!ENTITY FileXfer.CanceledSendStatus "בוטל">
+
+<!ENTITY FileXfer.CanceledRecvTitle "העברת הקבצים בוטלה">
+<!ENTITY FileXfer.CanceledRecvStatus "בוטל">
+
+<!ENTITY FileXfer.RejectedSendTitle "העברת הקבצים נדחתה">
+<!ENTITY FileXfer.RejectedSendStatus "נדחה">
+
+<!ENTITY FileXfer.RejectedRecvTitle "העברת הקבצים נדחתה">
+<!ENTITY FileXfer.RejectedRecvStatus "נדחה">
+
+<!ENTITY FileXfer.FailedSendTitle "שליחת הקבצים נכשלה">
+<!ENTITY FileXfer.FailedSendStatus "נכשל">
+
+<!ENTITY FileXfer.FailedRecvTitle "קבלת הקבצים נכשלה">
+<!ENTITY FileXfer.FailedRecvStatus "נכשל">
+
+<!ENTITY FileXfer.ConnectingSendTitle "מתכונן לשלוח קבצים">
+<!ENTITY FileXfer.ConnectingSendStatus "ממתין...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "מתכונן לקבל קבצים">
+<!ENTITY FileXfer.ConnectingRecvStatus "ממתין...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "קיבלת קובץ מאת &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "קיבלת &#37;d קבצים מאת &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "שלחת קובץ אל &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "שלחת &#37;d קבצים אל &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "קובץ נכנס">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "הנתיב לא נמצא">
+<!ENTITY FileXfer.AcceptedFileUnknown "אין במחשב שלך תוכנית המשויכת לסוג קובץ זה">
+<!ENTITY FileXfer.VirusWarning "כידוע לך, יש קבצים העלולים להזיק למחשב שלך.&lt;br&gt;לפני שאתה מקבל את הקובץ, ודא שהשולח הוא באמת מי שאתה חושב שהוא.&lt;br&gt;כמו כן, אנו ממליצים להשתמש בתוכנת אנטי-וירוס לפני פתיחת קבצים.">
+
+<!ENTITY XferCollision.Skip "דלג">
+<!ENTITY XferCollision.Replace "החלף">
+<!ENTITY XferCollision.Rename "שנה שם">
+<!ENTITY XferCollision.ApplyToAllFiles "החל על כל הקבצים">
+<!ENTITY XferCollision.Prompt "הקובץ '&#37;s' קיים אבל הוא מכיל תוכן שונה. מה ברצונך לעשות?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

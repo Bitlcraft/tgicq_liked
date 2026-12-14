@@ -1,0 +1,61 @@
+﻿<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Номер ICQ/E-mail:">
+<!ENTITY loginDlg.passwordLabel "Пароль:">
+
+<!ENTITY loginDlg.savePassword "Сохранить пароль">
+<!ENTITY loginDlg.savePassword_toolTip "Помнить мой пароль при следующем запуске ICQ">
+<!ENTITY loginDlg.savePassword_accessKey "Щ">
+<!ENTITY loginDlg.autoLogin "Автоматический вход в систему">
+<!ENTITY loginDlg.autoLogin_toolTip "Автоматический вход в систему при следующем запуске ICQ">
+<!ENTITY loginDlg.autoLogin_accessKey "А">
+<!ENTITY loginDlg.guest "Гостевой доступ ">
+<!ENTITY loginDlg.guest_toolTip "Не сохранять мои данные и историю переписки">
+<!ENTITY loginDlg.guest_accessKey "я">
+<!ENTITY loginDlg.startICQ "Запускать ICQ при включении компьютера">
+<!ENTITY loginDlg.startICQ_toolTip "Запускать ICQ при запуске компьютера ">
+<!ENTITY loginDlg.startICQ_accessKey "з">
+<!ENTITY loginDlg.connectAs "Вoйти">
+<!ENTITY loginDlg.connectAs_toolTip "Вoйти в ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "C">
+<!ENTITY loginDlg.cancel "Отмена">
+<!ENTITY loginDlg.cancel_toolTip "Отмена">
+<!ENTITY loginDlg.cancel_accessKey "С">
+
+<!ENTITY loginDlg.newAccount "Регистрация">
+<!ENTITY loginDlg.newAccount_toolTip "Если у вас нет номера ICQ, нажмите здесь, чтобы зарегистрироваться.">
+<!ENTITY loginDlg.removeAccount_toolTip "Удалить учетную запись">
+<!ENTITY loginDlg.retrievePassword "Забыли  пароль?">
+<!ENTITY loginDlg.retrievePassword_toolTip "Нажмите здесь, если вы забыли номер ICQ или пароль. ">
+<!ENTITY loginDlg.ownerRemoved "&#37;s успешно удален c вашего компьютера">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Выбрать номер ICQ ">
+<!ENTITY loginDlg.password_toolTip "Введите ваш пароль">
+<!ENTITY loginDlg.loginStatus_toolTip "Выберите статус">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Доступна новая версия программы. Для входа в ICQ ее необходимо установить. Установить ее сейчас?">
+<!ENTITY LoginDlgError.EmptyPassword		"Введите пароль.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Выберите или введите номер ICQ.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Выберите или введите действительный номер ICQ.">
+<!ENTITY LoginDlgError.InvalidPassword		"Неправильный номер ICQ или пароль.">
+<!ENTITY LoginDlgError.SignInFailed			"Произошла ошибка. Попробуйте войти снова.">
+
+<!ENTITY ConnectionStatus.Connecting		"Идет соединение...">
+<!ENTITY ConnectionStatus.Challenging		"Идет соединение...">
+<!ENTITY ConnectionStatus.Discovering		"Идет соединение...">
+<!ENTITY ConnectionStatus.Validating		"Идентификация...">
+<!ENTITY ConnectionStatus.Transferring		"Запуск...">
+<!ENTITY ConnectionStatus.Negotiating		"Запуск...">
+<!ENTITY ConnectionStatus.Starting			"Запуск...">
+<!ENTITY ConnectionStatus.Online			"Загрузка контактов...">
+<!ENTITY ConnectionStatus.Disconnected		"Отсоединен">
+<!ENTITY ConnectionStatus.Standby			"В режиме готовности">
+<!ENTITY ConnectionStatus.Waiting			"Ожидание...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Повторное соединение в &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Повторное соединение в &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Обновление данных  &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

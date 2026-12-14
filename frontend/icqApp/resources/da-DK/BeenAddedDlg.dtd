@@ -1,0 +1,43 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Du er tilføjet">
+<!ENTITY BeenAddedDlg.Header "&#37;s har tilføjet dig til hans kontaktliste.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Send en meddelelse">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "S">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Hvad skal jeg gøre?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Tilføj til min kontaktliste">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Tilføj til min kontaktliste">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Del min status">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Bloker">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Bloker og fjern fra min kontaktliste">
+
+<!ENTITY BeenAddedDlg.Discard "Kasser">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Rapporter spam">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s blev tilføjet til din kontaktliste.">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s blev tilføjet til din blok-liste">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Du er tilføjet">
+<!ENTITY AuthorizationController.SelfAddedTitle "Du er tilføjet">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) har tilføjet dig">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) har tilføjet dig">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Du tilføjede &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Du blokerede &#37;s">
+<!ENTITY AuthorizationController.DiscardToaster "Du kasserede &#37;s">
+
+<!ENTITY AuthorizationController.Add "Tilføj">
+<!ENTITY AuthorizationController.Share "Del">
+<!ENTITY AuthorizationController.Accept "Tilføj">
+<!ENTITY AuthorizationController.Ignore "Bloker">
+<!ENTITY AuthorizationController.Discard "Kasser">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

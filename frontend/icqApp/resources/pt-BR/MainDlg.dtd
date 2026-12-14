@@ -1,0 +1,91 @@
+<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Principal">
+	<!ENTITY mainMenu.Main_accessKey "P">
+
+	<!ENTITY mainMenu.main.MyDetails "Editar Meu Perfil">
+	<!ENTITY mainMenu.main.ViewMyDetails "Visualizar Meu Perfil">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "E">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Mudar My Devil">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "M">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Alterar Meu status">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "s">
+
+	<!ENTITY mainMenu.main.Options "Opções">
+    <!ENTITY mainMenu.main.Options_accessKey "p">
+
+<!ENTITY mainMenu.main.Customize "Ajustar Meu ICQ">
+  <!ENTITY mainMenu.main.Customize_accessKey "j">
+
+<!ENTITY mainMenu.main.Dock "Dock Meu ICQ">
+  <!ENTITY mainMenu.main.Dock_accessKey "D">
+
+		<!ENTITY mainMenu.main.DockLeft "Esquerda">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "q">
+
+		<!ENTITY mainMenu.main.DockRight "Direita">
+      <!ENTITY mainMenu.main.DockRight_accessKey "r">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Bem-vindo ao ICQ">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "v">
+
+	<!ENTITY mainMenu.Help "Ajuda">
+		<!ENTITY mainMenu.Help_accessKey "u">
+		<!ENTITY mainMenu.help.IcqHelp "Ajuda do ICQ">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "Q">
+		<!ENTITY mainMenu.help.AboutIcq "Sobre o ICQ">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "S">
+
+	<!ENTITY mainMenu.main.SwitchUser "Alternar contas">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "A">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Sair">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "i">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Finalizar a sessão &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "F">
+
+	<!ENTITY mainMenu.Contacts "Contatos">
+  	<!ENTITY mainMenu.Contacts_accessKey "C">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Adicionar contatos">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Convidar para o ICQ">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "n">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Importar/exportar contatos">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "x">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Importar de um arquivo">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "d">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Exportar para um arquivo">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "o">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Ordenar grupos">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "g">
+
+	<!ENTITY mainMenu.contacts.History "Exibir histórico">
+    <!ENTITY mainMenu.contacts.History_accessKey "H">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "Finalizando a seção">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "n">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "É necessário ter pelo menos um grupo na sua Lista de contatos. &quot;Dica - é possível ocultar os grupos do menu de Contatos.&quot;">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Ocultar meus detalhes (Alt+D)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "d">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Exibir meus detalhes (Alt+X)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "x">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

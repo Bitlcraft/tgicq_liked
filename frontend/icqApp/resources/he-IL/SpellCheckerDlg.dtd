@@ -1,0 +1,15 @@
+<!ENTITY SpellCheckerDlg.WindowTitle			"בדיקת איות בהודעות ICQ">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"לא נמצא במילון:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"שנה ל:">
+<!ENTITY SpellCheckerDlg.Suggestions			"הצעות:">
+<!ENTITY SpellCheckerDlg.Close					"סגור">
+<!ENTITY SpellCheckerDlg.Help					"עזרה">
+<!ENTITY SpellCheckerDlg.Ignore					"התעלם">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"התעלם מהכל">
+<!ENTITY SpellCheckerDlg.Change					"שנה">
+<!ENTITY SpellCheckerDlg.ChangeAll				"שנה הכל">
+<!ENTITY SpellCheckerDlg.Add					"הוסף">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"לא נמצאו שגיאות איות.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

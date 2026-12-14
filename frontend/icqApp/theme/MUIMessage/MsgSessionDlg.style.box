@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+  <!-- Images -->
+  <bitmap id="image.MsgSessionDlg.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-message.png"/>	
+  <bitmap id="MsgSessionTab.CloseButton.TabSelected" src="../images/IcqMessageDlg/tab-close-selected.png"/>
+  <bitmap id="MsgSessionTab.CloseButton.Tabdisable" src="../images/IcqMessageDlg/tab-close-selected.png"/>
+  <bitmap id="MsgSessionTab.CloseButton.TabHovered" src="../images/IcqMessageDlg/tab-close-over.png"/>
+  <bitmap id="MsgSessionTab.CloseButton.TabPressed" src="../images/IcqMessageDlg/tab-close-press.png"/>
+
+  <bitmap id="MsgSessionTab.Scroll.Left" src="../images/IcqMessageDlg/button-more-left.png"/>
+  <bitmap id="MsgSessionTab.Scroll.Left.Over" src="../images/IcqMessageDlg/button-more-left-over.png"/>
+  <bitmap id="MsgSessionTab.Scroll.Left.Press" src="../images/IcqMessageDlg/button-more-left-press.png"/>
+  <bitmap id="MsgSessionTab.Scroll.Left.Blink" src="../images/IcqMessageDlg/button-more-left-blink.gif"/>
+  
+  <bitmap id="MsgSessionTab.Scroll.Right" src="../images/IcqMessageDlg/button-more-right.png"/>
+  <bitmap id="MsgSessionTab.Scroll.Right.Over" src="../images/IcqMessageDlg/button-more-right-over.png"/>
+  <bitmap id="MsgSessionTab.Scroll.Right.Press" src="../images/IcqMessageDlg/button-more-right-press.png"/>
+  <bitmap id="MsgSessionTab.Scroll.Right.Blink" src="../images/IcqMessageDlg/button-more-right-blink.gif"/>
+
+  <bitmap id="MsgSessionTab.Status.Online" src="../images/IcqMessageDlg/tab-online.png"/>
+  <bitmap id="MsgSessionTab.Status.Offline" src="../images/IcqMessageDlg/tab-offline.png"/>
+  <!--<bitmap id="MsgSessionTab.drag" src="../images/Common/drag.png"/>-->
+  <!-- Used from code, do not remove! -->
+  <bitmap id="MsgSessionTab.Status.MultiChat" src="../images/Common/IcqIcons/StatusIcons/multiChat.png"/>
+  
+  <bitmap id="MsgSessionTab.Container.Pass" src="../images/Common/sp-line.png"/>
+  <bitmap id="MsgSessionTab.MoreUsers" src="../images/IcqMessageDlg/more-users.png"/>
+  <bitmap id="MsgSessionTab.MoreUsers-focus" src="../images/IcqMessageDlg/more-users-focus.png"/>
+  <bitmap id="MsgSessionTab.MoreUsers-over" src="../images/IcqMessageDlg/more-users-over.png"/>
+  <bitmap id="MsgSessionTab.MoreUsers-down" src="../images/IcqMessageDlg/more-users-press.png"/>
+  <bitmap id="MsgSessionDlg.TextEffects.bold" src="../images/IcqMessageDlg/bold.png"/>
+  <bitmap id="MsgSessionDlg.TextEffects.italic" src="../images/IcqMessageDlg/italic.png"/>
+  <bitmap id="MsgSessionDlg.TextEffects.underline" src="../images/IcqMessageDlg/underline.png"/>
+  <bitmap id="MsgSessionPanel.WinDetach" src="../images/IcqMessageDlg/Toolbar/detach.png"/>
+  <bitmap id="MsgSessionPanel.WinDetach.Down" src="../images/IcqMessageDlg/Toolbar/detach-press.png" />
+  <bitmap id="MsgSessionPanel.WinDetach.Focus" src="../images/IcqMessageDlg/Toolbar/detach-focus.png" />
+  <bitmap id="MsgSessionPanel.WinDetach.Hover" src="../images/IcqMessageDlg/Toolbar/detach-over.png" />
+  <bitmap id="MsgSessionPanel.WinAttach" src="../images/IcqMessageDlg/Toolbar/attach.png" />
+  <bitmap id="MsgSessionPanel.WinAttach.Down" src="../images/IcqMessageDlg/Toolbar/attach-press.png" />
+  <bitmap id="MsgSessionPanel.WinAttach.Focus" src="../images/IcqMessageDlg/Toolbar/attach-focus.png" />
+  <bitmap id="MsgSessionPanel.WinAttach.Hover" src="../images/IcqMessageDlg/Toolbar/attach-over.png" />
+  <bitmap id="MsgSessionPanel.FeaturedTabs.tabActive" src="../images/IcqMessageDlg/tab-active.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.tabOver" src="../images/IcqMessageDlg/tab-over.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.tabUnactive" src="../images/IcqMessageDlg/tab-unactive.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.tabUnactive.Sep" src="../images/IcqMessageDlg/tab-unactive-sep.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.text" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-text.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.textHovered" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-text-over.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.textPressed" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-text-press.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.smiley" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-smiley.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.smileyHovered" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-smiley-over.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.smileyPressed" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-smiley-press.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.teaser" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-teaser.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.teaserHovered" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-teaser-over.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.teaserPressed" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-teaser-press.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedContainer.Middle" src="../images/IcqMessageDlg/interactive-bg-pix.png"/>
+  <bitmap id="MsgSessionPanel.DialogArea.online" src="../images/IcqMessageDlg/online.png"/>
+  <bitmap id="MsgSessionPanel.DialogArea.devilTogglerOpenUp" src="../images/IcqMessageDlg/avatar-close-up.png"/>
+  <bitmap id="MsgSessionPanel.DialogArea.devilTogglerOpenOver" src="../images/IcqMessageDlg/avatar-close-over.png"/>
+  <bitmap id="MsgSessionPanel.DialogArea.devilTogglerOpenPressed" src="../images/IcqMessageDlg/avatar-close-press.png"/>
+  <bitmap id="MsgSessionPanel.DialogArea.devilTogglerCloseUp" src="../images/IcqMessageDlg/avatar-open-up.png"/>
+  <bitmap id="MsgSessionPanel.DialogArea.devilTogglerCloseOver" src="../images/IcqMessageDlg/avatar-open-over.png"/>
+  <bitmap id="MsgSessionPanel.DialogArea.devilTogglerClosePressed" src="../images/IcqMessageDlg/avatar-open-press.png"/>
+  <bitmap id="MsgSessionPanel.AvPanelSeparator.Top" src="../images/AvSession/avsep-top.png" />
+  <bitmap id="MsgSessionPanel.AvPanelSeparator.Mid" src="../images/AvSession/avsep-mid.png" />
+  <bitmap id="MsgSessionPanel.AvPanelSeparator.Bot" src="../images/AvSession/avsep-bot.png" />
+  <bitmap id="icqInteractiveBar.icon.rightScroll.normal" src="../images/IcqMessageDlg/right-scroll.png" />
+  <bitmap id="icqInteractiveBar.icon.rightScroll.hover" src="../images/IcqMessageDlg/right-scroll-over.png" />
+  <bitmap id="icqInteractiveBar.icon.rightScroll.press" src="../images/IcqMessageDlg/right-scroll-press.png" />
+  <bitmap id="icqInteractiveBar.icon.rightScroll.disabled" src="../images/IcqMessageDlg/right-scroll-dis.png" />
+  <bitmap id="icqInteractiveBar.icon.leftScroll.normal" src="../images/IcqMessageDlg/left-scroll.png" />
+  <bitmap id="icqInteractiveBar.icon.leftScroll.hover" src="../images/IcqMessageDlg/left-scroll-over.png" />
+  <bitmap id="icqInteractiveBar.icon.leftScroll.press" src="../images/IcqMessageDlg/left-scroll-press.png" />
+  <bitmap id="icqInteractiveBar.icon.leftScroll.disabled" src="../images/IcqMessageDlg/left-scroll-dis.png" />  
+  <bitmap id="icqInteractiveBar.icon.background" src="../images/IcqMessageDlg/interactive-bg-pix.png" />
+  <bitmap id="icqInteractiveBar.icon.emoticonHoverBig" src="../images/IcqMessageDlg/emoticon-over-big.png" />
+  <bitmap id="icqInteractiveBar.icon.emoticonHover" src="../images/IcqMessageDlg/emoticon-over.png" />
+  <bitmap id="icqInteractiveBar.icon.emoticonPressed" src="../images/IcqMessageDlg/emotico-press.png" />
+  <bitmap id="MsgSessionPanel.icon.spellChecker" src="../images/Common/IcqIcons/SpecificIcons/GeneralIcons/spellcheck.png" />
+  <bitmap id="MsgSessionPanel.icon.Babylon" src="../images/Common/IcqIcons/SpecificIcons/GeneralIcons/babylon.png" />
+	
+
+  <!-- MultiChat images SAM-->
+  <bitmap id="avata.scroll.up" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-up.png"/>
+  <bitmap id="avata.scroll.up.over" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-up-over.png"/>
+  <bitmap id="avata.scroll.up.press" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-up-press.png"/>
+  <bitmap id="avata.scroll.up.dis" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-up-dis.png"/>
+  <bitmap id="avata.scroll.down" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-down.png"/>
+  <bitmap id="avata.scroll.down.over" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-down-over.png"/>
+  <bitmap id="avata.scroll.down.press" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-down-press.png"/>
+  <bitmap id="avata.scroll.down.dis" src="../images/IcqMessageDlg/MultiChat/avatar-scroll-down-dis.png"/>
+
+  <imageBrush id="image.MessageDlg.window.background-flip" fill="../images/History/preview-flip.png" fillSlice="5" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+  <imageBrush id="image.MessageDlgXtra.window.background" fill="../images/IcqMessageDlg/extras-conteiner.png" fillSlice="36" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+  <imageBrush id="image.Msg-tab-selected" fill="../images/IcqMessageDlg/msg-tab-selected.png" fillSlice="15 10 15 10" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+  <imageBrush id="image.Msg-tab-notselected" fill="../images/IcqMessageDlg/msg-tab-notselected.png" fillSlice="15 10 15 10" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+  <imageBrush id="image.Msg-tab-notselected-over" fill="../images/IcqMessageDlg/msg-tab-notselected-over.png" fillSlice="15 10 15 10" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+  <imageBrush id="image.common.menu-pr" fill="../images/Common/menu-press.png" fillSlice="9"/>
+  <imageBrush id="image.common.menu-ov" fill="../images/Common/menu-over.png" fillSlice="9"/>
+
+  <!-- Styles -->
+  <style id="icqFlexOn" flex="1" maxWidth="auto" width="auto"/>
+  <style id="sDlgWindowBackground" padding="1 2 3 4" flex="1" maxHeight="auto" maxWidth="auto" height="auto" width="auto" fill="url(#image.MessageDlg.window.background-flip)"/>
+
+  <!-- style for icq Message Window -->
+  <style id="icqMsgWindowStyle" tag="icqMsgWindow" position="fixed" layer="stack" orient="vertical" fill="" overflow="none" translucent="false" chromeless="true">
+
+    <attribute name="active" value="false" stroke="#D5DBE3"/>
+    <attribute name="active" value="false" bevelRadius="0"/>
+    <attribute name="active" value="false" />
+    <attribute name="splitWindow" value="true" minWidth="670"/>
+
+    <part name="titleBar" padding="1 0 1 0" vAlign="center" orient="horizontal" overflow="hidden">
+      <attribute name="active" value="false" />
+    </part>
+
+    <part name="titleBarIconBox" position="fixed" top="10" left="15" zIndex="5" />
+    <part name="titleBarIconBefore" padding="0" margin="-2 2 0 0">
+      <attribute name="active" value="false" opacity="50%" />
+    </part>
+    <part name="titleBarIcon" padding="0 3 0 3">
+      <attribute name="active" value="false" opacity="50%" />
+      <attribute name="iconBeforeHidden" value="false" margin="-5 0 0 0"/>
+    </part>
+    <part name="titleBarIconAfter" padding="0">
+      <attribute name="active" value="false" opacity="50%" />
+    </part>
+
+    <part name="windowBarBeforeSeparator" fill="url(#image.icqMsgWindow.tm)" fillrepeat="x" >
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.tm-dis)" />
+    </part>
+    <part name="separatorLeft" zIndex="1" vAlign="center" width="10" height="44" fill="url(#image.icqMsgWindow.Separator.tl)">
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.Separator.tl-dis)" />
+    </part>
+    <part name="separatorRight"  vAlign="center" width="9" height="44" fill="url(#image.icqMsgWindow.Separator.tr)" >
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.Separator.tr-dis)" />
+    </part>
+
+    <part name="windowBar" fill="url(#image.icqMsgWindow.tm)" fillrepeat="x" flex="1">
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.tm-dis)" />
+    </part>
+    <part name="titleGroup">
+      <attribute name="active" value="false"/>
+    </part>
+    <part name="titleBarBox" position="fixed" left="16" top="13" zIndex="2" />
+
+    <part name="titleBarLabel"  fontFamily="Tahoma" fontSize="14px" fontBold="true" textColor="#ffffff" crop="right" flex="1" width="50" maxWidth="auto"/>
+
+    <part name="titleLeftCorner" zIndex="1" vAlign="center" width="116" height="50" fill="url(#image.icqMsgWindow.tlc)">
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.tlc-dis)" />
+    </part>
+    <part name="titleRightCorner"  vAlign="center" width="13" height="50" fill="url(#image.icqMsgWindow.trc)" >
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.trc-dis)" />
+    </part>
+    <part name="windowControls" vAlign="center" hSpace="1" padding="12 0 0 0" />
+    <part name="titleBarMin"  top="center" padding="0" >
+      <attribute name="active" value="false" opacity="30%"/>
+    </part>
+
+    <part name="titleBarMax"  top="center" padding="0" >
+      <attribute name="active" value="false" opacity="30%"/>
+    </part>
+
+    <part name="titleBarRestore" top="center" padding="0" >
+      <attribute name="active" value="false" opacity="30%"/>
+    </part>
+    <part name="titleBarClose" top="center" padding="0" >
+      <attribute name="active" value="false" opacity="30%"/>
+    </part>
+    <part name="spLine"	flex="1" zIndex="3" height="10" vAlign="center" position="fixed" left="60" top="45" />
+    <part name="spLineLeft" height="1" width="57" fill="url(#image.icqMsgWindow.sp-line-left)" />
+    <part name="spLineCenter" height="1" flex="1" fill="url(#image.icqMsgWindow.sp-line)" fillrepeat="x" />
+    <part name="spLineRight" height="1" width="57" fill="url(#image.icqMsgWindow.sp-line-right)" />
+
+    <part name="aolTitleBarSpacer" fill="#DCDCDC" height="1" left="0" right="0" />
+    <part name="aolWindowContent" inherits="#sGlbWindowBgColor" flex="1" margin="0 0 0 0" zIndex="2" maxHeight="auto" maxWidth="auto" overflow="hidden"/>
+
+    <part name="aolWindowStatusBar" height="80" minHeight="80"/>
+    <part name="windowGripLeft" width="13" margin="0" top="0" bottom="0" fill="url(#image.icqMsgWindow.lc)" fillrepeat="y" />
+    <part name="windowGripRight" width="13" margin="0" top="0" bottom="0" fill="url(#image.icqMsgWindow.rc)" fillrepeat="y" />
+    <part name="windowGripBottom" height="20" left="0" right="0" fill="url(#image.icqMsgWindow.bm-all)" fillrepeat="x"/>
+    <part name="windowGripBottomMiddleBeforeSeparator" fill="url(#image.icqMsgWindow.bm)" fillrepeat="x" >
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.bm)" />
+    </part>
+    <part name="separatorBottomRight"  vAlign="center" width="10" height="13" fill="url(#image.icqMsgWindow.Separator.br)" >
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.Separator.br)" />
+    </part>
+    <part name="separatorBottomLeft" zIndex="1" vAlign="center" width="10" height="13" fill="url(#image.icqMsgWindow.Separator.bl)">
+      <attribute name="active" value="false" fill="url(#image.icqMsgWindow.Separator.bl)" />
+    </part>
+    <part name="windowGripBottomMiddle" flex="1" height="13" left="0" right="0" fill="url(#image.icqMsgWindow.bm)" fillrepeat="x"/>
+    <part name="windowGripBottomLeft" />
+    <part name="windowGripBottomRight" />
+    <attribute name="translucent" value="true" />
+  </style>
+  
+  <style target="idboxTabsContainer" margin="0 0 0 0"/>
+  <style id="icqMsgSessionPanelStyle" inherits="#sGlbWindowBgColor" flex="1"/>
+  <style id="icqMsgSessionPanelToolbar" padding="2 2 2 2"/>
+  <style id="MsgSessionPanel.toolbarSpacer" height="auto" width="2" fill="silver"/>
+  <style id="MsgSessionPanel.HorizontalSpacer" height="5"/>
+
+  <style id="MsgSessionPanel.dhtml" overflow="scroll" flex="1" minHeight="65"/>
+  <style id="MsgSessionPanel.devils_1" margin="1 0 0 1" height="1" fill="#D8EBEF" fillrepeat="x"/>
+  <style id="MsgSessionPanel.devils_2" flex="1"/>
+  <style id="MsgSessionPanel.devils_2_1" margin="0 0 5 1" width="1" fill="#FFFFFF" fillrepeat="y"/>
+  <style id="MsgSessionPanel.devils_2_2" padding="2"/>
+  <style id="_MsgSessionPanel.menuBox" width="55" maxWidth="55" hAlign="end" paddingTop="3" marginTop="-3"/>
+  <style id="MsgSessionPanel.devils_2_2_2" >
+    <part name="imageStatus" />
+    <part name="spacerStatus" width="2"/>
+    <part name="lblNickname" crop="right" overflow="hidden" maxWidth="60"/>
+  </style>
+  
+  <style id="MsgSessionPanel.menuButton" s:marginRight="-1" height="10" width="11" paddingLeft="4" paddingTop="4">
+    <state name="hovered" colorAdd="#00000000" fill="url(#image.common.menu-ov)"/>
+    <state name="pressed" colorSubtract="#00000000" fill="url(#image.common.menu-pr)"/>
+    <state name="focused" inherits="#sGlbButtonFocuse"/>
+    <part id="icon" icon="url(#image.dropDownArrow)"/>
+  </style>
+  
+  <!-- /*chat devil style  */-->
+  <style id="icqPanelUserDevil" tag="icqPanelUserDevil">
+	<part name="icqMainPanelUserDevil" hAlign="center" padding="1 0 10 0" flex="1" width="auto" maxWidth="auto" maxHeight="90"/>
+	
+	<part name="msgUserPopupMenu" width="55" maxWidth="55" hAlign="end" paddingTop="5" marginTop="-3" crop="right" flex="1" >
+		<attribute name="chatDevil" value="true" paddingTop="4" margin="-10 0 0 20" maxWidth="10"/>
+	</part>
+	  <part id="idMenu" inherits="#MsgSessionPanel.menuButton"/>
+	<part name="idUserStatus" flex="1" hAlign="left" marginLeft="5"  marginTop="-2">
+		<part name="lblNickname" width="39" minWidth="39" maxWidth="39" crop="right" overflow="hidden" margin="0 0 0 2">
+			<attribute name="chatDevil" value="true" maxWidth="35" crop="right" margin="4 0 0 2"/>
+		</part>
+		<attribute name="chatDevil" value="true" marginLeft="-5" marginTop="2" maxWidth="45" flex="1" crop="right"/>
+	</part>
+	<part name="spacerStatus" width="2"/>
+	<part name="idDevil" hAlign="center" vAlign="center" width="55" maxWidth="55" height="66" maxHEight="66">
+		<attribute name="chatDevil" value="true" width="26" maxWidth="26" height="30" maxHEight="30" margin="0 0 0 -22" />
+	</part>
+  </style>
+  
+  <style id="icqVerticalInteractiveBar" tag="icqVerticalInteractiveBar">
+  	<part name="mainBox" flex="1" margin="0 0 0 8" minWidth="61" maxWidth="61" minHeight="auto" maxHeight="auto" inherits="#sGlbMultiChatBorder"/>
+  </style>
+  
+  <style id="icqInteractiveBar" tag="icqInteractiveBar">
+  	<part name="mainBox" flex="1" width="auto" marginTop="0" paddingTop="0"/>
+  </style>
+  
+  <!-- styles for the Pane Splitter -->
+ 
+  <style id="boxInfoArea" height="15" maxHeight="15" minHeight="15" tag="icqTypingIndicator" padding="0 10" margin="6 10 0 0" strokeLayer="above" inherits="#sGlbTypingIndicatorBg">
+    <part name="boxInfoArea" maxWidth="140" crop="right" inherits="#sGlbTypingIndicatorLabel" margin="0 0 2 0"/>
+  </style>
+
+  <style id="MsgSessionPanel.TypingIndicator.spacer" width="10"/>
+
+  <style id="btnDetachStyle" inherits="#control">
+    <part name="icon" fill="url(#MsgSessionPanel.WinDetach)" colorAdd="none">
+      <state name="hovered" fill="url(#MsgSessionPanel.WinDetach.Hover)"/>
+      <state name="pressed" fill="url(#MsgSessionPanel.WinDetach.Down)"/>
+      <state name="focused" fill="url(#MsgSessionPanel.WinDetach.Focus)"/>
+    </part>
+  </style>
+
+  <style id="btnAttachStyle" inherits="#control">
+    <part name="icon" fill="url(#MsgSessionPanel.WinAttach)" colorAdd="none">
+      <state name="hovered" fill="url(#MsgSessionPanel.WinAttach.Hover)"/>
+      <state name="pressed" fill="url(#MsgSessionPanel.WinAttach.Down)"/>
+      <state name="focused" fill="url(#MsgSessionPanel.WinAttach.Focus)"/>
+    </part>
+  </style>
+
+  <style id="MsgSessionPanel.icqToggler.style" opacity="100%">
+    <attribute name="axis" value="x" hAlign="end" fill="none"/>
+    <attribute name="axis" value="y" vAlign="center" fill="none"/>
+    <state name="hovered" colorAdd="#00000000" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+    <state name="pressed">
+      <attribute name="axis" value="x" fill="none"/>
+      <attribute name="axis" value="y" fill="none"/>
+    </state>
+
+    <part name="icon">
+      <state name="hovered" colorAdd="#00000000" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+
+      <attribute name="axis" value="x" fill="url(#MsgSessionPanel.DialogArea.devilTogglerOpenUp)">
+        <state name="pressed">
+          <attribute name="axis" value="x" fill="url(#MsgSessionPanel.DialogArea.devilTogglerOpenPressed)"/>
+          <attribute name="axis" value="y" fill="url(#MsgSessionPanel.DialogArea.devilTogglerOpenPressed)"/>
+        </state>
+        <state name="hovered">
+          <attribute name="axis" value="x" fill="url(#MsgSessionPanel.DialogArea.devilTogglerOpenOver)"/>
+          <attribute name="axis" value="y" fill="url(#MsgSessionPanel.DialogArea.devilTogglerOpenOver)"/>
+        </state>
+
+        <state name="toggled">
+          <attribute name="axis" value="x" fill="url(#MsgSessionPanel.DialogArea.devilTogglerCloseUp)"/>
+          <attribute name="axis" value="y" fill="url(#MsgSessionPanel.DialogArea.devilTogglerCloseUp)"/>
+          <state name="hovered">
+            <attribute name="axis" value="x" fill="url(#MsgSessionPanel.DialogArea.devilTogglerCloseOver)"/>
+            <attribute name="axis" value="y" fill="url(#MsgSessionPanel.DialogArea.devilTogglerCloseOver)"/>
+          </state>
+          <state name="pressed">
+            <attribute name="axis" value="x" fill="url(#MsgSessionPanel.DialogArea.devilTogglerClosePressed)"/>
+            <attribute name="axis" value="y" fill="url(#MsgSessionPanel.DialogArea.devilTogglerClosePressed)"/>
+          </state>
+        </state>
+
+        <attribute name="contentPosition" value="top" fill="url(#MsgSessionPanel.DialogArea.devilTogglerUp)"/>
+        <attribute name="contentHidden" value="true">
+          <attribute name="contentPosition" value="top" fill="url(#MsgSessionPanel.DialogArea.devilTogglerDown)"/>
+          <attribute name="contentPosition" value="bottom" fill="url(#MsgSessionPanel.DialogArea.devilTogglerUp)"/>
+        </attribute>
+      </attribute>
+
+      <attribute name="axis" value="y" icon="url(#image.toggler.toggleRight)">
+        <state name="pressed">
+          <state name="hovered" padding="1 0 -1 0"/>
+        </state>
+
+        <attribute name="contentPosition" value="left" icon="url(#image.toggler.toggleLeft)"/>
+        <attribute name="contentHidden" value="true">
+          <attribute name="contentPosition" value="left" icon="url(#image.toggler.toggleRight)"/>
+          <attribute name="contentPosition" value="right" icon="url(#image.toggler.toggleLeft)"/>
+        </attribute>
+      </attribute>
+    </part>
+  </style>
+
+
+	<style id="FeaturedSpellCheckIcon" minWidth="20" minHeight="20" vAlign="center" hAlign="center" hSpace="0" vSpace="0">
+		<part name="icon" position="fixed" marginRight="0" layer="above" zIndex="7" top="5" left="11" maxWidth="31" maxHeight="21"/>
+	</style>
+	
+	
+	  <style id="sMsgControl">
+		<state name="disabled" margin="0 10" colorSubtract="red" animate="none" animateExit="none"/>
+	  </style>
+
+  <!-- style for the session tab -->
+  <style tag="icqMsgSessionTab" minWidth="50" width="110" maxWidth="110" padding="0" minHeight="30" vAlign="center" hAlign="center" hSpace="0" vSpace="0">
+    <part name="tab" minWidth="50" hSpace="0" vSpace="0" margin="0">
+	  <part name="iconImage" marginTop="6" />
+	  
+      <part name="idStatus" marginTop="6" paddingRight="18" >
+        <state name="pressed" marginTop="6"/>
+        <state name="toggled" marginTop="6"/>
+        <state name="selected" marginTop="6"/>
+      </part>
+
+      <part name="icon" fill="none"/>
+
+      <part name="sTabsBackground" fill="url(#image.Msg-tab-notselected)" hAlign="left" padding="0" height="29" minWidth="50" maxWidth="110" width="110" crop="right" margin="0" fontFamily="Tahoma" fontSize="10">
+        <state name="hovered" fill="url(#image.Msg-tab-notselected-over)" />
+        <state name="pressed" fill="url(#image.Msg-tab-selected)" />
+        <state name="toggled" fill="url(#image.Msg-tab-selected)" />
+        <state name="selected" fill="url(#image.Msg-tab-selected)" />
+        <state name="disabled" fill="url(#image.Msg-tab-selected)" />
+      </part>
+
+      <part name="label" hAlign="left" padding="0" height="16" minWidth="50" maxWidth="50" width="50" crop="right" margin="2 0 0 2" inherits="#sGlbTabLabel">
+        <state name="hovered" padding="0" margin="2 0 0 2" inherits="#sGlbTabLabelover"/>
+        <state name="pressed" padding="0" margin="2 0 0 2" inherits="#sGlbTabLabelpress"/>
+        <state name="toggled" padding="0" margin="2 0 0 2" inherits="#sGlbTabLabeltoggle"/>
+        <state name="selected" padding="0" margin="2 0 0 2" inherits="#sGlbTabLabelSelect"/>
+        <state name="disabled" padding="0" margin="2 0 0 2" inherits="#sGlbTabLabeldisable"/>
+      </part>
+    </part>
+
+    <part name="btnClose" position="fixed" right="10" top="8" height="13">
+      <part name="icon" icon="url(#MsgSessionTab.CloseButton.TabSelected)">
+        <state name="hovered" icon="url(#MsgSessionTab.CloseButton.TabHovered)" />
+        <state name="selected" icon="url(#MsgSessionTab.CloseButton.TabSelected)" />
+        <state name="pressed" icon="url(#MsgSessionTab.CloseButton.TabPressed)" />
+      </part>
+      <part name="label" fill="none"/>
+      <part name="iconRight" fill="none"/>
+    </part>
+  </style>
+
+  <style id="BoxTabsStyle" padding="0 0 0 5" vAlign="top" height="30" hSpace="2" flex="1"/>
+  <style id="BoxTabsStyleUnderline" margin="7 5 0 5" flex="1" fill="url(#MsgSessionTab.Container.Pass)" fillrepeat="x"/>
+
+  <style id="BuddiesTabs" layer="above">
+    <attribute name="axis" value="x" fill="none" height="20" padding="0 0 0 5" margin="0" orient="horizontal" minHeight="20" flex="1"/>
+    <part name="scroller" >
+      <part name="upButton" margin="0" fill="url(#MsgSessionTab.Scroll.Left)" width="25" height="29">
+		  <state name="pressed" fill="url(#MsgSessionTab.Scroll.Left.Press)"/>
+		  <state name="hovered" fill="url(#MsgSessionTab.Scroll.Left.Over)">
+			  <state name="pressed" fill="url(#MsgSessionTab.Scroll.Left.Press)"/>
+		  </state>
+		  <part name="preLightLayer" fill="none"/>
+	  </part>
+	  <part name="downButton" margin="0" fill="url(#MsgSessionTab.Scroll.Right)" width="25" height="29">
+		  <state name="pressed" fill="url(#MsgSessionTab.Scroll.Right.Press)"/>
+		  <state name="hovered" fill="url(#MsgSessionTab.Scroll.Right.Over)">
+			  <state name="pressed" fill="url(#MsgSessionTab.Scroll.Right.Press)"/>
+		  </state>
+        <part name="preLightLayer" fill="none"/>
+      </part>
+    </part>
+  </style>
+
+  <style id="showSessionsStyle" target="idshowSessions" paddingTop="3">
+    <part name="icon" fill="url(#MsgSessionTab.MoreUsers)">
+      <state name="pressed" fill="url(#MsgSessionTab.MoreUsers-down)" colorSubstract="#00000000"/>
+      <state name="hovered" fill="url(#MsgSessionTab.MoreUsers-over)" colorAdd="#00000000"/>
+      <state name="focused" fill="url(#MsgSessionTab.MoreUsers-focus)"/>
+      <state name="pressed" fill="url(#MsgSessionTab.MoreUsers-down)"/>
+    </part>
+  </style>
+
+  <style id="MsgSession.SeparatorId.style" height="5" marginTop="0"/>
+
+  <!-- Bottom Part and features -->
+
+  <style id="FeaturedTabStyle" minWidth="20" minHeight="20" vAlign="center" hAlign="center" hSpace="0" vSpace="0">
+    <part name="iconbox" fill="url(#MsgSessionPanel.FeaturedTabs.tabUnactive.Sep)" margin="3 0 0 0" maxHeight="26">
+      <attribute name="LastTab" value="true" icon="url(#MsgSessionPanel.FeaturedTabs.tabUnactive)" maxHeight="26"/>
+      <state name="hovered" icon="url(#MsgSessionPanel.FeaturedTabs.tabOver)"/>
+      <state name="focused" icon="url(#MsgSessionPanel.FeaturedTabs.tabOver)"/>
+      <state name="pressed" icon="url(#MsgSessionPanel.FeaturedTabs.tabActive)"/>
+      <state name="selected" icon="url(#MsgSessionPanel.FeaturedTabs.tabActive)"/>
+      <state name="disabled" opacity="35%"/>
+    </part>
+    <part name="icon" position="fixed" layer="above" zIndex="7" top="6" left="5" maxWidth="31" maxHeight="21"/>
+    <part name="label" inherits="#controlText" fontBold="true" textColor="#3171A6" position="fixed" layer="above" zIndex="2" top="6" left="10">
+      <state name="selected" textColor="#000000"/>
+      <state name="hovered" textColor="#1A5586" animateExit="url(#tabDehover)"/>
+      <state name="pressed" textColor="#1A5586"/>
+      <state name="focused" stroke="#1A5586" strokeWidth="1" strokePattern="dotted"/>
+    </part>
+  </style>
+
+  <style id="sFeaturesContainer" minWidth="486"/>
+
+  <animation id="ani.interactiveBar.easeToX">
+    <set name="scrolling" type="attribute" to="true"  begin="0ms"/>
+    <animate name="scrollOffsetX" type="attribute" from="before" to="newOffset" dur="300ms" />
+    <set name="scrolling" type="attribute" to="false"  begin="300ms"/>
+  </animation>
+
+  <animation id="ani.interactiveBar.easeToY">
+    <set name="scrolling" type="attribute" to="true"  begin="0ms"/>
+    <animate name="scrollOffsetY" type="attribute" from="before" to="newOffset" dur="300ms" />
+    <set name="scrolling" type="attribute" to="false"  begin="300ms"/>
+  </animation>
+
+  <animation id="HideFeatureContainer">
+    <animate name="height" type="style" from="before" to="0" begin="0ms" end="500ms"/>
+  </animation>
+
+  <animation id="ShowFeatureContainer">
+    <animate name="height" type="style" from="0" to="$maxHeight" begin="0ms" end="500ms"/>
+  </animation>
+
+  <style tag="FeaturesContainer" zIndex="3" margin="0" >
+    <part id="mainBox" position="fixed" top="0" left="0" width="100%" height="0" overflow="hidden">
+    </part>
+
+    <part id="FeatureText" flex="1" marginLeft="5" marginRight="5"/>
+	<part id="barTextEffects" height="80" maxHeight="120" flex="1" vAlign="top"/>
+	<part id="MessageDlgXtraBg" height="69" vAlign="center" flex="1" fill="url(#image.MessageDlgXtra.window.background)" fillrepeat="x" padding="0 10 0 10" margin="0 2"/>
+	<part id="btnTextBold" inherits="#icqTextToolbarPushButtonStyle"/>
+	<part id="btnTextItalic" inherits="#icqTextToolbarPushButtonStyle"/>
+	<part id="btnTextUnderline" inherits="#icqTextToolbarPushButtonStyle"/>
+	<part id="MsgSessionPanel.VerticalSpacer" width="8"/>
+
+	  <part id="pickFontFace" inherits="#icqFontFacePickerStyle"/>
+	  <part id="pickFontSize" inherits="#icqFontSizePickerStyle"/>
+	  <part id="pickFontColor" inherits="#icqFontColorPickerStyle"/>
+	
+    <part id="FeatureSmileys" flex="1"/>
+    <part id="FeatureTzers" flex="1"/>
+    <part id="FeatureXtra" flex="1" />
+  </style>
+
+  <style id="icqTextToolbarPushButtonStyle" vAlign="center" hAlign="center" margin="0" padding="0" width="25" height="28" maxWidth="25" maxHeight="28">
+    <state name="pressed" fill="url(#icqInteractiveBar.icon.emoticonPressed)"/>
+    <attribute name="toggled" value="true" fill="url(#icqInteractiveBar.icon.emoticonPressed)">
+      <state name="hovered" fill="url(#icqInteractiveBar.icon.emoticonHover)"/>
+    </attribute>
+    <attribute name="toggled" value="false">
+      <state name="hovered" fill="url(#icqInteractiveBar.icon.emoticonHover)"/>
+    </attribute>
+  </style>
+
+  <style id="icqFontFacePickerStyle" margin="0 20 0 0">
+    <part name="fontFamilyBtn">
+      <part name="fontFamily" fill="url(#brush.icq_input_normal)" padding="0 0 0 4" vAlign="stretch">
+        <part name="container" margin="0" padding="0"/>
+        <part name="menuBoxLabel" inherits="#controlText" hAlign="start" width="70" maxWidth="70" flex="1" crop="right" fontFamily="Tahoma" fontSize="11px" textColor="#0f5851"/>
+        <part name="dropdown" width="18" height="20" hAlign="end" fill="url(#brush.icq_combo_btn)" mask="none"/>
+      </part>
+    </part>
+  </style>
+
+  <style id="icqFontSizePickerStyle" margin="0 20 0 0">
+    <part name="fontSize" fill="url(#brush.icq_input_normal)" padding="0 0 0 4" vAlign="stretch">
+      <part name="container" margin="0" padding="0"/>
+      <part name="menuBoxLabel" inherits="#controlText" hAlign="start" width="25" maxWidth="25"/>
+      <part name="dropdown" width="18" height="20" hAlign="end" fill="url(#brush.icq_combo_btn)" mask="none"/>
+    </part>
+  </style>
+
+  <style id="icqFontColorPickerStyle" margin="0 20 0 0">
+    <part name="btnColor" fill="url(#brush.icq_input_normal)" padding="0" vAlign="stretch">
+      <part name="textSample" margin="1 0 1 5" height="18" maxHeight="18" icon="none"/>
+      <part id="colorSampleLayered" layer="above" position="fixed" zIndex="3">
+        <attribute name="solidFill" value="false" left="5" minWidth="18" right="0" bottom="4" height="12" stroke="#CCCCCC" strokeCornerRadius="1" fillCornerRadius="1" />
+      </part>
+      <part id="divider" fill="none" margin="0" width="0">
+        <state name="hovered" fill="none"/>
+      </part>
+      <part name="container" margin="0" padding="0"/>
+      <part name="menuBoxLabel" inherits="#controlText" hAlign="start" width="20" maxWidth="20"/>
+      <part name="dropdown" width="18" height="18" hAlign="end" fill="url(#brush.icq_combo_btn)" mask="none"/>
+    </part>
+  </style>
+
+  <style tag="icqMsgSessionPanel">
+	<part name="mainContainer" maxWidth="auto" width="auto"/>
+	<part name="idPanelContents" inherits="#icqMsgSessionPanelStyle"/>
+	<part name="idPanelContentsBox" inherits="#icqMsgSessionPanelStyle"/>
+	<part name="btnAttachTab" inherits="#btnDetachStyle"/>
+	<part name="modeToolbar" flex="1" height="40"/>
+
+	<part name="MsgSessionPanel.Buddies.icqToggler" flex="1" hAlign="end" vAlign="end" padding="0">
+		<state name="hovered" cursor="default"/>
+	</part>
+
+	<part name="btnDetachTab" inherits="#btnDetachStyle"/>
+	<part name="btnAttach" inherits="#btnAttachStyle"/>
+
+	<part name="MsgSessionPanel.User.icqToggler" width="75">
+	  <state name="hovered" cursor="default"/>
+	</part>
+
+	<part name="togglerUsers" inherits="#MsgSessionPanel.icqToggler.style"/>
+	<part name="upperSpacer" inherits="#MsgSessionPanel.HorizontalSpacer" />
+	<part name="chatAreaContainer" inherits="#icqFlexOn"/>
+	<part name="MsgSessionPanel.DialogArea" padding="1 1 1 5" flex="1"/>
+	<part name="UsersArea" minHeight="109" flex="3"/>
+	<part name="userDialogOutterBox" inherits="#icqFlexOn"/>
+	<part name="upperDlgWindowBackground" inherits="#sDlgWindowBackground"/>
+	<part name="dhtmlHistory" inherits="#MsgSessionPanel.dhtml"/>
+	<part name="boxUserDevils" width="80" minHeight="100" maxHeight="auto"/>
+	<part name="NotInListControls" hAlign="left" marginLeft="12"/>
+
+	<part name="draggerArea" minHeight="26" maxHeight="26" hAlign="left" flex="1">
+	  <state name="hovered" fill="none"/>
+	</part>
+
+	<part name="draggerArea_1" flex="1" hAlign="left"/>
+	<part name="idSmsLengthBar" height="13" maxHeight="13" width="60" maxWidth="60" marginTop="7" marginLeft="0" inherits="#sGlbSmsProgressBarBox" zIndex="12"/>
+	<part name="ProgressBarLabelRightBox.Container" zIndex="20" position="fixed" hAlign="center" margin="1 0 0 12"/>
+	<part name="draggerBox" hAlign="center" vAlign="center" minWidth="100"/>
+	<part name="draggerBoxImage" width="40" minWidth="40" maxWidth="40" clip="0" crop="right" height="7"/> <!-- In order for the dragger to appear, please remove the remark from the MsgSessionTab.drag imagebrusg and add this to the "draggerBoxImage" part: fill="url(#MsgSessionTab.drag)" -->
+	<part name="idSpellCheckerBox" width="53" minWidth="53" maxWidth="53" height="26" minHeight="26" maxHeight="26"/>
+
+	<part name="idSpellChecker" marginTop="0" cursor="pointer" position="fixed" zIndex="50" left="-51">
+	  <part name="idImageButton" inherits="#FeaturedSpellCheckIcon" src="" margin="0"/>
+	</part>
+
+	<part id="languageMenuItems_1" inherits="#sLanguageMenuItems"/>
+	<part id="languageMenuItems_2" inherits="#sLanguageMenuItems"/>
+	<part id="languageMenuItems_3" inherits="#sLanguageMenuItems"/>
+	<part id="languageMenuItems_4" inherits="#sLanguageMenuItems"/>
+
+	<part name="idBabylon" position="fixed" zIndex="50" left="-50" width="32" minWidth="32" maxWidth="32" height="26" minHeight="26" maxHeight="26" cursor="pointer">
+	  <part name="icon" paddingLeft="5" position="fixed" layer="above" zIndex="7" top="0" left="0" maxWidth="32" maxHeight="22">
+		  <state name="hovered" fill="url(#MsgSessionPanel.FeaturedTabs.tabOver)"/>
+		  <state name="pressed" fill="url(#MsgSessionPanel.FeaturedTabs.tabActive)"/>
+		  <state name="popped" fill="url(#brush.common.rollover-menu-pr)"/>
+	  </part>
+	</part>
+
+	<part name="MsgSessionPanel.Owner.icqToggler.ContainerStyle" width="75">
+	  <state name="hovered" cursor="default"/>
+	</part>
+
+	<part name="togglerOwner" inherits="#MsgSessionPanel.icqToggler.style"/>
+	<part name="OwnerArea" flex="1" minHeight="73"/>
+	<part name="ownerDialogContainer" inherits="#icqFlexOn"/>
+	<part name="ownerDialogWindowBg" inherits="#sDlgWindowBackground"/>
+	<part name="dhtmlInput" inherits="#MsgSessionPanel.dhtml"/>
+	<part name="boxOwnerDevil" width="80" height="65" minHeight="65"/>
+	<part name="devilOutterBox" hAlign="center" padding="1 0 10 0" flex="1" width="auto" maxWidth="auto" maxHeight="90" />
+	<part name="devilInnerBox" width="55" maxWidth="55" height="66" hAlign="center" vAlign="center" strokeCornerRadius="2 2 2 2" fillCornerRadius="2 2 2 2"/>
+	<part name="idDevilOwner" width="53" maxWidth="53" height="64" maxHeight="64"/>
+	<part name="MsgSessionPanel.bottomHorizontalSpacer" inherits="#MsgSessionPanel.HorizontalSpacer"/>
+	<part name="idFeaturesBarTabs" minHeight="20" height="20" padding="0 10 0 6"/>
+	<part name="idbtnTextEffects" inherits="#FeaturedTabStyle"/>
+	<part name="idbtnTzers" inherits="#FeaturedTabStyle"/>
+	<part name="idBottomBox" height="68" minHeight="68" paddingTop="4"/>
+	<part name="idBottomBannerContainer" flex="1" hAlign="center" fill="url(#image.MessageDlgXtra.window.background)" height="72" padding="3 0 0 0" margin="0 7"/>
+
+	<part name="idActionsContainer" height="10" flex="1" hAlign="end" vAlign="center"/>
+	<part name="idBottomSpacerContainer" height="80"/>
+	<part name="idAfterSendSpacer" width="80"/>
+
+    <part name="idAvSeparator" width="1" margin="0 8 0 8"/>
+    <part name="idAvSeparatorTop" fill="url(#MsgSessionPanel.AvPanelSeparator.Top)" height="22"/>
+    <part name="idAvSeparatorMid" fill="url(#MsgSessionPanel.AvPanelSeparator.Mid)" fillrepeat="y" flex="1"/>
+    <part name="idAvSeparatorBottom" fill="url(#MsgSessionPanel.AvPanelSeparator.Bot)" height="22"/>
+
+    <part name="idDetachAvPanel" inherits="#btnDetachStyle" hAlign="end" margin="10 0 10 0"/>
+    <part name="AvPanelContainer" inherits="#icqFlexOn"/>
+    <part name="AvPanelAnchor" inherits="#icqFlexOn" margin="10 0 10 0"/>
+	
+	<!-- /* SMS Progress BarIndicator in Message window [SAM] */ -->	
+	<part name="ProgressBarLabelRightBox" padding="1" width="15" hAlign="end"/>
+	<part name="ProgressBarLabelRight" inherits="#sGlbLabel10Blue" zIndex="10" position="fixed" margin="0" hAlign="right" right="0"/>
+	<part name="ProgressBarLabelMidBox"  padding="1" width="3"/>
+	<part name="ProgressBarLabelMid" inherits="#sGlbLabel10Blue" zIndex="10" fontSize="9"/>
+	<part name="ProgressBarLabelLeftBox" padding="1" width="15" hAlign="left"/>
+	<part name="ProgressBarLabelLeft" inherits="#sGlbLabel10Blue" zIndex="10" position="fixed" margin="0"/>
+  </style>
+
+  <style target="idFeaturesArea" minHeight="72" maxHeight="auto" padding="0" margin="0"/>
+  <style target="idBottomBannerContainer" position="fixed" left="0" bottom="0" hAlign="center" vAlign="center" zIndex="0" layer="below"/>
+
+  <style id="bannerStyle" width="468" height="60" margin="1 2 0 2">
+    <state name="hovered" cursor="pointer"/>
+  </style>
+
+   <style id="icqVerticalInteractiveBar.style.ButtonsArea" margin="0" paddingTop="3" overflow="hidden">
+    <attribute name="scroll_ease" animate="url(#ani.interactiveBar.easeToY)" />
+   </style>
+   
+   <style id="icqInteractiveBar.style.ButtonsArea" fill="url(#icqInteractiveBar.icon.background)" fillrepeat="x" margin="0" paddingTop="3"  overflow="hidden">
+    <attribute name="scroll_ease" animate="url(#ani.interactiveBar.easeToX)" />
+   </style>
+
+  <style id="icqEmoticonBtn" tag="icqEmoticonButton" width="30" height="30" vAlign="center" hAlign="center">
+    <state name="hovered" fill="url(#icqInteractiveBar.icon.emoticonHoverBig)"/>
+  </style>
+
+
+  <style target="idCancel" width="0" height="0" margin="0" padding="0"/>
+
+  <style id="icqInteractiveBar.style.leftScroll">
+    <part id="icon" fill="url(#icqInteractiveBar.icon.leftScroll.normal)">
+      <state name="hovered" fill="url(#icqInteractiveBar.icon.leftScroll.hover)"/>
+      <state name="pressed" fill="url(#icqInteractiveBar.icon.leftScroll.press)"/>
+      <state name="disabled" fill="url(#icqInteractiveBar.icon.leftScroll.disabled)"/>
+    </part>
+  </style>
+
+  <style id="icqInteractiveBar.style.rightScroll">
+    <part id="icon" fill="url(#icqInteractiveBar.icon.rightScroll.normal)">
+      <state name="hovered" fill="url(#icqInteractiveBar.icon.rightScroll.hover)"/>
+      <state name="pressed" fill="url(#icqInteractiveBar.icon.rightScroll.press)"/>
+      <state name="disabled" fill="url(#icqInteractiveBar.icon.rightScroll.disabled)"/>
+    </part>
+  </style>
+
+  <style id="icqInteractiveBar.style.topScroll" minHeight="13" margin="0 0 0 -1">
+    <part id="icon" icon="url(#avata.scroll.up)">
+      <state name="hovered" icon="url(#avata.scroll.up.over)"/>
+      <state name="pressed" icon="url(#avata.scroll.up.press)"/>
+      <state name="disabled" icon="url(#avata.scroll.up.dis)"/>
+    </part>
+  </style>
+	
+  <style id="icqInteractiveBar.style.bottomScroll" minHeight="13" margin="0 0 -2 -1">
+    <part id="icon" icon="url(#avata.scroll.down)">
+      <state name="hovered" icon="url(#avata.scroll.down.over)"/>
+      <state name="pressed" icon="url(#avata.scroll.down.press)"/>
+      <state name="disabled" icon="url(#avata.scroll.down.dis)"/>
+    </part>
+  </style>
+
+	<style id="sLanguageMenuItems">
+		<part name="leftGutter" padding="0 3 0 0" width="7" minWidth="7"/>
+	</style>
+	
+</library>

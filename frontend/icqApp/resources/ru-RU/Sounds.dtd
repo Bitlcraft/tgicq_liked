@@ -1,0 +1,51 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"По умолчанию">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Все звуки">
+  <!ENTITY SoundMode.All_accessKey						"И">
+<!ENTITY SoundMode.Standard					"Стандартный">
+  <!ENTITY SoundMode.Standard_accessKey					"C">
+<!ENTITY SoundMode.Silent					"Тихий">
+  <!ENTITY SoundMode.Silent_accessKey					"х">
+<!ENTITY SoundMode.Custom					"Специальный">
+  <!ENTITY SoundMode.Custom_accessKey					"С">
+<!ENTITY SoundMode.None						"Нет">
+<!ENTITY SoundMode.None_accessKey						"О">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Уведомление о входе">
+<!ENTITY SoundAlias.ContactSignOut			"Уведомление о выходе">
+<!ENTITY SoundAlias.ContactAdded			"Добавление пользователя в список контактов">
+<!ENTITY SoundAlias.AddedByContact			"Вы добавлены">
+<!ENTITY SoundAlias.IncomingIM				"Получение сообщения">
+<!ENTITY SoundAlias.IncomingSMS				"Получение SMS-сообщения">
+<!ENTITY SoundAlias.IncomingChat			"Приглашение в чат">
+<!ENTITY SoundAlias.IncomingTzer			"Получение tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Приглашение в Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Получение файла">
+<!ENTITY SoundAlias.IncomingMail			"Получение сообщения электронной почты">
+<!ENTITY SoundAlias.IncomingAlert			"Получение информационных предупреждений ">
+<!ENTITY SoundAlias.OutgoingIM				"Отправка сообщения">
+<!ENTITY SoundAlias.TypingIM				"Ввод текста ">
+<!ENTITY SoundAlias.OutgoingSMS				"Отправка SMS-сообщения">
+<!ENTITY SoundAlias.FileTransferDone		"Передача файла завершена ">
+<!ENTITY SoundAlias.FileTransferFailed		"Сбой при передаче файла  ">
+<!ENTITY SoundAlias.UserSignIn				"Вход">
+<!ENTITY SoundAlias.UserSignOut				"Выход">
+<!ENTITY SoundAlias.IncomingCall			"Телефонный звонок">
+<!ENTITY SoundAlias.DigitsPressed			"Клавиатура набора номера">
+<!ENTITY SoundAlias.CallRinging				"Вы звоните...">
+<!ENTITY SoundAlias.CallBusy				"Занято  ">
+<!ENTITY SoundAlias.CallWaiting				"Ожидающий вызов">
+<!ENTITY SoundAlias.CallOnHold				"Вызов приостановлен">
+<!ENTITY SoundAlias.CallHangup				"Вызов завершен">
+<!ENTITY SoundAlias.CallError				"Ошибка вызова">
+<!ENTITY SoundAlias.System					"Общая ошибка">
+<!ENTITY SoundAlias.BirthdayReminder		"Напоминание о дне рождения">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Нажата клавиша набора">
+<!ENTITY SoundAlias.CallConnected			"Осуществляется соединение...">
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

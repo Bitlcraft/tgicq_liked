@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Konto:">
+<!ENTITY loginDlg.passwordLabel "Kennwort:">
+
+<!ENTITY loginDlg.savePassword "Mein Kennwort speichern">
+<!ENTITY loginDlg.savePassword_toolTip "Mein Kennwort für den nächsten Start von ICQ merken">
+<!ENTITY loginDlg.savePassword_accessKey "K">
+<!ENTITY loginDlg.autoLogin "Autom. Anmeldung">
+<!ENTITY loginDlg.autoLogin_toolTip "Mich beim nächsten Start von ICQ automatisch anmelden">
+<!ENTITY loginDlg.autoLogin_accessKey "A">
+<!ENTITY loginDlg.guest "Nicht an mich erinnern">
+<!ENTITY loginDlg.guest_toolTip "Ich erinnere mich an keine Details oder Historie">
+<!ENTITY loginDlg.guest_accessKey "N">
+<!ENTITY loginDlg.startICQ "ICQ beim Start öffnen">
+<!ENTITY loginDlg.startICQ_toolTip "ICQ starten, wenn ich Windows starte">
+<!ENTITY loginDlg.startICQ_accessKey "T">
+<!ENTITY loginDlg.connectAs "Anmelden">
+<!ENTITY loginDlg.connectAs_toolTip "Bei ICQ anmelden">
+<!ENTITY loginDlg.connectAs_accessKey "S">
+<!ENTITY loginDlg.cancel "Abbrechen">
+<!ENTITY loginDlg.cancel_toolTip "Abbrechen">
+<!ENTITY loginDlg.cancel_accessKey "B">
+
+<!ENTITY loginDlg.newAccount "Neues Konto">
+<!ENTITY loginDlg.newAccount_toolTip "Wenn Du noch kein ICQ-Konto hast, klicke hier, um Dich zu registrieren.">
+<!ENTITY loginDlg.removeAccount_toolTip "Konto entfernen">
+<!ENTITY loginDlg.retrievePassword "Kennwort vergessen">
+<!ENTITY loginDlg.retrievePassword_toolTip "Klicke hier, wenn Du Deine Konto-Details oder Dein Kennwort vergessen hast. ">
+<!ENTITY loginDlg.ownerRemoved "&#37;s wurde erfolgreich von Deinem Computer gelöscht">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Wähle ein ICQ-Konto">
+<!ENTITY loginDlg.password_toolTip "Gib Dein ICQ-Kennwort ein">
+<!ENTITY loginDlg.loginStatus_toolTip "Wähle einen Status">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Es ist eine neue Version verfügbar. Du musst sie installieren, um Dich bei ICQ anzumelden. Möchtest Du sie jetzt installieren?">
+<!ENTITY LoginDlgError.EmptyPassword		"Bitte gib ein Kennwort ein.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Bitte wähle ein Konto aus oder gib es ein.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Bitte wähle ein gültiges Konto aus oder gib es ein.">
+<!ENTITY LoginDlgError.InvalidPassword		"Deine Konto- oder Kennwort-Daten sind falsch.">
+<!ENTITY LoginDlgError.SignInFailed			"Hoppla, da lief 'was falsch. Versuche bitte später nochmal, Dich anzumelden.">
+
+<!ENTITY ConnectionStatus.Connecting		"Verbindungsaufbau...">
+<!ENTITY ConnectionStatus.Challenging		"Verbindungsaufbau...">
+<!ENTITY ConnectionStatus.Discovering		"Verbindungsaufbau...">
+<!ENTITY ConnectionStatus.Validating		"Überprüfung...">
+<!ENTITY ConnectionStatus.Transferring		"Start...">
+<!ENTITY ConnectionStatus.Negotiating		"Start...">
+<!ENTITY ConnectionStatus.Starting			"Start...">
+<!ENTITY ConnectionStatus.Online			"Kontakte werden geladen...">
+<!ENTITY ConnectionStatus.Disconnected		"Getrennt">
+<!ENTITY ConnectionStatus.Standby			"Standby">
+<!ENTITY ConnectionStatus.Waiting			"Wartend...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Verbindungsneuaufbau... in &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Verbindungsneuaufbau... in &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Aktualisieren der  Daten &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

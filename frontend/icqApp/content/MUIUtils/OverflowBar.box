@@ -1,0 +1,57 @@
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/OverflowBar.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	persists="true">
+	
+    <gadget id="icqOverflowBar" type="select" language="nativeObject" code="MNObjFactory.createInstance" >
+        <attributes blockEvents="false" fixedItems="0" buttonWidth="30" buttonHeight="30" spaceBetweenButtons="5" />
+        <parts>
+            <box:box id="idMainContainer" >
+                <box:box id="idContentArea">
+                    <box:box id="idContentBox" >
+                        <box:content/>
+                    </box:box>
+                </box:box>
+                <box:icqImageButton id="idSpilloverButton" on:command="gadget:OnSpilloverClicked()" popup="_child">
+                    <box:menuPopup id="idPopup" blockEvents="false" on:popping="gadget:OnSpilloverPopping();" on:shutting="gadget:OnSpilloverShutting();" style="sGlbMainMenuPopupWidth" >
+                        <!-- overflowed items go in here dynamically -->
+                    </box:menuPopup>
+                </box:icqImageButton>
+            </box:box>
+        </parts>
+        <behavior>
+            <reaction event="layout" action="gadget:OnLayout();"/>
+        </behavior>
+    </gadget>
+    
+    <gadget id="icqOverflowBitmapButton" type="control" tooltip="test">
+		<attributes blockEvents="false" width="" height="" icon="" hoveredIcon="" displayString="" />
+		<parts>
+			<box:box id="idBackground" inherits="tooltip">
+				<box:binding elementSource="_gadget" targetProperty="$width" path="$width" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="$height" path="$height" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="$maxWidth" path="$width" method="oneWay" />
+				<box:binding elementSource="_gadget" targetProperty="$maxHeight" path="$height" method="oneWay" />					
+				<box:image id="idIcon" inherits="src=icon,tooltip" ornament="true">
+					<box:binding elementSource="_gadget" targetProperty="$width" path="$width" method="oneWay" />
+					<box:binding elementSource="_gadget" targetProperty="$height" path="$height" method="oneWay" />
+					<box:binding elementSource="_gadget" targetProperty="$maxWidth" path="$width" method="oneWay" />
+					<box:binding elementSource="_gadget" targetProperty="$maxHeight" path="$height" method="oneWay" />						
+				</box:image>				
+			</box:box>
+			<box:box id="preLightLayer" inherits="focused" ornament="true"/>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+		</behavior>
+    </gadget>
+
+    <gadget id="icqOverflowMenuItem" type="control" inherits="#aolMenuItem" language="nativeObject" code="MNObjFactory.createInstance">
+        <attributes blockEvents="true" selectableMode="block" collapsed="true"/>
+        <behavior>
+        </behavior>
+    </gadget>
+
+</library>
+

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?boxely version="1.0"?>
+<?import href="box://icqApp/theme/MUIToolkit/mainBrushStyles.box"?>
+<library xmlns="http://www.aol.com/boxely/resource.xsd" accStyles="box://icqApp/theme/MUITOOLKIT/accInputGadgetStyles.box">
+<!-- =============== Bgcolor ============================================================= -->	
+<style id="sGlbWindowBgColor" fill="url(#Brush.sGlbWindowBgColor)"/>
+<style id="sGlbWindowBgColorContactL" fill="url(#Brush.sGlbWindowBgColorContactL)"/>
+<style id="sGlbWindowBgColorGradient" fill="url(#Brush.sGlbWindowBgColorGradient)"/>
+<style id="sGlbAvSessionBgColor" fill="url(#Brush.sGlbAvSessionBgColor)"/>
+<!-- =============== Widths & Heights ==================================================== -->
+<style id="sGlbSpacerW_10px" width="10"/>
+<!-- =============== Global defines ====================================================== -->
+<style id="sGlbVerticalBorderColor" fill="url(#Brush.sGlbVerticalBorderColor.Stroke)"/>
+<style id="sGlbCellMenuBackground" fill="url(#Brush.sGlbCellMenuBackground)"/>
+<style id="sGlbCellMenuBackgroundHover" fill="url(#Brush.sGlbCellMenuBackgroundHover)"/>
+<!-- ########## Big dot color -->
+<style id="sGlbDotBackground" fill="url(#Brush.sGlbDotBackground)"/>
+<!-- =============== Fonts =============================================================== -->		 
+<style id="sGlbLabelWindowTitle" textColor="url(#Brush.sGlbLabelWindowTitle)" fontSize="15" fontFamily="Tahoma" fontBold="true" />
+<style id="sGlbLabelXtraWindowTitle" textColor="url(#Brush.sGlbLabelXtraWindowTitle)" fontSize="13" fontFamily="Tahoma" fontBold="true" />
+<style id="sGlbLabel11Black" textColor="url(#Brush.sGlbLabel11Black)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"/>
+<style id="sGlbLabel11BoldBlack" textColor="url(#Brush.sGlbLabel11BoldBlack)" fontSize="11" fontFamily="Tahoma" fontBold="true"/>	
+<style id="sGlbLabel11Blue" textColor="url(#Brush.sGlbLabel11Blue)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"/>	
+<style id="sGlbLabel11BoldBlue" textColor="url(#Brush.sGlbLabel11BoldBlue)" fontSize="11" fontFamily="Tahoma" fontBold="true"/>
+<style id="sGlbLabel10Black" textColor="url(#Brush.sGlbLabel11Black)" fontSize="10" fontFamily="Tahoma" fontWeight="normal"/>
+<style id="sGlbLabel10Blue" textColor="url(#Brush.sGlbTitleBlue)" fontSize="10" fontFamily="Tahoma" fontWeight="normal"/>
+<style id="sGlbTitleBlue" textColor="url(#Brush.sGlbTitleBlue)" fontSize="12" fontFamily="Tahoma" fontBold="true"/>
+<style id="sGlLabelbInput" textColor="url(#Brush.sGlLabelbInput)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"/>	
+<style id="sGlbLabelComboTitle" textColor="url(#Brush.sGlbLabelComboTitle)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"/>	
+<style id="sGlbLabelMenuPoUp" textColor="url(#Brush.sGlbLabelMenuPoUp)"/>	
+<style id="sGlbLabelMenuPoUpOver" textColor="url(#Brush.sGlbLabelMenuPoUpOver)"/>	
+<style id="sGlbLabelComboOrMenuOver" textColor="url(#Brush.sGlbLabelComboOrMenuOver)"/>	
+<style id="sGlbControlText" textColor="url(#Brush.sGlbControlText)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"/>	
+<style id="sGlbLabelPopUpWithSub" textColor="url(#Brush.sGlbLabelPopUpWithSub)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"/>	
+<style id="sGlbLabelPopUpWithSubOver" textColor="url(#Brush.sGlbLabelPopUpWithSubOver)"/>
+<style id="sGroupLabel" textColor="url(#Brush.sGroupLabel)" fontBold="true" fontSize="11" fontFamily="Tahoma"/>
+<style id="sGroupCount" textColor="url(#Brush.sGroupCount)" fontBold="true" fontSize="10" fontFamily="Tahoma"/>
+<style 	id="sGlbTitleBlueProfile" textColor="url(#Brush.sGlbTitleBlue)" fontSize="12" fontFamily="Tahoma" fontBold="true" maxWidth="400" crop="right"/>
+<!-- ########## Input/text colors & styles -->
+<style id="sGblInputBaseText" fontFamily="Tahoma" fontSize="11" textColor="url(#Brush.sGblInputBaseText)"/>
+<style id="sGblInputPasswordText" fontFamily="Tahoma" fontSize="10"/>
+<!-- ########## Tabs Colors in Message window -->
+<style id="sGlbTabLabel" textColor="url(#Brush.sGlbTabLabel)" fontFamily="Tahoma" fontSize="11"/>
+<style id="sGlbTabLabelover" textColor="url(#Brush.sGlbTabLabelover)" fontFamily="Tahoma" fontSize="11"/>
+<style id="sGlbTabLabelPress" textColor="url(#Brush.sGlbTabLabelPress)" fontFamily="Tahoma" fontSize="11"/>
+<style id="sGlbTabLabelSelect" textColor="url(#Brush.sGlbTabLabelSelect)" fontFamily="Tahoma" fontSize="11" fontBold="true"/>
+<style id="sGlbTabLabeldisable" textColor="url(#Brush.sGlbTabLabeldisable)" fontFamily="Tahoma" fontSize="11"/>
+<!-- ########## Main menu style -->
+<style id="sGlbMainMenu" textColor="url(#Brush.sGlbMainMenu)" inherits="#sGlbLabel10Black"/>
+<style id="sGlbMainMenuPress" textColor="url(#Brush.sGlbMainMenuPress)" inherits="#sGlbLabel10Black"/>
+<style id="sGlbMainMenuDis" textColor="url(#Brush.sGlbMainMenuDis)" inherits="#sGlbLabel10Black"/>
+<!-- Owner Display Name  &  Status Msg Bar in contact List-->
+<style id="sOwnerDisplayName" textColor="url(#Brush.sOwnerDisplayName)" fontSize="12" fontBold="true"/>
+<style id="sStatusMsgBar" textColor="url(#Brush.sStatusMsgBar)" fontSize="11"/>
+<!-- ########## ICQ Typing Indicator in Message window -->
+<style id="sGlbTypingIndicatorBg" fill="url(#Brush.sTypingIndicatorBG)" stroke="url(#Brush.sTypingIndicatorStroke)" strokeCornerRadius="2" strokeWidth="1"/>
+<style id="sGlbTypingIndicatorLabel" textColor="url(#Brush.sTypingIndicatorLabel)" inherits="#sGlbLabel10Black"/>
+<!-- ########## SMS Progress BarIndicator in Message window -->
+<style id="sGlbSmsProgressBar" fill="url(#Brush.sGlbSmsProgressBar)" />
+<style id="sGlbSmsProgressBarBackground" fill="url(#Brush.sGlbSmsProgressBarBox)"/>
+<style id="sGlbSmsProgressBarBox" fill="none" stroke="url(#Brush.sTypingIndicatorStroke)" strokeCornerRadius="0" strokeWidth="1"/>
+<!-- ########## Multi chat (in Messgae window -->
+<style id="sGlbMultiChatBorder" stroke="url(#Brush.sGlbMultiChatBorder.Stroke)" strokeWidth="1" strokeCornerRadius="2" fillCornerRadius="2" strokePattern="dotted"/>
+<!-- =============== Links =============================================================== -->	
+<style id="sGlbLink" textColor="url(#Brush.sGlbLink)" fontUnderline="true"/>
+<style id="sGlbLinkOver" textColor="url(#Brush.sGlbLinkOver)"/>
+<!-- ########## History links -->
+<style id="sGlbHistoryLink" textColor="url(#Brush.sGlbHistoryLink)" fontUnderline="true"/>
+<style id="sGlbHistoryLinkOver" textColor="url(#Brush.sGlbHistoryLinkOver)"/>
+<!-- ########## For Add User OR BeenAdd Dialog -->
+<style id="sGlbLinkAddUserORBeenAdd" textColor="url(#Brush.sGlbLinkAddUserORBeenAdd)" fontBold="true" />
+<style id="sGlbLinkAddUserORBeenAddOver" textColor="url(#Brush.sGlbLinkAddUserORBeenAddOver)" fontBold="true" />
+<style id="sGlbLinkAddUserORBeenAddPress" textColor="url(#Brush.sGlbLinkAddUserORBeenAddPress)" fontBold="true" />
+<style id="sGlbLinkAddUserORBeenAddDis" textColor="url(#Brush.sGlbLinkAddUserORBeenAddDis)" fontBold="true" />
+<!-- =============== Contact List Styles ================================================= -->	
+<style id="sGlbCLRowBg" fill="url(#Brush.sGlbCLRowBg)" stroke="none"/>
+<style id="sGlbCLRowBgOver" fill="url(#Brush.sGlbCLRowBgOver)"/>
+<style id="sGlbCLRowBgDis" fill="url(#Brush.sGlbCLRowBgDis)" stroke="none"/>
+<style id="sGlbCLRowBgDisOver" fill="url(#Brush.sGlbCLRowBgDisOver)"/>
+<style id="sGlbCLRowBgPress" fill="url(#Brush.sGlbCLRowBgPress)" stroke="none"/>
+<style id="sGlbCLRowBgPressOver" fill="url(#Brush.sGlbCLRowBgPressOver)"/>							
+<!-- ########## Devil border in (Contact list/Message Window/Details Window -->
+<style id="sGlbDevilBorder" stroke="url(#Brush.sGlbDevilBorder.Stroke)" strokeCornerRadius="1" fillCornerRadius="2"/>
+<!-- =============== Ticker Styles ======================================================= -->
+<style id="sGlbTickerSeparator" stroke="url(#Brush.sGlbTickerSeparator)"/>
+<style id="sGlbTickerScrollBoxFill" fill="url(#Brush.sGlbTickerScrollBoxFillBg)" stroke="url(#Brush.sGlbTickerScrollBoxFill.Stroke)" strokeWidth="1"/>
+<style id="sGlbTickerScrollText" textColor="url(#Brush.sGblTickerText)" fontBold="true" fontSize="10" fontFamily="Tahoma"/>
+<!-- =============== Suggest PopUp ======================================================= -->
+<style id="suggestBoxFill" fill="url(#Brush.suggestBoxFillBrush)"/>
+<style id="suggestBoxFillOver" fill="url(#Brush.suggestBoxFillSelectedBrushOver)"/>
+<style id="suggestBoxFillSelected" fill="url(#Brush.suggestBoxFillSelectedBrush)"/>
+<!-- ########## Suggest fonts -->
+<style id="sGlbTableHeader" textColor="url(#Brush.sGlbMainMenu)"/>
+<style id="sGlbSuggestLabel" textColor="url(#Brush.sGlbSuggestLabel)"/>	
+<style id="sGlbSuggestLabelOver" textColor="url(#Brush.sGlbSuggestLabelOver)"/>	
+<style id="sGlbSuggestLabelSelected" textColor="url(#Brush.sGlbSuggestLabelSelected)"/>	
+<style id="sGlbSuggestHeader" textColor="url(#Brush.sGlbSuggestHeader)"/>	
+<style id="sGlbSuggestLabelDisable" textColor="url(#Brush.sGlbSuggestLabelDisable)"/>	
+<style id="sGlbSuggestWebLabel" textColor="url(#Brush.sGlbSuggestWebLabel)"/>	
+<style id="sGlbSuggestClearHistoryLink" textColor="url(#Brush.sGlbSuggestClearHistoryLink)" fontBold="false"/>	
+<style id="sGlbSuggestClearHistoryLinkOver" textColor="url(#Brush.sGlbSuggestClearHistoryLinkOver)" fontBold="true"/>	
+<!-- =============== Menu Popup ========================================================== -->	
+<style id="sGlbMainMenuPopupDefaultWidth" minWidth="135" maxHeight="auto"/>
+<style id="sGlbMainMenuPopupWidth" maxWidth="auto"/>
+<style id="sGlbMainMenuPopupTxtWidth" height="20" minHeight="20"/>
+<style id="sGlbBorderColor" stroke="url(#Brush.sGlbMainMenuBorderColor.Stroke)" strokeWidth="1" strokeCornerRadius="4"/>
+<style id="sGlbMenuPopup" 
+	   fill="url(#Brush.sGlbMenuPopup.BackGround)"
+	   stroke="url(#Brush.sGlbMenuPopup.Stroke)"
+	   strokeWidth="1" 
+	   strokeCornerRadius="3" opacity="100%" 
+	   padding="1 1 1 1" shadowColor="none"	
+	   shadowOpacity="0%" shadowRadius="0" 
+	   shadowLeft="0" shadowTop="0"	 
+	   fillCornerRadius="5" margin="0 0 4 0" />
+<!-- ########## fill="url(#tooltipGradient)" sThis version styles without Gradient-->
+<!-- =============== ToolTip Popup ======================================================= -->
+<!-- ########## fill="url(#tooltipGradient)" sThis version styles without Gradient-->	
+<style id="sGlbToolTipPopup"
+	   fill="url(#Brush.sGlbToolTipPopup.BackGround)"
+	   stroke="url(#Brush.sGlbToolTipPopup.Stroke)"
+	   strokeWidth="1"
+	   strokeCornerRadius="2" opacity="96%"
+	   padding="2 5" shadowColor="none" 
+	   shadowOpacity="50%" shadowRadius="2" 
+	   shadowLeft="1" shadowTop="1"  
+	   fillCornerRadius="4" margin="0 4 4 6"/>	
+<!-- =============== MenuGradientBgColor - for Menu Item background (Over) =============== -->	
+<!-- ########## <style id="sGlbMenuGradientBgColor" fill="url(#menuGradient)" opacity="100%"/> ## This version styles without Gradient ## --> 
+<style id="sGlbMenuGradientBgColor" fill="url(#Brush.sGlbMenuGradientBgColor)" opacity="100%"/>
+<!-- =============== Buttons ============================================================= -->	
+<style id="sGlbButton" 
+	   textColor="url(#Brush.sGlbButton)"
+	   fontBold="true" 
+	   fontFamily="Tahoma" fontSize="12"
+	   vAlign="top" padding="5 4 0 4" 
+	   height="19" width="75" 
+	   minWidth="40" maxWidth="100" 
+	   margin="0" hAlign="center" crop="right"/>   
+<style id="sGlbButtonOver" textColor="url(#Brush.sGlbButtonOver)"/>		
+<style id="sGlbButtonFocuse" textColor="url(#Brush.sGlbButtonFocus)"/>	
+<style id="sGlbButtonPress" textColor="url(#Brush.sGlbButtonPress)"/>	
+<style id="sGlbButtonDis" textColor="url(#Brush.sGlbButtonDis)"/>
+<!-- ########## Tabs Border -->	
+<style id="sGlbTabsBorder" stroke="url(#Brush.sGlbTabsBorder.Stroke)" strokeWidth="1" strokeCornerRadius="0 2 0 2" strokePattern="dotted"/>
+<!-- ########## Tabs Border -->
+<style id="sGlbInputBorder" stroke="url(#Brush.sGlbInputBorder.Stroke)" strokeWidth="1" strokeCornerRadius="2" fillCornerRadius="2"/>
+<!-- =============== Preferences style(change width texts in all Preferences windows - this code block is temporary, cuze the language width (exept ENG) push the window rightly ) ================ -->	
+<style id="sCropTextShort" maxWidth="230" corp="right"/>    
+<style id="sCropText" maxWidth="363" crop="right"/>
+<style id="sGlbaolCheckButtonPref" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="300"/>
+<style id="sGlbaolCheckButtonPref-1" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="168"/>
+<style id="sGlbaolCheckButtonPref-2" crop="right" maxWidth="290" flex="1"/>
+<style id="sGlbaolCheckButtonPref-3" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="100"/>
+<style id="sGlbaolCheckButtonPref-4" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="200"/>
+<style id="sGlbaolCheckButtonPref-5" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="250"/>
+<style id="sGlbaolCheckButtonPref-6" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="363"/>
+<style id="sGlbaolCheckButtonPref-7" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="153"/>
+<style id="sGlbaolCheckButtonPref-8" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="251"/>
+<style id="sGlbaolCheckButtonPref-9" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="220"/>
+<style id="sGlbaolCheckButtonPref-10" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="353"/>
+<style id="sGlbaolCheckButtonPref-11" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="342"/>
+<style id="sGlbaolCheckButtonPref-12" inherits="#control" hSpace="1" vSpace="1" crop="right" maxWidth="349"/>
+<style id="sPrefLabel" paddingLeft="3" crop="right" maxWidth="210" />
+<style id="sPrefLabel-1" paddingLeft="3" crop="right" minWidth="105" maxWidth="179" />
+<style id="sPrefLabel-2" paddingLeft="6" paddingTop="3" />
+<style id="sPrefLabel-3" paddingLeft="3" crop="right" maxWidth="135"/>
+<style id="sPrefLabel-4" paddingLeft="3" crop="right" maxWidth="130" />
+<style id="sPrefLabel-5" paddingLeft="3" crop="right" maxWidth="365"/> 
+<style id="sPrefRadioButton" crop="right" maxWidth="130"/>
+<!-- =============== Gradient for the phone Container in CL ============================== -->		
+<linearGradientBrush id="sGlbMenuGradientClPhone">
+    <rotateTransform angle="270"/>
+    <gradientStops>
+        <gradientStop color="url(#Brush.sGlbMenuGradientClPhone._1)" offset="0%"/>
+        <gradientStop color="url(#Brush.sGlbMenuGradientClPhone._2)" offset="30%"/>
+        <gradientStop color="url(#Brush.sGlbMenuGradientClPhone._3)" offset="70%"/>
+        <gradientStop color="url(#Brush.sGlbMenuGradientClPhone._4)" offset="100%"/>
+    </gradientStops>
+</linearGradientBrush>
+<!-- =============== Gradient for the MiniUserDetails window ============================ -->		
+<linearGradientBrush id="sGblGradientMiniUserDetails">
+	<rotateTransform angle="270"/>
+	<gradientStops>
+		<gradientStop color="url(#Brush.sGblGradientMiniUserDetails._1)" offset="0%"/>
+		<gradientStop color="url(#Brush.sGblGradientMiniUserDetails._2)" offset="85%"/>
+		<gradientStop color="url(#Brush.sGblGradientMiniUserDetails._3)" offset="100%"/>
+	</gradientStops>
+</linearGradientBrush>
+<!-- ===============  style for AV panel groups ========================================== -->	
+<style id="sGblOwnerBox" fill="url(#Brush.sGblOwnerBox)" stroke="url(#Brush.sGblOwnerBox.Stroke)" strokeWidth="1" strokeCornerRadius="4"/>
+<style id="sGlbAvPanelBackgroundDivelBox" fill="url(#Brush.sGlbAvPanelBackgroundDivelBox)"/>
+<style id="AvPanelGroupStyle" fill="url(#Brush.AvPanelGroupStyle)" inherits="#sGlbMenuPopup" padding="4" stroke="#9ED0D7" strokeCornerRadius="4"/>
+<!-- ########## Gradient in AV session -->
+<linearGradientBrush id="sGlbMenuGradientAvSession" >
+	<rotateTransform angle="-90"/>
+	<gradientStops>
+		<gradientStop color="url(#Brush.sGlbMenuGradientAvSession._1)" offset="0%"/>		 
+		<gradientStop color="url(#Brush.sGlbMenuGradientAvSession._2)" offset="50%"/>		 
+		<gradientStop color="url(#Brush.sGlbMenuGradientAvSession._3)" offset="100%"/>
+	</gradientStops>
+</linearGradientBrush> 
+<!-- ===============  style for search Xtra ========================================== -->                        
+<style id="sGlbSearcXtraOptions" textColor="url(#Brush.sGlbSearcXtraOptions)" fontBold="false" fontUnderline="true" />      
+<style id="sGlbSearcXtraSelecedOption" textColor="url(#Brush.sGlbSearcXtraSelecedOption)" fontBold="true" fontUnderline="false" />
+<style id="sGlbSearcXtraMainTerm" textColor="url(#Brush.sGlbSearcXtraMainTerm)" fontBold="true" fontUnderline="true" /> 
+<style id="sGlbSearcXtraMainTermLbl" textColor="url(#Brush.sGlbSearcXtraMainTermLbl)" fontBold="true"  />          
+<style id="sGlbSearcXtraRelatedTerms" textColor="url(#Brush.sGlbSearcXtraRelatedTerms)" fontUnderline="true" /> 
+<style id="sGlbSearcXtraRelatedTermsComa" textColor="url(#Brush.sGlbSearcXtraRelatedTermsComa)" /> 
+ 
+<!-- =============== Max width AND crops ================================================= -->
+<style id="sGlbMaxWidth_30" maxWidth="30" crop="right"/>
+<style id="sGlbMaxWidth_40" maxWidth="40" crop="right"/>
+<style id="sGlbMaxWidth_50" maxWidth="50" crop="right"/>
+<style id="sGlbMaxWidth_60" maxWidth="60" crop="right"/>
+<style id="sGlbMaxWidth_70" maxWidth="70" crop="right"/>
+<style id="sGlbMaxWidth_80" maxWidth="80" crop="right"/>
+<style id="sGlbMaxWidth_90" maxWidth="90" crop="right"/>
+<style id="sGlbMaxWidth_100" maxWidth="100" crop="right"/>
+<style id="sGlbMaxWidth_110" maxWidth="110" crop="right"/>
+<style id="sGlbMaxWidth_120" maxWidth="120" crop="right"/>
+<style id="sGlbMaxWidth_125" maxWidth="125" crop="right"/>
+<style id="sGlbMaxWidth_135" maxWidth="135" crop="right"/>
+<style id="sGlbMaxWidth_150" maxWidth="150" crop="right"/>
+<style id="sGlbMaxWidth_170" maxWidth="170" crop="right"/>
+<style id="sGlbMaxWidth_180" maxWidth="180" crop="right"/>
+<style id="sGlbMaxWidth_200" maxWidth="200" crop="right"/>
+<style id="sGlbMaxWidth_220" maxWidth="220" crop="right"/>
+<style id="sGlbMaxWidth_235" maxWidth="235" crop="right"/>
+<style id="sGlbMaxWidth_250" maxWidth="250" crop="right"/>
+<style id="sGlbMaxWidth_260" maxWidth="260" crop="right"/>
+<style id="sGlbMaxWidth_300" maxWidth="300" crop="right"/>
+<style id="sGlbMaxWidth_340" maxWidth="340" crop="right"/>
+<style id="sGlbMaxWidth_350" maxWidth="350" crop="right"/>
+<style    id="sGlbButtonStsMsg" 
+		  textColor="url(#Brush.sGlbButton)"
+		  fontBold="true" fontFamily="Tahoma" fontSize="12"
+		  vAlign="top" padding="5 4 0 4"  height="19" width="50" 
+		  minWidth="40" maxWidth="100" margin="0" hAlign="center" crop="right"/>
+		  
+<!-- =============== Hyperlink styles ================================================= -->
+<style id="sGlbHyperLinkLabelUnvisited" textColor="url(#Brush.sHyperLinkLabelUnvisitedColor)" />
+<style id="sGlbHyperLinkLabelVisited" textColor="url(#Brush.sHyperLinkLabelVisitedColor)" />
+
+</library>

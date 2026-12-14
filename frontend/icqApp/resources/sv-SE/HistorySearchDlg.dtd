@@ -1,0 +1,71 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Historik">
+
+<!ENTITY HistorySearchDlg.title "Sök efter meddelanden, samtal, filer och andra slags händelser:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Sök">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "k">
+<!ENTITY HistorySearchDlg.advancedTxt "Avancerad sökning">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "A">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Växla sökning (Alt+A)">
+<!ENTITY HistorySearchDlg.basicTxt "Enkel sökning">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Det finns ingen historik. Precisera sökningen och försök igen.">
+<!ENTITY HistorySearchDlg.lblFromTo "Kontakt:"> 
+<!ENTITY HistorySearchDlg.lblType "Typ:">
+<!ENTITY HistorySearchDlg.lblDirection "Sök i:">
+<!ENTITY HistorySearchDlg.lblFrom "Från-datum:">
+<!ENTITY HistorySearchDlg.lblUntil "Till-datum:">
+<!ENTITY HistorySearchDlg.lblFreeText "Sök efter:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Alla användare">
+
+<!ENTITY HistorySearchDlg.direction.From "Från">
+<!ENTITY HistorySearchDlg.direction.To "Till">
+<!ENTITY HistorySearchDlg.direction.Both "Alla">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Alla">
+<!ENTITY HistorySearchDlg.msgType.IM "Meddelanden">
+<!ENTITY HistorySearchDlg.msgType.SMS "SMS-meddelanden">
+<!ENTITY HistorySearchDlg.msgType.Call "Samtal">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Lägg till meddelanden">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Lägg till meddelanden">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Filer">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Xtra-inbjudningar">
+<!ENTITY HistorySearchDlg.msgType.Alert "Informationsmeddelanden">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Direktmeddelande">
+<!ENTITY HistorySearchDlg.SMS_tooltip "SMS-meddelande">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Chattinbjudan">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Födelsedagspåminnelse">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Filöverföring">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Telefonsamtal">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Röstsamtal">
+<!ENTITY HistorySearchDlg.Video_tooltip "Videosamtal">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Varning">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Kontakt tillagd">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Kontakt skickad">
+
+<!ENTITY HistorySearchDlg.closeBtn "Stäng">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "S">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Typ">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Inkommande/utgående">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Kontakt">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Datum och tid">
+<!ENTITY HistorySearchDlg.Columns.Preview "Förhandsgranskning">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Vill du verkligen ta bort alla markerade historikposter?">
+<!ENTITY HistorySearchDlg.resultsFormat "&#37;d historikposter påträffade">
+<!ENTITY HistorySearchDlg.singleResult "1 historikpost påträffad">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Visa chatthistorik för dig och &#37;s">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

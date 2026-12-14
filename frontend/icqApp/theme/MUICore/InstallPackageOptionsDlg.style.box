@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % opDlg SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+  %common;
+  %opDlg;
+]>
+
+<!-- Filename: EnterPassword.style.box -->
+
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+  <style id="sInstallPackageDlg" width="380" height="auto" />
+
+  <style id="instPkgMainBox" layer="stack" hAlign="left" />
+  <style id="instPkgSecBox" vAlign="end" paddingLeft="10" paddingTop="10" />
+  <style id="instPkgLabelStyle" hAlign="begin" paddingTop="0" paddingLeft="10" />
+  <style id="instPkgBoxSeparator" paddingTop="20" paddingRight="30"/>
+  <style id="pkgOptionsButtonSpace" vAlign="end" hAlign="center" layer="stack" padding="15 0 0 125" hspace="10" />
+  <style id="instPkgCancelButton" minWidth="50" />
+  <style id="instPkgBottomLine" width="340" stroke="blue" strokeWidth="5"/>
+</library>

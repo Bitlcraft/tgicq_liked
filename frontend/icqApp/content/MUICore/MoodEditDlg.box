@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ICQ6 Owner Mood Dialog Edit content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common 	SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % mood	 	SYSTEM "box://icqApp/resources/Moods.dtd">
+  %common;
+  %mood;
+]>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://boxelyToolkit/content/listPack/listGadgets.box"?>
+<?import href="box://icqApp/theme/MUITOOLKIT/listGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/editorPack/editorGadgets.box"?>
+<?import href="box://icqApp/content/MUIUtils/Pickers.box"?>
+<?import href="box://icqApp/content/MUIcore/MoodEditDlg.gadgets.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIcore/Mood.style.box"?>
+<?import href="box://icqApp/content/MUIMessage/MsgSessionPanel.box"?>
+<?import href="box://icqApp/content/MUIcore/coreStyles.box"?>
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/editorGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+<?import href="box://icqApp/content/MUIcoreLib/TextStyleToolbar.box"?>
+
+<icqWindow 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	    id="window" translucent="false" chromeless="true"
+		style="sMoodEditDlg"
+        minimizable="false"
+        resizable="false"
+		maximizable="false"
+    	icon="#image.windowIcon" 
+		title="&MoodEditDlg.title;">
+  <code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+  <library xmlns="http://www.aol.com/boxely/resource.xsd"
+           xmlns:box="http://www.aol.com/boxely/box.xsd"
+           xmlns:s="http://www.aol.com/boxely/style.xsd"
+           xmlns:on="http://www.aol.com/boxely/reaction.xsd"/>
+	<vbox s:flex="1">   
+		<vbox style="msgEditEntMessageVbox" >
+			<vbox style="style1">
+				<aolLabel value="&MoodEditDlg.headerEnterMessage;" wordwrap="true" style="MoodEdit"/>
+				<radioBox id="idMoodButtonsBox" s:hspace="10">
+					<icqImageCheckButton style="MoodImageButton" id="idMoodButton0" tooltip="&MoodEditDlg.StandardMoodButton_tooltip;" icon="#standard.Icon" command="cmdSelectMood" />
+				</radioBox>
+			</vbox>
+			<vbox style="msgEditFontChangeButtons">
+				<hbox style="ToolbarBox">
+					<icqTextStyleToolbar id="idTextStyleToolbar"/>
+				</hbox>	
+				<vbox style="msgEditDhtmlBorder" s:flex="1">
+					<dhtml style="MsgSessionPanel.dhtml" wordwrap="1" hScrollable="0" vScrollable="0" id="dhtmlawayMessage" context="idmenu_input" wantEnter="true" wantTab="false" mshtmlExtensions="true" editable="true" />					             
+				</vbox>
+			</vbox>
+		</vbox>
+		<icqSeparator style="icqSeparatorLine"/>
+		<hbox style="msgWinCheckBoxAndButtons">      
+			<hbox s:flex="1" style="msgWinButtonHbox">
+				<icqPushButton id="idOK" label="&MoodEditDlg.buttonSave;" toolTip="" accessKey="&MoodEditDlg.buttonSave_accessKey;" style="msgEditOKButton" defaultButton="true"/>
+				<icqPushButton id="idCancel" label="&common.dialog.cancel;" tooltip="" style="msgEditCancelButton" accessKey="&common.dialog.cancel_accessKey;"/>
+			</hbox>
+		</hbox>
+	</vbox>
+</icqWindow>

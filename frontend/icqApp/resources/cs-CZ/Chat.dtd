@@ -1,0 +1,35 @@
+﻿<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Požádali jste uživatele &#37;s o zahájení konverzace s uživatelem &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"Přidali jste uživatele &#37;s k této konverzaci">
+<!ENTITY Chat.IncomingMsgFormat			"Přijali jste pozvání ke konverzaci od uživatele &#37;s">
+<!ENTITY Chat.JoinChatFormat			"Byli jste přidáni ke konverzaci uživatelem &#37;s">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"Uživatel &#37;s odmítl vaše pozvání ke konverzaci">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Odmítli jste pozvání ke konverzaci od uživatele &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"Uživatel &#37;s přijal vaše pozvání ke konverzaci">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Připojili jste se ke konverzaci s uživatelem &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Zrušili jste pozvání ke konverzaci s uživatelem &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"Uživatel &#37;s odmítl pozvání ke konverzaci">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Připojení k diskusní místnosti &lt;br&gt;&#37;s se nezdařilo, opakujte akci.">
+
+
+<!ENTITY Chat.ActionAccept				"Přijmout">
+<!ENTITY Chat.ActionReject				"Odmítnout">
+<!ENTITY Chat.ActionCancel				"Storno">
+<!ENTITY Chat.ActionDontWait			"Zahájit konverzaci">
+<!ENTITY Chat.ActionOpenChat			"Klepnutím sem se přidáte ke konverzaci">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Zahájit konverzaci">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Chat">
+<!ENTITY Chat.SessionEnded				"Relace konverzace skončila">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

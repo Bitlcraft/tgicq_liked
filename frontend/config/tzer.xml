@@ -1,0 +1,19 @@
+<R baseurl="http://c.icq.com/xtraz2/img/teaser/common">
+   <tz id="gangSh" url="/gangsta.swf" thumb="/gangsta.png"/>
+   <tz id="cantH" url="/canthearu.swf" thumb="/canthearu.png"/>
+   <tz id="scratch" url="/skratch.swf" thumb="/skratch.png"/>
+   <tz id="boo" url="/boo.swf" thumb="/boo.png"/>
+   <tz id="kisses" url="/kisses.swf" thumb="/kisses.png"/>
+   <tz id="rasta" url="/chillout.swf" thumb="/chillout.png"/>
+   <tz id="arakiri" url="/akitaka.swf" thumb="/akitaka.png"/>
+   <tz id="laugh" url="/laugh.swf" thumb="/laugh.png"/>
+   <tz id="da" url="/duh.swf" thumb="/duh.png"/>
+   <tz id="beback" url="/beback.swf" thumb="/beback.png"/>
+   <tz id="ilikeu" url="/likeu.swf" thumb="/likeu.png"/>
+   <tz id="sorry " url="/sorry.swf" thumb="/sorry.png"/>  
+   <whitelist>
+      <u>www.icq.com</u>
+      <u>xtraz.icq.com</u>
+      <u>c.icq.com</u>
+   </whitelist>
+</R>

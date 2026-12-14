@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DOCUMENT>
+<RESSET TYPE="SMILEYSET" ID="Kolobok">
+  <NAME LANG="EN" TEXT="Kolobok" /> 
+  <PALETTE_ICON /> 
+
+	
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="rofl.gif">
+		<KEY TEXT="*ROFL*" />	
+		<NAME LANG="EN" TEXT="Rolling on the floor laughing" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="crazy.gif">
+		<KEY TEXT="*CRAZY*" />	
+		<NAME LANG="EN" TEXT="Crazy" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="i_am_so_happy.gif">
+		<KEY TEXT="*HAPPY*" />	
+		<KEY TEXT="^^" />
+		<NAME LANG="EN" TEXT="Happy" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="sorry.gif">
+		<KEY TEXT="*SORRY*" />	
+		<NAME LANG="EN" TEXT="Sorry" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="dance.gif">
+		<KEY TEXT="*DANCE*" />	
+		<NAME LANG="EN" TEXT="Dance" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="gamer.gif">
+		<KEY TEXT="*GAMER*" />	
+		<NAME LANG="EN" TEXT="Gamer" /> 
+	</RESREC>
+
+
+  </RESSET>
+  </DOCUMENT>

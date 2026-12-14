@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: .style.box -->
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?> 
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+		
+		<bitmap id="image.icqError" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/Question.png"/>
+		
+		<style id="sDelUDlg" width="300" height="220" minWidth="300" minHeight="220"/>
+		<style id="icqWindowDeleteUser" />
+		<style id="inputAreaStyle" minHeight="120" layer="stack" flex="1"/>
+		<style id="DeletUser1" paddingTop="10" paddingLeft="10" hAlign="5" vAlign="5" flex="1"/>
+		<style id="DeletUser2" hAlign="center" padding="15" hspace="10"/>
+		<style id="DeletUser1_1" height="45" minWidth="30"/>
+		<style id="DeletUser1_1_1" height="45" minWidth="30" />
+		<style id="DeletUser1_1_2" height="25" minWidth="30"/>
+		<style id="DeletUser1_2_1" marginLeft="7"/>
+		<style id="DeletUser1_2" height="25" minWidth="220" margin="4 0 0 5"/>
+		<style id="DeletUser1_3" height="25" minWidth="30" marginLeft="5"/>
+		<style id="DeletUser1_4" height="25" minWidth="220" margin="5 0 0 -2"/>
+		<style id="DeletUser1_5" padding="15 0 0 0"/>
+		<style id="icqError" s:paddingLeft="10" s:paddingRight="5" s:paddingBottom="5"/>
+	    <style id="icqPushButton1" minWidth="45"/>
+		<style id="icqPushButton2" minWidth="45"/>
+		<style id="sDelContMoveToGroup" maxWidth="120" crop="right"/>
+		<style id="sDelCont" crop="right" maxWidth="235"/>
+		<style id="sDelGtpMsg" width="210" />
+  <style id="moveToIgnoreLabel" height="35" maxHeight="35" minHeight="35" width="200" minWidth="200" maxWidth="200" crop="right"></style>
+</library>

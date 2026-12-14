@@ -1,0 +1,15 @@
+﻿<!ENTITY EditPhoneDlg.Title "Redigeeri telefoni">
+<!ENTITY EditPhoneDlg.InvalidNumber "Esitatud number on vigane.">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+	<!ENTITY detailsDlg.OK_toolTip "OK">
+	<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Tühista">
+	<!ENTITY detailsDlg.cancel_toolTip "Tühista">
+	<!ENTITY detailsDlg.cancel_accessKey "T">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

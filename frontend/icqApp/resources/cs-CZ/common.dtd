@@ -1,0 +1,66 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Storno">
+  <!ENTITY common.dialog.cancel_accessKey "S">
+
+<!ENTITY common.dialog.yes "Ano">
+  <!ENTITY common.dialog.yes_accessKey "A">
+
+<!ENTITY common.dialog.no "Ne">
+  <!ENTITY common.dialog.no_accessKey "N">
+
+<!ENTITY common.dialog.set "Sada">
+  <!ENTITY common.dialog.set_accessKey "a">
+
+<!ENTITY common.dialog.apply "Použít">
+<!ENTITY common.dialog.apply_accessKey "P">
+
+<!ENTITY ConnectAs.OnLine "Online">
+<!ENTITY ConnectAs.Away "Nepřítomen">
+<!ENTITY ConnectAs.NotAvailable "Nejsem k dispozici">
+<!ENTITY ConnectAs.Busy "Zaneprázdněn">
+<!ENTITY ConnectAs.OffLine "Odpojit">
+<!ENTITY ConnectAs.Waiting "Čekání">
+<!ENTITY ConnectAs.Standby "Připojuje se...">
+<!ENTITY ConnectAs.NoConnection "Odpojit">
+<!ENTITY ConnectAs.Connecting "Připojování">
+<!ENTITY ConnectAs.AutoSMS "Následovat mě">
+<!ENTITY ConnectAs.AutoSmsPrompt "Všechny zprávy budou předány na toto číslo mobilního telefonu:">
+
+<!ENTITY ConnectInvisibility.NotActive "Neaktivní">
+<!ENTITY ConnectInvisibility.Active "Aktivní">
+
+<!ENTITY ConnectMood.Standard "Výchozí ICQ">
+<!ENTITY ConnectMenu.MoodsMenu "Osobní stavy">
+<!ENTITY ConnectMenu.VisibilityMenu "Neviditelný režim">
+<!ENTITY ConnectMenu.MoodsManager "Správce osobního stavu">
+
+<!ENTITY Error.PhoneDisabled "Telefonní hovory nejsou k dispozici ve verzi ICQ 6 Beta.">
+
+<!ENTITY Authorization.ReRequestSent "Požadavek na změnu stavu byl odeslán &#37;s">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Tomuto kontaktu nemůžete posílat soubory. Tento kontakt je offline nebo používá verzi, která nepodporuje přenos souborů.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Zadejte platné telefonní číslo:">
+
+<!ENTITY Time.OneMinute "1 minuta">
+<!ENTITY Time.Minutes "Minuty">
+<!ENTITY Time.OneHour "1 hodina">
+<!ENTITY Time.Hours "Hodiny">
+<!ENTITY Time.OneDay "1 den">
+<!ENTITY Time.Days "Dny">
+
+<!ENTITY ExternalCommand.OfflineUser "Akci nelze dokončit. Musíte být přihlášeni k ICQ.">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

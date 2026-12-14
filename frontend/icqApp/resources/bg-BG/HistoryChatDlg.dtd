@@ -1,0 +1,11 @@
+
+<!ENTITY HistoryChatDlg.showMore			"Показване на още...">
+<!ENTITY HistoryChatDlg.close				"Затвори">
+
+<!ENTITY HistoryChatDlg.WhiteLineColor		"#FFFFFF">
+<!ENTITY HistoryChatDlg.GrayLineColor		"#F3F9F9">
+<!ENTITY HistoryChatDlg.SelectedLineColor	"#BCF384">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryChatDlg.dtd">
+%englishFallbackDTD;

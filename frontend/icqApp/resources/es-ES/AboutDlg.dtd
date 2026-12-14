@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Acerca de ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Ir al sitio web de ICQ">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Términos de servicio">
+<!ENTITY AboutDlg.icqLegal_toolTip "Términos de servicio">
+
+<!ENTITY AboutDlg.Label "Versión de ICQ:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, el logo de ICQ, el símbolo de la flor, así como otras marcas (vea las Condiciones del servicio en http://www.icq.com/legal) son marcas registradas de ICQ Inc.&lt;br&gt;&lt;br&gt;Los demás nombres de empresas, marcas, productos y servicios son marcas registradas o nombres comerciales de sus respectivos propietarios.&lt;br&gt;Las referencias a marcas registradas de otras empresas en este software no  implican ningún respaldo de este software ICQ ni afiliaciones con él.">
+
+<!ENTITY AboutDlg.TextLineSecond "Está versión de ICQ contiene Adobe&#174; Flash&#174; Software de reproducción de Adobe Systems Incorporated, derechos de autor &#169; 1995-2006 Adobe Macromedia Software LLC. Reservados todos los derechos. Adobe y Flash son marcas comerciales de Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Los sonidos de esta versión han sido suministrados y ejecutados por Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Consulte siempre las actualizaciones a los términos de servicio disponibles en o por medio de ">
+
+
+<!ENTITY AboutDlg.TextBuild "Build: ">
+<!ENTITY AboutDlg.TextLicenseVer "Versión de la licencia: Agosto de 2006*">
+<!ENTITY AboutDlg.TextRights "Reservados todos los derechos">
+<!ENTITY AboutDlg.TextCopyRights "Derechos de autor &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Este software está protegido por la pantente de U.S.A. 6,449,344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

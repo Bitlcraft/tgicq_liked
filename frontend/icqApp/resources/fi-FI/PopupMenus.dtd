@@ -1,0 +1,103 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Näytä/piilota">
+  <!ENTITY popup.ShowOrHide_accessKey "N">
+
+<!ENTITY contacts.showHide.ShowGroups "Ryhmät">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "R">
+<!ENTITY contacts.showHide.ShowOffline "Offline-kontaktit">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "O">
+
+<!ENTITY contacts.showHide.ShowContactLine "Pikakäyttö">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "P">
+<!ENTITY contacts.showHide.ShowContactDevil "Devils">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Lajittelu minkä mukaan">
+    <!ENTITY popup.SortContacts_accessKey   "L">
+
+<!ENTITY contacts.sortContacts.ByName   "Nimi">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "i">
+<!ENTITY contacts.sortContacts.ByStatus   "Tila">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "T">
+<!ENTITY contacts.sortContacts.ByPopularity   "Suosituimmuus">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "S">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Viimeaikainen kontakti">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Viimeaikainen kontakti">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Yksityisyysluettelot">
+  <!ENTITY popup.PrivacyLists_accessKey   "Y">
+<!ENTITY contacts.privacyLists.AddToVisible				"Lisää näkyvään luettelooni">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"v">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Poista näkyvästä luettelosta">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"k">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Lisää näkymättömään luettelooni">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"i">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Poista näkymättömästä luettelostani">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"t">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Lisää blokattujen luettelooni">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"b">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Poista blokattujen luettelostani">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"j">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Lisää kontaktiluettelooni">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Lisää blokattujen luettelooni">
+<!ENTITY contacts.notInList.ReportAsSpam				"Raportoi roskaposti">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Muuta Oma status">
+  <!ENTITY status.ChangeStatus_accessKey   "O">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Käynnistetään...">
+  <!ENTITY popup.CommTools_accessKey  "n">
+<!ENTITY user.commTools.IM "Viesti">
+  <!ENTITY user.commTools.IM_accessKey "s">
+<!ENTITY user.commTools.SMS "Tekstiviesti">
+  <!ENTITY user.commTools.SMS_accessKey "T">
+<!ENTITY user.commTools.VoiceCall "Äänipuhelu">
+  <!ENTITY user.commTools.VoiceCall_accessKey "u">
+<!ENTITY user.commTools.VideoCall "Videopuhelu">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Puhelu">
+  <!ENTITY user.commTools.PhoneCall_accessKey "P">
+<!ENTITY user.commTools.FileTransfter "Tiedoston siirto">
+  <!ENTITY user.commTools.FileTransfter_accessKey "d">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Poista">
+  <!ENTITY user.contact.Delete_accessKey "P">
+<!ENTITY user.contact.Rename "Nimeä uudelleen">
+  <!ENTITY user.contact.Rename_accessKey "u">
+<!ENTITY user.contact.MoveToGroup "Siirrä">
+  <!ENTITY user.contact.MoveToGroup_accessKey "S">
+<!ENTITY user.contact.RequestAuthorization "Hanki status">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "H">
+<!ENTITY user.contact.AddNotInListUser "Lisää kontaktiluettelooni">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "L">
+<!ENTITY user.contact.ReportAsSpam "Raportoi roskaposti">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "R">
+
+<!ENTITY user.receivePendingEvent "Avaa viestit">
+<!ENTITY user.ignorePendingEvent "Hylkää viestejä">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Ryhmät">
+  <!ENTITY popup.Groups_accessKey "R">
+ <!ENTITY groups.NewGroup "Luoda uusi ryhmä">
+  <!ENTITY groups.NewGroup_accessKey "L">
+<!ENTITY groups.CloseAll "Tiivistä kaikki ryhmät">
+  <!ENTITY groups.CloseAll_accessKey "T">
+<!ENTITY groups.OpenAll "Laajenna kaikki ryhmät">
+  <!ENTITY groups.OpenAll_accessKey "j">
+<!ENTITY groups.Rename "Nimeä uudelleen">
+  <!ENTITY groups.Rename_accessKey "N">
+<!ENTITY groups.Delete "Poista">
+  <!ENTITY groups.Delete_accessKey "P">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,10 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Chiudendo questa finestra terminerai la chiamata corrente. Desideri continuare?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Gruppo (Alt+G)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "G">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

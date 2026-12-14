@@ -1,0 +1,22 @@
+<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Доступно обновление ICQ">
+<!ENTITY UpgradeController.DownloadingUpgrade "Загрузка обновления ICQ...">
+<!ENTITY UpgradeController.UpgradeAvailable "Доступна новая версия ICQ. Установить ее сейчас?">
+<!ENTITY UpgradeController.DownloadStarted "Идет загрузка новой версии ICQ. Нажмите здесь для отображения хода загрузки.">
+<!ENTITY UpgradeController.DownloadFinished "Загружена новая версия ICQ. Нажмите здесь, чтобы закрыть ICQ и установить новую версию.">
+<!ENTITY UpgradeController.DownloadFailed "Не удалось загрузить новую версию ICQ.">
+<!ENTITY UpgradeController.ClosingICQ "Закрывается ICQ...">
+<!ENTITY UpgradeController.InstallationPrompt "Загружена новая версия ICQ. Закрыть ICQ и установить новую версию?">
+<!ENTITY UpgradeController.InstallationFailed "Не удалось установить новую версию ICQ.">
+
+<!ENTITY UpdateController.MessageTitle "Обновления ICQ">
+<!ENTITY UpdateController.DownloadingFiles "Загрузка обновлений ICQ...">
+<!ENTITY UpdateController.DownloadFinished "Обновления ICQ загружены.">
+<!ENTITY UpdateController.DownloadFailed "Сбой загрузки обновлений ICQ.">
+<!ENTITY UpdateController.VersionUpdated "ICQ обновлена.">
+<!ENTITY UpdateController.InstallationPrompt "Загружено обновление ICQ. Нажмите здесь, чтобы закрыть ICQ и установить новую версию.">
+<!ENTITY UpdateController.ClosingICQ "Закрывается ICQ...">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

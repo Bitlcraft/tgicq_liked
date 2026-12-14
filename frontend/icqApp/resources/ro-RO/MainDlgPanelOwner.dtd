@@ -1,0 +1,13 @@
+﻿<!ENTITY CLSuggest.SearchICQFor "Căutaţi &#37;s în ICQ">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Apelează &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Trimite un SMS către &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Caută &#37;s pe web">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Istoric">
+<!ENTITY CLSuggest.ClearHistory "Şterge înregistrările din istoric">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Servicii Xtraz în curs de apariţie - centru de jocuri, dragoste, prietenie, mobil şi multe altele">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

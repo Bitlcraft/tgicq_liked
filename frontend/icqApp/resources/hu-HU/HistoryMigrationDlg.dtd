@@ -1,0 +1,18 @@
+<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Üzenetelozmények áttelepítése">
+<!ENTITY HistoryMigrationDlg.Header						"Elozményeid vannak a korábbi verziókból. Kattints ide az elozmények áttelepítéséhez az új ICQ-verzióba:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Név: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Partner:  &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Hátra lévo ido: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Hónap: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Ez néhány percet igénybe vehet">
+<!ENTITY HistoryMigrationDlg.Start						"Indítás">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Ne kérdezze meg többet">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d partner áttelepítése megtörtént.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d partner áttelepítése megtörtént. Néhány fájlt nem sikerült áttelepíteni.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Biztosan ki szeretnél lépni?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Késobb nem tudod folytatni az elozmények áttelepítését. Biztosan ki szeretnél lépni?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

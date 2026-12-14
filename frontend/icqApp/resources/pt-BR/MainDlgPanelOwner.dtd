@@ -1,0 +1,13 @@
+﻿<!ENTITY CLSuggest.SearchICQFor "Pesquisar no ICQ &#37;s">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Chamar &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Enviar SMS para &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Pesquisar na Internet por &#37;s">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Histórico">
+<!ENTITY CLSuggest.ClearHistory "Limpar histórico">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Serviços extras a caminho - central de jogos, amor, amizade, móvel e mais.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

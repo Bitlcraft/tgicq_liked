@@ -1,0 +1,35 @@
+<!-- Boxely gadget libraries !-->
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICore/HistoryChatDlg.style.box"?>
+<?import href="box://icqApp/theme/MUIMessage/MsgSessionDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Messages.style.box"?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/HistoryChatDlg.dtd">
+
+<icqWindow xmlns="http://www.aol.com/boxely/box.xsd" xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd" chromeless="true" translucent="false" hidden="true"
+	id="idHisChatWin" maximizable="true" resizable="true"
+	icon="#image.HistorySearch.Main.Icon" title="generated from code" style="sHistoryChatDlg">
+	
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+		
+	<vbox style="sMainBox" s:flex="1">
+		<vbox style="sMsgPreviewBoxIn">
+			<vbox style="sDhtmlHistoryChatPreviewBorder">									
+				<dhtml id="idDhtmlChatHistory" readonly="true" wordwrap="1" hScrollable="0" vScrollable="0" mshtmlExtensions="true" style="sDhtmlHistoryChatPreview" />
+			</vbox>
+		</vbox>
+		<hbox style="sShowMore">
+			<aolTextButton id="idShowMore" label="&HistoryChatDlg.showMore;" command="cmdShowMore" />
+		</hbox>
+		 <icqSeparator style="icqSeparator"/>
+		<hbox style="sCloseButton">
+			<icqPushButton id="idCloseBtn" label="&HistoryChatDlg.close;" command="cmdCloseWindow" />
+		</hbox>		
+	</vbox>
+	
+</icqWindow>

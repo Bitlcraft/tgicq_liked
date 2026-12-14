@@ -1,0 +1,32 @@
+﻿<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Te küsisite &#37;s-lt, kas ta soovib alustada vestlust &#37;s-iga">
+<!ENTITY Chat.OutgoingMsgFormat			"Te lisasite &#37;s-i käesolevasse vestlusse">
+<!ENTITY Chat.IncomingMsgFormat			"Te saite vestluskutse &#37;s-lt">
+<!ENTITY Chat.JoinChatFormat			"Te olete lisatud vestlusse &#37;s-i poolt">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s on keeldunud vastamast teie vestluskutsele">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Te olete keeldunud vastamast &#37;s-i vestluskutsele">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s on teie vestluskutse vastu võtnud">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Te olete ühinenud &#37;s-i vestlusega">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Te olete tühistanud oma &#37;s-i vestluskutse">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s on oma vestluskutse tühistanud">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Ühendus jututoaga &lt;br&gt;&#37;s on katkenud, proovige palun hiljem uuesti.">
+
+
+<!ENTITY Chat.ActionAccept				"Aktsepteeri">
+<!ENTITY Chat.ActionReject				"Keeldu">
+<!ENTITY Chat.ActionCancel				"Tühista">
+<!ENTITY Chat.ActionDontWait			"Alusta vestlust kohe">
+<!ENTITY Chat.ActionOpenChat			"Klõpsake siia, et siseneda vestlusse">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Alusta vestlust kohe">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Vestlus">
+<!ENTITY Chat.SessionEnded				"Vestlusseanss on lõppenud">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

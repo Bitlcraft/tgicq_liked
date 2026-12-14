@@ -1,0 +1,11 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Vaša história správ aplikácie ICQ">
+<!ENTITY HistoryMigration.MessageBody					"Kliknutím sem zobrazíte históriu starých správ v novej verzii aplikácie ICQ.">
+<!ENTITY HistoryMigration.FinishPrompt					"Prenos histórie bol dokončený. Chcete odstrániť staré súbory histórie?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Prenesenie histórie bolo dokončené, ale niektoré zo súborov nie je možné preniesť. Chcete odstrániť staré súbory histórie?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Nepodarilo sa odstrániť staré súbory histórie.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

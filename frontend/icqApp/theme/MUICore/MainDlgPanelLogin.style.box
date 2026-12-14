@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: LoginDlg.style.box -->
+<!-- This file contains resources and styles which are used solely within the Login Dialog screen -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+		Login Dialog Resources
+	****************************************************************************  -->
+	
+    <!-- Images for login screen -->
+	<!--
+    <bitmap id="image.Login.icon" src="../images/loginDlg/icq_login.png"/>
+    <bitmap id="image.Login.loginAnimation" src="box://icqApp/theme/images/loginDlg/icq_flower.gif" />
+	-->
+    <bitmap id="image.Login.removeAccount" src="../images/Common/IcqOverWriteElem/delete-icon.png" />
+    
+    <!-- 'connect as' status icon bitmaps -->
+    <bitmap id="image.Status.OffLine" 		src="../images/Common/IcqIcons/IcqStateIcons/Statuses/offline.png"/>
+	<bitmap id="image.Status.Connecting" 	src="../images/Common/IcqIcons/IcqStateIcons/Statuses/undefined.png"/>
+    <bitmap id="image.Status.Waiting" 		src="../images/Common/IcqIcons/IcqStateIcons/Statuses/undefined.png"/>
+    <bitmap id="image.Status.Standby" 		src="../images/Common/IcqIcons/IcqStateIcons/Statuses/undefined.png"/>
+    <bitmap id="image.Status.NoConnection" 	src="../images/Common/IcqIcons/IcqStateIcons/Statuses/undefined.png"/>
+ 
+    <bitmap id="image.icqWindow.signin_separator" src="../images/Common/icqOverwriteElem/signin_separator.png" />		
+	
+    <animation id="removeButtonAnim" repeatCount="indefinite">
+        <animate name="scale" type="style" from="100%" to="130%" dur="150ms"/>
+        <animate name="scale" type="style" from="130%" to="70%" dur="300ms"/>
+        <animate name="scale" type="style" from="70%" to="130%" dur="300ms"/>
+    </animation>
+
+	<imageBrush id="image.main-login-signin-button-normal"  	fill="../images/Common/icqOverwriteElem/main-button.png" fillSlice="13 -1"/>
+	<imageBrush id="image.main-login-signin-button-over"  	fill="../images/Common/icqOverwriteElem/main-button-over.png" fillSlice="13 -1"/>
+	<imageBrush id="image.main-login-signin-button-press"  	fill="../images/Common/icqOverwriteElem/main-button-press.png" fillSlice="13 -1"/>
+	<imageBrush id="image.main-login-signin-button-dis"  	fill="../images/Common/icqOverwriteElem/main-button-dis.png" fillSlice="13 -1"/>
+	<imageBrush id="image.main-login-signin-button-focus"  	fill="../images/Common/icqOverwriteElem/main-button-focus.png" fillSlice="13 -1"/>
+	
+	<!-- ****************************************************************************
+		Login Dialog Styles
+	****************************************************************************  -->
+	
+	<!-- style for header of popup in recent owners list -->
+	
+	
+    <style id="icqOwnerItemsHeader" tag="icqOwnerItemsHeader" inherits="#controlNoFocus" margin="2 2 2 2" padding="0 5 0 0" vAlign="center" fill="#DAEFF0" fontFamily="Tahoma">
+        <part name="leftGutter" width="12"/>
+        <part name="idNickName" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="77" fontBold="true" width="77" textColor="#2484A1"  />
+        <part name="idScreenName" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="77" minWidth="77" width="77" textColor="#2484A1" />
+   		<part name="idEmail" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="110" width="110" textColor="#2484A1" />           
+	</style>
+	  <style tag="icqTextButton" id="icqTextButtonStyle" cursor="pointer">
+        <part name="text" textColor="#035ebb" fontUnderline="true" padding="2 2 2 2" margin="0"  overflow="hidden" >
+            <state name="hovered" textColor="#2ba600"/>
+            <state name="pressed">
+                <state name="hovered" textColor="#2ba600"/>
+            </state>
+            <state name="focused" stroke="#81d52e" strokeWidth="1" strokeCornerRadius="0 2 0 2" strokePattern="dotted" />
+            <state name="disabled" />
+        </part>
+    </style>
+	
+	<!-- Style for a list item in the recent owners drop down -->
+    <style id="icqOwnerItem" tag="icqOwnerItem" fill="none" >
+        <part name="leftGutter" width="12"/>
+        <part name="idNickName" inherits="#controlTextNoFocus"  fill="none" hAlign="start" crop="right" overflow="hidden" maxWidth="70" width="70" padding="2 0 0 0">
+            <attribute name="current" value="true" />
+            <attribute name="current" value="false" >
+				<state name="hovered" value="true" />
+			</attribute>
+        </part>
+		<part name="idSeperator" fill="url(#image.search_input_columns_separator_line)" fillrepeat="y" width="2" height="20">
+			<state name="hovered" fill="url(#image.search_input_columns_separator_line)" fillrepeat="y"/>
+		</part>    
+        <part name="idScreenName" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="70" minWidth="70" width="70" padding="2 0 0 2">
+            <attribute name="current" value="true" />
+            <attribute name="current" value="false" >
+				<state name="hovered" value="true" />
+			</attribute>
+        </part>
+		<part name="idEmail" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="90" width="90" padding="2 0 0 2">
+            <attribute name="current" value="true" />
+            <attribute name="current" value="false" >
+				<state name="hovered" value="true" />
+			</attribute>           
+        </part>      
+        <part name="idRemoveAccount" opacity="0%" maxWidth="30" width="30" padding="2 0 0 2">		
+            <attribute name="current" value="true" opacity="100%"/>
+            <attribute name="current" value="false">
+				<state name="hovered" value="true" opacity="100%"/>
+			</attribute>        	
+        </part>
+        <attribute name="current" value="true" fill="url(#ownerGradient)" />
+        <attribute name="current" value="false">
+			<state name="hovered" value="true" fill="url(#ownerGradient)" />
+        </attribute>
+    </style>    
+    
+	
+	<style tag="icqConnectStateComboLogin" id="icqConnectStateComboLogin" inherits="#icqLoginButton">
+		<part name="menuPopup" minWidth="100"/>
+        <part name="middleBox" maxHeight="19" minWidth="33" fill="url(#image.main-button-normal)" padding="4 0 3 3">
+	        <state name="hovered" fill="url(#image.main-button-over)"/>
+	        <state name="pressed" fill="url(#image.main-button-press)"/>
+	        <state name="disabled" fill="url(#image.main-button-dis)"/>
+            <state name="focused" fill="url(#image.main-button-focus)" inherits="#sGlbButtonFocuse">					
+				<state name="pressed" fill="url(#image.main-button-press)"/>
+			</state>
+        </part>
+		<part name="middleBoxContainer" width="16" height="16" margin="0 0 0 2"/>
+		
+        <part name="icon" width="16" height="16" icon="url(#image.connectAs.OnLine)" padding="0 0 0 0" margin="3 2 0 0" file="#ECFEF2" fillSize="both" >
+			<state name="disabled" opacity="50%" colorSaturation="50%" animate="url(#controlDisable)" animateExit="url(#controlEnable)"/>
+        </part>    
+		<part name="statusIcon" width="16" minWidth="16" position="fixed" zIndex="10" top="4" left="4"/>
+		<part name="visibilityIcon" width="16" minWidth="16" position="fixed" zIndex="15" top="4" left="4"/>
+		<part name="dropmark" width="8" height="8" margin="6 0 0 2" fill="url(#image.BrightDropDownArrow)" />
+      
+	    <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6">
+            <state name="focused" opacity="10">
+                <attribute name="defaultButton" value="true" fill="url(#brush.button_halo.green)"/>
+            </state>
+        </part>
+    </style>
+	
+	<style tag="icqLoginButton">
+	    <part name="iconCenter" minWidth="3" height="19" fill="url(#image.icqWindow.signin_separator)" zIndex="10" marginLeft="-3"/>
+        <state name="hovered" />		
+		<part name="label" fill="url(#image.main-login-signin-button-normal)" inherits="#sGlbButton" vAlign="top" marginLeft="-3" height="18" width="69" minWidth="40" maxWidth="100">
+	        <state name="hovered" fill="url(#image.main-login-signin-button-over)"  inherits="#sGlbButtonOver" />
+	        <state name="pressed" fill="url(#image.main-login-signin-button-press)" inherits="#sGlbButtonPress"/>
+	        <state name="disabled" fill="url(#image.main-login-signin-button-dis)" inherits="#sGlbButtonDis"/>
+            <state name="focused" fill="url(#image.main-login-signin-button-focus)"  inherits="#sGlbButtonFocuse">	
+				<state name="pressed" fill="url(#image.main-login-signin-button-press)" inherits="#sGlbButtonPress"/>
+			</state>				
+        </part>		
+    </style>
+
+    <!-- a full login gadget style -->
+	<style tag="icqLoginPanel" id="icqLoginPanel" flex="1" marginRight="15">
+		<part name="mainGadgetHBox" flex="1" maxWidth="auto" padding="0" margin="5 0 8 0" fill="url(#image.bgClSkin)" fillrepeat="x"  />
+		<part name="topSeperator" marginLeft="15" width="auto"/>			
+		<part name="container" flex="1" maxWidth="auto" marginRight="0"/>
+		<part name="idLoginFlash" paddingLeft="0" width="116" height="145"/>	
+		
+		
+		<part name="mainInputArea"  />
+		<part name="mainInputVbox" flex="1" maxWidth="auto" minWidth="115" />
+		<part name="accountArea" paddingBottom="5" hAlign="begin" paddingLeft="0" maxWidth="auto" minWidth="115"/>
+		<part name="accountLabel" paddingBottom="2" paddingLeft="0" margin="0" minWidth="115" inherits="#sGlbTitleBlue,sGlbMaxWidth_120"/>
+		<part name="screenName"  minWidth="115">
+			<part name="control" minwidth="115"/>
+		</part>
+		<part name="newAccount" padding="0" margin="0"  minwidth="115" inherits="#aolTextButtonLogin">
+			<part name="text" paddingLeft="0"  minwidth="115" inherits="#sGlbTitleBlue,#sGlbLink">
+				<state name="hovered" inherits="#sGlbLinkOver"/>
+			</part>
+		</part>
+		<part name="remove"  minwidth="115" />
+		<part name="passwordArea" paddingBottom="0" margin="20 0 0 0" maxWidth="auto" minWidth="115"/>
+		<part name="passwordLabel" paddingLeft="0" margin="0" minWidth="115" inherits="#sGlbTitleBlue,sGlbMaxWidth_120"/>
+		<part name="passwordInput" margin="0" minWidth="106" />
+		<part name="retrievePassword" minWidth="115" />
+		<part name="checkArea" maxWidth="auto"  minwidth="115" />
+		<part name="savePassword" margin="14 0 0 0" paddingBottom="0" />
+		<part name="autoLogin"  paddingTop="0" paddingBottom="0" margin="0" />
+		<part name="guest" flex="0" paddingTop="0" paddingBottom="0" margin="0" overflow="hidden" resize="true"/>
+		<part name="runOnStartup" marginTop="10" paddingBottom="0"/>
+		<part name="connectAsArea" padding="12 0 0 1" marginLeft="2" maxWidth="auto" minwidth="115"/>
+		<part name="loginState" inherits="#icqConnectStateComboLogin" margin="0 0 0 0" strokeCornerRadius="0 2 0 2"/>
+		<part name="loginButton" />
+		<part name="loginArea" maxWidth="auto" marginLeft="6"/>
+		<part name="connectionStatus" fontBold="true"  flex="1" width="auto" maxWidth="auto" crop="right" inherits="#sGlbLabel11BoldBlue"/>
+		<part name="icqSeparator" width="auto" maxWidth="auto" marginLeft="20"/>
+       </style>
+
+  <style id="aolTextButtonLogin" crop="right" flex="1" maxWidth="auto"/>
+  
+</library>

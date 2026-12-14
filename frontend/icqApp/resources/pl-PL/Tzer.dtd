@@ -1,0 +1,9 @@
+﻿<!ENTITY Tzer.PreviewLabel "Podgląd">
+<!ENTITY MessageController.TzerToaster "Ktoś przysłał Ci animację tZer: &#37;s">
+<!ENTITY MessageController.TzerInHistory "Ktoś przysłał Ci animację tZer: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.TzerOutHistory "Wysłałeś/-aś animację tZer: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.FirstTzerMsg "W opcjach &lt;a href=&quot;http://tzersPrefs&quot;&gt;wyświetlania wiadomości&lt;/a&gt; możesz wyłączyć automatyczne odtwarzanie animacji tZer">
+<!ENTITY MessageController.NoFlashInstalled "Aby odtwarzać animacje tZer, zainstaluj wtyczkę flash. Pobierz wtyczkę flash z witryny internetowej &lt;a href=&quot;http://www.macromedia.com/&quot;&gt;firmy Macromedia&lt;/a&gt;">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Tzer.dtd">
+%englishFallbackDTD;

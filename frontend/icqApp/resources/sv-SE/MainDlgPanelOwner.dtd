@@ -1,0 +1,14 @@
+<!ENTITY CLSuggest.SearchICQFor "Sök efter &#37;s i ICQ">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Ring upp &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Skicka SMS till &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Sök efter &#37;s på webben">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Historik">
+<!ENTITY CLSuggest.ClearHistory "Radera historik">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz-tjänster – spelcentral, kärlek, vänskap, mobiler och mer.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

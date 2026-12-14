@@ -1,0 +1,28 @@
+<r>
+	<fs>	
+		<f name="Code"	type="int" alias="c" index="true" />
+		<f name="Description" type="string" alias="d" localize="true" sortIndex="true"/>
+	</fs>
+	<is>
+		<i c="2"		d="Agriculture"/>
+		<i c="3"		d="Arts"/>
+		<i c="4"		d="Construction"/>
+		<i c="5"		d="Consumer Goods"/>
+		<i c="6"		d="Corporate Services"/>
+		<i c="7"		d="Education"/>
+		<i c="8"		d="Finance"/>
+		<i c="9"		d="Government"/>
+		<i c="10"		d="High Tech"/>
+		<i c="11"		d="Legal"/>
+		<i c="12"		d="Manufacturing"/>
+		<i c="13"		d="Media"/>
+		<i c="14"		d="Medical &amp; Health Care"/>
+		<i c="15"		d="Non-Profit Organization Management"/>
+		<i c="16"		d="Recreation, Travel &amp; Entertainment"/>
+		<i c="17"		d="Service Industry"/>
+		<i c="18"		d="Transportation"/>
+
+		<i c="19"		d="Other"/>				
+		<i c="0"		d=" Not specified"/>					
+	</is>
+</r>

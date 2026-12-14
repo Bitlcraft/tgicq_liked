@@ -1,0 +1,14 @@
+﻿<!ENTITY CLSuggest.SearchICQFor "Otsi ICQ-st &#37;s-id">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Helista &#37;s-le">
+<!ENTITY CLSuggest.SmsFormat "Saada SMS &#37;s-le">
+<!ENTITY CLSuggest.SearchWebFormat "Otsi veebist &#37;s-id">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Ajalugu">
+<!ENTITY CLSuggest.ClearHistory "Tühjenda ajalugu">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz`i teenused - mängude keskus, armastus, sõprus, mobiil jpt.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

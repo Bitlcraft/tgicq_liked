@@ -1,0 +1,103 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Exibir/ocultar">
+  <!ENTITY popup.ShowOrHide_accessKey "X">
+
+<!ENTITY contacts.showHide.ShowGroups "Grupos">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "G">
+<!ENTITY contacts.showHide.ShowOffline "Contatos off-line">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "C">
+
+<!ENTITY contacts.showHide.ShowContactLine "Acesso rápido">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "A">
+<!ENTITY contacts.showHide.ShowContactDevil "Devils">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Ordenar por">
+    <!ENTITY popup.SortContacts_accessKey   "O">
+
+<!ENTITY contacts.sortContacts.ByName   "Nome">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "N">
+<!ENTITY contacts.sortContacts.ByStatus   "Status">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "S">
+<!ENTITY contacts.sortContacts.ByPopularity   "Popularidade">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Contato recente">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Contato recente">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Listas de privacidade">
+  <!ENTITY popup.PrivacyLists_accessKey   "L">
+<!ENTITY contacts.privacyLists.AddToVisible				"Adicionar à minha lista visível">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"h">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Remover da minha lista visível">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"v">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Adicionar à minha lista invisível">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"i">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Remover da minha lista invisível">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"R">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Adicionar à minha lista de bloqueios">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"l">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Remover da minha lista de bloqueios">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"m">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Adicionar à minha Lista de contatos">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Adicionar à minha lista de bloqueios">
+<!ENTITY contacts.notInList.ReportAsSpam				"Denunciar como spam">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Alterar Meu status">
+  <!ENTITY status.ChangeStatus_accessKey   "s">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Iniciar...">
+  <!ENTITY popup.CommTools_accessKey  "I">
+<!ENTITY user.commTools.IM "Mensagem">
+  <!ENTITY user.commTools.IM_accessKey "M">
+<!ENTITY user.commTools.SMS "Mensagem SMS">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Chamada de voz">
+  <!ENTITY user.commTools.VoiceCall_accessKey "h">
+<!ENTITY user.commTools.VideoCall "Chamada de vídeo">
+  <!ENTITY user.commTools.VideoCall_accessKey "v">
+<!ENTITY user.commTools.PhoneCall "Chamada telefônica">
+  <!ENTITY user.commTools.PhoneCall_accessKey "C">
+<!ENTITY user.commTools.FileTransfter "Transferência de arquivos">
+  <!ENTITY user.commTools.FileTransfter_accessKey "f">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Excluir">
+  <!ENTITY user.contact.Delete_accessKey "x">
+<!ENTITY user.contact.Rename "Renomear">
+  <!ENTITY user.contact.Rename_accessKey "R">
+<!ENTITY user.contact.MoveToGroup "Mover">
+  <!ENTITY user.contact.MoveToGroup_accessKey "M">
+<!ENTITY user.contact.RequestAuthorization "Obter status">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "s">
+<!ENTITY user.contact.AddNotInListUser "Adicionar à minha Lista de contatos">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "A">
+<!ENTITY user.contact.ReportAsSpam "Denunciar como spam">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "p">
+
+<!ENTITY user.receivePendingEvent "Abrir mensagens">
+<!ENTITY user.ignorePendingEvent "Descartar mensagens">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Grupos">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Criar um novo grupo">
+  <!ENTITY groups.NewGroup_accessKey "n">
+<!ENTITY groups.CloseAll "Reduzir todos os grupos">
+  <!ENTITY groups.CloseAll_accessKey "z">
+<!ENTITY groups.OpenAll "Expandir todos os grupos">
+  <!ENTITY groups.OpenAll_accessKey "x">
+<!ENTITY groups.Rename "Renomear">
+  <!ENTITY groups.Rename_accessKey "R">
+<!ENTITY groups.Delete "Excluir">
+  <!ENTITY groups.Delete_accessKey "c">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

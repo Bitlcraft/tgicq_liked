@@ -1,0 +1,14 @@
+<!ENTITY EditPhoneDlg.Title "Telefoonnummer bewerken">
+<!ENTITY EditPhoneDlg.InvalidNumber "Het opgegeven telefoonnummer is ongeldig.">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK   ">
+	<!ENTITY detailsDlg.OK_toolTip "OK   ">
+	<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Annuleren">
+	<!ENTITY detailsDlg.cancel_toolTip "Annuleren">
+	<!ENTITY detailsDlg.cancel_accessKey "A">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Stavekontrol for ICQ-meddelelse">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Ikke i ordbog:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Skift til:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Forslag:">
+<!ENTITY SpellCheckerDlg.Close					"Luk">
+<!ENTITY SpellCheckerDlg.Help					"Hjælp">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignorer">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Ignorer alle">
+<!ENTITY SpellCheckerDlg.Change					"Skift">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Skift alle">
+<!ENTITY SpellCheckerDlg.Add					"Tilføj">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Ingen stavefejl fundet.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- TextStyleToolbar.style.box -->
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIMessage/MsgSessionDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+  <style id="msgEditFontChangeContainer" height="30" padding="-1 0 0 5" margin="1" vAlign="center" stroke="none" strokeWidth="0"/>
+  <style id="msgEditFontChangeButtonsHbox" height="20"/>
+  
+  <style id="msgWinIcqFontFacePickerStyle" margin="0 5 0 0">
+    <part name="fontFamilyBtn">
+      <part name="fontFamily" fill="url(#brush.icq_input_normal)" padding="0 0 0 4" vAlign="stretch">
+        <part name="container" margin="0" padding="0"/>
+        <part name="menuBoxLabel" inherits="#controlText" hAlign="start" width="70" maxWidth="70" flex="1" crop="right" fontFamily="Tahoma" fontSize="11px" textColor="#0f5851"/>
+        <part name="dropdown" width="18" height="20" hAlign="end" fill="url(#brush.icq_combo_btn)" mask="none"/>
+      </part>
+    </part>
+  </style>
+
+  <style id="msgWinIcqFontSizePickerStyle" margin="0 5 0 0" width="30">
+    <part name="fontSize" fill="url(#brush.icq_input_normal)" padding="0 0 0 4" vAlign="stretch">
+      <part name="container" margin="0" padding="0"/>
+      <part name="menuBoxLabel" inherits="#controlText" hAlign="start" width="25" maxWidth="25"/>
+      <part name="dropdown" width="18" height="20" hAlign="end" fill="url(#brush.icq_combo_btn)" mask="none"/>
+    </part>
+  </style>
+
+  <style id="msgWinIcqFontColorPickerStyle" margin="0 5 0 0">
+    <part name="btnColor" fill="url(#brush.icq_input_normal)" padding="0" vAlign="stretch">
+      <part name="textSample" margin="1 0 1 5" height="18" maxHeight="18" icon="none"/>
+      <part id="colorSampleLayered" layer="above" position="fixed" zIndex="3">
+        <attribute name="solidFill" value="false" left="5" minWidth="18" right="0" bottom="4" height="12" stroke="#CCCCCC" strokeCornerRadius="1" fillCornerRadius="1" />
+      </part>
+      <part id="divider" fill="none" margin="8" width="0">
+        <state name="hovered" fill="none"/>
+      </part>
+      <part name="container" margin="0" padding="0"/>
+      <part name="menuBoxLabel" inherits="#controlText" hAlign="start" width="20" maxWidth="20"/>
+      <part name="dropdown" width="18" height="18" hAlign="end" fill="url(#brush.icq_combo_btn)" mask="none"/>
+    </part>
+  </style>
+
+  <style id="msgWinIcqTextToolbarPushButtonStyle2" vAlign="center" hAlign="center" marginTop="0" padding="0" width="20" height="20" maxWidth="20" maxHeight="20" >
+    <state name="disabled" fill="url(#grad.MsgSessionPanel.icqTextToolbarButtonDisabled)"/>
+    <state name="pressed" fill="url(#icqInteractiveBar.icon.emoticonPressed)"/>
+    <attribute name="toggled" value="true" fill="url(#icqInteractiveBar.icon.emoticonPressed)">
+      <state name="hovered" fill="url(#icqInteractiveBar.icon.emoticonHover)"/>
+    </attribute>
+    <attribute name="toggled" value="false">
+      <state name="hovered" fill="url(#icqInteractiveBar.icon.emoticonHover)"/>
+    </attribute>
+  </style>
+  
+</library>

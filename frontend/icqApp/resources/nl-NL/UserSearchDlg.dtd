@@ -1,0 +1,101 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Contacten toevoegen">
+<!ENTITY UserSearchDlg.title "Zoeken naar:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "E-mail">
+<!ENTITY UserSearchDlg.basicNick "Bijnaam">
+<!ENTITY UserSearchDlg.basic1stName "Voornaam">
+<!ENTITY UserSearchDlg.basicLastName "Familienaam">
+<!ENTITY UserSearchDlg.basicHintFormat "&#37;s... invoeren">
+
+<!ENTITY UserSearchDlg.lblScreenName "Zoeken naar:">
+<!ENTITY UserSearchDlg.btnSearch "Zoeken">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "Z">
+<!ENTITY UserSearchDlg.advancedTxt "Geavanceerd zoeken">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Zoeken schakelen (Alt+E)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "e">
+<!ENTITY UserSearchDlg.basicTxt "Eenvoudig zoeken">
+<!ENTITY UserSearchDlg.lblNickname "Bijnaam: ">
+<!ENTITY UserSearchDlg.lblFname "Voornaam:">
+<!ENTITY UserSearchDlg.lblLname "Familienaam:">
+<!ENTITY UserSearchDlg.lblAge "Leeftijd:">
+<!ENTITY UserSearchDlg.lblCountry "Land:">
+<!ENTITY UserSearchDlg.lblGender "Geslacht:">
+<!ENTITY UserSearchDlg.lblLanguage "Taal:">
+<!ENTITY UserSearchDlg.maleBtn "Mannelijk">
+<!ENTITY UserSearchDlg.femaleBtn "Vrouwelijk">
+<!ENTITY UserSearchDlg.lblShowOnline "Alleen online gebruikers tonen">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "A">
+
+<!ENTITY UserSearchDlg.addNonIcq "Als uw vriend(in) ICQ niet gebruikt, kunt u:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Hem/haar als telefooncontact toevoegen">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Hem/haar als telefooncontact toevoegen (Alt+T)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "t">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Naam:">
+<!ENTITY UserSearchDlg.lblPhone "Telefoonnummer:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Groep:">
+<!ENTITY UserSearchDlg.btnAdd "Toevoegen">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "v">
+<!ENTITY UserSearchDlg.addAolTooltip "Een AOL-schermnaam toevoegen">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Een telefooncontact toevoegen">
+
+<!ENTITY UserSearchDlg.addAolTitle "Zijn/haar AOL-schermnaam toevoegen">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Zijn/haar AOL-schermnaam toevoegen (ALT+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Schermnaam:">
+<!ENTITY UserSearchDlg.btnAolAdd "Toevoegen">
+    
+<!ENTITY UserSearchDlg.prevBtn "Vorige">    
+<!ENTITY UserSearchDlg.nextBtn "Volgende">    
+<!ENTITY UserSearchDlg.closeBtn "Sluiten">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "S">
+<!ENTITY UserSearchDlg.addAnotherBtn "Terug">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "r">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ-nummer">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Bijnaam">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Voornaam">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Familienaam">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "E-mail">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Geslacht">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Het profiel van &#37;s bekijken">
+
+<!ENTITY UserSearchDlg.btnAddUser "Gebruiker toevoegen">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "o">
+<!ENTITY UserSearchDlg.btnSendMessage "Bericht verzenden">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "h">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Voer een naam in.">
+<!ENTITY UserSearchDlg.MobileNumberError "Ongeldig telefoonnummer.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Telefooncontact met succes toegevoegd.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Toevoeging telefooncontact mislukt.">
+<!ENTITY UserSearchDlg.EmptySearch "Voer minstens een zoekcriterium in.">
+<!ENTITY UserSearchDlg.NotConnected "Uw verbinding met ICQ is verbroken.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s staat al bij uw Contactpersonen">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Dit telefoonnummer bestaat al voor &#37;s. Wilt u dit telefooncontact toch toevoegen?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Voer een geldige AOL-schermnaam in.">
+<!ENTITY UserSearchDlg.AimUserAdded "AOL-schermnaam met succes toegevoegd.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Toevoeging AOL-contact mislukt.">
+<!ENTITY UserSearchDlg.InsertError "Er is iets fout gegaan. &#37;s is niet aan uw Contactpersonen toegevoegd.">
+<!ENTITY UserSearchDlg.GroupError "Er is iets fout gegaan. #USER# is aan de groep Algemeen toegevoegd.">
+<!ENTITY UserSearchDlg.SearchError "De zoekopdracht is niet uitgevoerd. Probeer later opnieuw.">
+<!ENTITY UserSearchDlg.Male "Mannelijk">
+<!ENTITY UserSearchDlg.Female "Vrouwelijk">
+<!ENTITY UserSearchDlg.EmptyResults "Het spijt ons, we hebben geen gebruikers gevonden die met uw zoekopdracht overeenkomen. Pas uw zoekopdracht aan en probeer opnieuw.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Uw nieuwe opzoeking zal de huidige resultaten vervangen. Wilt u verder gaan?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Sorteren op status">
+<!ENTITY UserSearchDlg.SortByScreenName "Sorteren op UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Sorteren op bijnaam">
+<!ENTITY UserSearchDlg.SortByFirstName "Sorteren op voornaam">
+<!ENTITY UserSearchDlg.SortByLastName "Sorteren op familienaam">
+<!ENTITY UserSearchDlg.SortByEmail "Sorteren op e-mail">
+<!ENTITY UserSearchDlg.SortByGender "Sorteren op geslacht">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

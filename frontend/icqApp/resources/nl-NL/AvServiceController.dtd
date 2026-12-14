@@ -1,0 +1,13 @@
+﻿<!ENTITY AvServiceController.Pc2PhoneUnavailable "ICQ-Phone is in uw land nog niet beschikbaar">
+<!ENTITY AvServiceController.ProviderLabelFormat "Powered by &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Uw balans: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Opvraging account mislukt">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Krediet kopen">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Accountgegevens">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Oproepgeschiedenis">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Voorkeuren">
+<!ENTITY AvServiceAccountBar.menuItem.About "Over ICQ-Phone">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,70 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Elozmények">
+
+<!ENTITY HistorySearchDlg.title "Üzenetek, hívások, fájlok és más események keresése:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Keresés">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "s">
+<!ENTITY HistorySearchDlg.advancedTxt "Speciális keresés">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "e">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Keresésváltás (Alt+E)">
+<!ENTITY HistorySearchDlg.basicTxt "Alap keresés">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Nincsenek elozmények. Pontosítsd a keresést, majd próbáld újra.">
+<!ENTITY HistorySearchDlg.lblFromTo "Partner: "> 
+<!ENTITY HistorySearchDlg.lblType "Típus:">
+<!ENTITY HistorySearchDlg.lblDirection "Keresés helye:">
+<!ENTITY HistorySearchDlg.lblFrom "Kezdo dátum:">
+<!ENTITY HistorySearchDlg.lblUntil "Záró dátum:">
+<!ENTITY HistorySearchDlg.lblFreeText "Keresett elem:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Minden felhasználó">
+
+<!ENTITY HistorySearchDlg.direction.From "Kezdete">
+<!ENTITY HistorySearchDlg.direction.To "Vége">
+<!ENTITY HistorySearchDlg.direction.Both "Minden">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Minden">
+<!ENTITY HistorySearchDlg.msgType.IM "Üzenetek">
+<!ENTITY HistorySearchDlg.msgType.SMS "SMS-ek">
+<!ENTITY HistorySearchDlg.msgType.Call "Hívások">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Üzenetek hozzáadása">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Üzenetek hozzáadása">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Fájlok">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Xtra meghívók">
+<!ENTITY HistorySearchDlg.msgType.Alert "Figyelmezteto üzenetek">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZer-ek">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Villámüzenet">
+<!ENTITY HistorySearchDlg.SMS_tooltip "SMS-üzenet">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Csevegésre szóló meghívás">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Születésnapi emlékezteto">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Fájlátvitel">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Telefonhívás">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Hangos hívás">
+<!ENTITY HistorySearchDlg.Video_tooltip "Videohívás">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Riasztás">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Névjegy hozzáadva">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Névjegy elküldve">
+   
+<!ENTITY HistorySearchDlg.closeBtn "Bezárás">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "z">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Típus">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Bejövo/kimeno">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Partner">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Dátum és ido">
+<!ENTITY HistorySearchDlg.Columns.Preview "Üzenet elonézete">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Biztosan törölni szeretnéd a kijelölt elozményeket?">
+<!ENTITY HistorySearchDlg.resultsFormat "&#37;d elozményelem található">
+<!ENTITY HistorySearchDlg.singleResult "1 elozményelem található">
+
+<!ENTITY HistorySearchDlg.openChatWindow "A közted és &#37;s között folyt beszélgetés elozményeinek megtekintése">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

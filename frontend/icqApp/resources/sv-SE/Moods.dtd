@@ -1,0 +1,29 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Skriv din anteckning&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Anteckningen är för lang.">
+<!ENTITY MoodEditDlg.UnknownError "Internt fel.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Klicka på &#34;&#37;s&#34; för att fortsätta redigeringen eller på &#34;&#37;s&#34; för att ignorera dina ändringar.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Vill du verkligen ta bort denna personliga status?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Skapa en personlig status som alla kan se.&lt;br&gt; Välj en ikon som beskriver ditt humör &lt;br&gt;och/eller skriv en anteckning som du vill att alla ska se">
+<!ENTITY MoodEditDlg.title "Hantera personlig status">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Välj en statusikon">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "ICQ-standardikon">
+
+
+<!ENTITY Moods.StandardMoodTitle "ICQ-standard">
+<!ENTITY Moods.EmptyMoodMenuItem "Ingen anteckning">
+<!ENTITY Moods.EmptyMoodButtonTitle "Skriv en anteckning...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Hämta ytterligare ikoner...">
+<!ENTITY MoodsGallery.LSPTitle "&#37;ss sinnesstämningar">
+<!ENTITY MoodsGallery.SponsoredTitle "Sponsras av &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

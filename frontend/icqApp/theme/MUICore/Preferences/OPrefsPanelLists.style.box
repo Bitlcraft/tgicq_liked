@@ -1,0 +1,67 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+
+<!-- Temp ? -->
+<?import href="box://icqApp/content/MUICore/HistorySearchDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/HistorySearchDlg.style.box"?>
+<!-- -->
+
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+  <imageBrush id="image.pref.top-grid-bg" fill="box://icqApp/theme/images/Preferences/top-grid-pre.png"  fillSlice="19 7 6 7" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+  <imageBrush id="image.pref.bottom-grid-bg" fill="box://icqApp/theme/images/Preferences/top-grid-pre.png"  fillSlice="2 2 6 7" fillRepeatOriginX="0" fillRepeatOriginY="18"/>
+  <bitmap id="image.icqMainDialog.menu-separ" src="box://icqApp/theme/images/Common/menu-separator.png"/>
+
+  <style id="mainContainer" marginLeft="10" width="350" inherits="#sOwContactBox"/>
+
+  <style id="icqPrivacyListHeader" inherits="#icqPrefsGroupBoxList">
+    <part name="title" paddingLeft="-10"/>
+  </style>
+
+  <style id="sTopList" fill="url(#image.pref.top-grid-bg)" padding="2 2 6 2" margin="0" flex="1"></style>
+  <style id="sListBoxBg" flex="1" padding="0 1" />  
+  <style id="sListName" inherits="#sGlbLabel11BoldBlack" flex="1" />
+  <style id="sListName1" inherits="#sGlbLabel11BoldBlack" flex="1" width="150" crop="right" vAlign="center"/>
+  <style name="rowContainer" stroke="none none #e6f3f3 none" strokeWidth="1" width="auto" padding="0 1"></style>  
+  <style id="sFirstGrid" minHeight="140" flex="1" fill="#FFFFFF" padding="1 0" ></style>
+  <style id="sResultGridBox" overflow="hidden" margin="0" padding="0" flex="1"/>
+  <style id="sResultGrid" flex="1" margin="0" padding="0 0 0 0"></style>
+  <style id="sResultGrid2" flex="1" margin="0" padding="0 0 0 0"  minWidth="100"></style>
+  <style id="sLastGrid" padding="2 2 6 2" margin="0" flex="1"/>	<!-- inherits="#sGlbMenuPopup"  -->
+  <style id="sBottomList" flex="1" minHeight="101"></style>
+  <style id="sBottomListInnerBox" flex="1" minHeight="80" fill="url(#image.pref.top-grid-bg)"></style>
+  <style tag="imageCell" vAlign="center" hAlign="center" flex="1"></style>
+  <!-- <style id="CheckCellStyle" minWidth="50" width="50"></style> -->
+  <style id="scrollSeparatorBox" width="10"></style>
+  <style id="sContactTop" maxHeight="auto"></style>
+  <style id="listHeaderTopBox" vAlign="center" height="17"></style>
+  <style id="listHeaderBottomBox" vAlign="end" height="17"></style>
+  <style id="listHeaderTopSpacing" width="180"></style>
+  <style id="headerTitleIgnoreStyle" padding="0 5 0 0" maxWidth="40" crop="right" inherits="#sGlbTableHeader"></style>
+  <style id="listSeparatorStyle" fill="url(#image.icqMainDialog.menu-separ)" marginLeft="2" height="10" width="3"></style>
+  <style id="bottomListSeparatorStyle" fill="url(#image.icqMainDialog.menu-separ)" marginLeft="2" height="10" width="3" paddingTop="2"></style>
+  <style id="headerTitleInvisibleStyle" padding="0 5 0 5 " maxWidth="40" crop="right" inherits="#sGlbTableHeader"></style>
+  <style id="headerTitleVisibleStyle" padding="0 0 0 5 " maxWidth="40" crop="right" inherits="#sGlbTableHeader"></style>
+  <style id="headerBottomStyle" width="30"></style>
+  <style id="aolSplitterStyle" height="1"></style>
+  <style id="notInListTitle" width="280" crop="right"></style>
+  <style id="flowerImagePadding" paddingLeft="5" paddingTop="2"></style>
+  <style id="sColumnStatusIcon" minWidth="30" maxWidth="30" width="30"/>
+  <style id="sColumnCheckCell" minWidth="50" manWidth="50" width="50"/>
+  <style id="sColumnDisplayName" margin="0 -1" vAlign="center" padding="0 10 0 5" minWidth="100"/>
+  <style id="sColumnCheckboxPadding" paddingTop="-3" />
+
+  <style id="scrollBarUpButton" maxHeight="16" minHeight="16" maxWidth="16" fill="url(#scrollbar.but-up-dis)" />
+  <style id="scrollBarBody" maxHeight="auto" minHeight="auto" fill="url(#Brush.scrollBarBody)" height="auto" maxWidth="16"/>
+  <style id="scrollBarDownButton" maxHeight="16" minHeight="16" maxWidth="16" fill="url(#scrollbar.but-down-dis)"/>
+</library>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+		 
+		<style id="sUserPCDDlg" width="400" height="280" />		 
+		<style id="phoneContact" flex="1" />	 
+		<style id="phoneContact" flex="1" />
+		<style id="phoneContact-1" flex="1" />
+		<style id="phoneContact-1-1" paddingLeft="14" paddingTop="10"/>
+		<style id="DisplayName" height="30"/>
+		<style id="DisplayName-1"  paddingRight="3" paddingTop="3" maxWidth="100" crop="right"/>
+		<style id="DisplayName-2" Width="185" height="17" />
+		<style id="phoneContact-2" height="40" />
+		<style id="phoneContact-2-1" flex="1"  />
+		<style id="phoneContact-2-2" paddingRight="20" valign="end" halign="end" />
+		<style id="phoneContact-2-2-1" minWidth="50" marginRight="6" hAlign="right" fontBold="false" />
+		<style id="phoneContact-2-2-2" minWidth="50" />
+
+
+</library>

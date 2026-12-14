@@ -1,0 +1,19 @@
+<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Överflyttning av meddelandehistorik">
+<!ENTITY HistoryMigrationDlg.Header						"Du har historik från tidigare versioner. Klicka på Starta för att flytta över historiken till din nya ICQ-version:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Namn: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Kontakt: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Tid kvar: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Månad: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Detta kan ta några minuter">
+<!ENTITY HistoryMigrationDlg.Start						"Starta">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Fråga inte igen">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d kontakter har flyttats över.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d kontakter har flyttats över. Det gick inte att flytta över vissa filer.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Vill du verkligen avsluta?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Du kommer inte att kunna fortsätta överflyttningen av din historik senare. Vill du verkligen avsluta?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

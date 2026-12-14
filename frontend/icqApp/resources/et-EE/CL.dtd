@@ -1,0 +1,35 @@
+﻿<!ENTITY CLItemGroup.OpenGroup "Laienda gruppi">
+<!ENTITY CLItemGroup.CloseGroup "Vähenda gruppi">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Teie sisestatud grupi nimi on vigane.">
+<!ENTITY GroupNameError.TooLong "Teie sisestatud grupi nimi on liiga pikk.">
+<!ENTITY GroupNameError.Exists "Selle nimega grupp on juba olemas.">
+<!ENTITY Group.InitialNewName "Uus Grupp">
+<!ENTITY Group.InitialNewNameNextTemplate "Uus Grupp &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Teie sisestatud kuvamisnimi on vigane.">
+<!ENTITY UserDisplayNameError.TooLong "Teie sisestatud kuvamisnimi on liiga pikk.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Kontaktide otsimiseks ja lisamiseks klõpsake siia">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Teil on offlainkontakte, nende kuvamiseks klõpsake siia">
+<!ENTITY EmptyCLBox.GoOnline				"Te ei ole ICQ-ga ühendatud, sisselogimiseks klõpsake siia">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s lisati teie blokeeritud kontaktide nimekirja">
+<!ENTITY IgnoreList.AddUserFailed "&#37;s-i lisamine teie blokeeritud kontaktide nimekirja ebaõnnestus">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s eemaldati teie blokeeritud kontaktide nimekirjast">
+<!ENTITY IgnoreList.RemoveUserFailed "&#37;s-i eemaldamine teie blokeeritud kontaktide nimekirjast ebaõnnestus">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s lisati teie nähtamatute kontaktide nimekirja">
+<!ENTITY InvisibleList.AddUserFailed "&#37;s-i lisamine teie nähtamatute kontaktide nimekirja ebaõnnestus">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s eemaldati teie nähtamatute kontaktide nimekirjast">
+<!ENTITY InvisibleList.RemoveUserFailed "&#37;s-i eemaldamine teie nähtamatute kontaktide nimekirjast ebaõnnestus">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s lisati teie nähtavate kontaktide nimekirja">
+<!ENTITY VisibleList.AddUserFailed "&#37;s-i lisamine teie nähtavate kontaktide nimekirja ebaõnnestus">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s eemaldati teie nähtavate kontaktide nimekirjast">
+<!ENTITY VisibleList.RemoveUserFailed "&#37;s-i eemaldamine teie nähtavate kontaktide nimekirjast ebaõnnestus">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

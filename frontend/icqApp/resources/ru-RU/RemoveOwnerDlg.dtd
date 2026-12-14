@@ -1,0 +1,24 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Удалить номер ICQ">
+
+<!ENTITY removeOwnerDlg.basicRemove "Простое удаление:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Удалить номер ICQ из списка входа в систему.">
+<!ENTITY removeOwnerDlg.fullRemove "Полное удаление:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Удалить все сведения о данном номере ICQ с этого компьютера ">
+<!ENTITY removeOwnerDlg.passwordLabel "Пароль:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Введите пароль">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Отмена (Alt+О)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "О">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Проверка пароля...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Номер ICQ не может быть удален">
+<!ENTITY RemoveOwnerDlg.Header	  "Удалить">
+<!ENTITY RemoveOwnerDlg.Header_2  "с этого компьютера:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Введите пароль">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Пароль недействителен">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

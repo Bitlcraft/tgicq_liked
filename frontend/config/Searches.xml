@@ -1,0 +1,10 @@
+<r>
+	<fs>
+		<f name="Module" type="int" alias="m" index="true" />
+		<f name="Prefix" type="string" alias="pref" />
+		<f name="Suffix" type="string" alias="suf" default="" />
+	</fs>
+	<is>
+		<i m="1" pref="http://www.google.com/search?q=" />
+	</is>
+</r>

@@ -1,0 +1,81 @@
+﻿<!ENTITY  0 " Žádná odpověď">	
+<!ENTITY  1 "Arabština">
+<!ENTITY  2 "Bhojpuri">
+<!ENTITY  3 "Bulharština">
+<!ENTITY  4 "Barmština">
+<!ENTITY  5 "Zjednodušená čínština">
+<!ENTITY  6 "Katalánština">
+<!ENTITY  7 "Čínština">
+<!ENTITY  8 "Chorvatština">
+<!ENTITY  9 "Čeština">
+<!ENTITY  10 "Dánština">
+<!ENTITY  11 "Holandština">
+<!ENTITY  12 "Angličtina">
+<!ENTITY  13 "Esperanto">
+<!ENTITY  14 "Estonština">
+<!ENTITY  15 "Perština">
+<!ENTITY  16 "Finština">
+<!ENTITY  17 "Francouzština">
+<!ENTITY  18 "Gaelština">
+<!ENTITY  19 "Němčina">
+<!ENTITY  20 "Řečtina">
+<!ENTITY  21 "Hebrejština">
+<!ENTITY  22 "Hindština">
+<!ENTITY  23 "Maďarština">
+<!ENTITY  24 "Islandština">
+<!ENTITY  25 "Indonéština">
+<!ENTITY  26 "Italština">
+<!ENTITY  27 "Japonština">
+<!ENTITY  28 "Khmeršina">
+<!ENTITY  29 "Korejština">
+<!ENTITY  30 "Laoština">
+<!ENTITY  31 "Lotyština">
+<!ENTITY  32 "Litevština">
+<!ENTITY  33 "Malajština">
+<!ENTITY  34 "Norština">
+<!ENTITY  35 "Polština">
+<!ENTITY  36 "Portugalština">
+<!ENTITY  37 "Rumunština">
+<!ENTITY  38 "Ruština">
+<!ENTITY  39 "Srbština">
+<!ENTITY  40 "Slovenština">
+<!ENTITY  41 "Slovinština">
+<!ENTITY  42 "Somálština">
+<!ENTITY  43 "Španělština">
+<!ENTITY  44 "Svahilština">
+<!ENTITY  45 "Švédština">
+<!ENTITY  46 "Tagalog">
+<!ENTITY  47 "Tatarština">
+<!ENTITY  48 "Thajština">
+<!ENTITY  49 "Turečtina">
+<!ENTITY  50 "Ukrajinština">
+<!ENTITY  51 "Urdština">
+<!ENTITY  52 "Vietnamština">
+<!ENTITY  53 "Jidiš">
+<!ENTITY  54 "Jorubština">
+<!ENTITY  55 "Afrikánština">
+<!ENTITY  56 "Bosenština">
+<!ENTITY  57 "Perština">
+<!ENTITY  58 "Albánština">
+<!ENTITY  59 "Arménština">
+<!ENTITY  60 "Paňdžábština">
+<!ENTITY  61 "Chamorro">
+<!ENTITY  62 "Mongolština">
+<!ENTITY  63 "Tradiční čínština">
+<!ENTITY  64 "Tchajwanština">
+<!ENTITY  65 "Makedonština">
+<!ENTITY  66 "Sindhština">
+<!ENTITY  67 "Velština">
+<!ENTITY  68 "Ázerbajdžánština">
+<!ENTITY  69 "Kurdština">
+<!ENTITY  70 "Gudžarátština">
+<!ENTITY  71 "Tamilština">
+<!ENTITY  72 "Běloruština">
+ 
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Configlanguages.dtd">
+%englishFallbackDTD;

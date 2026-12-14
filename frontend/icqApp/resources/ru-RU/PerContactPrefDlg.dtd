@@ -1,0 +1,18 @@
+﻿<!ENTITY perContactPrefDlg.title									"Настройка контактов">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Включить">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Отключить">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Сохранять историю">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Не сохранять историю">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Принять автоматически">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Не принимать автоматически">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Показать уведомление">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Не показывать уведомления">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Показать уведомление">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Не показывать уведомления">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

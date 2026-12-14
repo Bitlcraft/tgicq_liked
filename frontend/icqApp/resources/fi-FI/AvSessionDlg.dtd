@@ -1,0 +1,9 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Tämän ikkunan sulkeminen katkaisee nykyisen puhelun Haluatko varmasti jatkaa?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Ryhmä (Alt+r)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "R">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

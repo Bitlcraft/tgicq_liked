@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Você pediu para &#37;s iniciar um bate-papo com &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"Você adicionou &#37;s a este bate-papo">
+<!ENTITY Chat.IncomingMsgFormat			"Você recebeu um convite para bate-papo de &#37;s">
+<!ENTITY Chat.JoinChatFormat			"Você foi adicionado a um bate-papo por &#37;s">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s recusou seu convite para bate-papo">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Você recusou um convite para bate-papo de &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s aceitou seu convite para bate-papo">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Você entrou em um bate-papo com &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Você cancelou seu convite de bate-papo com &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s cancelou o convite para bate-papo">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Não foi possível conectar à sala de bate papo&lt;br&gt;&#37;s, tente novamente.">
+
+
+<!ENTITY Chat.ActionAccept				"Aceitar">
+<!ENTITY Chat.ActionReject				"Rejeitar">
+<!ENTITY Chat.ActionCancel				"Cancelar">
+<!ENTITY Chat.ActionDontWait			"Iniciar bate-papo agora">
+<!ENTITY Chat.ActionOpenChat			"Clicar aqui para entrar no bate-papo">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Iniciar bate-papo agora">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Bate-papo">
+<!ENTITY Chat.SessionEnded				"A seção de bate-papo foi encerrada">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

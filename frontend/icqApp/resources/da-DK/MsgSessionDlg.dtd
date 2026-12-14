@@ -1,0 +1,71 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d samtaler - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopi">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Klip">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Ryd">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Sæt ind">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Vælg alt">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Søg på internettet efter #SÆTNING#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Adskil meddelelsespanel">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Luk meddelelsespanel">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Tilbage">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Næste">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Flere samtaler" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Vælg filer">
+<!ENTITY MsgSessionDlg.FileXferFilter "Alle filer (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Denne kontakt bruger en version, der ikke understøtter filoverførsel">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Send igen">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Det mislykkedes at sende meddelelsen">
+<!ENTITY MsgSessionDlg.SendErrorColor "rød" >
+
+<!ENTITY Error.EmptyMessage "Du kan ikke sende en tom meddelelse">
+<!ENTITY Error.MessageIsTooLong "Desværre, din meddelelse er for lang. Skriv en kortere meddelelse.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Hvis du lukker dette vindue, så afsluttes alle igangværende samtaler">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Ønsker du at fortsætte filoverførslen, selv om dette meddelelsesvindue lukkes?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Er du sikker på, at du ønsker at blokere denne kontakt? Husk på, at du ikke modtager nogen beskeder fra blokerede kontakter.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Er du sikker på, at du vil rapportere denne bruger?">
+
+<!-- "Send/modtag kontakt" (AKA "Del ven") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Du kan ikke sende filer til denne ven. Denne kontakt er offline eller bruger en version, der ikke understøtter filoverførsel.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Du kan ikke sende en brugers kontakt til ham selv.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Du kan ikke sende denne kontakt til brugeren.">
+<!ENTITY SendContact.MsgSucceeded "Du har introduceret &#37;s til &#37;s">
+<!ENTITY SendContact.MsgFailed "&#37;s's introduktion til &#37;s er mislykket">
+<!ENTITY SendContact.MsgFailedError "Mislykkedes">
+<!ENTITY ReceiveContact.Msg "&#37;s introduceres til dig af &#37;s">
+<!ENTITY ReceiveContact.InContactList "&#37;s's kontakt er på din kontaktliste">
+<!ENTITY ReceiveContact.InBlockList "&#37;s's kontakt er på din blokerede liste!">
+<!ENTITY ReceiveContact.ToasterTitle "Kontaktintroduktion">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s har sendt dig en kontakt">
+
+<!ENTITY SendContactLinks.Resend "Send kontakt igen">
+
+<!ENTITY ReceiveContactLinks.AddUser "Tilføj bruger">
+<!ENTITY ReceiveContactLinks.ViewProfile "Vis profil">
+<!ENTITY ReceiveContactLinks.SendMsg "Send meddelelse">
+<!ENTITY ReceiveContactLinks.OpenMsg "Læs">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Fødselsdagshilsen">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Det er &#37;s's fødselsdag!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

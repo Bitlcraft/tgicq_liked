@@ -1,0 +1,14 @@
+<!ENTITY EditPhoneDlg.Title "Telefonszám szerkesztése">
+<!ENTITY EditPhoneDlg.InvalidNumber "A megadott telefonszám érvénytelen">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+	<!ENTITY detailsDlg.OK_toolTip "OK">
+	<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Mégse">
+	<!ENTITY detailsDlg.cancel_toolTip "Mégse">
+	<!ENTITY detailsDlg.cancel_accessKey "M">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,47 @@
+<!-- Strings which are dynamically loaded by the Xtra controller -->
+
+<!ENTITY XtraController.InvitationReceived "&lt;B&gt;&#37;s&lt;/B&gt; on lähettänyt sinulle kutsun: &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationSent "Olet lähettänyt kutsun: &lt;B&gt;&#37;s&lt;/B&gt; käyttäjälle: &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationAccepted "&lt;B&gt;&#37;s&lt;/B&gt; on hyväksynyt kutsusi: &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationAcceptedReciever "Olet hyväksynyt käyttäjän &lt;B&gt;&#37;s&lt;/B&gt; kutsun:  &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationCanceled "Olet peruuttanut käyttäjän &lt;B&gt;&#37;s&lt;/B&gt; kutsun:  &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationCanceledReciever "Olet menettänyt käyttäjän &lt;B&gt;&#37;s&lt;/B&gt; kutsun:  &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationRejected "&lt;B&gt;&#37;s&lt;/B&gt; on torjunut kutsusi: &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationRejectedReciever "Olet torjuntu käyttäjän &lt;B&gt;&#37;s&lt;/B&gt; kutsun:  &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.MessageReceived "&lt;B&gt;&#37;s&lt;/B&gt; on lähettänyt sinulle kohteen &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.MessageSent "Olet lähettänyt kohteen &lt;B&gt;&#37;s&lt;/B&gt; käyttäjälle &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationToasterTitle "ICQ Xtra">
+<!ENTITY XtraController.MessageToasterTitle "ICQ Xtra">
+
+<!ENTITY XtraController.XtraNotAvailable "Xtra ei ole saatavilla">
+<!ENTITY XtraController.DesktopShortcutPrompt "Haluatko laittaa &#37;s -pikakuvakkeen työpöydälle?">
+<!ENTITY XtraController.DefaultDesktopShortcutName "ICQ Xtra">
+
+<!ENTITY XtraController.ActionAccept "Hyväksy">
+<!ENTITY XtraController.ActionDecline "Kieltäydy">
+<!ENTITY XtraController.ActionOpen "Avaa">
+<!ENTITY XtraController.ActionDiscard "Hylkää">
+<!ENTITY XtraController.ActionCancel "Peruuta">
+<!ENTITY XtraController.ActionResend "Lähetä uudelleen">
+
+<!ENTITY XtraController.Accept_AccelKey "H">
+<!ENTITY XtraController.Decline_AccelKey "K">
+<!ENTITY XtraController.Open_AccelKey "A">
+<!ENTITY XtraController.Discard_AccelKey "y">
+<!ENTITY XtraController.Cancel_AccelKey "Esc">
+<!ENTITY XtraController.Resend_AccelKey "L">
+
+<!ENTITY XtraController.Accept_AccelText "Alt + H">
+<!ENTITY XtraController.Decline_AccelText "Alt + K">
+<!ENTITY XtraController.Open_AccelText "Alt + A">
+<!ENTITY XtraController.Discard_AccelText "Alt + y">
+<!ENTITY XtraController.Cancel_AccelText "Esc">
+<!ENTITY XtraController.Resend_AccelText "Alt + L">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraController.dtd">
+%englishFallbackDTD;

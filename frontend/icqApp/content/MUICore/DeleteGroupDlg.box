@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ICQ6 Delete group dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common 	SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % deleteDlg 	SYSTEM "box://icqApp/resources/DeleteGroupDlg.dtd">
+  %common;
+  %deleteDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUIcore/DeleteUserDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICore/MiscWindows.style.box"?>
+
+<icqWindow 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	    id="window" translucent="false" chromeless="true"
+        minimizable="true"
+		maximizable="false"
+        resizable="false"
+		title="&deleteGroupDlg.title;" style="sDelGDlg" icon="#image.icqWindow.win-default-icon">
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+	<vbox id="inputArea" style="sDelGDlg_1">
+		<hbox style="sDelGDlg_1_1">
+			<image src="#image.icqError"/>
+			<aolMultilineStatic id="idMessage" value="DynamicString" wordwrap="true" style="sDelGtpMsg"  />
+		</hbox>
+		<radioBox style="sDelGDlg_1_2">
+			<vbox style="sDelGDlg_1_2_1">
+				<hbox s:vAlign="center">
+					<aolRadioButton id="idMoveToGroup" label="&deleteGroupDlg.moveContactsToGroup;" selected="true" style="sDelContMoveToGroup"/>
+					<aolCombobox id="idGroupsCombo" style="sDelGDlg_1_2_1_1"/>
+				</hbox>
+				<aolRadioButton id="idDeleteContacts" label="dynamically generated from code" style="sDelCont"/>
+			</vbox>
+		</radioBox>		
+		<aolCheckButton style="sDelGDlg_1_2_1" id="idMoveToIgnore" label="&deleteGroupDlg.moveContactsToIgnoreList;" accessKey="&deleteGroupDlg.moveContactsToIgnoreList_accessKey;" collapsed="true">
+			<binding elementSource="idDeleteContacts" targetProperty="disabled" path="selected" sourceTransformer="toolkit:not" method="oneWay" />
+		</aolCheckButton>
+		<icqSeparator style="DeletUser1_4"/>
+		<hbox style="sDelGDlg_1_3">
+			<icqPushButton style="sDelGDlg_1_3_1" id="idYes" label="&common.dialog.yes;" accessKey="&common.dialog.yes_accessKey;" defaultButton="true"/>
+			<icqPushButton style="sDelGDlg_1_3_1" id="idNo" label="&common.dialog.no;" accessKey="&common.dialog.no_accessKey;"/>
+		</hbox>
+	</vbox>
+
+</icqWindow>

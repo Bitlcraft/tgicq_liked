@@ -1,0 +1,245 @@
+﻿<!ENTITY 0 " Nincs megadva">
+<!ENTITY 1 "USA">
+<!ENTITY 101 "Anguilla">
+<!ENTITY 1021 "Antigua és Barbuda">
+<!ENTITY 103 "Bahamák">
+<!ENTITY 104 "Barbados">
+<!ENTITY 105 "Bermuda">
+<!ENTITY 106 "British Virgin Islands">
+<!ENTITY 107 "Kanada">
+<!ENTITY 108 "Kajmán-szigetek">
+<!ENTITY 109 "Dominika">
+<!ENTITY 110 "Dominikai Köztársaság">
+<!ENTITY 111 "Grenada">
+<!ENTITY 112 "Jamaica">
+<!ENTITY 113 "Montserrat">
+<!ENTITY 114 "Nevis">
+<!ENTITY 115 "St. Kitts">
+<!ENTITY 1141 "Saint Kitts és Nevis">
+<!ENTITY 116 "St. Vincent és a Grenadinok">
+<!ENTITY 117 "Trinidad és Tobago">
+<!ENTITY 118 "Turks és Caicos-szigetek">
+<!ENTITY 120 "Barbuda">
+<!ENTITY 121 "Common Wealth of Puerto Rico">
+<!ENTITY 122 "Saint Lucia">
+<!ENTITY 123 "Virgin Islands (USA)">
+<!ENTITY 178 "Kanári-szigetek">
+<!ENTITY 20 "Egyiptom">
+<!ENTITY 212 "Marokkó">
+<!ENTITY 213 "Algéria">
+<!ENTITY 216 "Tunézia">
+<!ENTITY 218 "Líbiai Arab Szocialista Nagy Népi Közösség">
+<!ENTITY 220 "Gambia">
+<!ENTITY 221 "Szenegál">
+<!ENTITY 222 "Mauritánia">
+<!ENTITY 223 "Mali">
+<!ENTITY 224 "Guinea">
+<!ENTITY 226 "Burkina Faso">
+<!ENTITY 227 "Nigéria">
+<!ENTITY 228 "Togo">
+<!ENTITY 229 "Benin">
+<!ENTITY 230 "Mauritius">
+<!ENTITY 231 "Libéria">
+<!ENTITY 232 "Sierra Leone">
+<!ENTITY 233 "Ghana">
+<!ENTITY 234 "Nigéria">
+<!ENTITY 235 "Csád">
+<!ENTITY 236 "Közép-Afrikai Köztársaság">
+<!ENTITY 237 "Kamerun">
+<!ENTITY 238 "Zöld-foki-szigetek">
+<!ENTITY 240 "Egyenlítői-Guinea">
+<!ENTITY 241 "Gabon">
+<!ENTITY 242 "Kongói Köztársaság">
+<!ENTITY 243 "Kongói Demokratikus Köztársaság (Zaire)">
+<!ENTITY 244 "Angola">
+<!ENTITY 246 "Diego Garcia">
+<!ENTITY 247 "Ascension-sziget">
+<!ENTITY 248 "Seychelles">
+<!ENTITY 249 "Szudán">
+<!ENTITY 250 "Ruanda">
+<!ENTITY 251 "Etiópia">
+<!ENTITY 252 "Szomália">
+<!ENTITY 253 "Dzsibuti">
+<!ENTITY 254 "Kenya">
+<!ENTITY 255 "Tanzániai Egyesült Köztársaság">
+<!ENTITY 256 "Uganda">
+<!ENTITY 257 "Burundi">
+<!ENTITY 258 "Mozambik">
+<!ENTITY 260 "Zambia">
+<!ENTITY 261 "Madagaszkár">
+<!ENTITY 262 "Reunion Sziget">
+<!ENTITY 263 "Zimbabwe">
+<!ENTITY 264 "Namíbia">
+<!ENTITY 265 "Malawi">
+<!ENTITY 266 "Lesotho">
+<!ENTITY 267 "Botswana">
+<!ENTITY 268 "Szváziföld">
+<!ENTITY 269 "Mayotte Sziget">
+<!ENTITY 2691 "Comoros">
+<!ENTITY 27 "Dél-Afrika">
+<!ENTITY 291 "Eritrea">
+<!ENTITY 297 "Aruba">
+<!ENTITY 298 "Fáraó-szigetek">
+<!ENTITY 299 "Grönland">
+<!ENTITY 30 "Görögország">
+<!ENTITY 31 "Hollandia">
+<!ENTITY 32 "Belgium">
+<!ENTITY 33 "Franciaország">
+<!ENTITY 34 "Spanyolország">
+<!ENTITY 350 "Gibraltár">
+<!ENTITY 351 "Portugália">
+<!ENTITY 352 "Luxemburg">
+<!ENTITY 353 "Írország">
+<!ENTITY 354 "Izland">
+<!ENTITY 355 "Albánia">
+<!ENTITY 356 "Málta">
+<!ENTITY 357 "Ciprus">
+<!ENTITY 358 "Finnország">
+<!ENTITY 359 "Bulgária">
+<!ENTITY 36 "Magyarország">
+<!ENTITY 370 "Litvánia">
+<!ENTITY 371 "Lettország">
+<!ENTITY 372 "Észtország">
+<!ENTITY 373 "Moldovai Köztársaság">
+<!ENTITY 374 "Örményország">
+<!ENTITY 375 "Fehéroroszország">
+<!ENTITY 376 "Andorra">
+<!ENTITY 377 "Monaco">
+<!ENTITY 378 "San Marino">
+<!ENTITY 379 "Vatikán">
+<!ENTITY 380 "Ukrajna">
+<!ENTITY 381 "Jugoszlávia">
+<!ENTITY 385 "Horvátország">
+<!ENTITY 386 "Szlovénia">
+<!ENTITY 387 "Bosznia-Hercegovina">
+<!ENTITY 39 "Olaszország">
+<!ENTITY 40 "Románia">
+<!ENTITY 41 "Svájc">
+<!ENTITY 4101 "Liechtenstein">
+<!ENTITY 42 "Cseh Köztársaság">
+<!ENTITY 4201 "Szlovákia">
+<!ENTITY 43 "Ausztria">
+<!ENTITY 44 "Egyesült Királyság">
+<!ENTITY 441 "Wales">
+<!ENTITY 442 "Skócia">
+<!ENTITY 45 "Dánia">
+<!ENTITY 46 "Svédország">
+<!ENTITY 47 "Norvégia">
+<!ENTITY 48 "Lengyelország">
+<!ENTITY 49 "Németország">
+<!ENTITY 500 "Falkland-szigetek">
+<!ENTITY 501 "Belize">
+<!ENTITY 502 "Guatemala">
+<!ENTITY 503 "El Salvador">
+<!ENTITY 504 "Honduras">
+<!ENTITY 505 "Nicaragua">
+<!ENTITY 506 "Costa Rica">
+<!ENTITY 507 "Panama">
+<!ENTITY 509 "Haiti">
+<!ENTITY 51 "Peru">
+<!ENTITY 52 "Mexikó">
+<!ENTITY 53 "Kuba">
+<!ENTITY 54 "Argentína">
+<!ENTITY 55 "Brazília">
+<!ENTITY 56 "Chile">
+<!ENTITY 57 "Kolumbia">
+<!ENTITY 58 "Venezuela">
+<!ENTITY 590 "Guadeloupe">
+<!ENTITY 5901 "Francia Antillák">
+<!ENTITY 5902 "Antillák">
+<!ENTITY 591 "Bolívia">
+<!ENTITY 592 "Guyana">
+<!ENTITY 593 "Ecuador">
+<!ENTITY 594 "Francia Guiana">
+<!ENTITY 595 "Paraguay">
+<!ENTITY 596 "Martinique">
+<!ENTITY 597 "Suriname">
+<!ENTITY 598 "Uruguay">
+<!ENTITY 599 "Holland Antillák">
+<!ENTITY 60 "Malájzia">
+<!ENTITY 61 "Ausztrália">
+<!ENTITY 6102 "Cocos-Keeling szigetek">
+<!ENTITY 62 "Indonézia">
+<!ENTITY 63 "Fülöp-szigetek">
+<!ENTITY 64 "Új-Zéland">
+<!ENTITY 65 "Szingapúr">
+<!ENTITY 66 "Thaiföld">
+<!ENTITY 670 "Saipan Sziget">
+<!ENTITY 6701 "Rota Sziget">
+<!ENTITY 6702 "Tinian Sziget">
+<!ENTITY 671 "Guam">
+<!ENTITY 672 "Karácsony-szigetek">
+<!ENTITY 6722 "Norfolk Sziget">
+<!ENTITY 673 "Brunei">
+<!ENTITY 674 "Nauru">
+<!ENTITY 675 "Pápua Új Guinea">
+<!ENTITY 676 "Tonga">
+<!ENTITY 677 "Salamon-szigetek">
+<!ENTITY 678 "Vanuatu">
+<!ENTITY 679 "Fiji">
+<!ENTITY 680 "Palau">
+<!ENTITY 681 "Wallis és Futuna-szigetek">
+<!ENTITY 682 "Cook-szigetek">
+<!ENTITY 683 "Niue">
+<!ENTITY 684 "Szamoa">
+<!ENTITY 685 "Nyugat-Samoa">
+<!ENTITY 686 "Kiribati">
+<!ENTITY 687 "Új-Kaledónia">
+<!ENTITY 688 "Tuvalu">
+<!ENTITY 689 "Francia Polinézia">
+<!ENTITY 690 "Tokelau">
+<!ENTITY 691 "Micronézia">
+<!ENTITY 692 "Marshall-szigetek">
+<!ENTITY 7 "Oroszország">
+<!ENTITY 705 "Kazahsztán">
+<!ENTITY 706 "Kyrgyzisztán">
+<!ENTITY 708 "Tadzsikisztán">
+<!ENTITY 709 "Türkmenisztán">
+<!ENTITY 711 "Üzbegisztán">
+<!ENTITY 81 "Japán">
+<!ENTITY 82 "Dél-Koreai Köztársaság">
+<!ENTITY 84 "Vietnám">
+<!ENTITY 852 "Hong Kong">
+<!ENTITY 853 "Macao">
+<!ENTITY 855 "Kambodzsa">
+<!ENTITY 86 "Kína">
+<!ENTITY 880 "Bangladesh">
+<!ENTITY 886 "Tajvan">
+<!ENTITY 90 "Törökország">
+<!ENTITY 91 "India">
+<!ENTITY 92 "Pakisztán">
+<!ENTITY 93 "Afganisztán">
+<!ENTITY 94 "Sri Lanka">
+<!ENTITY 95 "Myanmar">
+<!ENTITY 960 "Maldives">
+<!ENTITY 961 "Libanon">
+<!ENTITY 962 "Jordánia">
+<!ENTITY 963 "Szíriai Arab Köztársaság">
+<!ENTITY 964 "Irak">
+<!ENTITY 965 "Kuwait">
+<!ENTITY 966 "Szaúd-Arábia">
+<!ENTITY 967 "Jemen">
+<!ENTITY 968 "Omán">
+<!ENTITY 971 "Egyesült Arab Emirátusok">
+<!ENTITY 972 "Izrael">
+<!ENTITY 973 "Bahrain">
+<!ENTITY 974 "Qatar">
+<!ENTITY 975 "Bhutan">
+<!ENTITY 976 "Mongólia">
+<!ENTITY 977 "Nepál">
+<!ENTITY 98 "Irán">
+<!ENTITY 994 "Azerbajdzsán">
+<!ENTITY 995 "Grúzia">
+<!ENTITY 225 "Elefántcsontpart">
+<!ENTITY 239 "Sao Tome és Principe">
+<!ENTITY 245 "Guinea-Bissau">
+<!ENTITY 290 "St. Helena">
+<!ENTITY 3811 "Jugoszlávia - Szerbia">
+<!ENTITY 382 "Jugoszlávia - Montenegró">
+<!ENTITY 389 "Macedónia">
+<!ENTITY 508 "St. Pierre és Miquelon">
+<!ENTITY 850 "Észak-Koreai Népi Demokratikus Köztársaság">
+<!ENTITY 856 "Laoszi Népi Demokratikus Köztársaság">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigCountries.dtd">
+%englishFallbackDTD;

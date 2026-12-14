@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: AboutDlg.style.box -->
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	 
+	 <bitmap id="image.HistoryMigrationDlg.icon" src="../images/loginDlg/icq_login.png"/>
+	 <style id="sHistoryMDlg" width="350" minWidth="350" height="265" minHeight="265" />
+	 <style id="sHistoryMDlg_1" marginTop="4" flex="1" hAlign="stretch" vAlign="stretch" padding="0 10"/>
+	 <style id="sHistoryMDlg_HeaderHbox" flex="1" minHeight="20" maxHeight="20" height="20" crop="right" />
+	 <style id="sHistoryMDlg_Header" overflow="hidden" height="35" maxHeight="35" width="316" maxWidth="316" inherits="#sGlbLabel11BoldBlue"/>
+	 <style id="sHistoryMDlg_Progress" width="auto" maxWidth="auto" paddingLeft="10" paddingTop="10" height="10" minHeight="10" />
+	 <style id="sHistoryMDlg_UserProgressHbox" maxWidth="120" width="120"/>
+	 <style id="sHistoryMDlg_UserHbox" maxWidth="110" width="110" />
+	 <style id="sHistoryMDlg_EstimateHbox" flex="1" maxWidth="auto" width="auto" hAlign="end" />
+	 <style id="sHistoryMDlg_Note" marginTop="5" maxWidth="315" width="315" crop="right"/>
+	 <style id="sHistoryMDlg_Label" overflow="hidden" maxWidth="115" crop="right"/>
+	 <style id="sHistoryMDlgProg_1"  flex="1" width="auto" marginTop="15" maxWidth="auto" height="15" maxHeight="15"/>
+	 <style id="sHistoryMDlgProg_2"  flex="1" width="auto" marginTop="0" maxWidth="auto" height="15" maxHeight="15"/>
+	 <style id="sProgress" height="15" maxHeight="15"/>
+	 <style id="sHistoryFromTo" height="17" padding="5 0 0 0"/>
+	 <style id="sHistoryCheckButton" marginLeft="-5"/>	 
+	 <style id="sSeparator" padding="3 0"/>
+	 <style id="sButtons" hAlign="center" padding="4 0" hspace="8"/>
+   <style id="sHistoryDontAskAgain" maxWidth="315" crop="right"/>
+</library>

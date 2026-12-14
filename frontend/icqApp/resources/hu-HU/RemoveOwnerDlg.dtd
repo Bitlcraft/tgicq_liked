@@ -1,0 +1,24 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Fiók eltávolítása">
+
+<!ENTITY removeOwnerDlg.basicRemove "Egyszeru eltávolítás:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Fiók eltávolítása a bejelentkezési fiókok listájáról.">
+<!ENTITY removeOwnerDlg.fullRemove "Teljes eltávolítás:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "A fiók minden adatának eltávolítása a számítógéprol.">
+<!ENTITY removeOwnerDlg.passwordLabel "Fiók jelszava:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Írd be a fiók jelszavát">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Mégse (Alt+M)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "M">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Jelszó ellenorzése...">
+<!ENTITY RemoveOwnerDlg.Failed	  "A fiók nem távolítható el">
+<!ENTITY RemoveOwnerDlg.Header	  "Eltávolítás">
+<!ENTITY RemoveOwnerDlg.Header_2  "errol a számítógéprol:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Írj be egy jelszót">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Érvénytelen jelszó">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

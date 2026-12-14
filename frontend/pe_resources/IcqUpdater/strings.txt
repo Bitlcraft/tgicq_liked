@@ -1,0 +1,4 @@
+103: ICQ Update Installer
+104: Installing ICQ updates. ICQ will be launched automatically when installation is finished.
+105: Installing ICQ updates... %d%%
+109: ICQ Update Installer

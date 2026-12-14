@@ -1,0 +1,11 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Kustuta kontakt">
+<!ENTITY DeleteUserDlg.Message "Kas olete kindel, et soovite &#37;s-i kustutada?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Teisalda &#37;s eiratavate kontaktide nimekirja">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "T">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Teisalda eiratavate kontaktide nimekirja (Alt+T)">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

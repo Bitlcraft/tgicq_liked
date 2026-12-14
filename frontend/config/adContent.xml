@@ -1,0 +1,62 @@
+ <root>
+ <ruleset id="1">
+  <rule mn="93226498" AgeFrom="13" AgeTo="17" gender="1" /> 
+  <rule mn="93226499" AgeFrom="18" AgeTo="24" gender="1" /> 
+  <rule mn="93226500" AgeFrom="25" AgeTo="34" gender="1" /> 
+  <rule mn="93226501" AgeFrom="35" AgeTo="44" gender="1" /> 
+  <rule mn="93226502" AgeFrom="45" AgeTo="99" gender="1" /> 
+  <rule mn="93226503" gender="1" /> 
+  <rule mn="93226504" AgeFrom="13" AgeTo="17" gender="2" /> 
+  <rule mn="93226505" AgeFrom="18" AgeTo="24" gender="2" /> 
+  <rule mn="93226506" AgeFrom="25" AgeTo="34" gender="2" /> 
+  <rule mn="93226507" AgeFrom="35" AgeTo="44" gender="2" /> 
+  <rule mn="93226508" AgeFrom="45" AgeTo="99" gender="2" /> 
+  <rule mn="93226509" gender="2" /> 
+  <rule mn="93226493" AgeFrom="13" AgeTo="17" /> 
+  <rule mn="93226494" AgeFrom="18" AgeTo="24" /> 
+  <rule mn="93226495" AgeFrom="25" AgeTo="34" /> 
+  <rule mn="93226496" AgeFrom="35" AgeTo="44" /> 
+  <rule mn="93226497" AgeFrom="45" AgeTo="99" /> 
+  <rule mn="93226492" /> 
+  </ruleset>
+ <ruleset id="2">
+  <rule mn="93233696" AgeFrom="13" AgeTo="17" gender="1" /> 
+  <rule mn="93233697" AgeFrom="18" AgeTo="24" gender="1" /> 
+  <rule mn="93233698" AgeFrom="25" AgeTo="34" gender="1" /> 
+  <rule mn="93233699" AgeFrom="35" AgeTo="44" gender="1" /> 
+  <rule mn="93233700" AgeFrom="45" AgeTo="99" gender="1" /> 
+  <rule mn="93233701" gender="1" /> 
+  <rule mn="93233702" AgeFrom="13" AgeTo="17" gender="2" /> 
+  <rule mn="93233703" AgeFrom="18" AgeTo="24" gender="2" /> 
+  <rule mn="93233704" AgeFrom="25" AgeTo="34" gender="2" /> 
+  <rule mn="93233705" AgeFrom="35" AgeTo="44" gender="2" /> 
+  <rule mn="93233706" AgeFrom="45" AgeTo="99" gender="2" /> 
+  <rule mn="93233707" gender="2" /> 
+  <rule mn="93233691" AgeFrom="13" AgeTo="17" /> 
+  <rule mn="93233692" AgeFrom="18" AgeTo="24" /> 
+  <rule mn="93233693" AgeFrom="25" AgeTo="34" /> 
+  <rule mn="93233694" AgeFrom="35" AgeTo="44" /> 
+  <rule mn="93233695" AgeFrom="45" AgeTo="99" /> 
+  <rule mn="93233690" /> 
+  </ruleset>
+ <ruleset id="3">
+  <rule mn="1447827" gender="1" AgeFrom="13" AgeTo="17" /> 
+  <rule mn="1447835" gender="1" AgeFrom="18" AgeTo="24" /> 
+  <rule mn="1447837" gender="1" AgeFrom="25" AgeTo="34" /> 
+  <rule mn="1447840" gender="1" AgeFrom="35" AgeTo="44" /> 
+  <rule mn="1447833" gender="1" AgeFrom="45" AgeTo="99" /> 
+  <rule mn="1447834" gender="1" /> 
+  <rule mn="1447838" gender="2" AgeFrom="13" AgeTo="17" /> 
+  <rule mn="1447842" gender="2" AgeFrom="18" AgeTo="24" /> 
+  <rule mn="1447836" gender="2" AgeFrom="25" AgeTo="34" /> 
+  <rule mn="1447841" gender="2" AgeFrom="35" AgeTo="44" /> 
+  <rule mn="1447839" gender="2" AgeFrom="45" AgeTo="99" /> 
+  <rule mn="1447849" gender="2" /> 
+  <rule mn="1447848" AgeFrom="13" AgeTo="17" /> 
+  <rule mn="1447847" AgeFrom="18" AgeTo="24" /> 
+  <rule mn="1447843" AgeFrom="25" AgeTo="34" /> 
+  <rule mn="1447845" AgeFrom="35" AgeTo="44" /> 
+  <rule mn="1447846" AgeFrom="45" AgeTo="99" /> 
+  <rule mn="1447844" /> 
+  </ruleset>
+  </root>

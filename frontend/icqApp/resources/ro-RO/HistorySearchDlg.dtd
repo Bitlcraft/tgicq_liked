@@ -1,0 +1,70 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Istoric">
+
+<!ENTITY HistorySearchDlg.title "Puteţi căuta mesaje, apeluri, fişiere şi orice alt eveniment:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Căutare">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "C">
+<!ENTITY HistorySearchDlg.advancedTxt "Căutare avansată">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "a">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Activează/Dezactivează căutarea (Alt+A)">
+<!ENTITY HistorySearchDlg.basicTxt "Căutare simplă">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Nu au fost găsite date în istoric. Precizaţi mai exact termenii şi repetaţi căutarea.">
+<!ENTITY HistorySearchDlg.lblFromTo "Contact:"> 
+<!ENTITY HistorySearchDlg.lblType "Tipul:">
+<!ENTITY HistorySearchDlg.lblDirection "Caută în:">
+<!ENTITY HistorySearchDlg.lblFrom "Din data de:">
+<!ENTITY HistorySearchDlg.lblUntil "Până în data de:">
+<!ENTITY HistorySearchDlg.lblFreeText "Caută:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Toţi utilizatorii">
+
+<!ENTITY HistorySearchDlg.direction.From "De la">
+<!ENTITY HistorySearchDlg.direction.To "Până la">
+<!ENTITY HistorySearchDlg.direction.Both "Toate">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Toate">
+<!ENTITY HistorySearchDlg.msgType.IM "Mesajele">
+<!ENTITY HistorySearchDlg.msgType.SMS "Mesajele SMS">
+<!ENTITY HistorySearchDlg.msgType.Call "Apeluri">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Adaugă mesajele">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Adaugă mesajele">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Fişiere">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Invitaţiile pentru Xtra">
+<!ENTITY HistorySearchDlg.msgType.Alert "Alertele info">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZer">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Mesaj direct">
+<!ENTITY HistorySearchDlg.SMS_tooltip "Mesaj SMS">
+<!ENTITY HistorySearchDlg.URL_tooltip "Adresă">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Invitaţie la conversaţie">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Reamintire pentru ziua de naştere">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Transfer de fişiere">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Apel telefonic">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Apel de voce">
+<!ENTITY HistorySearchDlg.Video_tooltip "Apel video">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Alarmă">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Contact adăugat">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Contact trimis">
+   
+<!ENTITY HistorySearchDlg.closeBtn "Închide">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "h">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Tipul">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Primite/Expediate">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Contact">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Data &amp; ora">
+<!ENTITY HistorySearchDlg.Columns.Preview "Previzualizare mesaj">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Sunteţi sigur că doriţi să ştergeţi toate înregistrările selectate din istoric?">
+<!ENTITY HistorySearchDlg.resultsFormat "Au fost găsite &#37;d înregistrări în istoric">
+<!ENTITY HistorySearchDlg.singleResult "A fost găsită 1 înregistrare în istoric">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Vizualizaţi istoricul de conversaţii dintre dumneavoastră şi &#37;s">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

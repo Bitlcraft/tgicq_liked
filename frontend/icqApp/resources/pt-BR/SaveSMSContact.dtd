@@ -1,0 +1,12 @@
+﻿<!ENTITY SaveSMSContactDlg.windowTitle "Salvar contato SMS">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Gostaria de salvar este usuário na sua lista de contatos?">
+<!ENTITY SaveSMSContact.Nickname "Nome:">
+<!ENTITY SaveSMSContact.Group "Grupo:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Nunca peça para salvar contatos SMS">
+<!ENTITY SaveSMSContact.Yes "Sim">
+<!ENTITY SaveSMSContact.No "Não">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,40 @@
+﻿<!ENTITY trayPopupMenu.openIcq "פתח את ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "פ">
+<!ENTITY trayPopupMenu.minimize "מזער">
+  <!ENTITY trayPopupMenu.minimize_accessKey "מ">
+<!ENTITY trayPopupMenu.signIn "כניסה">
+  <!ENTITY trayPopupMenu.signIn_accessKey "כ">
+<!ENTITY trayPopupMenu.signOut "התנתקות">
+  <!ENTITY trayPopupMenu.signOut_accessKey "ת">
+<!ENTITY trayPopupMenu.exit "יציאה">
+<!ENTITY trayPopupMenu.open "פתח">
+<!ENTITY trayPopupMenu.accept "קבל">
+<!ENTITY trayPopupMenu.decline "דחה">
+<!ENTITY trayPopupMenu.openAll "פתח הכל">
+<!ENTITY trayPopupMenu.discard "השלך">
+<!ENTITY trayPopupMenu.discardAll "השלך הכל">
+<!ENTITY TrayIcon.OpenMessage "פתח הודעה">
+<!ENTITY TrayIcon.DiscardMessage "השלך הודעה">
+<!ENTITY trayPopupMenu.statusMenu "שנה את הסטטוס שלי">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "ש">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "הודעה שלא נקראה">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d הודעות שלא נקראו">
+
+<!ENTITY TrayIcon.LoginTooltip "ICQ כניסה ל">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - מחובר">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - לא נמצא">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - עסוק">
+<!ENTITY TrayIcon.NaTooltip "ICQ - לא זמין">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - לא מחובר">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - עקוב אחרי">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s שלח לך משהו">
+<!ENTITY TrayIcon.ConnectingTooltip "מתחבר...">
+<!ENTITY TrayIcon.StandbyTooltip "ממתין...">
+<!ENTITY TrayIcon.WaitingTooltip "מתחבר מחדש...">
+<!ENTITY TrayIcon.BirthdayTooltip "ל&#37;s יש יום הולדת">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - בלתי נראה">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

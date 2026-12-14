@@ -1,0 +1,10 @@
+﻿<!-- ***** en-US\Entertainment.dtd ***** -->
+
+
+<!-- Entertainment box -->
+<!ENTITY Entertainment.banner "Reklaamkuulutus">
+	
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgEntertainment.dtd">
+%englishFallbackDTD;

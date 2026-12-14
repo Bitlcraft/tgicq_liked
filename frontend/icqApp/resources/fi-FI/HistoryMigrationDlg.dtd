@@ -1,0 +1,18 @@
+﻿<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Viestihistorian siirtäminen">
+<!ENTITY HistoryMigrationDlg.Header						"Sinulla on edellisten versioiden historia. Napsauta aloittaaksesi historian siirron uuteen ICQ-versioon:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Nimi: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Yhteys: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Aikaa jäljellä: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Kuukausi: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Tämä voi kestää muutaman minuutin">
+<!ENTITY HistoryMigrationDlg.Start						"Aloita">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Älä kysy uudelleen">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d kontaktia siirrettiin.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d kontaktia siirrettiin. Joitakin tiedostoja ei voitu siirtää.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Haluatko varmasti poistua?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Et pysty jatkamaan historian siirtoa myöhemmin. Haluatko varmasti poistua?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,34 @@
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		ConfigFile-bound label gadget
+		
+		attributes:
+			dataFile		: name of config file associated with combo (NOT full path)
+							  e.g "countries"
+							  
+			keyField		: name of config record field with item key ("Code" assumed)
+			valueField		: name of config record field with item value ("Description" assumed)
+			selectedKey		: key of currently displayed item (read/write)
+						 
+	****************************************************************************  -->
+    <gadget id="icqConfigDataLabel" type="box" language="nativeObject" code="MNObjFactory.createInstance" inherits="#aolLabel">
+		<attributes blockEvents="false" focusMode="ignore" keyField="Code" valueField="Description"/>		
+		<parts>
+			<box:image id="icon" inherits="src=icon"/>
+			<box:aolLabel inherits="value,$maxWidth=maxWidth,$crop=crop">
+				<box:binding elementSource="_gadget" targetProperty="tooltip" path="value" method="oneWay"/>
+			</box:aolLabel>
+		</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="selectedKey" action="gadget:OnSelectedKeyChanged();" />
+		</behavior>
+	</gadget>
+		
+</library>
+

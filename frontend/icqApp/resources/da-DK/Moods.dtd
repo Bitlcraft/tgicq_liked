@@ -1,0 +1,27 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Skriv notat&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Notat-teksten er for lang.">
+<!ENTITY MoodEditDlg.UnknownError "Intern fejl.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Klik på &#34;&#37;s&#34; for at fortsætte redigering &#10;eller &#34;&#37;s&#34; for at kassere dine ændringer.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Er du sikker på, du ønsker at fjerne denne personlige status?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Opret en personlig status, som alle kan se!&lt;br&gt; Vælg det ikon, der bedst beskriver din sindstilstand&lt;br&gt;Og/eller skriv en note, som alle må se">
+<!ENTITY MoodEditDlg.title "Personlig status-håndtering">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Vælg et statusikon">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "ICQ-standardikon">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ-standard">
+<!ENTITY Moods.EmptyMoodMenuItem "Intet notat">
+<!ENTITY Moods.EmptyMoodButtonTitle "Skriv et notat...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Download ekstra ikoner...">
+<!ENTITY MoodsGallery.LSPTitle "&#37;s's-stemninger">
+<!ENTITY MoodsGallery.SponsoredTitle "Sponsoreret af &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

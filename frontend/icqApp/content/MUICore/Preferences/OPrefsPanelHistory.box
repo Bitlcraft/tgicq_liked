@@ -1,0 +1,89 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelHistory.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqOPrefsPanelHistory" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes disableOwner="false" />
+		<parts>
+			<box:vbox s:flex="1">
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">					
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.history.headers.history;">
+						<box:vbox>
+							<box:hbox style="saveConversationsStyle" >
+								<box:icqTriStateCheckButton id="idSaveConversations" label="&ownerPrefsDlg.history.saveConversations;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.saveConversations_accessKey;" />
+								<box:aolTextButton id="idSaveConversationPerContact" label="&ownerPrefsDlg.setPerContact;" toolTip="&ownerPrefsDlg.setPerContact;" style="historySetPerContact"/>
+              </box:hbox>
+              <!-- 
+							<box:hbox s:vAlign="center" collapsed="true">
+								<box:icqTriStateCheckButton id="idSaveCallLogs" label="&ownerPrefsDlg.history.saveCallLogs;" style="sGlbaolCheckButtonPref-11"  />	
+								<box:aolTextButton id="idSaveCallLogPerContact" label="&ownerPrefsDlg.setPerContact;" toolTip="&ownerPrefsDlg.setPerContact;" />			
+							</box:hbox>
+							-->
+              <box:aolLabel  value="&ownerPrefsDlg.history.saveHistoryFor;" style="sPrefLabel-5"/>
+							<box:vbox id="idSaveForBox" style="saveForBox">
+								<box:aolCheckButton id="idSaveTextMessages" label="&ownerPrefsDlg.history.textMessage;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.textMessage_accessKey;" />
+								<box:aolCheckButton id="idSaveCalls" label="&ownerPrefsDlg.history.voiceCalls;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.voiceCalls_accessKey;" />
+								<box:aolCheckButton id="idSaveFileTransfers" label="&ownerPrefsDlg.history.fileTransfers;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.fileTransfers_accessKey;" />
+								<box:aolCheckButton id="idSaveXtrazInvitations" label="&ownerPrefsDlg.history.xtrazInvitations;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.xtrazInvitations_accessKey;" />
+								<box:aolCheckButton id="idSaveOther" label="&ownerPrefsDlg.history.other;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.other_accessKey;" />
+								<box:aolCheckButton id="idSaveAlerts" label="&ownerPrefsDlg.history.alerts;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.alerts_accessKey;" />
+								<box:aolCheckButton id="idSaveHistoryForNotInList" label="&ownerPrefsDlg.history.saveHistoryForNotInList;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.saveHistoryForNotInList_accessKey;"/>
+								<box:aolCheckButton id="idSaveChat" label="&ownerPrefsDlg.history.chat;" style="sGlbaolCheckButtonPref-11" accessKey="&ownerPrefsDlg.history.chat_accessKey;"/>
+							</box:vbox>
+							<box:hbox collapsed="true" disabled="true">
+								<box:aolLabel value="&ownerPrefsDlg.history.keepHistoryFor;" style="sPrefLabel"/>
+								<box:hbox style="spaceStyle"/>
+								<box:aolEditableCombobox id="idSaveHistoryForDays" filter__="toolkit:numeric" maxlength="25" minlength="25" listHeight="100" style="sPrefEditCombo">
+									<box:aolMenuItem label="&ownerPrefsDlg.history.dontKeep;" />
+									<box:aolMenuItem label="&ownerPrefsDlg.history.oneWeek;" />
+									<box:aolMenuItem label="&ownerPrefsDlg.history.oneMonth;" />
+									<box:aolMenuItem label="&ownerPrefsDlg.history.threeMonth;" />
+									<box:aolMenuItem label="&ownerPrefsDlg.history.sixMonth;" />
+									<box:aolMenuItem label="&ownerPrefsDlg.history.Forever;" />
+								</box:aolEditableCombobox>
+							</box:hbox>
+						</box:vbox>
+						</box:icqPrefsGroupBox>
+						<box:icqSeparator style="prefIcqSeparator" collapsed="true"/>
+						<box:icqPrefsGroupBox title="&ownerPrefsDlg.history.headers.historyMaintenance;"  collapsed="true">
+							<!-- Not implemented yet -->
+							<box:vbox style="historyMaintenanceBox" disabled="true" >
+								<box:aolTextButton style="sGlbMaxWidth_300" s:flex="1" label="&ownerPrefsDlg.history.performHistoryMaintenance;" toolTip="&ownerPrefsDlg.history.performHistoryMaintenance_toolTip;"  accessKey="&ownerPrefsDlg.history.performHistoryMaintenance_accessKey;"/>
+								<box:aolLabel value="&ownerPrefsDlg.history.remaindPerformMaintenance;" style="sGlbMaxWidth_300"/>
+								<box:hbox style="MaintenanceRemaindBox">
+									<box:aolCheckButton  label="&ownerPrefsDlg.history.every;" style="sGlbaolCheckButtonPref-3" accessKey="&ownerPrefsDlg.history.every_accessKey;" />
+									<box:hbox style="MaintenanceRemaindCombobox">
+										<box:aolEditableCombobox id="idPerformMaintananceEvery" filter="toolkit:numeric" maxlength="5" minlength="5" listHeight="100" style="sPrefEditCombo">
+											<box:aolMenuItem label="1" />
+											<box:aolMenuItem label="2" />
+											<box:aolMenuItem label="3" />
+											<box:aolMenuItem label="6" />
+										</box:aolEditableCombobox>
+									</box:hbox>
+									<box:aolLabel value="&ownerPrefsDlg.history.months;" style="MaintenanceRemaindLab" />
+							</box:hbox>
+						</box:vbox>
+					</box:icqPrefsGroupBox>
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />			
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>							
+			</box:vbox>
+		</parts>      
+    </gadget>
+
+</library>

@@ -1,0 +1,14 @@
+﻿<!ENTITY AvServiceController.Pc2PhoneUnavailable "ICQ-telefoniteenus ei ole teie maal veel saadaval">
+<!ENTITY AvServiceController.ProviderLabelFormat "Varustatud &#37;s poolt">
+<!ENTITY AvServiceController.AccountBalanceFormat "Teie kontojääk: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Konto järelepärimine ebaõnnestus">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Ostke krediiti">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Konto detailid">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Kõnede ajalugu">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Häälestus">
+<!ENTITY AvServiceAccountBar.menuItem.About "ICQ-telefoni kohta">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

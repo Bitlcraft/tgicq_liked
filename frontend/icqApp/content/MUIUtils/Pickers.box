@@ -1,0 +1,104 @@
+
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/editorPack/editorGadgets.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/editorGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/Pickers.dtd">
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	persists="true">
+	
+	<!-- ****************************************************************************
+		Color Picker gadget: implemented in MUiUtils\Pickers\MCColorPickerImpl.cpp	  
+									  
+		attributes:
+			selectedColor: Color selected by user
+			icon		 : Icon on the button
+			tooltip		 : (optional) Tooltip for the button
+	****************************************************************************  -->
+	<gadget id="icqColorPicker" type="button" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes selectedColor="&pickers.Color.defaultColor;" icon="" tooltip="&pickers.Color.tooltip;"/>
+		<parts>
+			<box:aolTextColorButton id="btnColor" focusMode="ignore" forceStrokeWidth="2" on:command="gadget:OnApplyCurrentColor();"
+				inherits="color=selectedColor,icon,tooltip">
+				<box:aolControlContainingPopup id="popupColor" s:maxWidth="auto">
+					<box:aolColorPanel destColor="selectedColor" />
+					<box:vbox>
+						<box:aolMenuSeparator />
+						<box:aolMenuItem label="&pickers.Color.MenuItemText;" on:command="gadget:OnChooseCustomColor();" />
+					</box:vbox>
+				</box:aolControlContainingPopup>
+			</box:aolTextColorButton>
+		</parts>
+		<behavior>
+			<reaction event="attributeSet" attributeName="selectedColor" action="gadget:OnColorSelected();" />
+		</behavior>
+	</gadget>
+	
+	<!-- ****************************************************************************
+		Font Face Picker gadget: implemented in MUiUtils\Pickers\MCFontFacePickerImpl.cpp	  
+									  
+		attributes:
+			selectedFont	 : Name of the selected font
+			fontList		 : Comma separated list of fonts to be displayed in their face
+			showFullFontList : Displays submenu with full set of system fonts						
+	****************************************************************************  -->
+	<gadget id="icqFontFacePicker" type="button" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes selectedFont="&pickers.FontFace.DefaultFont;" showFullFontList="false"/>
+		<parts>
+			<box:icqFontFacePickerJS inherits="showFullFontList" id="fontFamilyBtn">
+				<box:binding id="bindName2Selected" elementSource="_gadget" targetProperty="fontName" path="selectedFont" method="twoWay" />
+			</box:icqFontFacePickerJS>
+		</parts>
+		<behavior>
+			<reaction event="attributeSet" attributeName="selectedFont" action="gadget:OnFontSelected();" />
+		</behavior>
+	</gadget>
+	
+	<!-- Helper gadget used by icqFontFacePicker. 
+		 Enables reuse of JavaScript code from Boxely Toolkit -->
+	<gadget id="icqFontFacePickerJS" type="button" language="jscript" code="box://boxelyToolkit/content/editorPack/aolFontToolbar.js">
+		<attributes fontList="&pickers.FontFace.BaseFonts;"/>
+		<parts>
+			<box:aolFontFamilyMenuBox id="fontFamily" focusMode="ignore" inherits="fontList" tooltip="&pickers.FontFace.tooltip;">
+				<box:menuPopup style="sGlbMainMenuPopupWidth" id="fontFamilyMenu" on:popping="gadget:onFontMenuPopping();">
+					<box:aolMenu id="allFontsSubMenu" label="&pickers.FontFace.MoreFonts;" topLevelMenu="false">
+						<box:menuPopup style="sGlbMainMenuPopupWidth" id="allFontsPopup" />
+					</box:aolMenu>
+				</box:menuPopup>
+				<box:binding id="bindValue2Font" elementSource="_gadget" targetProperty="label" path="fontName" method="twoWay"/>
+				<!--box:binding id="bindDisplay2Font" elementSource="_gadget" targetProperty="displayFont" path="fontName" method="oneWay" sourceTransformer="gadget:displayWellKnownFontsInTheirFace();" /-->
+			</box:aolFontFamilyMenuBox>
+		</parts>
+	</gadget>
+	
+	<!-- ****************************************************************************
+		Font Size Picker gadget: implemented in MUiUtils\Pickers\MCFontSizePickerImpl.cpp	  
+									  
+		attributes:
+			selectedIndex: HTML code (1-7) for selected font size
+	****************************************************************************  -->
+	<gadget id="icqFontSizePicker" type="button"  language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes  selectedIndex="2"/>
+		<parts>
+            <box:aolToolbarFontMenuBox id="fontSize" focusMode="ignore" tooltip="&pickers.FontSize.tooltip;">
+                <box:menuPopup s:width="50" s:minWidth="50">
+                    <box:aolMenuItem label="8"  value="1"/>
+                    <box:aolMenuItem label="10" value="2"/>  <!-- selected="true"-->
+                    <box:aolMenuItem label="12" value="3"/>
+                    <box:aolMenuItem label="14" value="4"/>
+                    <box:aolMenuItem label="18" value="5"/>
+                    <box:aolMenuItem label="24" value="6"/>
+                    <box:aolMenuItem label="36" value="7"/>
+                </box:menuPopup>
+                <box:binding elementSource="_gadget" targetProperty="value" path="selectedIndex" method="twoWay"/>
+            </box:aolToolbarFontMenuBox>	
+		</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="selectedIndex" action="gadget:OnSizeSelected();" />
+		</behavior>
+	</gadget>
+</library>

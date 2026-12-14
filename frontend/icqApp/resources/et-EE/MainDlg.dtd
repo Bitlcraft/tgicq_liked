@@ -1,0 +1,92 @@
+﻿<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Peamine">
+	<!ENTITY mainMenu.Main_accessKey "P">
+
+	<!ENTITY mainMenu.main.MyDetails "Muuda minu profiili">
+	<!ENTITY mainMenu.main.ViewMyDetails "Vaata minu profiili">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "V">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Muuda minu Devil">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "D">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Muuda minu olekut">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "M">
+
+	<!ENTITY mainMenu.main.Options "Valikud">
+    <!ENTITY mainMenu.main.Options_accessKey "l">
+
+<!ENTITY mainMenu.main.Customize "Kohanda minu ICQ-d">
+  <!ENTITY mainMenu.main.Customize_accessKey "h">
+
+<!ENTITY mainMenu.main.Dock "Kärbi minu ICQ-d">
+  <!ENTITY mainMenu.main.Dock_accessKey "K">
+
+		<!ENTITY mainMenu.main.DockLeft "Vasakule">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "u">
+
+		<!ENTITY mainMenu.main.DockRight "Paremale">
+      <!ENTITY mainMenu.main.DockRight_accessKey "r">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Tere tulemast ICQ-sse">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "T">
+
+	<!ENTITY mainMenu.Help "Spikker">
+		<!ENTITY mainMenu.Help_accessKey "S">
+		<!ENTITY mainMenu.help.IcqHelp "ICQ spikker">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "I">
+		<!ENTITY mainMenu.help.AboutIcq "ICQ kohta">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "o">
+
+	<!ENTITY mainMenu.main.SwitchUser "Vaheta kontosid">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "a">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Välju">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "j">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Logi välja &#37;s ">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "g">
+
+	<!ENTITY mainMenu.Contacts "Kontaktid">
+  	<!ENTITY mainMenu.Contacts_accessKey "K">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Lisa kontaktid">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Kutsu ICQ-ga ühinema">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "i">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Impordi / Ekspordi kontaktid">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "E">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Impordi failist">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "I">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Ekspordi faili">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "f">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Sorteeri grupid">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "g">
+
+	<!ENTITY mainMenu.contacts.History "Vaata ajalugu">
+    <!ENTITY mainMenu.contacts.History_accessKey "t">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "Login välja">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "ä">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "Teil peaks vähemalt üks grupp teie kontaktide nimekirjas olema. Näpunäide - kontaktide menüüst võite valida gruppide peitmise valiku.">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Peida minu detailid (Alt+P) ">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "P">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Näita minu detaile (Alt+N)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "N">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

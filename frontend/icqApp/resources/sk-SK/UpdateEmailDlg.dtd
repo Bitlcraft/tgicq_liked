@@ -1,0 +1,23 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Upraviť e-mail">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Zmeniť &#37;s na:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Zadajte e-mailovú adresu:">
+<!ENTITY UpdateEmailDlg.EmailLabel "E-mail:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Rovnakú e-mailovú adresu nemôžete zadať dvakrát">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Prebieha spracovanie...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Zrušiť">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Zrušiť">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "Z">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,57 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Faceţi un apel (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "G">
+<!ENTITY AvSessionPanel.Redial_tooltip "Formaţi din nou numărul (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "plasaţi apelul în aşteptare (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Preluaţi apelul din aşteptare (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Închideţi (Alt+H)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "h">
+<!ENTITY AvSessionPanel.Accept_tooltip "Preluaţi apelul (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Respingeţi apelul (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Treceţi la apelul în aşteptare (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Anulaţi apelul (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Microfon mut (Alt+U)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "u">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Difuzoare fără sunet (Alt+D)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "d">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Revenire microfon (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Revenire difuzoare (Alt+D)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Reglare volum (Alt+V)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "v">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Camera video nu este conectată sau nu funcţionează corespunzător">
+
+<!ENTITY AvSessionPanel.Record "Înregistrare">
+<!ENTITY AvSessionPanel.MuteMic "Mut">
+<!ENTITY AvSessionPanel.MuteSpeaker "Mut">
+
+<!ENTITY AvSessionPanel.CallInitiated "În curs de apelare...">
+<!ENTITY AvSessionPanel.CallReceived "Apel primit">
+<!ENTITY AvSessionPanel.CallWaiting "Apel în aşteptare">
+<!ENTITY AvSessionPanel.CallConnecting "În curs de conectare...">
+<!ENTITY AvSessionPanel.CallRejected "Apel respins">
+<!ENTITY AvSessionPanel.CallCanceled "Apel anulat">
+<!ENTITY AvSessionPanel.CallTimeout "Apel nepreluat">
+<!ENTITY AvSessionPanel.CallBusy "Utilizatorul este ocupat">
+<!ENTITY AvSessionPanel.CallMissed "Apel pierdut">
+<!ENTITY AvSessionPanel.CallFailed "Apel eşuat">
+<!ENTITY AvSessionPanel.CallConnected "Conectat">
+<!ENTITY AvSessionPanel.CallDisconnected "Apel încheiat">
+<!ENTITY AvSessionPanel.CallPaused "Apel în aşteptare">
+
+<!ENTITY AvSessionPanel.CallDuration "Convorbire: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s este de mult timp în aşteptare. Doriţi să încheiaţi acest apel?">
+<!ENTITY AvSessionPanel.VideoDevices "Selectaţi camera">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Vizualizare profil">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "V">
+<!ENTITY AvSessionPartyMenu.Mute "Mut">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "M">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Captează cadru">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Setări video">
+<!ENTITY AvSessionPartyMenu.FullScreen "Pe tot ecranul">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,43 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Ktoś dodał Cię do listy kontaktów">
+<!ENTITY BeenAddedDlg.Header "Użytkownik &#37;s dodał Cię do swojej listy kontaktów.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Wyślij wiadomość">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "W">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Co mogę zrobić?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Dodaj do mojej listy kontaktów">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Dodaj do mojej listy kontaktów">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Udostępnij mój status">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Zablokuj">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Zablokuj i usuń z listy kontaktów">
+
+<!ENTITY BeenAddedDlg.Discard "Odrzuć">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Zgłoś spam">
+
+<!ENTITY BeenAddedDlg.UserAdded "Użytkownik &#37;s został dodany do listy kontaktów.">
+<!ENTITY BeenAddedDlg.UserIgnored "Użytkownik &#37;s został dodany do listy zablokowanych">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Ktoś dodał Cię do listy kontaktów">
+<!ENTITY AuthorizationController.SelfAddedTitle "Ktoś dodał Cię do listy kontaktów">
+
+<!ENTITY AuthorizationController.ReceivedToaster "Użytkownik &#37;s (&#37;s) dodał Cię do listy kontaktów">
+<!ENTITY AuthorizationController.SelfAddedToaster "Użytkownik &#37;s (&#37;s) dodał Cię do listy kontaktów">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Użytkownik &#37;s został dodany">
+<!ENTITY AuthorizationController.IgnoredToaster "Użytkownik &#37;s został zablokowany">
+<!ENTITY AuthorizationController.DiscardToaster "Użytkownik &#37;s został odrzucony">
+
+<!ENTITY AuthorizationController.Add "Dodaj">
+<!ENTITY AuthorizationController.Share "Udostępnij">
+<!ENTITY AuthorizationController.Accept "Dodaj">
+<!ENTITY AuthorizationController.Ignore "Zablokuj">
+<!ENTITY AuthorizationController.Discard "Odrzuć">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

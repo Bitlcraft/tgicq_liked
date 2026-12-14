@@ -1,0 +1,40 @@
+﻿<!ENTITY trayPopupMenu.openIcq "Otevřít aplikaci ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "O">
+<!ENTITY trayPopupMenu.minimize "Minimalizovat">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Přihlásit">
+  <!ENTITY trayPopupMenu.signIn_accessKey "S">
+<!ENTITY trayPopupMenu.signOut "Odhlásit">
+  <!ENTITY trayPopupMenu.signOut_accessKey "h">
+<!ENTITY trayPopupMenu.exit "Konec">
+<!ENTITY trayPopupMenu.open "Otevřít">
+<!ENTITY trayPopupMenu.accept "Přijmout">
+<!ENTITY trayPopupMenu.decline "Odmítnout">
+<!ENTITY trayPopupMenu.openAll "Otevřít vše">
+<!ENTITY trayPopupMenu.discard "Zahodit">
+<!ENTITY trayPopupMenu.discardAll "Zahodit vše">
+<!ENTITY TrayIcon.OpenMessage "Otevřít zprávu">
+<!ENTITY TrayIcon.DiscardMessage "Zahodit zprávu">
+<!ENTITY trayPopupMenu.statusMenu "Změnit můj stav">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "C">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Nepřečtená zpráva">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d nepřečtených zpráv">
+
+<!ENTITY TrayIcon.LoginTooltip "Přihlásit se k aplikaci ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - nepřítomen">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - zaneprázdněn">
+<!ENTITY TrayIcon.NaTooltip "ICQ - nejsem k dispozici">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Následovat mě">
+
+<!ENTITY TrayIcon.MsgTooltip "Uživatel &#37;s vám něco odeslal">
+<!ENTITY TrayIcon.ConnectingTooltip "Přihlašování...">
+<!ENTITY TrayIcon.StandbyTooltip "V pohotovostním režimu......">
+<!ENTITY TrayIcon.WaitingTooltip "Obnovování připojení...">
+<!ENTITY TrayIcon.BirthdayTooltip "Uživatel &#37;s má narozeniny">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - neviditelný">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,14 @@
+<r>
+	<fs>	
+		<f name="Code"	type="int" alias="c" index="true" />
+		<f name="Description" type="string" alias="d" />
+	</fs>
+	<is>
+		<i c="1"		d="Home"/>
+		<i c="2"		d="Work"/>
+		<i c="3"		d="Mobile"/>
+		<i c="4"		d="Home Fax"/>
+		<i c="5"		d="Work Fax"/>		
+		<i c="0"		d=" Not Specified"/>				
+	</is>
+</r>

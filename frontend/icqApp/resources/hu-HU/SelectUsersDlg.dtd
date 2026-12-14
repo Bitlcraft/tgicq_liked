@@ -1,0 +1,11 @@
+﻿<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "Partner meghívása">
+<!ENTITY MultiChat.Select "Hozzáadás">
+<!ENTITY MultiChat.Cancel "Mégse">
+<!ENTITY MultiChat.ClearAll "Az összes törlése">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SelectUsersDlg.dtd">
+%englishFallbackDTD;

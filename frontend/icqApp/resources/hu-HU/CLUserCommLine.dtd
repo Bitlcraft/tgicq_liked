@@ -1,0 +1,12 @@
+<!ENTITY UserCommLine.tooltip.im "Azonnali üzenet küldése">
+<!ENTITY UserCommLine.tooltip.sms "SMS-üzenet küldése">
+<!ENTITY UserCommLine.tooltip.voice "Hangos hívás indítása">
+<!ENTITY UserCommLine.tooltip.video "Videohívás indítása">
+<!ENTITY UserCommLine.tooltip.phone "Telefonhívás indítása">
+<!ENTITY UserCommLine.tooltip.filetransfer "Fájl küldése">
+<!ENTITY UserCommLine.tooltip.moreTools "További lehetoségek&#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Kezdd el a gépelést egy QuickIM küldéséhez">
+<!ENTITY UserCommLine.tooltip.feed "Az aktuális partner új hírcsatornáinak megtekintése">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

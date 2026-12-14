@@ -1,0 +1,589 @@
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MsgSessionPanel.dtd">
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUIUtils/Blinker.box"?>
+<?import href="box://icqApp/content/MUIUtils/OverflowBar.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+<?import href="box://icqApp/content/MUICoreLib/XtraHost.box"?>
+<?import href="box://icqApp/content/MUICoreLib/AdBox.box"?>
+<?import href="box://icqApp/content/MUIMessage/CommToolbar.box"?>
+<?import href="box://icqApp/theme/MUIMessage/MsgSessionDlg.style.box"?>
+<?import href="box://icqApp/content/MUIMessage/MsgUserPopupMenu.box"?>
+<?import href="box://icqApp/content/MUIMessage/EmoticonGalleriesPopupMenu.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		Extended tab gadget for message session
+		Extends standard tab with a "close" button
+									  
+		attributes:
+			hideClose		: shows/hides the closing button (false by default)
+			closeTooltip	: tooltip for closing button
+			
+	****************************************************************************  -->
+	<gadget id="_MsgSessionTabButton" type="control" >
+		<attributes accRole="pushButton" hideLabel="false" hideIcon="true" hideContentArea="false" 
+			autoTooltip="label" focusMode="ignore"/>
+		<parts>
+			<box:hbox id="sTabsBackground">
+				<box:hbox id="icon" s:paddingLeft="13">
+					<box:icqUserStatus id="idStatus" hideName="true"/>
+				</box:hbox>
+
+				<box:hbox s:margin="5 0 0 0" s:maxHeight="12" s:height="12">
+					<box:aolLabel id="label" s:crop="right" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText,$width=width"  ornament="true"/>
+					<box:hbox id="closeArea"/>
+					<box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+						<box:content/>
+					</box:hbox>
+				</box:hbox>
+			</box:hbox>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+			<reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+		</behavior>
+	</gadget>
+
+	<gadget id="icqMsgSessionTab" type="control" language="nativeObject" code="MNObjFactory.createInstance" >
+		<attributes blockEvents="false" selectableMode="item" focusMode="ignore"
+						eventIcon="" eventAnimation="false" />
+		<parts>
+			<box:_MsgSessionTabButton  
+					  id="tab" 
+					  toggleMode="one"
+					  hideIcon ="false"
+					  inherits="focused,hovered,selected,label,icon,iconbox,context,toggled,eventIcon,hideAnimation,useStatus" />
+			<box:icqImageButton id="btnClose" command="cmdCloseTab" focusMode="ignore">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideClose" method="oneWay"/>
+				<box:reaction event="mouseDown" action="gadget:OnMouseDown();"/>
+			</box:icqImageButton>
+		</parts>
+		<behavior>
+		</behavior>
+	</gadget>
+
+
+	<!-- ****************************************************************************
+		Session panel indicator "user is typing" , "user is offline" etc.
+
+		attributes:
+			indicatorText: text displayed in the indicator area
+			
+	****************************************************************************  -->
+	<gadget id="icqTypingIndicator">
+		<attributes indicatorText="" focusMode="ignore"/>
+		<parts>
+			<box:aolLabel id="boxInfoArea" inherits="focusMode">
+				<box:binding elementSource="_gadget" targetProperty="value" path="indicatorText"/>
+			</box:aolLabel>
+		</parts>
+	</gadget>
+
+	<!-- Gadget to be used as user devil in both Im and Chat modes of message panel -->
+	<gadget id="icqPanelUserDevil" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes hideDevil="false" hideMenuButton="false" hideUserStatus="false" devilWidth="50" devilHeight="60" chatDevil="false"/>
+		<parts>
+			<box:vbox id="icqMainPanelUserDevil">
+
+				<box:vbox id="UserDevilStatus">
+					<box:icqDevil id="idDevil" inherits="$width=devilWidth,$height=devilHeight,chatDevil" s:cursor="pointer" toolTip="&MsgSessionPanel.userDetails;"/>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevil" method="oneWay"/>
+				</box:vbox>
+
+				<box:hbox id="msgUserPopupMenu" inherits="chatDevil">
+					<box:icqImageButton id="idMenu" on:command="gadget:OnMenuButton();"/>
+					<box:icqMsgUserPopupMenu id="idMsgUserPopup" />
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideMenuButton" method="oneWay"/>
+				</box:hbox>
+
+				<box:icqUserStatus id="idUserStatus" inherits="collapsed=hideUserStatus"/>
+			</box:vbox>
+		</parts>
+	</gadget>
+
+
+	<!-- ****************************************************************************
+		Helper for File Transfer UI in message history html
+	****************************************************************************  -->
+	<gadget id="icqFileXferHelperJS" type="box" language="jscript" 
+			code="box://icqApp/content/MUIMessage/icqFileXferHelper.js">
+		<behavior>
+			<reaction event="boxDestroyed" action="gadget:OnDestroyed();" />
+		</behavior>
+	</gadget>
+
+	<!-- ****************************************************************************
+		Helper for SMS UI in message history html
+	****************************************************************************  -->
+	<gadget id="icqSMSHelperJS" type="box" language="jscript" 
+			code="box://icqApp/content/MUIMessage/icqSMSHelper.js">
+	</gadget>
+
+	<!-- ****************************************************************************
+		Helper for SMS Curtain (info blip) in message history html
+	****************************************************************************  -->
+	<gadget id="icqSMSCurtainJS" type="box" language="jscript" 
+			code="box://icqApp/content/MUIMessage/icqSMSCurtainJS.js">
+	</gadget>
+
+	<!-- ****************************************************************************
+		Container for the bottom Features.
+        According to the selected tab it plays the expected animation.
+
+		attributes:
+			showFeatureText: if true, drop down the Text container
+            showFeatureSmileys: if true, drop down the Smileys container
+            showFeatureTzers: if true, drop down the Tzers container
+
+			textBold: 
+			textItalic:
+			textUnderline:
+			textFontFace:
+			textFontColor:
+			textFontSize:
+			
+	****************************************************************************  -->
+	<gadget id="FeaturesContainer" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes showFeatureText="false" showFeatureSmileys="true" showFeatureTzers="false" showFeatureXtra="false" isUserOnContactList="false" animateShow="" animateHide=""
+					textBold="false" textItalic="false" textUnderline="false" textFontFace="Arial" textFontColor="#000000" textFontSize="2"/>
+		<parts>
+			<box:vbox id="mainBox" inherits="animateHide,animateShow">
+				<box:hbox id="FeatureText">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showFeatureText" sourceTransformer="toolkit:not"/>
+					<box:hbox id="barTextEffects">
+						<!--<box:hbox style="FCBorderLeft"/>-->
+						<box:hbox id="MessageDlgXtraBg">
+							<box:aolTextToolbarPushButton id="btnTextBold" command="cmdTextBold" focusMode="ignore" icon="#MsgSessionDlg.TextEffects.bold" tooltip="&MsgSessionPanel.barFontEffects.Bold;" accessKey="&MsgSessionPanel.barFontEffects.Bold_accessKey;">
+								<box:binding elementSource="_gadget" targetProperty="toggled" path="textBold" method="twoWay"/>
+							</box:aolTextToolbarPushButton>
+							<box:aolTextToolbarPushButton style__="icqTextToolbarPushButtonStyle" id="btnTextItalic" command="cmdTextItalic" icon="#MsgSessionDlg.TextEffects.italic" focusMode="ignore" tooltip="&MsgSessionPanel.barFontEffects.Italic;" accessKey="&MsgSessionPanel.barFontEffects.Italic_accessKey;">
+								<box:binding elementSource="_gadget" targetProperty="toggled" path="textItalic" method="twoWay"/>
+							</box:aolTextToolbarPushButton>
+							<box:aolTextToolbarPushButton  style__="icqTextToolbarPushButtonStyle" id="btnTextUnderline" command="cmdTextUnderline" focusMode="ignore" icon="#MsgSessionDlg.TextEffects.underline" tooltip="&MsgSessionPanel.barFontEffects.Underline;" accessKey="&MsgSessionPanel.barFontEffects.Underline_accessKey;">
+								<box:binding elementSource="_gadget" targetProperty="toggled" path="textUnderline" method="twoWay"/>
+							</box:aolTextToolbarPushButton>
+							<box:spacer id="MsgSessionPanel.VerticalSpacer"/>
+							<box:icqFontFacePicker id="pickFontFace" showFullFontList="true">
+								<box:binding elementSource="_gadget" targetProperty="selectedFont" path="textFontFace" method="twoWay"/>
+							</box:icqFontFacePicker>
+							<box:icqFontSizePicker id="pickFontSize" selectedIndex="2" >
+								<box:binding elementSource="_gadget" targetProperty="selectedIndex" path="textFontSize" method="twoWay"/>
+							</box:icqFontSizePicker>
+							<box:icqColorPicker id="pickFontColor" color="black" icon="#MsgSessionDlg.TextEffects.bold" tooltip="&MsgSessionPanel.barFontEffects.TextColor_tooltip;">
+								<box:binding elementSource="_gadget" targetProperty="selectedColor" path="textFontColor" method="twoWay"/>
+							</box:icqColorPicker>
+						</box:hbox>
+						<!--<box:hbox style="FCBorderRight"/>-->
+					</box:hbox>
+				</box:hbox>
+
+
+				<box:hbox id="FeatureSmileys">
+					<box:icqInteractiveBar id="barEmoticons" multiline="true" s:height="120" s:maxHeight="120" s:flex="1" secondRowStart="15"/>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showFeatureSmileys" sourceTransformer="toolkit:not"/>
+				</box:hbox>
+				<box:hbox id="FeatureTzers">
+					<box:icqInteractiveBar id="barTzers"  s:height="62" s:maxHeight="62" s:flex="1"/>
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="isUserOnContactList" sourceTransformer="toolkit:not"/>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showFeatureTzers" sourceTransformer="toolkit:not"/>
+				</box:hbox>
+				<box:hbox id="FeatureXtra">
+					<box:icqInteractiveBar id="xtrazInteractiveBar" s:height="62" s:flex="1">
+						<box:icqMsgDlgXtrazContainer id="barXtra" s:height="62" s:flex="1"/>
+					</box:icqInteractiveBar>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showFeatureXtra" sourceTransformer="toolkit:not"/>
+				</box:hbox>
+			</box:vbox>
+		</parts>
+		<behavior>
+			<reaction event="attributeSet" attributeName="showFeatureText" action="gadget:OnShowFeatureSet();" />
+			<reaction event="attributeSet" attributeName="showFeatureSmileys" action="gadget:OnShowFeatureSet();" />
+			<reaction event="attributeSet" attributeName="showFeatureTzers" action="gadget:OnShowFeatureSet();" />
+			<reaction event="attributeSet" attributeName="showFeatureXtra" action="gadget:OnShowFeatureSet();" />
+		</behavior>
+	</gadget>
+
+
+	<!-- ****************************************************************************
+		Main gadget for message session panel
+	****************************************************************************  -->
+	<gadget id="icqMsgSessionPanel" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes detached="false"
+					hideDevils="false" 
+					hideAddContact="true" 
+					hideIgnore="true" 
+					hideSpam="true" 
+					hideRequest="true"
+					disableSpam="false" />
+		<keyGroup>
+			<key key="&MsgSessionPanel.SpellChecker_tooltip_accessKey;" command="cmdSpellChecker"/>
+		</keyGroup>
+
+		<parts>
+			<box:binding elementSource="_root" targetProperty="minimized" path="minimized" method="oneWay" />
+
+			<box:vbox id="mainContainer" s:flex="1">
+				<box:hbox id="idPanelContents">
+					<box:vbox id="idPanelContentsBox">
+						<box:hbox>
+							<box:icqImageButton id="btnAttachTab" collapsed="true" command="cmdAttachTab" focusMode="ignore"/>
+							<!-- Communication buttons toolbar -->
+							<box:icqCommToolbar id="modeToolbar"/>
+
+							<box:vbox id="MsgSessionPanel.Buddies.icqToggler">
+								<box:icqImageButton id="btnDetachTab" command="cmdDetachTab" focusMode="ignore" tooltip="&MsgSessionPanel.Toolbar.DetachPanel_tooltip;">
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevils" method="oneWay"/>
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="detached" method="oneWay"/>
+								</box:icqImageButton>
+
+								<box:icqImageButton id="btnAttach" inherits="smallIcons" tooltip="&MsgSessionPanel.Toolbar.AttachPanel_tooltip;" command="cmdAttach">
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="detached" sourceTransformer="toolkit:not" method="oneWay"/>
+								</box:icqImageButton>
+
+								<box:hbox id="MsgSessionPanel.User.icqToggler">
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevils" method="oneWay"/>
+									<box:icqToggler id="togglerUsers" axis="x" tooltip="&MsgSessionPanel.ShowUserDevil;" accessKey="&MsgSessionPanel.ShowUserDevil_accessKey;">
+										<box:reaction event="attributeSet" attributeName="contentHidden" action="gadget:OnUsersTogglerChanged();"/>
+									</box:icqToggler>
+								</box:hbox>
+							</box:vbox>
+						</box:hbox>
+
+						<box:spacer id="upperSpacer"/>
+
+						<box:vbox id="chatAreaContainer">
+							<!-- Begin Dialog Area -->
+							<box:vbox id="MsgSessionPanel.DialogArea">
+
+								<!-- User related -->
+								<box:hbox id="UsersArea">
+
+									<!--Begin User Dialog-->
+									<box:vbox id="userDialogOutterBox">
+										<box:hbox id="upperDlgWindowBackground">
+											<box:dhtml id="dhtmlHistory" readonly="true" wordwrap="1" hScrollable="0" vScrollable="0"
+												 mshtmlExtensions="true" context="idmenu_history"/>
+										</box:hbox>
+									</box:vbox>
+									<!--End User Dialog-->
+
+									<!--Begin User Devil -->
+									<box:vBox id="boxUserDevils">
+										<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevils" method="oneWay"/>
+
+										<!-- Used in case panel is in Im state (default) -->
+										<box:vBox id="boxImDevil">
+											<box:icqPanelUserDevil id="idDevilUser"
+												hideDevil="false" hideMenuButton="false" hideUserStatus="false"/>
+
+											<box:vbox id="NotInListControls">
+												<box:spacer s:height="2"/>
+												<!-- Managing not in list users -->
+												<box:aolTextButton id="idbtnRequest" focusMode="ignore" label="&MsgSessionPanel.Request;" tooltip="&MsgSessionPanel.Request_tlp;" command="cmdRequest" accessKey="&MsgSessionPanel.Request_accessKey;" s:flex="1" style="sGlbMaxWidth_60">
+													<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideRequest" method="oneWay"/>
+												</box:aolTextButton>
+												<box:aolTextButton id="idbtnAddContact" focusMode="ignore" label="&MsgSessionPanel.AddContact;" tooltip="&MsgSessionPanel.AddContact_tlp;" command="cmdAddContact" s:flex="1" style="sGlbMaxWidth_60">
+													<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideAddContact" method="oneWay"/>
+												</box:aolTextButton>
+												<box:aolTextButton id="idbtnIgnore" focusMode="ignore" label="&MsgSessionPanel.Ignore;" tooltip="&MsgSessionPanel.Ignore_tlp;" command="cmdIgnore" s:flex="1" style="sGlbMaxWidth_60">
+													<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideIgnore" method="oneWay"/>
+												</box:aolTextButton>
+												<box:aolTextButton id="idbtnSpam" focusMode="ignore" label="&MsgSessionPanel.Spam;" tooltip="&MsgSessionPanel.Spam_tlp;" command="cmdSpam" s:flex="1" style="sGlbMaxWidth_60">
+													<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideSpam" method="oneWay"/>
+													<box:binding elementSource="_gadget" targetProperty="disabled" path="disableSpam" method="oneWay"/>
+												</box:aolTextButton>
+											</box:vbox>
+										</box:vBox>
+
+										<!-- Used in case panel is in Chat state -->
+										<box:vbox id="idMultichatDevilsArea" collapsed="true" s:flex="1">
+											<box:icqVerticalInteractiveBar id="idMultichatDevils" s:flex="1"/>
+										</box:vbox>
+
+									</box:vBox>
+									<!-- End User Devil -->
+								</box:hbox>
+								<!-- End User related -->
+
+								<box:hbox id="inBetweenBox">
+									<!-- Typing indicator. Text for "indicatorText" is taken from Strings.XML -->
+									<box:icqTypingIndicator collapsed="true" id="boxIndicator"/>
+									<box:aolProgressBar id="idSmsLengthBar" min="0" max="160" value="0">
+										<box:hbox id="ProgressBarLabelRightBox.Container">
+											<box:hbox id="ProgressBarLabelRightBox">
+												<box:aolLabel id="ProgressBarLabelRight" value="0">
+													<box:binding elementSource="gadget:idSmsLengthBar" targetProperty="value" path="value" method="oneWay"/>
+												</box:aolLabel>
+											</box:hbox>
+											<box:hbox id="ProgressBarLabelMidBox">
+												<box:aolLabel id="ProgressBarLabelMid" value="/"/>
+											</box:hbox>
+											<box:hbox id="ProgressBarLabelLeftBox">
+												<box:aolLabel id="ProgressBarLabelLeft" value="170">
+													<box:binding elementSource="gadget:idSmsLengthBar" targetProperty="value" path="max" method="oneWay"/>
+												</box:aolLabel>
+											</box:hbox>
+										</box:hbox>
+									</box:aolProgressBar>
+									
+									<box:icqSplitter id="draggerArea" >
+										<box:hbox id="draggerBox" s:flex="1">
+											<box:hbox id="draggerBoxImage"></box:hbox>
+										</box:hbox>
+									</box:icqSplitter>
+									
+									<box:hbox id="idSpellCheckerBox">
+										<box:icqImageCheckMenuButton id="idSpellChecker" command="cmdSpellChecker" icon="#MsgSessionPanel.icon.spellChecker" tooltip="&MsgSessionPanel.SpellChecker_tooltip;" acceltext="&MsgSessionPanel.SpellChecker_tooltip_accessKey;" accessKey="&MsgSessionPanel.SpellChecker_tooltip_accessKey;">
+											<box:menuPopup id="idSpellCheckerPopup" blockEvents="false">
+												<box:aolMenu id="languageMenuItems_1" label="&MsgSessionPanel.SpellChecker.Languages_Menu;" topLevelMenu="false">
+													<box:menuPopup id="idSpellCheckerLangSubMenu" blockEvents="false">
+														<box:radioBox id="idLanguagesRadioBox">
+															<box:vbox id="idLangs">
+															</box:vbox>
+														</box:radioBox>
+													</box:menuPopup>
+												</box:aolMenu>
+												<box:aolMenuSeparator id="idSepAfterLanguages"/>
+												<box:aolMenuItem id="languageMenuItems_2" label="&MsgSessionPanel.SpellChecker.EditCustomLexicon;" command="cmdEditCustomLexicon"/>
+												<box:aolMenuItem id="languageMenuItems_3" label="&MsgSessionPanel.SpellChecker.Options;" collapsed="true" command="cmdSpellCheckerOptions"/>
+												<box:aolMenuSeparator id="idSepAfterMoreOptions"/>
+												<box:aolCheckMenuItem label="&MsgSessionPanel.SpellChecker.AutoCheckOnSend;" command="cmdAutoCheckOnSend"/>
+												<box:aolCheckMenuItem label="&MsgSessionPanel.SpellChecker.AutoCorrectMisspeledWord;" command="cmdAutoCorrectMisspeledWord"/>
+												<box:aolMenuItem id="languageMenuItems_4" label="&MsgSessionPanel.SpellChecker.MoreLexicons;" command="cmdMoreLexicons"/>
+											</box:menuPopup>
+										</box:icqImageCheckMenuButton>
+									</box:hbox>
+									<box:hbox>
+										<box:icqImageButton id="idBabylon" icon="#MsgSessionPanel.icon.Babylon" command="cmdBabylon"/>
+									</box:hbox>		
+									<box:hbox id="MsgSessionPanel.Owner.icqToggler.ContainerStyle">
+										<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevils" method="oneWay"/>
+										<box:icqToggler id="togglerOwner" axis="x" tooltip="&MsgSessionPanel.ShowOwnerDevil;" accessKey="&MsgSessionPanel.ShowOwnerDevil_accessKey;">
+											<box:reaction event="attributeSet" attributeName="contentHidden" action="gadget:OnOwnerTogglerChanged();"/>
+										</box:icqToggler>
+									</box:hbox>																
+								</box:hbox>
+
+								<!-- Owner related -->
+								<box:hbox id="OwnerArea">
+
+									<!--Begin Owner Dialog-->
+									<box:vbox id="ownerDialogContainer">
+										<box:hbox id="ownerDialogWindowBg">
+											<box:dhtml wordwrap="1" hScrollable="0" vScrollable="0"
+												wantEnter="false" mshtmlExtensions="true" editable="true" 
+												id="dhtmlInput" context="idmenu_input"
+												on:contextChanged="gadget:OnHTMLSelectionChanged();" />
+										</box:hbox>
+									</box:vbox>
+									<!--End Owner Dialog-->
+
+									<!--Begin Owner Devil -->
+									<box:vbox>
+										<!--box:icqToggler id="togglerOwner" axis="x" style="MsgSessionPanel.icqToggler.style"/-->
+										<box:vbox id="boxOwnerDevil">
+											<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevils" method="oneWay"/>
+											<box:hbox id="devilOutterBox">
+												<box:vbox id="devilInnerBox">
+													<box:icqDevil id="idDevilOwner"/>
+												</box:vbox>
+											</box:hbox>
+										</box:vbox>
+									</box:vbox>
+									<!--End Owner Devil -->
+								</box:hbox>
+								<!-- End Owner related -->
+							</box:vbox>
+							<!-- End Dialog Area -->
+							<!-- Begin Featured Tabs -->
+							<box:spacer id="MsgSessionPanel.bottomHorizontalSpacer"/>
+							<box:hbox>
+								<box:box id="idFeaturesBarTabs">
+									<box:icqImageCheckButton id="idbtnTextEffects" command="cmdTextEffects" icon="#MsgSessionPanel.FeaturedTabs.text" focusMode="ignore" selectableMode="item" tooltip="&MsgSessionPanel.FeaturedTabs.Text_tlp;" accessKey="&MsgSessionPanel.FeaturedTabs.Text_tlp_accessKey;"/>
+
+									<!-- MAOR -->
+									<box:icqImageCheckMenuButton id="idbtnEmoticons" command="cmdEmoticons" icon="#MsgSessionPanel.FeaturedTabs.smiley" selectableMode="item" tooltip="&MsgSessionPanel.FeaturedTabs.Smiley_tlp;" btnAccessKey="&MsgSessionPanel.FeaturedTabs.Smiley_tlp_accessKey;">
+										<box:icqEmoticonGalleriesPopupMenu id="idEmoticonGalleriesPopup" />
+									</box:icqImageCheckMenuButton>
+									<!-- /MAOR -->
+
+									<box:icqImageCheckButton id="idbtnTzers" command="cmdTzer" icon="#MsgSessionPanel.FeaturedTabs.teaser" focusMode="ignore" selectableMode="item" tooltip="&MsgSessionPanel.FeaturedTabs.Teaser_tlp;" accessKey="&MsgSessionPanel.FeaturedTabs.Teaser_tlp_accessKey;"/>
+								</box:box>
+								<box:hbox id="idActionsContainer">
+									<box:icqPushButton id="idbtnSend" focusMode="ignore" label="&MsgSessionPanel.Send;" tooltip="&MsgSessionPanel.Send_tlp;" command="cmdSendMessage" accessKey="&MsgSessionPanel.Send_accessKey;"/>
+									<box:hbox id="idAfterSendSpacer">
+										<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevils" method="oneWay"/>
+										<box:binding elementSource="gadget:boxOwnerDevil" targetProperty="collapsed" path="collapsed" method="oneWay"/>
+									</box:hbox>
+								</box:hbox>
+							</box:hbox>
+
+							<!-- Banner and Feature's container  s:flex="1" -->
+							<box:vbox id="idBottomBox">
+								<box:vbox id="idFeaturesArea" collapsed="true">
+									<box:FeaturesContainer id="idFeaturesContainer"/>
+								</box:vbox>
+								<box:hbox id="idBottomBannerContainer">
+									<box:icqAd id="idAdBox" style="bannerStyle"/>
+								</box:hbox>
+							</box:vbox>
+
+
+							<!-- End Featured Tabs -->
+						</box:vbox>
+					</box:vbox>
+
+					<box:vbox id="idAvSeparator"  s:margin="0 4 70 4">
+						<box:binding elementSource="gadget:idAvPanelContainer" path="collapsed" targetProperty="collapsed" method="oneWay"/>
+
+						<box:hbox id="idAvSeparatorTop"/>
+						<box:hbox id="idAvSeparatorMid"/>
+						<box:hbox id="idAvSeparatorBottom"/>
+					</box:vbox>
+
+					<box:vbox id="idAvPanelContainer" s:width="145" s:minWidth="145" s:margin="0 3 70 3">
+						<box:binding elementSource="gadget:AvPanelAnchor" targetProperty="collapsed" path="collapsed" method="oneWay"/>
+
+						<box:icqImageButton id="idDetachAvPanel" command="cmdDetachAvPanel" focusMode="ignore" tooltip="&MsgSessionPanel.Toolbar.DetachAv_tooltip;" accessKey="&MsgSessionPanel.Toolbar.DetachAv_tooltip_accessKey;"/>
+						<box:icqContentAnchor id="AvPanelAnchor">
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideDevils" sourceTransformer="toolkit:not" targetTransformer="toolkit:not" method="twoWay"/>
+						</box:icqContentAnchor>
+					</box:vbox>
+				</box:hbox>
+			</box:vbox>
+		</parts>
+
+		<behavior>
+			<reaction event="keyPress" keyCode="RETURN" action="gadget:OnEnterPressed();"/>
+			<reaction event="keyPress" keyCode="W" ctrl="true" action="gadget:OnCloseTab();"/>
+			<reaction event="presented" action="gadget:OnPresented();" />
+			<reaction event="attributeSet" attributeName="minimized" action="gadget:OnMinimized();" />
+		</behavior>
+	</gadget>
+
+	<gadget id="icqVerticalInteractiveBar" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" itemWidth="20" itemHeight="25" itemSpace="4" s:flex="1"/>
+		<parts>
+			<box:vbox id="mainBox" inherits="$height,$width,$flex">
+				<box:icqInteractiveBarScrollButton id="idLeftButton" style="icqInteractiveBar.style.topScroll" on:mouseDown="gadget:OnLeft();" />
+				<box:box s:flex="1" id="idBarParent" style="icqVerticalInteractiveBar.style.ButtonsArea" s:maxHeight="auto">
+					<box:vbox id="idFirstRow" s:flex="1">
+						<box:content />
+						<box:binding elementSource="_gadget" targetProperty="clickedItemId" path="clickedItemId" method="twoway"/>
+					</box:vbox>
+				</box:box>
+				<box:icqInteractiveBarScrollButton id="idRightButton" style="icqInteractiveBar.style.bottomScroll"  on:mouseDown="gadget:OnRight();"/>
+			</box:vbox>
+		</parts>
+		<behavior>
+			<reaction event="presented" action="gadget:OnPresented();"/>
+		</behavior>
+	</gadget>
+
+
+	<gadget id="icqInteractiveBar" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" itemWidth="68" itemHeight="44" itemSpace="4" s:flex="1" multiline="false" secondRowStart="0"/>
+		<parts>
+
+
+			<box:hbox id="mainBox" inherits="$height,$width,$flex" s:flex="1" s:width="auto" s:marginTop="0" s:paddingTop="0">
+				<box:icqInteractiveBarScrollButton id="idLeftButton" style="icqInteractiveBar.style.leftScroll" on:mouseDown="gadget:OnLeft();"/>
+				<box:box s:flex="1" id="idBarParent" style="icqInteractiveBar.style.ButtonsArea" s:maxWidth="auto" s:width="auto">
+					<box:vbox>
+						<box:hbox id="idFirstRow">
+							<box:content />
+							<box:binding elementSource="_gadget" targetProperty="clickedItemId" path="clickedItemId" method="twoway"/>
+						</box:hbox>
+						<box:hbox id="idSecondRow">
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="multiline" sourceTransformer="toolkit:not"/>
+							<box:box id="idSecondRowSpace" inherits="$width=secondRowStart" />
+							<box:binding elementSource="_gadget" targetProperty="clickedItemId" path="clickedItemId" method="twoway"/>
+						</box:hbox>
+					</box:vbox>
+				</box:box>
+				<box:icqInteractiveBarScrollButton id="idRightButton" style="icqInteractiveBar.style.rightScroll"  on:mouseDown="gadget:OnRight();"/>
+			</box:hbox>
+		</parts>
+		<behavior>
+			<reaction event="presented" action="gadget:OnPresented();"/>
+		</behavior>
+	</gadget>
+
+	<gadget id="icqTzersBar" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<parts>
+			<box:hbox id="idToolbar">
+				<box:binding elementSource="_gadget" targetProperty="$height" path="$height"/>
+			</box:hbox>
+		</parts>
+	</gadget>
+
+	<gadget id="icqInteractiveBarScrollButton" type="control">
+		<attributes blockEvents="false" accRole="pushButton" />
+		<parts>
+			<box:box id="iconbox">
+				<box:image id="icon" inherits="src=icon"/>
+			</box:box>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+			<reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+		</behavior>
+	</gadget>
+
+	<gadget id="icqEmoticonButton" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes accRole="pushButton" blockEvents="false" focusMode="ignore" iconWidth="19" iconHeight="19"/>
+		<parts>
+			<box:image id="iconbox" inherits="src=icon,tooltip" />
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+			<reaction event="command" action="gadget:OnEmoticonClick();" />
+		</behavior>
+	</gadget>
+
+	<gadget id="icqInteractiveBarLine" type="box" >
+		<attributes blockEvents="false" lineHeight="30" lines="1"/>
+		<parts>
+			<box:hbox s:overflow="hidden">
+				<box:content />
+			</box:hbox>
+		</parts>
+	</gadget>
+
+	<gadget id="icqMsgDlgXtrazContainer" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<parts>
+			<box:hbox s:flex="1">
+				<box:icqXtraHost id="idXtrazHostBox" s:flex="1" s:hAlign="start" />
+			</box:hbox>
+		</parts>
+	</gadget>
+
+
+	<!-- ****************************************************************************
+		Gadget used for showing the emoticon popup menu
+		
+	****************************************************************************  -->
+
+	<gadget id="icqZlangoPopupMenu">
+		<attributes blockEvents="false" autoConvert="false" alwaysAutoConvert="false" />
+		<parts>
+			<box:menuPopup id="idPopup" popupAlign="cursor_left_bottom" showNoActivate="true" collapsed="true" style="sGlbMainMenuPopupWidth">
+				<box:aolCheckMenuItem id="idAlwaysAutoConvert" command="cmdSetAlwaysAutoConvertZlango" label="&MsgSessionPanel.zlango.alwaysAutoConvert;">
+					<box:binding elementSource="_gadget" targetProperty="toggled" path="alwaysAutoConvert" method="oneWay"/>
+				</box:aolCheckMenuItem>
+				<box:aolMenuSeparator />
+				<box:icqRadioMenuItem id="idAutoConvertOn" command="cmdSetAutoConvertZlango" mode="on" label="&MsgSessionPanel.zlango.convertOn;">
+					<box:binding elementSource="_gadget" targetProperty="toggled" path="autoConvert" method="oneWay"/>
+				</box:icqRadioMenuItem>
+				<box:icqRadioMenuItem id="idAutoConvertOff" command="cmdSetAutoConvertZlango" mode="off" label="&MsgSessionPanel.zlango.convertOff;">
+					<box:binding elementSource="_gadget" targetProperty="toggled" path="autoConvert" method="oneWay" sourceTransformer="toolkit:not"/>
+				</box:icqRadioMenuItem>
+			</box:menuPopup>
+		</parts>
+	</gadget>
+
+</library>

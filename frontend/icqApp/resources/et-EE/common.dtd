@@ -1,0 +1,63 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Tühista">
+  <!ENTITY common.dialog.cancel_accessKey "T">
+
+<!ENTITY common.dialog.yes "Jah">
+  <!ENTITY common.dialog.yes_accessKey "J">
+
+<!ENTITY common.dialog.no "Ei">
+  <!ENTITY common.dialog.no_accessKey "E">
+
+<!ENTITY common.dialog.set "Sea">
+  <!ENTITY common.dialog.set_accessKey "S">
+
+<!ENTITY common.dialog.apply "Rakenda">
+<!ENTITY common.dialog.apply_accessKey "R">
+
+<!ENTITY ConnectAs.OnLine "Onlain">
+<!ENTITY ConnectAs.Away "Eemal">
+<!ENTITY ConnectAs.NotAvailable "Ei ole kättesaadav">
+<!ENTITY ConnectAs.Busy "Hõivatud">
+<!ENTITY ConnectAs.OffLine "Katkesta ühendus">
+<!ENTITY ConnectAs.Waiting "Ootel">
+<!ENTITY ConnectAs.Standby "Ooterežiim">
+<!ENTITY ConnectAs.NoConnection "Katkesta ühendus">
+<!ENTITY ConnectAs.Connecting "Ühendan">
+<!ENTITY ConnectAs.AutoSMS "Järgi mind">
+<!ENTITY ConnectAs.AutoSmsPrompt "Kõik sõnumid toimetatakse edasi sellele mobiiltelefoninumbrile:">
+
+<!ENTITY ConnectInvisibility.NotActive "Ei ole aktiveeritud">
+<!ENTITY ConnectInvisibility.Active "Aktiveeritud">
+
+<!ENTITY ConnectMood.Standard "ICQ vaikeseade">
+<!ENTITY ConnectMenu.MoodsMenu "Personaalsed olekud">
+<!ENTITY ConnectMenu.VisibilityMenu "Nähtamatu režiim">
+<!ENTITY ConnectMenu.MoodsManager "Personaalse oleku haldur">
+
+<!ENTITY Error.PhoneDisabled "ICQ 6 Beta versioonis telefoniteenust ei ole.">
+
+<!ENTITY Authorization.ReRequestSent "&#37;s-le saadeti päring oleku kohta">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Sellele kontaktile pole võimalik faile saata. Kontakt on offlainis või kasutab versiooni, mis ei toeta faili edastamist.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Palun sisestage õige telefoninumber:">
+
+<!ENTITY Time.OneMinute "1 minut">
+<!ENTITY Time.Minutes "Minutid">
+<!ENTITY Time.OneHour "1 tund">
+<!ENTITY Time.Hours "Tunnid">
+<!ENTITY Time.OneDay "1 päev">
+<!ENTITY Time.Days "Päevad">
+
+<!ENTITY ExternalCommand.OfflineUser "Toimingut ei saa lõpuni viia. Te peate ICQ-sse sisse logima.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

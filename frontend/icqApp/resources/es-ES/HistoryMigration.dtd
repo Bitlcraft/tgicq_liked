@@ -1,0 +1,10 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Tu Historial de mensajes en ICQ">
+<!ENTITY HistoryMigration.MessageBody					"Pincha aquí para ver el historial de tus mensajes en tu nueva versión de ICQ.">
+<!ENTITY HistoryMigration.FinishPrompt					"Se ha completado la migración de históricos. ¿Quieres borrar tus archivos históricos?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"La migración de históricos se ha completado, pero algunos de tus archivos no han podido pasar. ¿Quieres borrar tus archivos históricos?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Disculpa, no hemos podido borrar tus archivos históricos.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

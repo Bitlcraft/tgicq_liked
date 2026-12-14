@@ -1,0 +1,71 @@
+﻿<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "Conversas de &#37;d - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Copiar">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Cortar">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Limpar">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Colar">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Selecionar tudo">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Pesquisar na Internet por #PHRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Desagrupar painel de mensagens">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Fechar painel de mensagens">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Voltar">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Próximo">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Mais conversas" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Selecionar arquivos">
+<!ENTITY MsgSessionDlg.FileXferFilter "Todos os arquivos (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Este contato está usando uma versão que não suporta transferência de arquivos">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Reenviar">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Falha no envio da mensagem">
+<!ENTITY MsgSessionDlg.SendErrorColor "vermelho" >
+
+<!ENTITY Error.EmptyMessage "Não é possível enviar uma mensagem em branco.">
+<!ENTITY Error.MessageIsTooLong "Sua mensagem é muito longa. Escreva uma mensagem mais curta.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Fechar esta janela irá encerrar todas as conversações correntes">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Deseja continuar com a transferência de arquivos apesar da janela de mensagens ter sido fechada?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Tem certeza de que deseja bloquear este contato? Lembre-se, você não receberá nenhum evento dos contatos bloqueados.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Tem certeza de que deseja denunciar este usuário?">
+
+<!-- "Enviar/receber contato" (AKA "Compartilhamento com o contato") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Não é possível enviar arquivos para este contato. Este contato está off-line ou usando uma versão que não suporta o compartimento com o contato.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Não é possível enviar um contato de usuário para você mesmo.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Não é possível enviar este contato para o usuário.">
+<!ENTITY SendContact.MsgSucceeded "Você apresentou &#37;s para &#37;s">
+<!ENTITY SendContact.MsgFailed "&#37;s's apresentação para &#37;s falhou">
+<!ENTITY SendContact.MsgFailedError "Falha">
+<!ENTITY ReceiveContact.Msg "&#37;s está sendo apresentado a você por &#37;s">
+<!ENTITY ReceiveContact.InContactList "O contato &#37;s's já está em sua lista de contatos">
+<!ENTITY ReceiveContact.InBlockList "Contato &#37;s's já está em sua lista de bloqueios!">
+<!ENTITY ReceiveContact.ToasterTitle "Introdução do contato">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s enviou a você um contato">
+
+<!ENTITY SendContactLinks.Resend "Reenviar contato">
+
+<!ENTITY ReceiveContactLinks.AddUser "Adicionar usuário">
+<!ENTITY ReceiveContactLinks.ViewProfile "Exibir perfil">
+<!ENTITY ReceiveContactLinks.SendMsg "Enviar mensagem">
+<!ENTITY ReceiveContactLinks.OpenMsg "Ler">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Celebração do aniversário">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "É aniversário de &#37;s!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

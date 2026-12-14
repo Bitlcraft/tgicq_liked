@@ -1,0 +1,10 @@
+﻿
+<!ENTITY HistoryChatDlg.showMore			"Afişează mai multe...">
+<!ENTITY HistoryChatDlg.close				"Închide">
+
+<!ENTITY HistoryChatDlg.WhiteLineColor		"#FFFFFF">
+<!ENTITY HistoryChatDlg.GrayLineColor		"#F3F9F9">
+<!ENTITY HistoryChatDlg.SelectedLineColor	"#BCF384">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryChatDlg.dtd">
+%englishFallbackDTD;

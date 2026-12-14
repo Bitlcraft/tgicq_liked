@@ -1,0 +1,49 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ Package Installation">
+<!ENTITY InstallPackageOptionsDlg.explenation		"What do you want to install with &#37;s package?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Make &#37;s my default search">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Make &#37;s my default homepage">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Install &#37;s toolbar">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Downloading new version">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Are you sure you want to stop downloading the new version?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"In Progress">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s package is already installed. Would you like to reinstall?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ is currently running with &#37;s package. If you choose to continue ICQ will uninstall &#37;s. Would you like to continue?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Downloading updates...">
+<!ENTITY InstallPackage.DownloadToolBar		"Downloading ToolBar...">
+<!ENTITY InstallPackage.Completed			"Installation complete">
+<!ENTITY InstallPackage.RestartNeededMessage "To apply the changes ICQ must be restarted. Would you like ICQ to restart now? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Package installer detected an error. The operation will be canceled.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Remove Package">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Are You sure you want to remove &#37;s package?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Remove">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Restore">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"This action will remove the package">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Package will be removed when ICQ will restart">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Restart">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Are you sure you want ICQ to restart now? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"This package includes ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Existing Add-ons">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"All changes you have made will be applyed after restarting ICQ.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Skin">
+<!ENTITY PackageDescription.Sound		"Sound">
+<!ENTITY PackageDescription.Language	"Language">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Emoticons">
+<!ENTITY PackageDescription.Tzers		"Tzers">
+<!ENTITY PackageDescription.Dictionary	"Dictionary">
+
+
+

@@ -1,0 +1,91 @@
+
+<!ENTITY FileXfer.IncomingSingle "&#37;s sent you a file">
+<!ENTITY FileXfer.IncomingMulti "&#37;s sent you &#37;d files (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "You sent a file to &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "You sent &#37;d files to &#37;s (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "Incoming File">
+
+<!ENTITY FileXfer.Elapsed "Elapsed">
+<!ENTITY FileXfer.Remaining "Remaining">
+<!ENTITY FileXfer.BytesText " Bytes">
+<!ENTITY FileXfer.KbText " KB">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Cancel">
+<!ENTITY FileXfer.ActionAccept "Accept">
+<!ENTITY FileXfer.ActionReject "Reject">
+<!ENTITY FileXfer.ActionSaveAs "Save as">
+<!ENTITY FileXfer.ActionResend "Resend">
+<!ENTITY FileXfer.ActionOpenFile "Open">
+<!ENTITY FileXfer.ActionOpenFolder "Browse to">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Browse to">
+<!ENTITY FileXfer.ActionCopyTo "Save as">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Sending file">
+<!ENTITY FileXfer.BeforeSendTitleMulti "Sending &#37;d files">
+<!ENTITY FileXfer.BeforeSendTotal "Total">
+<!ENTITY FileXfer.BeforeSendStatus "Waiting...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Incoming file">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "Incoming &#37;d files">
+<!ENTITY FileXfer.BeforeRecvTotal "Total">
+<!ENTITY FileXfer.BeforeRecvStatus "Waiting...">
+
+<!ENTITY FileXfer.NewFileSend "Sending file &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileRecv "Receiving file &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileTotal "Total">
+<!ENTITY FileXfer.NewFileStatusSend "Speed ">
+<!ENTITY FileXfer.NewFileStatusRecv "Speed ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d file sent">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d files sent">
+<!ENTITY FileXfer.DoneSendTotal "Total">
+<!ENTITY FileXfer.DoneSendStatus "Done">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d file received">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d files received">
+<!ENTITY FileXfer.DoneRecvTotal "Total">
+<!ENTITY FileXfer.DoneRecvStatus "Done">
+
+<!ENTITY FileXfer.CanceledSendTitle "File transfer was cancelled">
+<!ENTITY FileXfer.CanceledSendStatus "Canceled">
+
+<!ENTITY FileXfer.CanceledRecvTitle "File transfer was cancelled">
+<!ENTITY FileXfer.CanceledRecvStatus "Canceled">
+
+<!ENTITY FileXfer.RejectedSendTitle "File transfer rejected">
+<!ENTITY FileXfer.RejectedSendStatus "Rejected">
+
+<!ENTITY FileXfer.RejectedRecvTitle "File transfer rejected">
+<!ENTITY FileXfer.RejectedRecvStatus "Rejected">
+
+<!ENTITY FileXfer.FailedSendTitle "Failed to send files">
+<!ENTITY FileXfer.FailedSendStatus "Failed">
+
+<!ENTITY FileXfer.FailedRecvTitle "Failed to receive files">
+<!ENTITY FileXfer.FailedRecvStatus "Failed">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Preparing to send files">
+<!ENTITY FileXfer.ConnectingSendStatus "Waiting...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Preparing to receive files">
+<!ENTITY FileXfer.ConnectingRecvStatus "Waiting...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "You've received a file from &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "You've received &#37;d files from &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "You've sent a file to &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "You've sent &#37;d files to &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "Incoming File">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Path can not be found">
+<!ENTITY FileXfer.AcceptedFileUnknown "There is no program on your computer associated with this file type">
+<!ENTITY FileXfer.VirusWarning "As you know, some files may be harmful to your computer.&lt;br&gt;Before you accept the file you should make sure that the sender is indeed who you think he is.&lt;br&gt;We also recommend using anti-virus software before opening files.">
+
+<!ENTITY XferCollision.Skip "Skip">
+<!ENTITY XferCollision.Replace "Replace">
+<!ENTITY XferCollision.Rename "Rename">
+<!ENTITY XferCollision.ApplyToAllFiles "Apply to all files">
+<!ENTITY XferCollision.Prompt "File '&#37;s' exists but has different content. What would you like to do?">

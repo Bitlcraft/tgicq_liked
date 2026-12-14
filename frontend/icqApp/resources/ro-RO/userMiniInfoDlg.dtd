@@ -1,0 +1,12 @@
+﻿<!ENTITY userMiniInfo.text   	"O zi bună la toată lumea">
+<!ENTITY userMiniInfo.text1   	"În acest moment nu sunt...">
+<!ENTITY userMiniInfo.text2   	"Perioadă de inactivitate:">
+<!ENTITY userMiniInfo.text3   	"Ultima autentificare:">
+<!ENTITY userMiniInfo.lable  	"Despre mine: ">
+<!ENTITY userMiniInfo.lable1  	"Anunţ privind utilizatorul: ">
+<!ENTITY userMiniInfo.lable2  	"Nu a fost găsit nici un e-mail">
+<!ENTITY userMiniInfo.lable3  	"Nu a fost adăugat nici un număr de telefon">
+<!ENTITY userMiniInfo.link 		"Vizualizaţi profilul complet"> 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

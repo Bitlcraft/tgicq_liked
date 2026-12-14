@@ -1,0 +1,71 @@
+﻿<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Conversaţii - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Copiere">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Decupare">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Ştergere">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Lipire">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Selectare totală">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Caută pe web: #EXPRESIE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Desfă legăturile din panoul de mesaje">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Închide panoul de mesaje">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Înapoi">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Mai departe">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Mai multe conversaţii" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Selectare fişiere">
+<!ENTITY MsgSessionDlg.FileXferFilter "Toate fişierele (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Această persoană foloseşte o versiune ce nu permite transferul de fişiere">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Retrimitere">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Mesajul nu a putut fi trimis">
+<!ENTITY MsgSessionDlg.SendErrorColor "roşu" >
+
+<!ENTITY Error.EmptyMessage "Nu puteţi trimite un mesaj fără conţinut.">
+<!ENTITY Error.MessageIsTooLong "Din păcate, mesajul dvs. este prea lung. Scrieţi unul mai scurt.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Dacă închideţi această fereastră, se vor închide toate conversaţiile aflate în curs">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Doriţi să continuaţi transferul de fişiere chiar dacă fereastra de mesaje este închisă?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Sunteţi sigur că doriţi să blocaţi accesul acestei persoane? Nu uitaţi că nu veţi primi nici un fel de date de la persoanele al căror acces este blocat.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Sunteţi sigur că doriţi să îi faceţi un raport acestui utilizator?">
+
+<!-- "Trimitere/Recepţionare contact" (AKA "Între prieteni") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Nu puteţi trimite contacte către acest prieten. Acest prieten nu este conectat sau foloseşte o versiune ce nu permite transferul de contacte.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Nu puteţi trimite datele de contact ale unui utilizator către el însuşi.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Nu puteţi trimite aceste date de contact către utilizator.">
+<!ENTITY SendContact.MsgSucceeded "Aţi prezentat utilizatorul &#37;s la &#37;s">
+<!ENTITY SendContact.MsgFailed "Prezentarea utilizatorului &#37;s la &#37;s a eşuat">
+<!ENTITY SendContact.MsgFailedError "Eşec">
+<!ENTITY ReceiveContact.Msg "Utilizatorul &#37;s vă este prezentat de către &#37;s ">
+<!ENTITY ReceiveContact.InContactList "Datele de contact ale utilizatorului &#37;s se află în lista dumneavoastră de contacte">
+<!ENTITY ReceiveContact.InBlockList "Datele de contact ale utilizatorului &#37;s se află în lista dumneavoastră de acces blocat!">
+<!ENTITY ReceiveContact.ToasterTitle "Prezentare contact">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s v-a trimis un contact">
+
+<!ENTITY SendContactLinks.Resend "Retrimitere contact">
+
+<!ENTITY ReceiveContactLinks.AddUser "Adaugă utilizatorul">
+<!ENTITY ReceiveContactLinks.ViewProfile "Vizualizare profil">
+<!ENTITY ReceiveContactLinks.SendMsg "Trimite mesaj">
+<!ENTITY ReceiveContactLinks.OpenMsg "Citire">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Sărbătorirea zilei de naştere">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "&#37;s îşi serbează azi ziua de naştere!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

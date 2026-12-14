@@ -1,0 +1,72 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelMessage.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqOPrefsPanelMessage" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes disableOwner="false" />
+		<parts>
+			<box:vbox s:flex="1">
+				<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="oneWay" />	
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">						
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.message.headers.display;">
+					<box:aolCheckButton id="idShowEmoticons" label="&ownerPrefsDlg.message.showEmoticons;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.showEmoticons_accessKey;"/>
+					<box:aolCheckButton id="idShowCustomEmoticons" collapsed="true" label="&ownerPrefsDlg.message.showCustomEmoticons;" disabled="true" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.showCustomEmoticons_accessKey;"/>
+					<box:aolCheckButton id="idAutoPlayTzers" label="&ownerPrefsDlg.message.playTzersAutomatically;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.playTzersAutomatically_accessKey;" />
+					<box:aolCheckButton id="idOverrideContactSettings" label="&ownerPrefsDlg.message.overrideContactSettings;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.overrideContactSettings_accessKey;" />
+					<box:aolCheckButton id="idDisplayTimestampAndNick" label="&ownerPrefsDlg.message.displayTimestampAndNick;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.displayTimestampAndNick_accessKey;" />
+					<box:aolCheckButton id="idGroupConcurrentMessages" label="&ownerPrefsDlg.message.groupConcurrentMessages;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.groupConcurrentMessages_accessKey;"/>
+
+          <box:hbox style="showConversationsBox">
+            <box:vbox>
+              <box:aolLabel value="&ownerPrefsDlg.message.showConversations;" style="sPrefLabel-6"/>
+            </box:vbox>
+
+            <box:vbox style="indentationSpace">
+              <box:radioBox id="idShowConversationsRadioBox">
+                <box:vbox>
+                  <box:aolRadioButton id="idShowConvInTheSameWindow" style="sGlbMaxWidth_170" label="&ownerPrefsDlg.message.showConvInTheSameWindow;" accessKey="&ownerPrefsDlg.message.showConvInTheSameWindow_accessKey;"/>
+                  <box:aolRadioButton id="idShowConvInTheSeparateWindows" style="sGlbMaxWidth_170" label="&ownerPrefsDlg.message.showConvInTheSeparateWindows;" accessKey="&ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey;"/>
+                </box:vbox>
+              </box:radioBox>
+            </box:vbox>
+          </box:hbox>
+            
+					</box:icqPrefsGroupBox>
+					<box:icqSeparator style="prefIcqSeparator" />
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.message.headers.files;">
+						<box:hbox style="AutAcceptFilesContacts">
+							<box:icqTriStateCheckButton id="idAutoAcceptFiles" label="&ownerPrefsDlg.message.autoAcceptFiles;" style="sGlbaolCheckButtonPref-5" accessKey="&ownerPrefsDlg.message.autoAcceptFiles_accessKey;"/>
+							<box:aolTextButton id="idAutoAcceptFilesPerContact" label="&ownerPrefsDlg.setPerContact;" toolTip="&ownerPrefsDlg.setPerContact;" style="sGlbMaxWidth_80" s:flex="1"/>
+						</box:hbox>
+						<box:aolCheckButton id="idContinueFileTransfer" label="&ownerPrefsDlg.message.continueFileTransfer;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.continueFileTransfer_accessKey;"/>
+						<box:aolCheckButton id="idSaveFilesInContactFolder" label="&ownerPrefsDlg.message.saveFilesInContactFolder;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.message.saveFilesInContactFolder_accessKey;"/>
+						<box:hbox id="saveFilesInHBox" style="saveFilesInHBoxStyle" >
+							<box:aolLabel id="idSaveFilesIn" value="&ownerPrefsDlg.message.saveFilesIn;" style="sPrefLabel-3"/>
+							<box:aolTextButton id="idOpenFolder" label="&ownerPrefsDlg.message.openFolderDefault;" style="idOpenFolder" s:flex="1" accessKey="&ownerPrefsDlg.message.openFolderDefault_accessKey;">
+								<box:binding elementSource="_self" targetProperty="tooltip" path="label" method="oneWay" />
+							</box:aolTextButton>
+							<box:aolTextButton id="idBrowseForFolder" label="&ownerPrefsDlg.message.browse;" style="idBrowseForFolder" toolTip="&ownerPrefsDlg.message.browse_toolTip;" accessKey="&ownerPrefsDlg.message.browse_accessKey;"/>
+						</box:hbox>							
+					</box:icqPrefsGroupBox>
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>							
+			</box:vbox>
+		</parts>      
+    </gadget>
+
+</library>

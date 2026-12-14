@@ -1,0 +1,34 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Lägg till kontakt">
+<!ENTITY AddUserDlg.Title "Lägg till &#37;s i min kontaktlista">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Skriv ett meddelande till &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ-nr.:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Dela min status">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "D">
+<!ENTITY addUserDlg.groupLabel "Lägg till i grupp:">
+
+<!ENTITY addUserDlg.cancelButton "Avbryt">
+<!ENTITY addUserDlg.cancelButton_accessKey "r">
+<!ENTITY addUserDlg.cancelButtonTooltip "Avbryt">
+<!ENTITY addUserDlg.addButton "Lägg till">
+<!ENTITY addUserDlg.addButton_accessKey "L">
+<!ENTITY addUserDlg.addButtonTooltip "Lägg till">
+
+<!ENTITY AddUserDlg.CantAddOwner "Du kan inte lägga till dig själv i din kontaktlista.">
+<!ENTITY AddUserDlg.FailedAddingUser "Ett fel har inträffat. &#37;s har inte lagts till i din kontaktlista.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Du kan inte lägga till fler användare i din kontaktlista.">
+<!ENTITY AddUserBaseDlg.GroupError "Ett fel har inträffat. &#37;s har lagts till i den allmänna gruppen.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s finns redan i din kontaktlista.">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s har lagts till i din kontaktlista">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

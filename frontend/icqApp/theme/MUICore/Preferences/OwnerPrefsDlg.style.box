@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OwnerPrefsDlg.style.box -->
+<!-- This file contains resources and styles which are used solely within the Owner Preferences screen -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+		Details Dialog Resources
+	****************************************************************************  -->
+	
+    <!-- Images for Owner Preferences screen -->
+	<bitmap id="image.OwnerPrefsDlg.Main.Icon" src="../../images/Common/IcqIcons/WindowsIcons/win-icon-prefrences.png"/>
+	
+    <bitmap id="image.OwnerPrefsDlg.icon" src="../../images/LoginDlg/icq_login.png"/>
+    <bitmap id="image.Pref.tab-top" src="../../images/Preferences/tab-top.png"/>
+    <bitmap id="image.Pref.tab-over" src="../../images/Preferences/tab-over.png"/>    
+	<bitmap id="image.Pref.tab-press" src="../../images/Preferences/tab-press.png"/>
+    <bitmap id="image.Pref.ic_General" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-General.png"/>
+	<bitmap id="image.Pref.ic_General_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-General-dis.png"/>
+	<bitmap id="image.Pref.ic_General_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-General-over.png"/>
+	<bitmap id="image.Pref.ic_General_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-General-press.png"/>
+    <bitmap id="image.Pref.ic_Skin" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Skin.png"/>		
+	<bitmap id="image.Pref.ic_Skin_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Skin_dis.png"/>		
+	<bitmap id="image.Pref.ic_Skin_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Skin-over.png"/>		
+	<bitmap id="image.Pref.ic_Skin_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Skin-press.png"/>				
+    <bitmap id="image.Pref.ic_Notifications" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Notifications.png"/>					
+	<bitmap id="image.Pref.ic_Notifications_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Notifications-dis.png"/>					
+	<bitmap id="image.Pref.ic_Notifications_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Notifications-over.png"/>					
+	<bitmap id="image.Pref.ic_Notifications_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Notifications-press.png"/>					
+    <bitmap id="image.Pref.ic_Message" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Message.png"/>					
+	<bitmap id="image.Pref.ic_Message_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Message-dis.png"/>					
+	<bitmap id="image.Pref.ic_Message_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Message-over.png"/>					
+	<bitmap id="image.Pref.ic_Message_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Message-press.png"/>					
+    <bitmap id="image.Pref.ic_History" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-History.png"/>					
+	<bitmap id="image.Pref.ic_History_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-History-dis.png"/>					
+	<bitmap id="image.Pref.ic_History_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-History-over.png"/>					
+	<bitmap id="image.Pref.ic_History_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-History-press.png"/>					
+    <bitmap id="image.Pref.ic_Privacy" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Privacy.png"/>					
+	<bitmap id="image.Pref.ic_Privacy_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Privacy-dis.png"/>					
+	<bitmap id="image.Pref.ic_Privacy_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Privacy-over.png"/>					
+	<bitmap id="image.Pref.ic_Privacy_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Privacy-press.png"/>					
+    <bitmap id="image.Pref.ic_SMS" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-SMS.png"/>					
+	<bitmap id="image.Pref.ic_SMS_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-SMS-dis.png"/>					
+	<bitmap id="image.Pref.ic_SMS_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-SMS-over.png"/>					
+	<bitmap id="image.Pref.ic_SMS_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-SMS-press.png"/>					
+    <bitmap id="image.Pref.ic_Connection" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Connection.png"/>					
+	<bitmap id="image.Pref.ic_Connection_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Connection-dis.png"/>					
+	<bitmap id="image.Pref.ic_Connection_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Connection-over.png"/>					
+	<bitmap id="image.Pref.ic_Connection_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Connection-press.png"/>					
+    <bitmap id="image.Pref.ic_Advanced" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Advanced.png"/>					
+	<bitmap id="image.Pref.ic_Advanced_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Advanced-dis.png"/>					
+	<bitmap id="image.Pref.ic_Advanced_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Advanced-over.png"/>					
+	<bitmap id="image.Pref.ic_Advanced_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Advanced-press.png"/>					
+    <bitmap id="image.Pref.ic_Lists" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Lists.png"/>					
+	<bitmap id="image.Pref.ic_Lists_dis" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Lists-dis.png"/>					
+	<bitmap id="image.Pref.ic_Lists_ov" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Lists-over.png"/>					
+	<bitmap id="image.Pref.ic_Lists_pr" src="../../images/Common/icqIcons/SpecificIcons/Prefernces/ic-Lists-press.png"/>					
+    <bitmap id="image.common.bg-flower" src="../../images/Common/bg-flower.png"/>		
+	
+	<imageBrush id="image.tabs-background" fill="../../images/Preferences/tabs-background.png" fillSlice="90"  />
+	<imageBrush id="image.tabs-background-press" fill="../../images/Preferences/tabs-background-press.png" fillSlice="90" />
+
+	<style id="sOwnerPrefsDlg" width="570" height="530"/>
+	
+	<!-- over write the padding of aolCheckButton -->    
+    <style tag="aolCheckButton" id="aolCheckButtonStyle" inherits="#control" padding="2 4 2 -1" hSpace="0" vSpace="2"/>
+	<style tag="icqTriStateCheckButton" inherits="#control" padding="2 4 2 -1" hSpace="0" vSpace="2" />	
+
+	<!-- style for icqPrefsGroupBox -->
+	<style tag="icqPrefsGroupBox" id="icqPrefsGroupBox" flex="1" fill="none" layer="stack">
+		<part name="mainVbox" vAlign="begin" paddingLeft="10" flex="1"/>
+		<part name="titleHbox" vAlign="center" maxHeight="20" flex="1" marginRight="20" />
+			<part name="title" inherits="#sGlbTitleBlue" maxWidth="320" crop="right"/>
+			<part name="line" height="2" flex="1" fill="url(#image.icqWindow.sp-line)" fillrepeat="x" />
+		<part name="contentVbox" paddingLeft="0" />
+	</style>
+
+  <!-- style for the icqPrefsGroupBox located in the Privacy Lists-->
+  <style id="icqPrefsGroupBoxList" flex="1" fill="none" maxHeight="20" layer="stack">
+    <part name="mainVbox" vAlign="begin" paddingLeft="10" flex="1"/>
+    <part name="titleHbox" vAlign="center" maxHeight="20" flex="1" marginRight="20" />
+    <part name="title" inherits="#sGlbTitleBlue" maxWidth="330" crop="right"/>
+    <part name="line" height="2" flex="1" fill="url(#image.icqWindow.sp-line)" fillrepeat="x" />
+    <part name="contentVbox" paddingLeft="0" />
+  </style>
+  
+ <!-- <style id="icqPrefsGroupBoxList" flex="0" fill="none" layer="stack" maxHeight="10">
+    <part name="mainVbox" vAlign="begin" paddingLeft="0" flex="0" stroke="green" strokeWidth="1"/>
+    <part name="titleHbox" vAlign="center" maxHeight="10" flex="0" marginRight="0" stroke="yellow" strokeWidth="1"/>
+    <part name="title" inherits="#sGlbTitleBlue" maxWidth="300" crop="right" stroke="blue" strokeWidth="1"/>
+    <part name="line" height="2" flex="0" fill="url(#image.icqWindow.sp-line)" fillrepeat="x" stroke="black" strokeWidth="1"/>
+    <part name="contentVbox" paddingLeft="0" />
+  </style>-->
+  
+	<!-- style for minutes combo box -->
+	<style tag="minutesComboBox" id="minutesComboBox" minWidth="50" width="50" maxWidth="50" />
+	
+	<style tag="icqPrefTab" id="icqPrefTab" >
+		<part name="tab" width="138" height="22" padding="0 7" margin="0 -1" vAlign="center" fill="url(#image.Pref.tab-bg)" fillrepeat="y" >
+	        <state name="hovered" fill="url(#image.Pref.tab-over)" />
+	        <state name="selected" fill="url(#image.Pref.tab-press)" />
+		</part>
+    <part name="label" maxWidth="90" crop="right"/>
+      <part name="icon" marginRight="7">
+        <attribute name="cursorIndex" value="1" fill="url(#image.Pref.ic-1)" />	
+        <attribute name="iconId" value="ic_General" icon="url(#image.Pref.ic_General)">
+	       <state name="hovered" icon="url(#image.Pref.ic_General_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_General_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_General_ov)"/>
+		</attribute>
+        <attribute name="iconId" value="ic_Skin" icon="url(#image.Pref.ic_Skin)">
+	       <state name="disabled" icon="url(#image.Pref.ic_Skin_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_Skin_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_Skin_ov)"/>
+		</attribute>
+		<attribute name="iconId" value="ic_Notifications" icon="url(#image.Pref.ic_Notifications)">
+	       <state name="hovered" icon="url(#image.Pref.ic_Notifications_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_Notifications_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_Notifications_ov)"/>
+		</attribute>
+        <attribute name="iconId" value="ic_Message" icon="url(#image.Pref.ic_Message)">
+	       <state name="disabled" icon="url(#image.Pref.ic_Message_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_Message_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_Message_ov)"/>
+		</attribute>			
+		<attribute name="iconId" value="ic_History" icon="url(#image.Pref.ic_History)">
+	       <state name="hovered" icon="url(#image.Pref.ic_History_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_History_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_History_ov)"/>
+		</attribute>
+        <attribute name="iconId" value="ic_Privacy" icon="url(#image.Pref.ic_Privacy)">
+	       <state name="disabled" icon="url(#image.Pref.ic_Privacy_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_Privacy_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_Privacy_ov)"/>
+		</attribute>			
+		<attribute name="iconId" value="ic_SMS" icon="url(#image.Pref.ic_SMS)">
+	       <state name="hovered" icon="url(#image.Pref.ic_SMS_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_SMS_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_SMS_ov)"/>
+		</attribute>
+        <attribute name="iconId" value="ic_Connection" icon="url(#image.Pref.ic_Connection)">
+	       <state name="disabled" icon="url(#image.Pref.ic_Connection_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_Connection_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_Connection_ov)"/>
+		</attribute>			
+		<attribute name="iconId" value="ic_Advanced" icon="url(#image.Pref.ic_Advanced)">
+	       <state name="hovered" icon="url(#image.Pref.ic_Advanced_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_Advanced_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_Advanced_ov)"/>
+		</attribute>
+        <attribute name="iconId" value="ic_Lists" icon="url(#image.Pref.ic_Lists)">
+	       <state name="disabled" icon="url(#image.Pref.ic_Lists_dis)"/>
+	       <state name="pressed" icon="url(#image.Pref.ic_Lists_pr)"/>
+	       <state name="hovered" icon="url(#image.Pref.ic_Lists_ov)"/>
+		</attribute>					
+	</part>
+	</style>	
+	<style id="sTabsAndDlg" maxHeight="410" padding="0 7" ></style>	
+	<style id="sMainArea" padding="0" width="138" maxWidth="138" ></style>	
+	<style id="sDeckPanels" flex="1" fill="none" minHeight="420"></style>
+  <style id="sTabTop" width="138" height="22" margin="0 0 0 1" fillrepeat="y" fill="url(#image.Pref.tab-top)"></style>
+  <style id="sTabsBottom" width="138"></style>
+  <style id="sTabsBottom1" width="138" height="16" margin="3 0 0 1" fillrepeat="y" fill="url(#image.Pref.tab-top)" ></style>
+  <style id="sTabsBottom2" width="138" height="79" fill="url(#image.Pref.tab-bot-2)"></style>						
+	<style id="sTabsYBox" maxHeight="377" maxWidth="138" padding="0 0 0 1" ></style>			
+	
+	<style id="sContactBorder" height="1" width="380"/>		
+	<style id="sOwContactBox" layer="stack" padding="10 15" flex="1"></style>					
+	
+	<style id="sBgFlowerBox" position="fixed" width="100%" height="100%" valign="end" halign="end" zIndex="-1"></style>
+	<style id="sBgFlower" fill="url(#image.common.bg-flower)" width="275" height="346"></style>
+		  
+	<style id="sLabelSpace" marginLeft="5" maxWidth="60" crop="right"></style>
+  <style id="sLabelSpace-1" marginLeft="5" maxWidth="150" crop="right"></style>
+
+  <style id="customizationTabBoxStyle" width="138" maxWidth="138" height="115" padding="0">
+		 <attribute name="active" value="true" fill="url(#image.tabs-background-press)" />	
+		 <attribute name="active" value="false" fill="url(#image.tabs-background)" />	
+	</style>		
+
+	<style id="customizationTabStyle" height="120" margin="0" padding="0"/>
+		
+	<style id="privacyTabBoxStyle" width="138" maxWidth="138" height="90" padding="0">
+		 <attribute name="active" value="true" fill="url(#image.tabs-background-press)" />	
+		 <attribute name="active" value="false" fill="url(#image.tabs-background)" />	
+	</style>
+	
+	<style id="privacyTabStyle" height="90" padding="0" margin="0"/>
+	
+	<style id="advancedTabBoxStyle" width="138" maxWidth="138" height="90" padding="0">
+		 <attribute name="active" value="true" fill="url(#image.tabs-background-press)" />	
+		 <attribute name="active" value="false" fill="url(#image.tabs-background)" />	
+	</style>
+	
+	<style id="advancedTabStyle" height="98" margin="0" padding="0"/>
+	
+	<style id="tabLabel" inherits="#sGlbTitleBlue,#sGlbMaxWidth_125" padding="5 0 5 8"/>	
+
+	<style id="icqGroupBoxEx" valign="end" marginLeft="357"/>
+	<style id="okButtStyle" minWidth="50" hAlign="right" fontBold="false" />
+	<style id="cancelButtStyle" minWidth="50" />
+	<style id="spacerStyle" width="10" />
+	<style id="prefIcqSeparator" margin="5 0"></style>
+
+  <style id="middleNotificationBox" marginRight="40" width="145"/>
+  
+</library>

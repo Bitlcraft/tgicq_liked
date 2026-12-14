@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: PhoneNumberInput.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+	<!-- Phone Type icon bitmaps -->
+	<bitmap id="image.PhoneType.Mobile" 	src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/mobile.png"/>
+	<bitmap id="image.PhoneType.Home" 		src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/home.png"/>
+	<bitmap id="image.PhoneType.Other" 		src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/other.png"/>
+	<bitmap id="image.PhoneType.Work" 		src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/work.png"/>
+	<bitmap id="image.PhoneType.Mobile_Def" src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/mobile-def.png"/>
+	<bitmap id="image.PhoneType.Home_Def" 	src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/home-def.png"/>
+	<bitmap id="image.PhoneType.Other_Def" 	src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/other-def.png"/>
+	<bitmap id="image.PhoneType.Work_Def" 	src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/work-def.png"/>
+	<bitmap id="image.PhoneType.Default" 	src="../images/Common/IcqIcons/SpecificIcons/PhoneGadget/default.png"/>
+	
+	
+	<!-- style for 'Phone type' states combo box-->
+    <style tag="icqPhoneTypeCombo" id="icqPhoneTypeCombo" width="30" fill__="url(#brush.icq_input_normal)" inherits_="#aolButtonLook" hSpace="5" vSpace="5" vAlign="center">
+		<part name="iconBox" width="18" hAlign="center" />
+        <part name="icon" width_="16" height_="16"  marginTop="-5" icon="url(#image.connectAs.OnLine)" fillSize="both" >
+			<state name="disabled" opacity="50%" colorSaturation="50%" animate="url(#controlDisable)" animateExit="url(#controlEnable)"/>
+        </part>
+        <part name="dropmark"  width="10" height="20" fill="url(#brush.icq_combo_arrow)"  marginTop="7"/>		
+        <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" >
+            <state name="focused" opacity="100" >
+                <attribute name="defaultButton" value="true" fill="url(#brush.button_halo.green)"/>
+            </state>
+        </part>
+        <state name="popped" padding="0" />
+    </style>
+
+	<style id="icqPhoneNumberInput" height="20" paddingLeft="3" />
+	<style id="inputNumberBox" paddingLeft="5" />
+	<style id="inputNumber" height="17" width="90"/>
+	<style id="preLightLayer"  minWidth="100" width="100" />
+	<style id="countries" width="50" maxWidth="50" padding="0"/>
+		
+    <style id="phoneMenuItem" inherits="#controlNoFocus,#sGlbMaxWidth_125" margin="0" padding="0 3 0 4" vAlign="center">
+        <part name="leftGutter" padding="0 15 0 1" width="16" minWidth="16" />
+        <part name="menuLabel" inherits="#controlTextNoFocus,#sGlbMainMenuPopupTxtWidth" fontSize="10" hAlign="start" overflow="hidden" maxWidth="350">
+            <attribute name="current" value="true" textColor="#000000" fontSize="10">
+                <state name="disabled" textColor="#6a6a6a"  /> 
+            </attribute>
+        </part>
+		<part name="codeBox"  hAlign="end" overflow="hidden" width="30" minWidth="30" maxWidth="30" height="10" maxHeight="10"/>
+        <part name="codeLabel" textColor="#2D4F59" fontBold="true" fontSize="9" >
+            <attribute name="current" value="true" textColor="#2D4F59" fontSize="9">
+                <state name="disabled" textColor="#6a6a6a"  /> 
+            </attribute>
+        </part>				
+        <part name="codeLabelPlus" textColor="#2D4F59" fontBold="true" fontSize="9" >
+            <attribute name="current" value="true" textColor="#2D4F59" fontSize="9">
+                <state name="disabled" textColor="#6a6a6a"  /> 
+            </attribute>
+        </part>						
+        <part name="acceleratorText" inherits="#controlTextNoFocus" fontSize="10">
+            <attribute name="current" value="true" textColor="#000000">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <attribute name="current" value="true" inherits="#sGlbMenuGradientBgColor"  />
+		<part name="idItemChangeStatusPopup-1" />
+    </style>			
+		 	
+</library>

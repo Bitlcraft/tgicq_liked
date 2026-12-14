@@ -1,0 +1,16 @@
+﻿<!ENTITY userMiniInfo.text   	"Přeji všem pěkný den">
+<!ENTITY userMiniInfo.text1   	"Nyní nejsem...">
+<!ENTITY userMiniInfo.text2   	"Nečinné přihlášení:">
+<!ENTITY userMiniInfo.text3   	"Poslední přihlášení:">
+<!ENTITY userMiniInfo.lable  	"O mně: ">
+<!ENTITY userMiniInfo.lable1  	"Poznámka o uživateli: ">
+<!ENTITY userMiniInfo.lable2  	"Nebyl nalezen žádný e-mail">
+<!ENTITY userMiniInfo.lable3  	"Nebyl přidán žádný telefon">
+<!ENTITY userMiniInfo.link 		"Zobrazit celý profil"> 
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

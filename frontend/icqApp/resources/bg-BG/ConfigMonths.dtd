@@ -1,0 +1,18 @@
+<!ENTITY  0 " " >
+<!ENTITY  1 "януари" >
+<!ENTITY  2 "февруари" >
+<!ENTITY  3 "март" >
+<!ENTITY  4 "април" >
+<!ENTITY  5 "май" >
+<!ENTITY  6 "юни" >
+<!ENTITY  7 "юли" >
+<!ENTITY  8 "август" >
+<!ENTITY  9 "септември" >
+<!ENTITY  10 "октомври" >
+<!ENTITY  11 "ноември" >
+<!ENTITY  12 "декември" >		
+	
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigMonths.dtd">
+%englishFallbackDTD;

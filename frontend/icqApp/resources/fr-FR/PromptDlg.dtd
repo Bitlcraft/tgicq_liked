@@ -1,0 +1,7 @@
+<!ENTITY PromptDlg.SuppressNotification "Ne plus afficher ce message">
+<!ENTITY PromptDlg.SuppressQuestion "Ne plus me poser cette question">
+<!ENTITY PromptDlg.SuppressWarning "Ne plus afficher cet avertissement">
+<!ENTITY PromptDlg.Suppress_accessKey "N">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

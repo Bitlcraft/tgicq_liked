@@ -1,0 +1,7 @@
+<!-- Xtra Host Dialog Strings -->
+
+<!ENTITY XtraDlg.XtraLoadFail "Опа-а, имате проблем с отварянето на Xtra. Опитайте отново по-късно.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraDlg.dtd">
+%englishFallbackDTD;

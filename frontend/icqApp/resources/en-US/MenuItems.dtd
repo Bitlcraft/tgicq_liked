@@ -1,0 +1,9 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "View Profile">
+  <!ENTITY user.contact.UserDetails_accessKey "V">
+<!ENTITY user.contact.History "View History">
+  <!ENTITY user.contact.History_accessKey "H">
+<!ENTITY user.contact.Files "View Files">
+  <!ENTITY user.contact.Files_accessKey "F">
+<!ENTITY user.contact.moreXtraz "More...">
+  <!ENTITY user.contact.moreXtraz_accessKey "X">

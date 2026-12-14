@@ -1,0 +1,98 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Add Contacts">
+<!ENTITY UserSearchDlg.title "Search for:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "Email">
+<!ENTITY UserSearchDlg.basicNick "Nickname">
+<!ENTITY UserSearchDlg.basic1stName "First Name">
+<!ENTITY UserSearchDlg.basicLastName "Last Name">
+<!ENTITY UserSearchDlg.basicHintFormat "Enter &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Search for:">
+<!ENTITY UserSearchDlg.btnSearch "Search">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "S">
+<!ENTITY UserSearchDlg.advancedTxt "Advanced Search">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Toggle Search (Alt+E)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "e">
+<!ENTITY UserSearchDlg.basicTxt "Basic Search">
+<!ENTITY UserSearchDlg.lblNickname "Nickname: ">
+<!ENTITY UserSearchDlg.lblFname "First Name:">
+<!ENTITY UserSearchDlg.lblLname "Last Name:">
+<!ENTITY UserSearchDlg.lblAge "Age:">
+<!ENTITY UserSearchDlg.lblCountry "Country:">
+<!ENTITY UserSearchDlg.lblGender "Gender:">
+<!ENTITY UserSearchDlg.lblLanguage "Language:">
+<!ENTITY UserSearchDlg.maleBtn "Male">
+<!ENTITY UserSearchDlg.femaleBtn "Female">
+<!ENTITY UserSearchDlg.lblShowOnline "Show only online users">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "h">
+
+<!ENTITY UserSearchDlg.addNonIcq "If your friend is not using ICQ, you can:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Add him/her as a phone contact">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Add him/her as a phone contact (Alt+P)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "p">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Name:">
+<!ENTITY UserSearchDlg.lblPhone "Phone Number:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Group:">
+<!ENTITY UserSearchDlg.btnAdd "Add">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "A">
+<!ENTITY UserSearchDlg.addAolTooltip "Add an AOL screen name">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Add a Phone Contact">
+
+<!ENTITY UserSearchDlg.addAolTitle "Add his/her AOL screen name">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Add his/her AOL screen name (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Screen Name:">
+<!ENTITY UserSearchDlg.btnAolAdd "Add">
+    
+<!ENTITY UserSearchDlg.prevBtn "Previous">    
+<!ENTITY UserSearchDlg.nextBtn "Next">    
+<!ENTITY UserSearchDlg.closeBtn "Close">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "C">
+<!ENTITY UserSearchDlg.addAnotherBtn "Back">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "B">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ number">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Nickname">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "First name">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Last name">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "Email">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Gender">
+<!ENTITY UserSearchDlg.UserInfoTooltip "View &#37;s's profile">
+
+<!ENTITY UserSearchDlg.btnAddUser "Add User">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "U">
+<!ENTITY UserSearchDlg.btnSendMessage "Send Message">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "M">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Please enter a name.">
+<!ENTITY UserSearchDlg.MobileNumberError "Invalid phone number.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Phone contact added successfully.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Failed to add phone contact.">
+<!ENTITY UserSearchDlg.EmptySearch "Please enter at least one search criteria.">
+<!ENTITY UserSearchDlg.NotConnected "Oops, you are disconnected from ICQ.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s is already on your Contact List">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "This phone number already appears for &#37;s. Do you want to add this phone contact anyway?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Please enter a valid AOL screen name.">
+<!ENTITY UserSearchDlg.AimUserAdded "AOL screen name added successfully.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Failed to add AOL contact.">
+<!ENTITY UserSearchDlg.InsertError "Oops, something went wrong. &#37;s was not added to your Contact List.">
+<!ENTITY UserSearchDlg.GroupError "Oops, something went wrong. #USER# was added to the General group.">
+<!ENTITY UserSearchDlg.SearchError "Oops, your search was not performed. Try again later.">
+<!ENTITY UserSearchDlg.Male "Male">
+<!ENTITY UserSearchDlg.Female "Female">
+<!ENTITY UserSearchDlg.EmptyResults "Sorry, we couldn't track down users that match your search. Please refine your search and try again.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Your new search will override the current search results. Do you want to continue?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Sort by Status">
+<!ENTITY UserSearchDlg.SortByScreenName "Sort by UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Sort by Nickname">
+<!ENTITY UserSearchDlg.SortByFirstName "Sort by First Name">
+<!ENTITY UserSearchDlg.SortByLastName "Sort by Last Name">
+<!ENTITY UserSearchDlg.SortByEmail "Sort by Email">
+<!ENTITY UserSearchDlg.SortByGender "Sort by Gender">

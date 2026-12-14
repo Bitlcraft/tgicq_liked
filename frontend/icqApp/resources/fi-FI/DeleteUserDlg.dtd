@@ -1,0 +1,10 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Poista kontakti">
+<!ENTITY DeleteUserDlg.Message "Haluatko varmasti poistaa kohteen &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Siirrä &#37;s sivuutettavien luetteloon">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "S">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Siirrä sivuutettavien luetteloon (Alt+S)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

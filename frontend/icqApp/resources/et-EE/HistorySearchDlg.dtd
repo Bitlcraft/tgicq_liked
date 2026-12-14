@@ -1,0 +1,72 @@
+﻿<!ENTITY HistorySearchDlg.lblHeaderTitle "Ajalugu">
+
+<!ENTITY HistorySearchDlg.title "Otsi sõnumeid, kõnesid, faile ja mistahes teisi sündmusi:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Otsi">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "O">
+<!ENTITY HistorySearchDlg.advancedTxt "Täpsem otsing">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "T">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Tumbleriga otsing (Alt+T)">
+<!ENTITY HistorySearchDlg.basicTxt "Põhiotsing ">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Ajalugu puudub. Palun täpsustage oma otsingut ja proovige uuesti.">
+<!ENTITY HistorySearchDlg.lblFromTo "Kontakt:"> 
+<!ENTITY HistorySearchDlg.lblType "Tüüp:">
+<!ENTITY HistorySearchDlg.lblDirection "Uuri lähemalt:">
+<!ENTITY HistorySearchDlg.lblFrom "Alates:">
+<!ENTITY HistorySearchDlg.lblUntil "Kuni:">
+<!ENTITY HistorySearchDlg.lblFreeText "Otsi:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Kõik kasutajad">
+
+<!ENTITY HistorySearchDlg.direction.From "Kust ">
+<!ENTITY HistorySearchDlg.direction.To "Kuhu">
+<!ENTITY HistorySearchDlg.direction.Both "Kõik">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Kõik">
+<!ENTITY HistorySearchDlg.msgType.IM "Sõnumid">
+<!ENTITY HistorySearchDlg.msgType.SMS "SMS-sõnumid">
+<!ENTITY HistorySearchDlg.msgType.Call "Kõned">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Lisa sõnumid">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Lisa sõnumid">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Failid ">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Lisakutsed">
+<!ENTITY HistorySearchDlg.msgType.Alert "Info teavitused">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Kiirsõnum">
+<!ENTITY HistorySearchDlg.SMS_tooltip "SMS-sõnum">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Kutse vestlusele">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Sünnipäeva meeldetuletus">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Failiedastus">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Telefonikõne">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Häälkõne">
+<!ENTITY HistorySearchDlg.Video_tooltip "Videokõne">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Häire">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Kontakt lisatud">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Kontakt saadetud">
+
+   
+<!ENTITY HistorySearchDlg.closeBtn "Sulge">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "S">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Tüüp">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Sissetulev/Väljaminev">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Kontakt">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Kuupäev &amp; Aeg">
+<!ENTITY HistorySearchDlg.Columns.Preview "Sõnumi eelvaade">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Kas olete kindel, et soovite kustutada kõik valitud ajaloo elemendid?">
+<!ENTITY HistorySearchDlg.resultsFormat "&#37;d ajaloo elementi leitud">
+<!ENTITY HistorySearchDlg.singleResult "1 ajaloo element leitud">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Vaata enda ja &#37;s-i vestluse ajalugu">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

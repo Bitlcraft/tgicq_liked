@@ -1,0 +1,34 @@
+<!ENTITY CLItemGroup.OpenGroup "Csoport kibontása">
+<!ENTITY CLItemGroup.CloseGroup "Csoport bezárása">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "A megadott csoportnév érvénytelen.">
+<!ENTITY GroupNameError.TooLong "A megadott csoportnév túl hosszú.">
+<!ENTITY GroupNameError.Exists "Már van ilyen nevu csoport.">
+<!ENTITY Group.InitialNewName "Új csoport">
+<!ENTITY Group.InitialNewNameNextTemplate "Új csoport &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "A megadott megjelenített név érvénytelen.">
+<!ENTITY UserDisplayNameError.TooLong "A megadott megjelenített név túl hosszú.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Kattints ide partnerek kereséséhez és felvételéhez">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Offline partnereid vannak, kattints ide a megjelenítésükhöz">
+<!ENTITY EmptyCLBox.GoOnline				"Nem kapcsolódsz az ICQ-hoz, kattints ide a bejelentkezéshez">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s fel lett véve a letiltottak listájába.">
+<!ENTITY IgnoreList.AddUserFailed "Nem sikerült &#37;s felvétele a letiltottak listájába.">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s le lett véve a letiltottak listájából.">
+<!ENTITY IgnoreList.RemoveUserFailed "Nem sikerült &#37;s eltávolítása a letiltottak listájából.">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s fel lett véve azok listájába, akik nem láthatják a kapcsolódásod.">
+<!ENTITY InvisibleList.AddUserFailed "Nem sikerült &#37;s felvétele azok listájába, akik nem láthatják a kapcsolódásod.">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s le lett véve azok listájáról, akik nem láthatják a kapcsolódásod.">
+<!ENTITY InvisibleList.RemoveUserFailed "Nem sikerült &#37;s eltávolítása azok listájáról, akik nem láthatják a kapcsolódásod.">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s fel lett véve azok listájába, akik láthatják a kapcsolódásod.">
+<!ENTITY VisibleList.AddUserFailed "Nem sikerült &#37;s felvétele azok listájába, akik láthatják a kapcsolódásod.">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s le lett véve azok listájáról, akik láthatják a kapcsolódásod.">
+<!ENTITY VisibleList.RemoveUserFailed "Nem sikerült &#37;s eltávolítása azok listájáról, akik láthatják a kapcsolódásod.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

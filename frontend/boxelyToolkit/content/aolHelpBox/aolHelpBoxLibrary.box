@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/content/aolHelpBox/aolHelpBoxLibrary.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   aolHelpBoxLibrary.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+<?boxely version="1.0"?>
+
+
+
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://boxelyToolkit/theme/inputGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/theme/windowGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+    <gadget id="aolHelpBox" type="window" language="jscript"  code="box://boxelyToolkit/content/aolHelpBox/aolHelpBoxGadget.js">
+        <attributes alwaysOnTop="true" translucent="true" chromeless="true" focusMode="defer" resizable="false" minimizable="false" maximizable="false"/>
+        <parts>
+            <box:vbox id="container">
+                <box:vbox id="buttonContainer">
+                    <box:imageButton id="closeButton" on:command="gadget:hideGadget();"/>
+                </box:vbox>
+                <box:vbox id="labelContainer">
+                    <box:aolMultilineStatic id="label" inherits="value"/>
+                </box:vbox>
+            </box:vbox>
+        </parts>
+    </gadget>
+
+    <style tag="aolHelpBox" id="aolHelpBoxStyle" orient="horizontal" opacity="0%">
+       <part name="container" fill="url(#tooltipGradient)" shadowColor="#ff000000" shadowOpacity="50%" shadowRadius="2" shadowLeft="2" shadowTop="2" stroke="#888888" strokeWidth="1"/>
+       <part name="buttonContainer" flex="1" hAlign="end"/>
+       <part name="closeButton" fill="url(#bmp.title.close)" height="16" width="16" fillSize="both" padding="0" margin="0 2 0 1"/>
+       <part name="labelContainer" flex="1" minWidth="300"/>
+       <part name="label" textColor="sysColorTooltipText"/>
+    </style>
+
+</library>

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: DetailsDlg.style.box -->
+<!-- This file contains resources and styles which are used solely within the Details screen -->
+
+<?import href="box://icqApp/theme/MUIToolkit/toolkit.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+		Details Dialog Resources
+	****************************************************************************  -->
+	
+    <!-- Images for Details screen -->
+	<bitmap id="image.OwnerUserDetails.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-profiles.png"/>
+	<bitmap id="image.UserDetails.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-user-profiles.png"/>
+    <bitmap id="image.DetailsDlg.icon" src="../images/LoginDlg/icq_login.png"/>
+    <bitmap id="image.DetailsDlg.tab-bg" src="../images/UserDetails/tab-bg.png"/>	
+    <bitmap id="image.DetailsDlg.tab-bg-over" src="../images/UserDetails/tab-bg-over.png"/>	
+    <bitmap id="image.DetailsDlg.tab-bg-selected" src="../images/UserDetails/tab-bg-selected.png"/>	
+    <bitmap id="image.DetailsDlg.tab-col-top" src="../images/UserDetails/tab-col-top.png"/>	
+    <bitmap id="image.DetailsDlg.tab-col-bottom" src="../images/UserDetails/tab-col-bottom.png"/>	
+    <bitmap id="image.DetailsDlg.bullet" src="../images/UserDetails/bullet.png"/>	
+	<bitmap id="image.common.bg-flower" src="../images/Common/bg-flower.png"/>	
+    <bitmap id="image.tab-menu.general" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/general-ic.png"/>
+    <bitmap id="image.tab-menu.general-ov" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/general-ic-over.png"/>
+    <bitmap id="image.tab-menu.general-pr" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/general-ic-press.png"/>
+    <bitmap id="image.tab-menu.general-dis" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/general-ic-dis.png"/>	
+	<bitmap id="image.tab-menu.contact" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/contact-ic.png"/>
+    <bitmap id="image.tab-menu.contact-ov" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/contact-ic-over.png"/>
+    <bitmap id="image.tab-menu.contact-pr" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/contact-ic-press.png"/>
+    <bitmap id="image.tab-menu.contact-dis" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/contact-ic-dis.png"/>	
+	<bitmap id="image.tab-menu.personal" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/personal-ic.png"/>
+    <bitmap id="image.tab-menu.personal-ov" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/personal-ic-over.png"/>
+    <bitmap id="image.tab-menu.personal-pr" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/personal-ic-press.png"/>
+    <bitmap id="image.tab-menu.personal-dis" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/personal-ic-dis.png"/>	
+	<bitmap id="image.tab-menu.web" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/web-content.png"/>
+    <bitmap id="image.tab-menu.web-ov" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/web-content-over.png"/>
+    <bitmap id="image.tab-menu.web-pr" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/web-content-press.png"/>
+    <bitmap id="image.tab-menu.web-dis" src="../images/Common/IcqIcons/SpecificIcons/UserDetails/web-content-dis.png"/>
+	
+	<style id="sOwnerUserDetails" width="585" height="545"/>
+	<style id="sGlbHeaderDetails" inherits="#sGlbLabel11Black" marginRight="5" crop="right" maxWidth="90"></style>
+	<style id="sGlbHeaderDetails-1" inherits="#sGlbLabel11Black" marginRight="5" crop="right" maxWidth="160"></style>
+	<style id="sGlbHeaderDetails-2" inherits="#sGlbLabel11Black" marginRight="5" crop="right" maxWidth="110" padding="5 0 5 0"></style>
+	<style id="sGlbHeaderDetails-3" inherits="#sGlbLabel11Black" marginRight="5" crop="right" maxWidth="160" hAlign="left" padding="5 0 5 0"></style>
+  	<style id="sGlbHeaderDetails-4" inherits="#sGlbLabel11Black" marginRight="5" crop="right" maxWidth="80" padding="5 0 5 0"></style>
+  	<style id="sGlbHeaderDetails-5" inherits="#sGlbLabel11Black" marginRight="5" crop="right" maxWidth="110" marginTop="5" padding="0 0 5 0"></style>
+	<style id="InterestsPadStyle" padding="0 0 5 0"></style>
+	<style id="InterestsHeaderStyle" marginBottom="3"></style>
+	<style id="HeaderMargins" maxHeight="18"></style>
+	<style id="LangAlignment" paddingLeft="-5"></style>
+	<style id="sMainArea" padding="0" width="130" maxWidth="130"></style>
+	<style id="sUserDevilBox" marginLeft="15" width="117" height="133" fill="url(#image.DetailsDlg.tab-col-top)" />
+	
+
+	<style id="sDisplayName">
+		<part name="lblNickname" crop="right" maxWidth="80"/>
+	</style>
+	
+	<style id="userStatus" marginRight="3"></style>
+	<style id="sDisplayNameBox" marginTop="5"></style>
+	<style id="sUDPGSpacer" width="5"/>
+	<style id="sUPDwidth" width="150"/>
+  	<style id="sUserDevil" width="85" height="106" marginRight="0" paddingRight="0" paddingTop="1"/>
+	<style id="sTabsBox" width="117" paddingLeft="15" height="250" />
+	<style id="sTabsBoxBackground" minWidth="117" width="117" fill="url(#image.DetailsDlg.tab-col-bottom)" minHeight="301" margin="0 0 1 0"/>
+	<style tag="icqDetailsTab" id="icqDetailsTab" >
+        <attribute name="axis" value="x" fill="url(#bmp.aoltabcontainer)" fillSlice="0 3 0 3" fillSize="both" padding="0 2 0 5" margin="0 0 0 0" orient="horizontal" minHeight="25"/>
+        <attribute name="axis" value="y" strokeCornerRadius="0" fillCornerRadius="0" fill="url(#png.verticaltab.well)" fillSlice="3 0" fillSize="both"  padding="1 0 3 0" margin="0 0 0 1" stroke="#666666" strokeWidth="3" orient="vertical"/>	
+		<part name="tab" width="117" height="62" padding="0 7"  fill="url(#image.DetailsDlg.tab-bg)" vAlign="center" >
+	        <state name="hovered" fill="url(#image.DetailsDlg.tab-bg-over)" />
+	        <state name="selected" fill="url(#image.DetailsDlg.tab-bg-selected)" />
+		</part>
+		<part name="icon" marginRight="7">		
+    	    <attribute name="PanelName" value="Contact" icon="url(#image.tab-menu.contact)">
+		        <state name="hovered" icon="url(#image.tab-menu.contact-ov)"/>
+		        <state name="pressed" icon="url(#image.tab-menu.contact-pr)"/>
+		        <state name="disabled" icon="url(#image.tab-menu.contact-dis)"/>			
+	        </attribute>					
+    	    <attribute name="PanelName" value="General" icon="url(#image.tab-menu.general)">
+		        <state name="hovered" icon="url(#image.tab-menu.general-ov)"/>
+		        <state name="pressed" icon="url(#image.tab-menu.general-pr)"/>
+		        <state name="disabled" icon="url(#image.tab-menu.general-dis)"/>			
+	        </attribute>					
+    	    <attribute name="PanelName" value="Personal" icon="url(#image.tab-menu.personal)">
+		        <state name="hovered" icon="url(#image.tab-menu.personal-ov)"/>
+		        <state name="pressed" icon="url(#image.tab-menu.personal-pr)"/>
+		        <state name="disabled" icon="url(#image.tab-menu.personal-dis)"/>			
+	        </attribute>	
+			<attribute name="PanelName" value="Ugc" icon="url(#image.tab-menu.web)">
+		        <state name="hovered" icon="url(#image.tab-menu.web-ov)"/>
+		        <state name="pressed" icon="url(#image.tab-menu.web-pr)"/>
+		        <state name="disabled" icon="url(#image.tab-menu.web-dis)"/>			
+	        </attribute>						
+		</part>	
+	</style>	
+	<style id="icqTabsStyle" tag="icqTabs" width="117" maxWidth="117">
+        <attribute name="axis" value="x" fill="red" fillSlice="0 3 0 3" fillSize="both" padding="0 2 0 5" margin="0 0 0 0" orient="horizontal"/>
+	</style>		
+	<style id="sDeckPanels" fill="none" flex="1"></style>
+	<style id="sBgFlowerBox" position="fixed" width="100%" height="100%" valign="end" halign="end" zIndex="-1"></style>
+	<style id="sBgFlower" fill="url(#image.common.bg-flower)" width="275" height="346"></style>
+	<style id="sContactBox" layer="stack" padding="10 15" flex="1"/>
+	<style id="sContactsRowFrame"  marginTop="12" />
+	<style id="sContactsRow" height="22"/>
+	<style id="sContactsCol" flex="1" vAlign="center"/>
+	<style id="sContactsCol_1" maxWidth="100" crop="right" maxHeight="18" height="18" marginTop="3"/>
+	<style id="sContactsCol_2" maxWidth="100" crop="right"/>
+	<style id="sContactsCol_3" maxWidth="100" crop="right"/>
+	<style id="sContactsCol_4" maxWidth="100" crop="right" flex="1"/>
+	<style id="sContactsCol_5" maxWidth="100" crop="right" flex="1"/>
+	<style id="sContactsSeperatorBox" margin="12 0" />
+	<style id="sContactBorder" height="1" />	
+	<style id="sContactBorder-1" height="10" padding="8 8 8 0"/>	
+	<style id="sContactBorder-1-1" padding="0" inherits="#sLineHeaderWidth"/>	
+	<style id="sContactBorder-1-2" padding="0 0 0 18"/>	
+	<style id="sContactBorder-1-3" padding="0 0 0 35"/>
+	<style id="sContactBorder-1-4" margin="5 0 2 0" />
+	<style id="sContactBorder-1-5" margin="5 0 14 0" />
+	<style id="sContactBorder-1-6" padding="0"/>
+	<style id="sContactBorder-1-7" padding="10 0 5 0"/>
+	<style id="phoneMainHbox" marginTop="0"/>
+  	<style id="myIcqPageHeader" inherits="#sGlbTitleBlueProfile" maxWidth="100" crop="right"/>
+ 	<style id="sContactmoreDetails" padding="10 0 0 20" height="150"/>
+	<style id="sContactmoreDetails" padding="1" width="70" maxWidth="70"/>
+	<style id="sGeneralBox" padding="10 15" flex="1" maxWidth="380"/>	
+	<style id="sGeneralColHeight" height="20"/>
+	<style id="sGeneralFirstCol" width="260" vAlign="center"/>
+	<style id="sGeneralFirstLabel" width="70" crop="right" maxWidth="70"/>		
+	<style id="sGeneralNameInput" width="130" />			
+	<style id="sGeneralHoros" maxWidth="60" />
+  	<style id="ScreenNameInputStyle" marginTop="1"/>
+  	<style id="sPersonalBox" padding="10 15" flex="1" maxWidth="380"/>		
+	<style id="sPersonalColHeight" height="20" />
+	<style id="sPersonalColHeight2" height="20" vAlign="center" marginBottom="5"/>
+	<style id="sPersonalColHeight3" height="18"/>
+  	<style id="langInputSpacing" marginRight="20"/>
+  	<style id="HomePageInputStyle" cursor="pointer" maxWidth="270" flex="1" crop="right" margin="-5 0 0 0"/>
+	<style id="ScreenNameLabelBox" vAlign="center" marginLeft="20"/>
+	<style id="NameLabelStyle" maxWidth="50" crop="right" margin="0 37 0 0"/>
+	<style id="NoteInputStyle" width="260" height="15" marginTop="5"/>
+	<style id="GenderLabelWStyle" marginLeft="32"/>
+	<style id="BirthdayLabelWStyle" marginLeft="0"/>
+	<style id="AgeLabelOpenStyle" maxWidth="20" crop="right"/>
+	<style id="wCountryLabelStyle" crop="right" maxWidth="50"/>
+	<style id="sOwContactBox" layer="stack" padding="10 15" flex="1" maxWidth="380"/>		
+	<style id="sOwContactsRowFrame"  marginTop="12" />
+	<style id="sOwContactsRow" height="22"/>
+	<style id="sOwContactsCol1" width="75" />
+	<style id="sOwContactsCol2" width="125" />
+	<style id="sOwContactsCol3" width="60" />
+	<style id="sOwContactsCol4" width="135" />
+	<style id="sOwPersonalLangCmb" width="115" />
+
+	<style id="sOwContactsInput1" width="105">
+		<part name="combo">
+			<part id="icqConfigCombo" maxWidth="200" minWidth="200" width="200"/>
+		</part>
+	</style>
+
+	<style id="sOwContactsInput2" width="110" />
+	<style id="sOwContactsSelect2" width="120" >
+		<part name="combo" maxWidth="118" />
+	</style>
+  
+	<style id="sOwContactsInput3" width="295" />
+	<style id="sOwPersonalRow" height="22"/>
+	<style id="sOwPersonalRow_1" width="125"/>
+
+	<style id="sOwPersonalRow_1_1" width="114">
+		<part id="combo" maxWidth="114">
+		<part id="icon" marginTop="1"/>
+		</part>
+	</style>
+ 
+	<style id="sOwPersonalRow_2" width="254"/>
+	<style id="sOwPersonalRow_3" width="80"/>
+	<style id="sOwPersonalRow_4" width="295"/>
+	<style id="sOwPersonalRowBtm" padding="30 0 10 0" />
+	<style id="sOwPersonalRowBtm_1" width="45" />
+	<style id="sOwPersonalRowBtm_2_1" width="290" Height="60" marginLeft="28"/>
+	<style id="sOwPersonalRowBtm_2_2" padding="0 0 10 0" />
+	<style id="monthStyle" margin="0 7 0 7"/>
+	<style id="sOwGeneralRow" height="25"/>
+	<style id="sOwGeneralCol1" width="73" />	
+	<style id="sOwGeneralCol2" width="5"/>	
+	<style id="sOwGeneralCol3" width="70" />
+	<style id="sOwGeneralCol4" minWidth="30" width="35" maxWidth="70"/>
+	<style id="sOwGeneralCol5" minWidth="97" width="97" maxWidth="97" marginLeft="3" marginRight="15"/>
+	<style id="sOwGeneralCol6" minWidth="97" width="97" maxWidth="97" marginLeft="3" marginRight="20"/>
+	<style id="sOwGeneralCol7" marginRight="14"/>
+	<style id="sOwGeneralColPhone" hAlign="start" />
+	 
+	<style id="sOwGeneralInp1" width="80" />		
+	<style id="sOwGeneralInp2" maxWidth="180" crop="right" marginRight="10"/>
+	<style id="sOwGeneralInp3" width="295" />
+	<style id="countryGeneralHbox" marginLeft="15"/>
+	<style id="sInterestDesc" margin="0 17" maxHeight="18" height="18" maxWidth="360" crop="right"/>
+	
+	<style id="sNameLabelW" crop="right" maxWidth="330"/>
+	<style id="UpdateEmailButtonStyle" maxWidth="120" crop="right" marginLeft="5"/>
+	<style id="ageLabelStyle" maxWidth="40" crop="right" s:marginLeft="0" padding="5 0 0 0"/>
+	<style id="ageLabelNumStyle" padding="5 0 0 0"/>
+	<style id="screenNameStyle" marginLeft="30" marginRight="40" maxWidth="60" crop="right"/>
+	<style id="lastNameStyle" s:marginLeft="30" s:marginRight="20" maxWidth="60" crop="right"/>
+	<style id="sMailLinksSeparator" minWidth="5" width="5"/>
+	
+	<!--/* New Boxely Standard..Sam Cancel this Code - Author: Sami Asby 28.11.06 ..Clean the code from local styles (s:) */-->
+	<style id="sOwnerDD_Buttons" inherits="#icqGroupBoxEx" valign="end" halign="end" />
+	<style id="sOwnerDeleteBox" flex="1" margin="0 0 7 12"/>
+	<style id="sOwnerDD_Buttons_1" minWidth="50" hAlign="right"/>
+	<style id="sOwnerDD_Buttons_2" minWidth="50"/>
+	<style id="sZodiacSI" Width="20" height="20"/>
+  
+  
+  	<!-- /* Styles for Owner/User Details [SAM] */ -->
+	<!-- /* ########### Owner General */ -->
+	<style tag="icqODPanelGeneral">
+		<part name="HomeAddressLabel" inherits="#sGlbTitleBlueProfile" marginRight="5" crop="right" maxWidth="220" padding="2 0 10 0"/>
+		<part name="PhoneNoLabel" inherits="#sGlbTitleBlueProfile,#sGlbMaxWidth_60"/>
+		<part name="ScreenNameInput" minWidth="110"/>
+	</style>
+	<!-- /* ########### Owner Contacts */ -->
+	<style tag="icqODPanelContact">
+		<part name="HomeAddressLabel" inherits="#sGlbTitleBlueProfile"/>
+		<part name="IamOriginallyFromLabel" inherits="#sGlbTitleBlueProfile"/>
+		<part name="WorkDetails" inherits="#sGlbTitleBlueProfile"/>
+	</style>
+	<!-- /* ########### Owner Personal */ -->
+	<style tag="icqODPanelPersonal">
+		<part name="HomePageLabel" inherits="#sGlbTitleBlueProfile,#sGlbMaxWidth_80"/>
+		<part name="InterestsLabel" inherits="#sGlbTitleBlueProfile,#sGlbMaxWidth_135"/>
+		<part name="SpokenLanguagesLabel" inherits="#sGlbTitleBlueProfile,#sGlbMaxWidth_135"/>
+	</style>
+	
+	
+	<!-- /* ########### User Personal */ -->
+	<style tag="icqUDPanelPersonal">
+		<part name="HomePageLabel" inherits="#sGlbTitleBlueProfile" marginRight="5" crop="right" maxWidth="115" padding="0 0 5 0"/>
+		<part name="InterestsLabel" inherits="#sGlbTitleBlueProfile" marginRight="5" crop="right" maxWidth="160" hAlign="left" padding="0 0 5 0"/>		
+		<part name="AboutMeLabel" inherits="#sGlbTitleBlueProfile" marginRight="5" crop="right" maxWidth="115" padding="-2 0 4 0" />
+		<part name="AboutMeInput" marginBottom="5" height="78" maxHeight="78" minHeight="78" width="380" maxWidth="380" minWidth="380" crop="right"/>		
+		<part name="SpokenLanguagesLabel" inherits="#sGlbTitleBlueProfile" marginRight="5" crop="right" maxWidth="160" hAlign="left" padding="0 0 5 0"/>		
+	</style>
+	
+	<!-- /* ########### User General */ -->
+	<style tag="icqUDPanelGeneral">
+		<part name="HomeAddressLabel" inherits="#sGlbTitleBlueProfile" marginRight="5" crop="right" maxWidth="220" padding="0 0 5 0"/>
+		<part name="PhoneNoLabel" marginRight="5" crop="right" maxWidth="80" padding="0 0 5 0"/>
+		<part name="icqPhoneEntryWidth" maxWidth="55" width="55" minWidth="55"/>
+		<part name="TitleContainerBox" maxHeight="50"/>
+		
+	</style>
+	
+	<style tag="PhoneNoLabelTitle" name="PhoneNoLabelTitle" inherits="#sGlbTitleBlueProfile" marginRight="5" crop="right" maxWidth="55" padding="0 0 5 0" maxHeight="25"/>
+
+	<style id="sLineHeaderWidth" width="110" minWidth="110" maxWidth="110"></style>
+
+	<!--s:stroke="purple" s:strokeWidth="1" crop="right" width="110" minWidth="110" maxWidth="110"-->
+</library>

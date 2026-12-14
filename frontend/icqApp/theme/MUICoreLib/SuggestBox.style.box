@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+	<!-- Sam Cancel-Clean
+	<bitmap id="suggest.input_left" src="../images/suggest/left.png"/>
+	<bitmap id="suggest.input_m_normal" src="../images/suggest/middle.png"/>
+	<bitmap id="suggest.image_normal" src="../images/suggest/right.png"/>	
+	<bitmap id="suggest.input_left_focus" src="../images/suggest/left-focus.png"/>	
+	<bitmap id="suggest.input_m_focus" src="../images/suggest/middle-focus.png"/>
+	<bitmap id="suggest.image_focus" src="../images/suggest/right-focus.png"/>	
+	<bitmap id="suggest.separator" src="../images/suggest/search-openmenu-separator.png"/>	
+	-->
+
+	<imageBrush id="image.search-field-nomal" 	fill="../images/ContactList/Suggest/search-field.png" fillSlice="12 26 12 12"/>
+	<imageBrush id="image.search-field-focus" 	fill="../images/ContactList/Suggest/search-field-focus.png" fillSlice="12 26 12 12"/>
+	<imageBrush id="image.search-field-hover" 	fill="../images/ContactList/Suggest/search-field-over.png" fillSlice="12 26 12 12"/>
+	<imageBrush id="image.search-field-press" 	fill="../images/ContactList/Suggest/search-field-press.png" fillSlice="12 26 12 12"/>
+	
+	<style id="CLSuggestStyle.searchKeyword"   />
+	
+	<style id="icqSuggestIconTextButton" tag="icqSuggestIconTextButton" inherits="#controlNoFocus,#suggestBoxFill" margin="0" padding="2 0 2 0" vAlign="center" cursor="pointer">
+		<part name="leftGutter" width="12" margin="0 0 0 8"/>
+		<part name="idDisplay" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="350" width="150" padding="0 0 0 2">
+			<attribute name="current" value="true" textColor="black">
+				<state name="disabled" inherits="#sGlbSuggestLabelDisable"/>
+			</attribute>
+		</part>
+		<part name="idHeader" hAlign="end" flex="1" margin="0 2 0 0">
+			<attribute name="web" inherits="#sGlbSuggestWebLabel" fontBold="true">
+				<attribute name="web" value="true" inherits="#sGlbSuggestWebLabel" fontBold="true" />
+				<attribute name="web" value="false" inherits="#sGlbSuggestLabelDisable" fontBold="true" />
+			</attribute>
+			<attribute name="icq" value="true" inherits="#sGlbSuggestLabel" fontBold="true" />
+		</part>
+		<attribute name="icq" value="true" inherits__="#suggestBoxFillSelected" />
+		<attribute name="current" value="true" textColor="black" inherits="#suggestBoxFillSelected"/>
+	</style>
+
+	<style id="icqSuggestBox" width="auto" maxWidth="auto" tag="icqSuggestBox" inherits="#controlNoFocus">
+		<part name="aroundInput" flex="1" fill="url(#image.search-field-nomal)" minWidth="125" height="23" minHeight="23">
+			<attribute name="gadgetFocused" value="true" fill="url(#image.search-field-focus)"  height="23" minHeight="23"/>
+			<attribute name="gadgetFocused" value="false" fill="url(#image.search-field-nomal)"  height="23" minHeight="23"/>
+			<state name="hovered" fill="url(#image.search-field-hover)" height="23" minHeight="23"/>
+			<state name="pressed" fill="url(#image.search-field-press)" height="23" minHeight="23"/>
+		</part>
+	</style>
+	
+   <style id="inputFieldStyle" tag="aolInput" fill="white" padding="0" cursor="text"  
+   		margin="5 27 1 5" width="auto" maxWidth="auto"
+        fontFamily="tahoma" hAlign="center" vAlign="center" crop="right" textColor="#000000" overflow="scroll" flex="1">
+        <part name="selection" textColor="#ffffff" fill="#4da3de">
+        </part>
+        <state name="disabled" textColor="#a5a5a5" fill="white" />
+        <state name="focused" fill="white"/>
+        <attribute name="invalidInput" animate="url(#inputInvalid)"/>
+        <attribute name="invalidData" value="true" fill="url(#brush.input_invalid.focused)"/>
+        <attribute name="search" value="true" fill="url(#brush.input_search)" >
+            <state name="disabled" textColor="#94C37F" fill="url(#brush.input_search.disabled)" />
+            <state name="focused" fill="white"/>
+        </attribute>
+    </style>
+	
+	<style id="clearHistoryBtn" tag="icqClearHistoryButton" inherits="#controlNoFocus,#suggestBoxFill" margin="0" padding="1 0 1 9"  vAlign="center" cursor="pointer">
+		<part name="leftGutter" width="12"/>
+		<part name="idDisplay" inherits="#controlTextNoFocus,#sGlbSuggestClearHistoryLink" hAlign="start" crop="right" overflow="hidden" maxWidth="350" width="150">
+			<attribute name="current" value="true" inherits="#sGlbSuggestClearHistoryLinkOver"/>
+		</part>
+	</style>
+
+	
+	<style id="icqSuggestHeader" bold="true" textColor="#00aaaa" valign="center" fontSize="11" />
+	<style id="idClearHistoryStyle" textColor="#222222" name="idClearHistoryStyle" hAlign="right" cursor="pointer"/>
+		
+	<style id="suggestPopup" top="100%" >
+        <part name="container" inherits="#suggestBoxFill" padding="1 1 1 1" margin="16 0 0 0" width="120" />
+    </style>
+
+    <style tag="icqSuggestSeparator" type="box">
+		<part name="spaceBox" height="1" flex="1" stroke="#a9bdbb" strokeWidth="1" strokePattern="dotted"/>		
+    </style>
+    
+      <style id="icqCLSuggestUser" tag="icqCLSuggestUser" inherits="#controlNoFocus" margin="0" padding="1 0 1 7" vAlign="center" cursor="pointer">
+    <part name="leftGutter" width="12"/>
+    <part name="idFullName" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="350" fontBold="true" width="150">
+      <attribute name="current" value="true" textColor="#FFFFFF" fill="red">
+        <state name="disabled" inherits="#sGlbSuggestLabelDisable" />
+      </attribute>
+    </part>
+    <part name="idDisplayAndMatch" inherits="#controlTextNoFocus" crop="right" overflow="hidden" maxWidth="350" width="150" paddingLeft="2" hAlign="start">
+      <attribute name="current" value="true" textColor="black">
+        <state name="disabled" inherits="#sGlbSuggestLabelDisable"/>
+      </attribute>
+    </part>
+    <part name="idHeader" inherits="#sGlbSuggestLabel" fontBold="true" hAlign="right" flex="1" margin="0 2 0 0">
+      <attribute name="current" value="true" inherits="#sGlbSuggestLabelOver" fontBold="true"/>
+      <attribute name="current" value="false" inherits="#sGlbSuggestLabelSelected" fontBold="true" />
+    </part>
+    <attribute name="current" value="true" inherits="#suggestBoxFillSelected"/>
+  </style>
+
+	
+</library>

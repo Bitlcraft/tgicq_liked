@@ -1,0 +1,51 @@
+
+<!-- DTD -->
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % dlg SYSTEM "box://icqApp/resources/InstallPackages.dtd">
+  %common;
+  %dlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/InstallPackageProgressDlg.style.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" 
+	translucent="false" 
+	chromeless="true"
+	minimizable="true" 	
+	maximizable="false"
+	closable="false"
+	resizable="false"
+	name="dialog"
+    icon="#image.icqWindow.win-default-icon"
+	title="&common.dialog.title;"    
+	s:width="350" 
+	s:height="170" 
+	s:minWidth="350" 
+	s:minHeight="170"	
+>
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+
+	<vbox s:hAlign="stretch" s:vAlign="stretch">
+		<aolLabel id="idDownloadLabel" s:marginTop="10"/>
+		<hbox s:marginTop="10">
+			<aolProgressBar	id="idProgressBar" min="0" max="100" value="0" />
+			<aolLabel id="idProgressLabel" value="0%" s:marginLeft="5"/>
+		</hbox>
+		<vbox s:hAlign="center" s:marginTop="20">
+			<icqPushButton id="idCancel" command="cmdCancel" label="&common.dialog.cancel;" cancelButton="true"/>			
+		</vbox>
+	</vbox>	
+
+</icqWindow>

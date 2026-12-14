@@ -1,0 +1,72 @@
+﻿<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Conversazioni - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Copia">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Taglia">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Cancella">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Incolla">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Seleziona tutti">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Cerca sul Web #FRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Separa pannello messaggi">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Chiudi pannello messaggi">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Indietro">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Successivo">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Altre conversazioni" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Seleziona i file">
+<!ENTITY MsgSessionDlg.FileXferFilter "Tutti i file (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Questo contatto usa una versione che non supporta il trasferimento file">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Reinvia">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Impossibile inviare il messaggio">
+<!ENTITY MsgSessionDlg.SendErrorColor "rosso" >
+
+<!ENTITY Error.EmptyMessage "Non puoi inviare un messaggio vuoto.">
+<!ENTITY Error.MessageIsTooLong "Il tuo messaggio è troppo lungo. Scrivi un messaggio più breve.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Se chiudi questa finestra tutte le conversazioni in corso verranno chiuse.">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Desideri continuare il trasferimento file anche con la finestra dei messaggi chiusa?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Desideri bloccare questo contatto? Ricorda che non riceverai alcun evento da un contatto bloccato.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Desideri segnalare questo utente?">
+
+<!-- "Inva/ricevi contatto" (AKA "Condivisione amico") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Non puoi inviare contatti a questo amico. L'amico è offline o sta utilizzando una versione che non supporta la condivisione dei contatti.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Impossibile inviare un contatto di utente a se stessi.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Non puoi inviare questo contatto all'utente.">
+<!ENTITY SendContact.MsgSucceeded "hai presentato &#37;s a &#37;s">
+<!ENTITY SendContact.MsgFailed "La presentazione di &#37;s a &#37;s non è riuscita">
+<!ENTITY SendContact.MsgFailedError "Non riuscito">
+<!ENTITY ReceiveContact.Msg "&#37;s ti viene presentato da &#37;s">
+<!ENTITY ReceiveContact.InContactList "Il contatto &#37;s è nel tuo elenco dei contatti">
+<!ENTITY ReceiveContact.InBlockList "Il contatto &#37;s è nel tuo elenco bloccati!">
+<!ENTITY ReceiveContact.ToasterTitle "Presentazione contatto">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s ti ha inviato un contatto">
+
+<!ENTITY SendContactLinks.Resend "Reinvia contatto">
+
+<!ENTITY ReceiveContactLinks.AddUser "Aggiungi utente">
+<!ENTITY ReceiveContactLinks.ViewProfile "Visualizza profilo">
+<!ENTITY ReceiveContactLinks.SendMsg "Invia messaggio">
+<!ENTITY ReceiveContactLinks.OpenMsg "Letto">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Celebrazione compleanno">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "È il compleanno di &#37;s!">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

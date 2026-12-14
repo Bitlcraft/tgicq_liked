@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: Messages.style.box -->
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+		 
+	<!-- Incoming and outgoing message icons -->
+	<bitmap id="image.Message.IM"				src="../images/Common/IcqIcons/IncomingIcons/im-ic.png"/>
+	<bitmap id="image.Message.Sms"				src="../images/Common/IcqIcons/IncomingIcons/sms-ic.png"/>
+	<bitmap id="image.Message.BeenAdded"		src="../images/Common/IcqIcons/IncomingIcons/beenAddedIcon.png"/>
+	<bitmap id="image.Message.Video"			src="../images/Common/IcqIcons/IncomingIcons/video-ic.png"/>
+	<bitmap id="image.Message.Voice"			src="../images/Common/IcqIcons/IncomingIcons/voice-ic.png"/>
+	<bitmap id="image.Message.Xtra"				src="../images/Common/IcqIcons/IncomingIcons/xtraIcon.png"/>
+	<bitmap id="image.Message.Tzer"				src="../images/Common/IcqIcons/IncomingIcons/TzerIcon.png"/>
+	<bitmap id="image.Message.Phone"			src="../images/Common/IcqIcons/IncomingIcons/phone-ic.png"/>
+	<bitmap id="image.Message.FileXfer"			src="../images/Common/IcqIcons/IncomingIcons/filetransfer-ic.png"/>
+	<bitmap id="image.Message.ChatInvitation"	src="../images/Common/IcqIcons/IncomingIcons/multichat.png"/>
+	<bitmap id="image.Message.IMChat"			src="../images/Common/IcqIcons/IncomingIcons/multichat.png"/>
+	<bitmap id="image.Message.KnockKnock"		src="../images/Common/IcqIcons/IncomingIcons/notInListMsgIcon.png"/>
+	<bitmap id="image.Message.Birthday"			src="../images/Common/IcqIcons/IncomingIcons/birthday_cake.png"/>
+	<bitmap id="image.Message.BuddySharing"		src="../images/Common/IcqIcons/IncomingIcons/buddySharing-ic.png"/>
+	
+	<!-- The following messages currently uses the standard message icon -->
+	<bitmap id="image.Message.Alert"		src="../images/Common/IcqIcons/IncomingIcons/im-ic.png"/>
+	
+</library>

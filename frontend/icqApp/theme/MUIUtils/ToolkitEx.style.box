@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/tabGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+<!-- =================================== Gradient ======================================== -->		 
+     <linearGradientBrush id="grLineLeft" >
+         <gradientStops>
+             <gradientStop color="#E2F4E8" offset="0%"/>		 
+             <gradientStop color="#C1D3C7" offset="100%"/>
+         </gradientStops>
+     </linearGradientBrush>
+	 
+     <linearGradientBrush id="grLineRight">
+         <gradientStops>
+             <gradientStop color="#C1D3C7" offset="0%"/>
+             <gradientStop color="#E2F4E8" offset="100%"/>		 			 
+         </gradientStops>
+     </linearGradientBrush> 
+
+<!-- =================================== IMAGES ======================================== -->
+
+    <!-- common images -->
+    <bitmap id="image.Dialog.background" src="../images/Common/dialogBackground.png"/>
+	
+    <!-- stroke pens -->
+    <reliefPen id="insetpen" highlightColor="#80000000" shadowColor="white" width="2"/>
+    <!-- icqSeparator -->	
+   	<bitmap id="image.icqWindow.sp-line" src="../images/Common/sp-line.png"/>
+   	<bitmap id="image.icqWindow.sp-line-h" src="../images/Common/sp-line.png"/>	
+
+   	<bitmap id="image.icqWindow.sp-line-left" src="../images/Common/sp-line-left.png"/>
+   	<bitmap id="image.icqWindow.sp-line-right" src="../images/Common/sp-line-right.png"/>		
+   	<!-- Separator between search input columns -->
+	<bitmap id="image.search_input_columns_separator_line" src="../images/LoginDlg/separator-vertical.png" />
+	<bitmap id="image.search_input_columns__separator_selected_line" src="../images/LoginDlg/separator-selected.png" />		   		
+
+	<!-- Global images -->
+	<bitmap id="image.common.icq-ic" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/icq-ic.png"/>	
+	<bitmap id="image.common.aol-ic" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/aol-ic.png"/>		
+	<bitmap id="image.common.arrow-down" src="../images/Common/arrow-down.png"/>				
+	<bitmap id="image.common.arrow-up" src="../images/Common/arrow-up.png"/>
+	<!-- icqPushButton images -->
+   	
+    <!-- icqTriStateCheckButton images  s -->
+    <bitmap id="bmp.checkbox.mixed"          src="../images/Common/IcqOverWriteElem/checkbox_mixed.png"/>
+    <bitmap id="bmp.checkbox.mixed.hovered"  src="../images/Common/IcqOverWriteElem/checkbox_tristate_mixed.png"/>
+    <bitmap id="bmp.checkbox.mixed.disabled" src="../images/Common/IcqOverWriteElem/checkbox_tristate_mixed.png"/>
+    
+    <!-- icqRadioMenuItem image -->
+    <imageBrush id="mask.Icqmenuradio.on" fill="../images/Common/Icq-menu-radio-mark-on.png"/>
+
+	<!-- main window images SAM-->
+	<bitmap id="image.icqWindow.win-min" src="../images/Common/IcqGeneralWindows/win-min.png"/>
+   	<bitmap id="image.icqWindow.win-min-ov" src="../images/Common/IcqGeneralWindows/win-min-over.png"/>	
+   	<bitmap id="image.icqWindow.win-min-dis" src="../images/Common/IcqGeneralWindows/win-min-over.png"/>	
+   	<bitmap id="image.icqWindow.win-close" src="../images/Common/IcqGeneralWindows/win-close.png"/>
+   	<bitmap id="image.icqWindow.win-close-ov" src="../images/Common/IcqGeneralWindows/win-close-over.png"/>	
+   	<bitmap id="image.icqWindow.win-close-dis" src="../images/Common/IcqGeneralWindows/win-close.png"/>
+   	<bitmap id="image.icqWindow.win-maxmize" src="../images/Common/IcqGeneralWindows/win-maxmize.png"/>
+   	<bitmap id="image.icqWindow.win-maxmize-ov" src="../images/Common/IcqGeneralWindows/win-maxmize-over.png"/>	
+   	<bitmap id="image.icqWindow.win-maxmize-dis" src="../images/Common/IcqGeneralWindows/win-maxmize-over.png"/>		
+   	<bitmap id="image.icqWindow.win-minmize" src="../images/Common/IcqGeneralWindows/win-minmize.png"/>
+   	<bitmap id="image.icqWindow.win-minmize-ov" src="../images/Common/IcqGeneralWindows/win-minmize-over.png"/>	
+   	<bitmap id="image.icqWindow.win-minmize-dis" src="../images/Common/IcqGeneralWindows/win-minmize-over.png"/>
+	
+	<imageBrush id="image.top-img"  	fill="../images/Common/IcqGeneralWindows/window-topimg.png" fillSlice="40 20 30 110"/>
+	<imageBrush id="image.top-img-dis"  fill="../images/Common/IcqGeneralWindows/window-topimg-dis.png" fillSlice="20 20 33 110"/>
+	<imageBrush id="image.main-img" 	fill="../images/Common/IcqGeneralWindows/window-mainimg.png" fillSlice="50 20 20 20"  fillRepeat="both" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	
+	<!-- main Images for  Contact List Login  -->
+	<imageBrush id="image.top-img-sign-in-cl"  	fill="../images/Common/IcqGeneralWindows/sign-in-cl-topimg.png" fillSlice="20 20 35 110"/>
+	<imageBrush id="image.top-img-dis-sign-in-cl"  fill="../images/Common/IcqGeneralWindows/sign-in-cl-topimg-dis.png" fillSlice="20 20 35 110"/>
+	<imageBrush id="image.space-between" 	fill="../images/Common/IcqGeneralWindows/sign-in-cl-space.png" fillSlice="7 14 7 14"  />
+	<imageBrush id="image.main-img-sign-in-cl" 	fill="../images/Common/IcqGeneralWindows/sign-in-cl-window-mainimg.png" fillSlice="50 20 20 20"  fillRepeat="both" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	
+	<!-- main Icon windows SAM-->
+	<bitmap id="image.icqWindow.win-default-icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-default.png"/>
+
+	<!-- images for Previous and Next buttons in Toaster and User Search-->
+	<bitmap id="summary.but_next" src="../images/Common/icqToasterWindow/summary-next.png"/>
+	<bitmap id="summary.but_next_hovered" src="../images/Common/icqToasterWindow/summary-next-over.png"/>
+	<bitmap id="summary.but_next_pressed" src="../images/Common/icqToasterWindow/summary-next-focus.png"/>
+	<bitmap id="summary.but_pre" src="../images/Common/icqToasterWindow/summary-pre.png"/>
+	<bitmap id="summary.but_pre_hovered" src="../images/Common/icqToasterWindow/summary-pre-over.png"/>
+	<bitmap id="summary.but_pre_pressed" src="../images/Common/icqToasterWindow/summary-pre-focus.png"/>
+
+	<!-- image button drop-down-->
+	<bitmap id="image.dropDownArrow" src="../images/Common/IcqOverWriteElem/combo-Drop-Arrow.png" />
+	<!-- image button drop-down (Use for Bright Down Arrow image - if you dont have to replace the image with Bright one..please leave this image ID with "combo-Drop-Arrow.png") -->
+	<bitmap id="image.BrightDropDownArrow" src="../images/Common/IcqOverWriteElem/combo-Drop-Arrow.png"/>
+	
+	<!-- main Button images SAM-->
+	<imageBrush id="image.main-button-normal"	fill="../images/Common/icqOverwriteElem/main-button.png" fillSlice="13 10 13 10"/>
+	<imageBrush id="image.main-button-over"		fill="../images/Common/icqOverwriteElem/main-button-over.png" fillSlice="13 10 13 10"/>
+	<imageBrush id="image.main-button-press"	fill="../images/Common/icqOverwriteElem/main-button-press.png" fillSlice="13 10 13 10"/>
+	<imageBrush id="image.main-button-dis"		fill="../images/Common/icqOverwriteElem/main-button-dis.png" fillSlice="13 10 13 10"/>
+	<imageBrush id="image.main-button-focus"	fill="../images/Common/icqOverwriteElem/main-button-focus.png" fillSlice="13 10 13 10"/>
+	
+	<!-- ================================================================================= -->
+	<!-- test skin background -->
+	<bitmap id="image.bgClSkin" src="" />
+
+	<!-- icqIconArrowButton Images -->
+	<bitmap id="smileyButtonBackground" src="../images/IcqMessageDlg/msg-extras-gallery-tab.png"/>
+	<bitmap id="smileyButtonBackgroundOver" src="../images/IcqMessageDlg/msg-extras-gallery-tab-over.png"/>
+	<bitmap id="arrowButtonPressed" src="../images/IcqMessageDlg/msg-extras-gallery-press.png"/>
+	<bitmap id="arrowButtonPressedBoth" src="../images/IcqMessageDlg/msg-extras-gallery-tab-more-both-press.png"/>
+
+	<bitmap id="ImageButtonPressed.Background.More" src="../images/IcqMessageDlg/msg-extras-gallery-tab-more-press.png"/>
+	<bitmap id="ImageButtonPressed.Background.Press" src="../images/IcqMessageDlg/msg-extras-gallery-tab-press.png"/>
+	<bitmap id="ImageButtonPressed.WholeBackground.Press" src="../images/IcqMessageDlg/msg-extras-gallery-tab-more-both-press.png"/>
+	
+	<!-- style for "icqTabBox" gadget -->		 
+	<style id="icqTabsStyle" tag="icqTabs" inherits="#aolTabsStyle"/>
+	
+  	<!-- style for the icqTabs scroller gadget -->
+    <style tag="icqTabScrollerJS" id="icqTabScrollerJSStyle" margin="0" vAlign="center">
+        <attribute name="axis" value="y" orient="vertical"   />
+        <attribute name="axis" value="x" orient="horizontal"/>
+
+        <part name="mainContainer" flex="1" vAlign="center">
+            <attribute name="axis" value="y" orient="vertical"  />
+            <attribute name="axis" value="x" orient="horizontal"/>
+        </part>
+
+        <part name="upButton" inherits="#tabOverFlowButtonStyle">
+            <part name="preLightLayer" fill="none"/>
+        </part>
+        <part name="downButton" inherits="#tabOverFlowButtonStyle" margin="0 0 -2 -1">
+            <part name="preLightLayer" fill="none"/>
+        </part>
+
+        <part name="contentArea" overflow="hidden" flex="1" minHeight="1" minWidth="1">
+            <attribute name="axis" value="y" maxHeight="auto" orient="vertical"/>
+            <attribute name="axis" value="x" maxWidth="auto"  orient="horizontal"/>
+
+            <attribute name="scroll_ease">
+                <attribute name="axis" value="y" animate="url(#ani.tabScroll.easeToY)" />
+                <attribute name="axis" value="x" animate="url(#ani.tabScroll.easeToX)" />
+            </attribute>
+        </part>
+
+        <part name="contentBox" flex="1">
+            <attribute name="axis" value="y" orient="vertical"/>
+            <attribute name="axis" value="x" orient="horizontal"/>
+        </part>
+    </style>         
+		
+    <!-- style for tab container with tabs at bottom -->
+    <style id="icqBottomTabsStyle" inherits="#icqTabsStyle" fill="url(#image.BottomTabs.Container)"/>    
+		   
+    <!-- style for tabs placed at bottom of container -->
+    <style id="icqBottomTabStyle" inherits="#aolTabStyle" margin="0 1 0 0" fill="url(#image.BottomTab.normal)">
+        <state name="hovered" layer="above" zIndex="3" fill="url(#image.BottomTab.hovered)"/>
+        <state name="pressed" layer="above" zIndex="3" fill="url(#image.BottomTab.clicked)"/>
+        <state name="selected" layer="above" zIndex="4" fill="url(#image.BottomTab.selected)"  padding="0 3 0 3" >
+            <state name="hovered" layer="above" zIndex="3" fill="url(#image.BottomTab.selected)"/>
+        </state>
+	</style>	
+		
+	<!-- style for "toggler" gadget -->		 
+    <style id="icqTogglerStyle" tag="icqToggler" opacity="100%" fillSize="both">
+        <attribute name="axis" value="x" hAlign="center" fill="OSTheme(scrollbar,lowertrackhorz,normal)"/>
+        <attribute name="axis" value="y" vAlign="center" fill="OSTheme(scrollbar,lowertrackvert,normal)"/>
+		<state name="hovered" colorAdd="#00002233" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+		<state name="pressed">
+			<attribute name="axis" value="x" fill="OSTheme(scrollbar,lowertrackhorz,pressed)"/>
+			<attribute name="axis" value="y" fill="OSTheme(scrollbar,lowertrackvert,pressed)"/>
+		</state>
+		
+		<part name="icon">
+			<state name="hovered" colorAdd="#00002233" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+			
+			<attribute name="axis" value="x" icon="url(#image.toggler.toggleDown)">
+				<state name="pressed">
+					<state name="hovered" padding="0"/>
+				</state>
+				
+				<attribute name="contentPosition" value="top" icon="url(#image.toggler.toggleUp)"/>
+				<attribute name="contentHidden" value="true">
+					<attribute name="contentPosition" value="top" icon="url(#image.toggler.toggleDown)"/>
+					<attribute name="contentPosition" value="bottom" icon="url(#image.toggler.toggleUp)"/>
+				</attribute>
+			</attribute>
+			
+			<attribute name="axis" value="y" icon="url(#image.toggler.toggleRight)">
+				<state name="pressed">
+					<state name="hovered" padding="1 0 -1 0"/>
+				</state>
+				
+				<attribute name="contentPosition" value="left" icon="url(#image.toggler.toggleLeft)"/>
+				<attribute name="contentHidden" value="true">
+					<attribute name="contentPosition" value="left" icon="url(#image.toggler.toggleRight)"/>
+					<attribute name="contentPosition" value="right" icon="url(#image.toggler.toggleLeft)"/>
+				</attribute>
+			</attribute>										
+		</part>
+    </style>
+	
+	<!-- style for "icqSplitter" gadget -->		 
+    <style id="icqSplitterStyle" tag="icqSplitter">
+		<attribute name="axis" value="x" vAlign="center" height="6">
+			<state name="hovered" fill="url(#splitterGradientHoriz)" fillSize="both"/>
+		</attribute>
+		<attribute name="axis" value="y" hAlign="center">
+			<state name="hovered" fill="url(#splitterGradientVert)" fillSize="both"/>
+		</attribute>
+	</style>    	
+	
+	<!-- style for icqGroupBox gadget -->
+	<style tag="icqGroupBox" id="icqGroupBox" padding="5 5 5 5" flex="1">
+		<part name="main" />
+		<part name="border" zIndex="0" inherits="#bordered" flex="1" padding="internalPadding" margin="5 0 0 0" />
+		<part name="hiddenPanel" hidden="true" collapsed="true" />
+		<part name="textbox"  zIndex="1" fill="white" position="fixed" top="0" left="20" height="20" hAlign="center" padding="0" />
+		<part name="text" padding="-2 5 0 5" />
+	</style>
+	
+	<!-- style for icqGroupBoxEx gadget -->
+	<style tag="icqGroupBoxEx" id="icqGroupBoxEx" padding="5 5 5 5" flex="1" fill="none" layer="stack">
+		<part name="main" fill="none" />
+		<part name="border" inherits="#bordered" flex="1" strokeCornerRadius="4" strokeWidth="2" stroke="blue" padding="internalPadding" margin="0 0 0 0" fill="none" layer="stack" />
+		<part name="textbox" inherits="#bordered" flex="1" fill="url(#gradientAOL)" padding="internalPadding" fillCornerRadius="5" left="0" width="100%" margin="1 0 0 0" strokeCornerRadius="2 2 0 0" stroke="blue" strokeWidth="2" layer="stack"/>
+		<part name="text" margin="5 2 0 2"  />
+	</style>
+
+	<!-- style for icqHyperlink -->
+	<style id="icqHyperlinkStyle" tag="icqHyperlink" cursor="pointer">
+        <part name="label" fontUnderline="true">
+            <state name="focused" stroke="#336a6a6a" strokeWidth="1" animate="url(#checkRadioStrokeFadeIn)" animateExit="url(#checkRadioStrokeFadeOut)"/>
+            <state name="disabled" textColor="#6a6a6a" animate="url(#controlTextDisable)" animateExit="url(#controlTextEnable)"/>
+            <state name="hovered" textColor="#008000"/>
+			<attribute name="visited" value="1" inherits="#sGlbHyperLinkLabelVisited">
+				<!-- <state name="pressed">
+					<state name="hovered" textColor="#000000"/>
+				</state> -->
+			</attribute>
+			<attribute name="visited" value="0" inherits="#sGlbHyperLinkLabelUnvisited">
+				<!-- <state name="pressed">
+					<state name="hovered" textColor="#000000"/>
+				</state> -->
+			</attribute>
+        </part>
+    </style>
+
+    <!-- style for default ICQ dialog -->
+	<style id="icqDialogStyle" tag="icqDialog" inherits="#aolDialog">
+		<part name="aolWindowContent" fillSize="both" />
+	</style>
+
+	<!-- style for icqSpLine -->					
+	<style id="idSeparatorStyle" tag="icqSeparator">
+		<part name="icqSepLeft" height="2" width="57" fill="url(#image.icqWindow.sp-line-left)" />
+		<part name="icqSepMiddle"  height="2" flex="1" fill="url(#image.icqWindow.sp-line)" fillrepeat="x"/>
+		<part name="icqSepRight" height="2" width="55" fill="url(#image.icqWindow.sp-line-right)"/>			
+	</style>	
+
+    <!-- style for icqImageButton -->	
+    <style tag="icqImageButton" id="icqImageButtonStyle" inherits="#aolControl"/>
+		
+	/* style for icqPushButton
+	<part name="windowBar" fillrepeat="x" height="55" minHeight="55" minWidth="160" fill="url(#image.top-img)">
+		<attribute name="active" value="false" fill="url(#image.top-img-dis)" />			
+	</part> */	
+		
+    <style id="idPushButtonStyle" tag="icqPushButton">
+        <part name="label" fill="url(#image.main-button-normal)" inherits="#sGlbButton">
+	        <state name="hovered" fill="url(#image.main-button-over)"  inherits="#sGlbButtonOver" />
+	        <state name="pressed" fill="url(#image.main-button-press)" inherits="#sGlbButtonPress" />
+	        <state name="disabled" fill="url(#image.main-button-dis)" inherits="#sGlbButtonDis" />
+            <state name="focused" fill="url(#image.main-button-focus)" inherits="#sGlbButtonFocuse">	
+				<state name="pressed" fill="url(#image.main-button-press)" inherits="#sGlbButtonPress" />
+			</state>				
+        </part>
+    </style>	
+    
+	<!-- style for button with bold font label-->
+	<style id="icqBoldButtonStyle" inherits="#aolButtonLook" >
+		<part name="label">
+			<attribute name="fontBold" value="true" fontBold="true"/>
+		</part>
+	</style>    
+
+    <style id="spacer32" width="32" height="20"/>
+
+	<!-- style for icqWindow -->		
+    <style id="icqWindowStyle" tag="icqWindow" position="fixed" layer="stack" orient="vertical" top="center" left="center" padding="0"
+         overflow="none" minWidth="130" 	strokeCornerRadius="5" fillCornerRadius="1" strokeWidth="0"
+          minHeight="52" translucent="false" chromeless="true" inherits="#sGlbWindowBgColor">
+
+        <attribute name="active" value="false" stroke="#D5DBE3"/>
+        <attribute name="active" value="false" bevelRadius="0"/>
+        <attribute name="active" value="false"/>
+
+        <part name="titleBar" padding="1 0 1 0" vAlign="center" orient="horizontal" overflow="hidden">
+            <attribute name="active" value="false" />
+       </part>	   
+       
+		<part name="titleBarIconBox" position="fixed" top="12" left="20" zIndex="5" />	   
+        <part name="titleBarIconBefore" padding="0">
+            <attribute name="active" value="false" opacity="50%" />
+        </part>
+        <part name="titleBarIcon" padding="0">
+			<attribute name="active" value="false" opacity="50%" />
+        </part>
+		        
+        <part name="titleBarIconAfter" padding="0">
+            <attribute name="active" value="false" opacity="50%" />
+        </part>
+		<part name="windowBar" height="53" minHeight="53" minWidth="180" width="auto" fill="url(#image.top-img)" >		
+			<attribute name="active" value="false" fill="url(#image.top-img-dis)" />				
+			<attribute name="fullScreen" value="true" fill="none" />
+		</part>	
+        <part name="titleGroup">
+            <attribute name="active" value="false"/>
+        </part>
+		<part name="titleBarBox" position="fixed" left="55" top="18" zIndex="2"/>
+        <part name="titleBarLabel" inherits="#sGlbLabelWindowTitle" crop="right" flex="1" width="50" maxWidth="auto"/>
+
+		<part name="titleLeftCorner" zIndex="1" height="53" minHeight="53" minWidth="180" width="auto" fill="url(#image.top-img)">
+			<attribute name="active" value="false" fill="url(#image.top-img-dis" />					
+		</part>
+	
+						
+        <part name="windowControls" vAlign="center" hSpace="1" padding="8 8 0 0" />
+        <part name="titleBarMin"  top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+
+        <part name="titleBarMax"  top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+
+        <part name="titleBarRestore" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="titleBarClose" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="spLine"	flex="1" zIndex="3" height="10" vAlign="center" position="fixed" left="60" top="45" />
+        <part name="spLineLeft" height="1" width="57" fill="url(#image.icqWindow.sp-line-left)" />
+        <part name="spLineCenter" height="1" flex="1" fill="url(#image.icqWindow.sp-line)" fillrepeat="x" />		
+        <part name="spLineRight" height="1" width="57" fill="url(#image.icqWindow.sp-line-right)" />		
+			
+        <part name="aolTitleBarSpacer" fill="#DCDCDC" height="1" left="0" right="0" />
+		<part name="aolWindowContent" flex="1" fill="url(#image.main-img)" inherits="#sGlbWindowBgColor" padding="0 12 15 12" margin="0" zIndex="2" maxHeight="auto" maxWidth="auto" overflow="hidden">
+			<attribute name="fullScreen" value="false">
+				<attribute name="active" value="false" fill="url(#image.top-img-dis)" />
+			</attribute>
+			<attribute name="fullScreen" value="true" fill="none" padding="0"/>
+		</part>
+        <part name="aolWindowStatusBar" height="50"/>
+        <part name="windowGripLeft" width="13" margin="0" top="0" bottom="0" fill="url(#image.icqWindow.lc)" fillrepeat="y" />
+        <part name="windowGripRight" width="13" margin="0" top="0" bottom="0" fill="url(#image.icqWindow.rc)" fillrepeat="y" />
+		<part name="windowGripBottom" height="20" left="0" right="0" fill="url(#image.icqWindow.bm-all)" fillrepeat="x"/>		
+        <attribute name="translucent" value="true" />
+    </style>
+	
+	<!-- style for icqTranspWindow -->
+    <style id="icqTranspWindowStyle" tag="icqTranspWindow" top="center" left="center" orient="vertical"
+			padding="0" margin="0" layer="stack" position="fixed">
+	</style>
+	
+    <style tag="icqTitleBarCloseButton" inherits="#control" fill="url(#image.icqWindow.win-close)" height="17" width="17" maxHeight="17" maxWidth="17" fillSize="both" padding="0" margin="0">
+        <state name="hovered" fill="url(#image.icqWindow.win-close-ov)"/>
+        <state name="pressed">
+            <state name="hovered" fill="url(#image.icqWindow.win-close)"/>
+        </state>
+        <state name="disabled" fill="url(#image.icqWindow.win-close)"/>
+    </style>	
+    <style tag="icqTitleBarMaxButton" inherits="#control" fill="url(#image.icqWindow.win-maxmize)" height="17" width="17" maxHeight="17" maxWidth="17" fillSize="both" padding="0" margin="0">
+        <state name="hovered" fill="url(#image.icqWindow.win-maxmize-ov)"/>
+        <state name="pressed">
+            <state name="hovered" fill="url(#image.icqWindow.win-maxmize-ov)"/>
+        </state>
+        <state name="disabled" fill="url(#image.icqWindow.win-maxmize-dis)"/>
+    </style>
+    <style tag="icqTitleBarMinButton" inherits="#control" fill="url(#image.icqWindow.win-min)" height="17" width="17" maxHeight="17" maxWidth="17" fillSize="both" padding="0" margin="0">
+        <state name="hovered" fill="url(#image.icqWindow.win-min-ov)"/>
+        <state name="pressed">
+            <state name="hovered" fill="url(#image.icqWindow.win-min)"/>
+        </state>
+        <state name="disabled" fill="url(#image.icqWindow.win-min-dis)"/>
+    </style>	
+    <style tag="icqTitleBarRestoreButton" id="aolTitleBarRestoreButtonStyle" inherits="#control" fill="url(#image.icqWindow.win-minmize)" height="17" width="17" maxHeight="17" maxWidth="17" fillSize="both" padding="0" margin="0">
+        <state name="hovered" fill="url(#image.icqWindow.win-minmize-ov)"/>
+        <state name="pressed">
+            <state name="hovered" fill="url(#image.icqWindow.win-minmize-ov)"/>
+        </state>
+        <state name="disabled" fill="url(#image.icqWindow.win-minmize-dis)"/>
+    </style>
+    
+  <!-- **********************************************
+   	style for image check button gadget 
+  **************************************************** -->    
+  <style id="icqImageCheckButtonStyle" tag="icqImageCheckButton" inherits="#aolControl" vAlign="center" padding="0 0 0 0" margin="0">
+	<part id="icon" left="center" top="center"/>
+  </style>
+  
+  <!-- **********************************************
+   	style for radio menu item gadget 
+  **************************************************** -->  
+	<style tag="icqRadioMenuItem" id="icqRadioMenuItemStyle" inherits="#aolMenuItem">
+        <part name="leftGutter" width="auto" vAlign="center" hAlign="center" />
+        <part name="radio" width="9" height="9">
+            <attribute name="toggled" value="true" inherits="#sGlbDotBackground" mask="url(#mask.Icqmenuradio.on)">
+                <attribute name="current" value="true" inherits="#sGlbDotBackground" mask="url(#mask.Icqmenuradio.on)">
+                    <state name="disabled" inherits="#sGlbDotBackground" mask="url(#mask.Icqmenuradio.on)"/>
+                </attribute>
+            </attribute>
+        </part>
+        <part name="menuLabel" inherits="#controlTextNoFocus" fontSize="10" hAlign="start" flex="1" crop="right" overflow="hidden" maxWidth="350" paddingLeft="3">
+            <attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver" >
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <part name="acceleratorText" inherits="#controlTextNoFocus" fontSize="10">
+            <attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <attribute name="current" value="true" fill="url(#menuGradient)"/>
+    </style>  
+  
+  <!-- **********************************************
+   	style for a tri-state check button gadget 
+  **************************************************** -->    
+  <style tag="icqTriStateCheckButton" inherits="#control" padding="2" hSpace="2" vSpace="2" >
+        <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+        <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+          <state name="focused" stroke="url(#Brush.sGlbButtonFocus.Stroke)" strokeWidth="1" strokeCornerRadius="0 2 0 2" strokePattern="dotted" width="10"/>
+        <part name="checkmark" fill="" margin="0">
+        <attribute name="checkState" value="0" icon="url(#bmp.checkbox)">
+            <state name="hovered"
+                    fill="url(#bmp.checkbox.hovered)"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+            <state name="disabled"
+                    fill="url(#bmp.checkbox.disabled)"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+        </attribute>
+        <attribute name="checkState" value="1" icon="url(#bmp.checkbox.selected)">
+            <state name="hovered"
+                    fill="url(#bmp.checkbox.selected.hovered)"
+                        animate="url(#controlHover)"
+                        animateExit="url(#controlDehover)"/>
+            <state name="hovered"
+                        fill="url(#bmp.checkbox.selected.disabled)"
+                            animate="url(#controlHover)"
+                            animateExit="url(#controlDehover)"/>
+        </attribute>
+        <attribute name="checkState" value="2" icon="url(#bmp.checkbox.mixed)">
+            <state name="hovered"
+                    fill="url(#bmp.checkbox.mixed.hovered)"
+                        animate="url(#controlHover)"
+                        animateExit="url(#controlDehover)"/>
+            <state name="hovered"
+                        fill="url(#bmp.checkbox.mixed.disabled)"
+                            animate="url(#controlHover)"
+                            animateExit="url(#controlDehover)"/>
+        </attribute>            
+        </part>
+        <part name="label" inherits="#controlText" hAlign="left">
+            <attribute name="autoHighlight" value="on" textHighlight="url(#brush.searchHilight)"/>
+            <attribute name="autoHighlight" value="off" textHighlight="none"/>
+        </part>
+    </style>    
+	
+    <style id="baseSearchInput" tag="baseSearchInput" fill="url(#brush.icq_input_normal)"  stroke="none" strokeWiodth="0" strokeCornerRadius="2" fillCornerRadius="2" padding="1 0 1 4" margin="0" height="15">
+       	<attribute name="inputFocused" value="true" fill="url(#brush.icq_input_normal.focused)"/>
+	   	<part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="0" bottom="0" left="0" right="0" fill="none">
+            <state name="focused" opacity="0" fill="none"/>
+        </part>
+		<part name="searchIcon" vAlign="center" hAlign="start" />
+        <part name="searchCriteria" vAlign="center" hAlign="start" />
+        <part name="inputContainer" flex="1" overflow="hidden" maxWidth="auto"/>
+        <part name="unfocusedTextDisplay" fill="none" layer="above" top="0" left="0" padding="3 2 1 2" margin="0" minWidth="10"/>
+        <part name="inputField" flex="1" padding="2" stroke="none" fill="none" minWidth="10" margin="0" inherits="#sGblInputBaseText" height="14"/>
+                <part name="clearTextButton" padding="0" marginLeft="0" opacity="100%" >
+            <state name="disabled" opacity="0%"/>
+        </part>
+        <part name="separator" minWidth="0" padding="0" margin="0" fill="none"/>
+        <part name="searchResults" width="22" cursor="arrow" fill="url(#brush.icq_combo_btn)" padding="0" margin="-1 0 0 0" >
+            <state name="hovered" fill="url(#brush.icq_combo_btn.over)"/>
+            <state name="pressed" fill="url(#brush.icq_combo_btn.press)"/>			
+            <state name="popped" fill="url(#brush.icq_combo_btn.press)"/>
+			<state name="focused" fill="url(#brush.icq_combo_btn.press)"/>
+        </part>
+	       <part name="separator2" minWidth="1" fill="black"/>
+        <part name="goButton" inherits="#aolButtonLook" stroke="none" minWidth="30" strokeWidth="0" strokeCornerRadius="0" fillCornerRadius="0"
+                            bevelRadius="0" bevelOpacity="0%" bevelColor="none" padding="0 2 0 2" margin="0">
+            <attribute name="hovered" value="true" animate="url(#buttonHover)">
+                <attribute name="boxCaptured" value="true">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+                </attribute>
+                <attribute name="boxCaptured" value="false">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+                    <attribute name="pressed" value="false" fill="url(#aolDefaultButtonHoverGradient)"  padding="0 2 0 2"/>
+                </attribute>
+            </attribute>
+
+            <attribute name="hovered" value="false" animate="url(#buttonDehover)">
+                <attribute name="boxCaptured" value="true">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonHoverGradient)"  padding="0 2 0 2"/>
+                </attribute>
+                <attribute name="boxCaptured" value="false">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+                    <attribute name="pressed" value="false" fill="url(#aolDefaultButtonGradient)"  padding="0 2 0 2"/>
+                </attribute>
+            </attribute>
+            <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.green)">
+                <state name="focused" opacity="100"/>
+            </part>
+        </part>
+	    <part name="searchResultsDropdown" width="0" height="0" fill="none" mask="none"/>
+        <state name="focused" fill="url(#brush.icq_input_normal.focused)"/>
+		 <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>
+         <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+      
+	     <state name="hovered" fill="url(#brush.icq_input_normal.focused)">
+            <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>
+            <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+        </state>
+	</style>
+    <!-- Style for sIcqInPlaceEditBox (CL Owner) -->
+	<style id="sIcqInPlaceEditBox" tag="sIcqInPlaceEditBox" maxWidth="auto" minHeight="14" Height="14"/>
+	<style id="sIcqInPlaceEditBoxLabel" tag="sIcqInPlaceEditBoxLabel" padding="0 1" maxWidth="350" crop="right"/>
+	<style id="sIcqInPlaceEditBoxInput" tag="sIcqInPlaceEditBoxInput" padding="0 1" margin="0" maxWidth="auto"/>
+
+
+  <!-- Style for icqMenuItem (Equivalen to aolMenuItem, but with different indentations) -->
+  <style id="icqMenuItem" tag="icqMenuItem" inherits="#controlNoFocus" margin="0" padding="0 3 0 4" vAlign="center">
+    <part name="moodIconBox" padding="0 3 0 0" width="16" minWidth="16"/>
+	<part name="statusIconBox" width="16" minWidth="16" position="fixed" zIndex="10" top="2" left="4"/>
+	<part name="visibilityIconBox" width="16" minWidth="16" position="fixed" zIndex="15" top="2" left="4"/>
+    <part name="menuLabel" inherits="#controlTextNoFocus,#sGlbMainMenuPopupTxtWidth" fontSize="10" hAlign="start" overflow="hidden" maxWidth="350" paddingLeft="3">
+      <attribute name="current" value="true" textColor="#000000" fontSize="10">
+        <state name="disabled" textColor="#6a6a6a"  />
+      </attribute>
+    </part>
+    <part name="acceleratorText" inherits="#controlTextNoFocus" fontSize="10">
+      <attribute name="current" value="true" textColor="#000000">
+        <state name="disabled" textColor="#6a6a6a"/>
+      </attribute>
+    </part>
+    <attribute name="current" value="true" inherits="#sGlbMenuGradientBgColor"  />
+    <part name="idItemChangeStatusPopup-1" />
+  </style>
+
+  <!-- Style for icqConfigDataLabel -->
+  <style id="icqConfigDataLabel" tag="icqConfigDataLabel">
+    <part id="icon" marginRight="5"/>
+  </style>
+
+  <!-- Style for icqMenu (Equivalen to aolMenu, but with different indentations) -->
+  <style id="icqMenuLook" tag="icqMenu" inherits="#aolMenuItem,#sGlbMainMenuPopupTxtWidth">
+    <part name="leftGutter" width="16" minWidth="16"/>
+    <part name="dropmark" width="5" right="15" margin="0 0 0 2" padding="0 0 9 0" fill="url(#mask.menuPopupDropmark)"/>
+    <part name="topMenuLabel" crop="right" maxWidth="350" fontSize="10">
+      <attribute name="current" value="true" inherits="#sGlbLabelPopUpWithSubOver">
+        <state name="disabled" textColor="#6a6a6a"/>
+      </attribute>
+    </part>
+    <attribute name="current" value="true" inherits="#sGlbMenuGradientBgColor"/>
+  </style>
+
+
+  <!-- Style for Next and Previous Arrow buttons which are located in the Toaster and User Search windows -->
+  <style tag="summaryPrevBut" vAlign="center" inherits__="#aolcontrol" padding="0" margin="0" >
+    <part name="iconbox" />
+    <part name="icon" left="center" top="center" fill="url(#summary.but_pre)">
+      <state name="hovered" fill="url(#summary.but_pre_hovered)"/>
+      <state name="pressed" fill="url(#summary.but_pre_pressed)"/>
+      <state name="focused" colorAdd="#00004455" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+    </part>
+  </style>
+
+  <style tag="summaryNextBut" vAlign="center" inherits__="#aolcontrol" padding="0" margin="0" >
+    <part name="iconbox" />
+    <part name="icon" left="center" top="center" fill="url(#summary.but_next)">
+      <state name="hovered" fill="url(#summary.but_next_hovered)"/>
+      <state name="pressed" fill="url(#summary.but_next_pressed)"/>
+      <state name="focused" colorAdd="#00004455" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+    </part>
+  </style>
+
+
+	<!-- icqImageCheckMenuButton Styles -->
+
+	<style id="icqImageCheckMenuButton" tag="icqImageCheckMenuButton" margin="3 0 0 0" minWidth="54">
+		<part name="idOuterHbox" width="54" height="26" fill="url(#smileyButtonBackground)">
+			<state name="hovered" fill="url(#smileyButtonBackgroundOver)"/>
+			<attribute name="dropMarkPopped" value="true" fill="url(#ImageButtonPressed.Background.More)" width="53" height="26" />
+			<attribute name="dropMarkPressed" value="true" fill="url(#ImageButtonPressed.Background.More)" width="53" height="26" />
+			<attribute name="btnSelected" value="true" fill="url(#ImageButtonPressed.Background.Press)" width="53" height="26">
+				<attribute name="dropMarkPopped" value="true" fill="url(#ImageButtonPressed.WholeBackground.Press)"  width="53" height="26" />
+				<attribute name="dropMarkPressed" value="true" fill="url(#ImageButtonPressed.WholeBackground.Press)"  width="53" height="26" />
+			</attribute>
+			<attribute name="ImageButtonFocused" value="true">
+				<attribute name="ImageButtonPressed" value="true" fill="url(#ImageButtonPressed.Background.Press)" width="53" height="26"/>
+			</attribute>
+		</part>
+		<part name="idImageHbox" width="35" height="26" />
+		<part name="idImageButton" margin="0" minWidth="20" minHeight="20" vAlign="center" hAlign="center" hSpace="0" vSpace="0">
+			<part name="icon" position="fixed" marginRight="0" layer="above" zIndex="7" top="3" left="5" maxWidth="31" maxHeight="21"/>
+		</part>
+		<part name="idArrowHbox" width="18" height="26" margin="0"/>
+		<part name="idDropMark" width="18" height="26" margin="0" />
+	</style>
+	
+</library>

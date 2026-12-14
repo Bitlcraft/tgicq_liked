@@ -1,0 +1,34 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Добави контакт">
+<!ENTITY AddUserDlg.Title "Добави &#37;s; към моя списък с контакти">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Напиши съобщение на &#37;s;">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ No:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Показвай моето състояние">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "з">
+<!ENTITY addUserDlg.groupLabel "Добави към група:">
+
+<!ENTITY addUserDlg.cancelButton "Отмени">
+<!ENTITY addUserDlg.cancelButton_accessKey "О">
+<!ENTITY addUserDlg.cancelButtonTooltip "Отмени">
+<!ENTITY addUserDlg.addButton "Добави">
+<!ENTITY addUserDlg.addButton_accessKey "Д">
+<!ENTITY addUserDlg.addButtonTooltip "Добави">
+
+<!ENTITY AddUserDlg.CantAddOwner "Не можете да се добавите сами във вашия списък с контакти.">
+<!ENTITY AddUserDlg.FailedAddingUser "Опа-а, нещо не е наред. &#37;s; не беше добавен към вашия списък с контакти">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Не можете да добавяте повече потребители в списъка ви с контакти.">
+<!ENTITY AddUserBaseDlg.GroupError "Опа-а, нещо не е наред. &#37;s; беше добавен към общата група.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s; вече е във вашия списък с контакти">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s; беше добавен към вашия списък с контакти">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

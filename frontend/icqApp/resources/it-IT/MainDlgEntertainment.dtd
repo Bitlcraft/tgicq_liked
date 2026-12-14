@@ -1,0 +1,10 @@
+﻿<!-- ***** en-US\Entertainment.dtd ***** -->
+
+
+<!-- Entertainment box -->
+<!ENTITY Entertainment.banner "Pubblicità">
+	
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgEntertainment.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,24 @@
+﻿<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "AOL s/n:">
+
+<!ENTITY miniUserDetails.idleLogin "Nečinný: ">
+
+<!ENTITY miniUserDetails.lastLogin "Online: ">
+
+<!ENTITY miniUserDetails.moodTitle "Osobní stav:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Zobrazit celý profil">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Připojit k číslu ICQ">
+
+<!ENTITY miniUserDetails.autoSmsLine "Všechny zprávy jsou předávány na server SMS">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

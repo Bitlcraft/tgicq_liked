@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/theme/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+<!-- images -->
+	<bitmap id="image.UserCommLineToolbar.IM-normal" src="../../images/Common/IcqIcons/SpecificIcons/ContactList/im-ic.png" />
+	<bitmap id="image.UserCommLineToolbar.SMS-normal" src="../../images/Common/IcqIcons/SpecificIcons/ContactList/sms-ic.png" />
+	<bitmap id="image.UserCommLineToolbar.VOICE-normal" src="../../images/Common/IcqIcons/SpecificIcons/ContactList/voice-ic.png" />
+	<bitmap id="image.UserCommLineToolbar.VIDEO-normal" src="../../images/Common/IcqIcons/SpecificIcons/ContactList/video-ic.png" />
+	<bitmap id="image.UserCommLineToolbar.PHONE-normal" src="../../images/Common/IcqIcons/SpecificIcons/ContactList/phone-ic.png" />
+	<bitmap id="image.UserCommLineToolbar.FILE-normal" src="../../images/Common/IcqIcons/SpecificIcons/ContactList/filetransfer-ic.png" />
+	<bitmap id="image.icqCL.quickIMbtn" src="../../images/ContactList/quickIMarrow.png" />
+	<imageBrush id="image.icqCL.quickIMinput" fill="../../images/ContactList/quickIMinput.png" fillSize="both" fillSlice="8 8 8 8"/>
+
+<!-- styles -->
+
+	<!-- icqUserCommLineStyle -->
+	<style id="icqUserCommLineStyle" tag="icqUserCommLine" flex="1">
+		<part name="idContainer" margin="2 2 2 2" flex="1"/>
+	</style>
+
+	<!-- icqUserCommLineQuickIMbarStyle -->
+	<style id="icqUserCommLineQuickIMbarStyle" tag="icqUserCommLineQuickIMbar" flex="1">
+		<part name="idContainer" flex="1" maxWidth="auto" maxHeight="16" height="16" fill="url(#image.icqCL.quickIMinput)" marginTop="-2"/>
+		<part name="idInput" flex="1" maxWidth="auto" maxHeight="12" height="12" fill="none" zIndex="1" margin="1 2" fontFamily="Tahoma" fontSize="9"/>
+		<part name="idSendBtnContainer" width="16" minWidth="16"/>
+		<part name="idSendBtn" margin="0" padding="0"/>		
+	</style>
+
+	<!-- icqUserCommLineToolbarStyle -->
+	<style id="icqUserCommLineToolbarStyle" tag="icqUserCommLineToolbar" flex="1" >
+		<part name="idContent" flex="1" minWidth="auto" maxWidth="auto" overflow="hidden" />
+		<part name="MoreTools" width="9" minWidth="9" maxWidth="9" height="12" minHeight="12" maxHeight="12"
+				fill="url(#summary.but_next)" layer="above" zIndex="2"
+				position="fixed" margin="-3 0 0 0" top="-5" right="right" left="auto" >
+			<state name="hovered" fill="url(#summary.but_next_hovered)" />
+			<state name="pressed" fill="url(#summary.but_next_pressed)" />
+		</part>
+	</style>
+
+	<style id="ToolbarButtonStyle" width="16" minWidth="16" maxWidth="16" height="16" minHeight="16" maxHeight="16"
+			position="fixed">
+		<part name="iconbox" />
+		<part name="icon" left="center" top="center"/>
+		<state name="disabled" opacity="50%" colorSaturation="50%"/>
+		<state name="enabled" opacity="100%" colorSaturation="100%"/>
+		<state name="hovered" padding="0" shadowColor="#0044aa" shadowOpacity="50%" shadowRadius="1" shadowLeft="1" shadowTop="1" shadowKeying="alpha"/>
+		<state name="pressed" paddingLeft="1" paddingTop="1" shadowLeft="0" shadowTop="0">
+			<state name="hovered"/>
+		</state>
+		<state name="focused" colorAdd="none"/>
+	</style>
+
+	<!-- BEVELING: bevelLeft="0" bevelTop="0" bevelColor="#ff000000" bevelRadius="4" bevelOpacity="50%" -->
+	<!--ALPHA KEY SHADOW: strokeCornerRadius="2 5 9 20" fillCornerRadius="3 6 12 23" padding="0" shadowColor="#ff000000" shadowOpacity="80%" shadowRadius="3" shadowLeft="2" shadowTop="2" shadowKeying="alpha" -->
+
+</library>

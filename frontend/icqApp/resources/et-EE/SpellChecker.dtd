@@ -1,0 +1,18 @@
+﻿<!ENTITY SpellCheckerLang.EnglishUS		"Inglise (US)">
+<!ENTITY SpellCheckerLang.EnglishUK		"Inglise (US)">
+<!ENTITY SpellCheckerLang.French		"Prantsuse">
+<!ENTITY SpellCheckerLang.German		"Saksa">
+<!ENTITY SpellCheckerLang.Spanish		"Hispaania">
+<!ENTITY SpellCheckerLang.Italian		"Itaalia">
+<!ENTITY SpellCheckerLang.Danish		"Taani">
+<!ENTITY SpellCheckerLang.Dutch			"Hollandi">
+<!ENTITY SpellCheckerLang.Finnish		"Soome">
+<!ENTITY SpellCheckerLang.Norwegian		"Norra">
+<!ENTITY SpellCheckerLang.Portuguese	"Portugaalia">
+<!ENTITY SpellCheckerLang.PortugueseBr	"Portugaalia (Brasiilia)">
+<!ENTITY SpellCheckerLang.Swedish		"Rootsi">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellChecker.dtd">
+%englishFallbackDTD;

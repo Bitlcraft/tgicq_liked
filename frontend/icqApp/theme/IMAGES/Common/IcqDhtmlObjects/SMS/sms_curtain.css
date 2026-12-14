@@ -1,0 +1,28 @@
+#content {position:relative;width:100%; z-index: 3; overflow: auto;  height:200px; border:2px black solid}
+#head {position: absolute; z-index:5; right:10px; top:2px;  border:0px red solid; width:100%}
+
+.main{position:relative; float:left; border:1px black solid; width:80%; left:80px;}
+.D-Cur{display:none; width:100%; left:0px; margin:0px 18px 0px 20px;  height:25px; font-size:11px; font-family:tahoma;}
+.D-Cur-1{position:absolute;margin:0px; top:0px; padding:0px; height:7px; z-index:-1; font-size:1px; background-position: top; background-image: url(images/blip-top-middle.gif);}
+.D-Cur-1-1{position:relative; left:0px; float:left; height:100%; width:5px; font-size:1px; background-position: top; background-image: url(images/blip-top-left.gif);}
+.D-Cur-1-3{position:relative; right:0px; float:right; height:100%; width:5px; font-size:1px; background-position: top; background-image: url(images/blip-top-right.gif);}
+.D-Cur-2{position:relative;margin:0px; padding:0px; height:21px; background:#CDEFF2; filter:alpha(opacity=98);}
+.D-Cur-2-4{position:relative;left:0px; float:left; width:92%; padding:0px 0px 0px 4px;}
+.D-Cur-2-1-2{position:relative;left:0px; float:left; padding:4px 0px; color:#10556B; font-size:11px; font-family:tahoma; line-height:1.2;}
+.D-Cur-2-1-2-1{font-weight:bold; width:100%; color:#10556B; font-size:10px; font-family:tahoma; line-height:1.2;}
+.D-Cur-2-1-2-2{padding:4px 0px;}
+.D-Cur-2-1-1{position:relative;left:0px;  z-Index:10;  top:0px; float:left; width:20px; height:100%; border:0px red solid;}
+.D-Cur-2-X{right:3px; top:3px; float:right; width:13px; height:13px;}
+.D-Cur-2-1{position:relative; left:0px; float:left; height:100%; width:5px; font-size:1px; background-position: top; background-image: url(images/blip-left.gif);}
+.D-Cur-2-3{position:relative; right:0px; float:right; height:100%; width:5px; font-size:1px; background-position: top; background-image: url(images/blip-right.gif); }
+.D-Cur-3{position:relative;margin:0px 2px; padding:0px; z-index:-1; height:5px; font-size:1px; background-position: top; background-image: url(images/blip-bottom-middle.gif);}
+.D-Cur-3-1{position:relative; left:-2px; float:left; height:100%; width:5px; font-size:1px; background-position: top; background-image: url(images/blip-corner-left.gif);}
+.D-Cur-3-3{position:relative; right:-2px; float:right; height:100%; width:5px; font-size:1px; background-position: top; background-image: url(images/blip-corner-right.gif);}
+
+.S-2-1-1-1{position:relative; float:left;}
+.S-2-1-1-2{position:relative; float:left; top:0px; padding: 0px 4px;}
+.S-2-1-1-3{position:relative; float:left;}
+.S-2-1-1-4{position:relative;  float:left; width:72px; height:12px; top:2px; padding-left:5px;}
+.S-2-1-1-5{position:absolute; right:0px; float:right; text-align:right; top:5px;}
+.LNK:link,.LNK:visited { font-family:tahoma; font-size:11px; color:#035ebb; text-decoration: underline; font-weight:none}
+.LNK:hover { font-family:tahoma; font-size:11px; color:#035ebb; text-decoration: none; font-weight:none}

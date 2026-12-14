@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<?import href="box://icqApp/theme/MUIMessage/AvServiceAccountBar.style.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	
+
+	<!-- images -->
+	<bitmap id="image.AvSessionPanel.call_button_normal" src="../images/AvSession/call-button.png" />
+	<bitmap id="image.AvSessionPanel.call_button_pressed" src="../images/AvSession/call-button-press.png" />
+	<bitmap id="image.AvSessionPanel.call_button_hovered" src="../images/AvSession/call-button-over.png" />
+	<bitmap id="image.AvSessionPanel.call_button_focused" src="../images/AvSession/call-button-focus.png" />
+	<bitmap id="image.AvSessionPanel.call_button_disabled" src="../images/AvSession/call-button-dis.png" />
+	<bitmap id="image.AvSessionPanel.call_button_animated" src="../images/AvSession/call-button-anim.gif" />
+	<bitmap id="image.AvSessionPanel.hangup_button_normal" src="../images/AvSession/hangup-button.png" />
+	<bitmap id="image.AvSessionPanel.hangup_button_pressed" src="../images/AvSession/hangup-button-press.png" />
+	<bitmap id="image.AvSessionPanel.hangup_button_hovered" src="../images/AvSession/hangup-button-over.png" />
+	<bitmap id="image.AvSessionPanel.hangup_button_focused" src="../images/AvSession/hangup-button-focus.png" />
+	<bitmap id="image.AvSessionPanel.hangup_button_disabled" src="../images/AvSession/hangup-button-dis.png" />	
+					
+	<bitmap id="image.AvSessionPanel.pause_button_normal" src="../images/AvSession/pause-button.png" />
+	<bitmap id="image.AvSessionPanel.pause_button_pressed" src="../images/AvSession/pause_button_press.png" />
+	<bitmap id="image.AvSessionPanel.pause_button_hovered" src="../images/AvSession/pause-button-over.png" />
+	<bitmap id="image.AvSessionPanel.pause_button_focused" src="../images/AvSession/pause-button-focus.png" />
+	
+	<bitmap id="image.AvSessionPanel.mic_mute_normal" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-mute.png" />
+	<bitmap id="image.AvSessionPanel.mic_mute_pressed" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-mute-press.png" />
+	<bitmap id="image.AvSessionPanel.mic_mute_hovered" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-mute-over.png" />
+	<bitmap id="image.AvSessionPanel.mic_mute_focused" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-mute-focus.png" />
+	<bitmap id="image.AvSessionPanel.mic_on_normal" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-on.png" />
+	<bitmap id="image.AvSessionPanel.mic_on_pressed" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-on-press.png" />
+	<bitmap id="image.AvSessionPanel.mic_on_hovered" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-on-over.png" />
+	<bitmap id="image.AvSessionPanel.mic_on_disabled" src="../images/Common/IcqIcons/SpecificIcons/AvSession/mic-on-dis.png" />
+	
+	<bitmap id="image.AvSessionPanel.speaker_mute_normal" src="../images/Common/IcqIcons/SpecificIcons/AvSession/speaker-mute.png" />
+	<bitmap id="image.AvSessionPanel.speaker_mute_pressed" src="../images/Common/IcqIcons/SpecificIcons/AvSession/speaker-mute-press.png" />
+	<bitmap id="image.AvSessionPanel.speaker_mute_hovered" src="../images/Common/IcqIcons/SpecificIcons/AvSession/speaker-mute-over.png" />
+	<bitmap id="image.AvSessionPanel.speaker_on_normal" src="../images/Common/IcqIcons/SpecificIcons/AvSession/speaker-on.png" />
+	<bitmap id="image.AvSessionPanel.speaker_on_pressed" src="../images/Common/IcqIcons/SpecificIcons/AvSession/speaker-on-press.png" />
+	<bitmap id="image.AvSessionPanel.speaker_on_hovered" src="../images/Common/IcqIcons/SpecificIcons/AvSession/speaker-on-over.png" />
+	<bitmap id="image.AvSessionPanel.speaker_on_disabled" src="../images/Common/IcqIcons/SpecificIcons/AvSession/speaker-on-dis.png" />
+	
+	<bitmap id="image.AvSessionPanel.voice" src="../images/Common/IcqIcons/SpecificIcons/ContactList/voice-ic.png" />
+	<bitmap id="image.AvSessionPanel.video" src="../images/Common/IcqIcons/SpecificIcons/ContactList/video-ic.png" />
+	<bitmap id="image.AvSessionPanel.phone" src="../images/Common/IcqIcons/SpecificIcons/ContactList/phone-ic.png" />
+	<bitmap id="image.AvSessionPanel.volumeGrip" src="../images/AvSession/volume-grip.png" />
+	<bitmap id="image.AvSessionPanel.minVolume" src="../images/AvSession/volume-min.png" />
+	<bitmap id="image.AvSessionPanel.maxVolume" src="../images/AvSession/volume-max.png" />
+	<bitmap id="image.AvSessionPanel.connecting" src="../images/Common/IcqIcons/SpecificIcons/AvSession/connecting-ani.gif" />
+    <bitmap id="image.AvSessionPanel.deviceError" src="../images/Common/IcqIcons/SpecificIcons/AvSession/x-overlay.png" />
+    
+    <bitmap id="image.AvSessionParty.Equalizer.One" src="../images/AvSession/eq1.png" />
+    <bitmap id="image.AvSessionParty.Equalizer.Two" src="../images/AvSession/eq2.png" />
+    <bitmap id="image.AvSessionParty.Equalizer.Three" src="../images/AvSession/eq3.png" />
+    <bitmap id="image.AvSessionParty.Equalizer.Four" src="../images/AvSession/eq4.png" />
+    <bitmap id="image.AvSessionParty.Equalizer.Five" src="../images/AvSession/eq5.png" />	
+	<bitmap id="image.AvSessionParty.Equalizer.BackGround" src="../images/AvSession/equalizer-dis.png" />
+	<bitmap id="image.mainMenu.UserDetails" src="../images/Common/IcqIcons/PopUpMenusIcons/MyProfile.png" />	
+	
+	<imageBrush id="image.common.menu-pr" fill="../images/Common/menu-press.png" fillSlice="9"/>
+  	<imageBrush id="image.common.menu-ov" fill="../images/Common/menu-over.png" fillSlice="9"/>
+	<imageBrush id="image.av-session-bg" 	fill="../images/AvSession/video-bg.png" fillSlice="15 15 15 15"  />
+	<imageBrush id="image.av.session.bg.bottom" 	fill="../images/AvSession/video-owner-bg.png" fillSlice="60 10" fillRepeat="both" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+
+	<style id="AvSessionPanel.HorizontalSpacer" width="5"/>
+	<style id="AvSessionPanel.VerticalSpacer" height="2"/>
+	<style id="AvSessionParty.VerticalSpacer" height="2"/>
+		
+	<!-- style for A/V panel banners -->		
+	<style id="AvPanelBannerStyle" flex="1" margin="1 2 0 2">
+		<state name="hovered" cursor="pointer"/>
+	</style>
+	
+	<!-- style for A/V panel labels -->		
+	<style id="AvPanelLabelStyle" textColor="black" fontFamily="Tahoma" fontSize="11"/>
+
+	<!-- style for containers in icqAvSessionParty -->		
+	<style id="AvPartyContainer" flex="1">
+		<attribute name="customContent" value="false" flex="0"/>
+	</style>
+		        
+	<!-- style for A/V participant -->
+	<style tag="icqAvSessionParty" margin="4 0" flex="1" hAlign="center">
+		<attribute name="fullScreen" value="true" margin="0"/>
+		
+        <part id="idContainer" inherits="#AvPartyContainer"/>
+        <part id="idContent" inherits="#AvPartyContainer" hAlign="center" margin="5 5 5 5" fill="url(#image.av-session-bg)"/>
+      
+        <part id="idCenter" inherits="#sGlbAvPanelBackgroundDivelBox" padding="3" margin="3" flex="1">
+			<attribute name="customContent" value="false" padding="10 23 6 23" hAlign="center"/>
+		</part>
+				
+        <part id="idDevil" inherits="#aolcontrol" cursor="pointer" width="63" height="77" maxWidth="63" maxHeight="77" overflow="hidden" />
+        <part id="idContentAnchor" flex="1"/>
+        <part id="idDropButtonBox" hAlign="end" paddingLeft="0">
+			<attribute name="customContent" value="false" flex="0" width="63" />
+			<attribute name="customContent" value="true" flex="1" width="auto" />
+        </part>
+                
+		<part id="idNicknameVoice" maxWidth="48" minWidth="48" crop="right" overflow="hidden" margin="1 0 0 2"/>
+		<part id="idNicknameCustomContent" flex="1" crop="right" maxWidth="auto" minWidth="57" margin="1 0 0 2"/>
+		<part id="idDetailsCustomContent" flex="1" maxWidth="auto" crop="right" overflow="hidden" hAlign="end" paddingLeft="0"/>
+        <part id="idStateText" margin="0 0 0 10"/>
+
+		<part id="idMenuButton" height="10" width="11" marginRight="-2" marginTop="-1" paddingLeft="4" paddingTop="4">
+			<state name="hovered" colorAdd="#00000000" fill="url(#image.common.menu-ov)"/>
+			<state name="pressed" colorSubtract="#00000000" fill="url(#image.common.menu-pr)"/>
+			<state name="focused" inherits="#sGlbButtonFocuse"/>
+			<part id="icon" icon="url(#image.dropDownArrow)"/>
+		</part>
+	</style>
+
+	<!-- style for status flower and contact name -->
+	<style id="sIdStatusContainer" height="16" width="16" />
+	
+	<!-- style for video window -->
+	<style tag="icqVideoWindow" flex="1" />
+	
+	<!-- style for mic level equalizer -->
+	<style tag="icqAvEqualizer" vAlign="end" fill="url(#image.AvSessionParty.Equalizer.BackGround)">
+        <part id="ideqz1">
+            <attribute name="level" value="0" opacity="0%"/>
+        </part>
+        <part id="ideqz2">
+            <attribute name="level" value="0" opacity="0%"/>
+            <attribute name="level" value="1" opacity="0%"/>
+        </part>
+        <part id="ideqz3">
+            <attribute name="level" value="0" opacity="0%"/>
+            <attribute name="level" value="1" opacity="0%"/>
+            <attribute name="level" value="2" opacity="0%"/>
+        </part>
+        <part id="ideqz4">
+            <attribute name="level" value="0" opacity="0%"/>
+            <attribute name="level" value="1" opacity="0%"/>
+            <attribute name="level" value="2" opacity="0%"/>
+            <attribute name="level" value="3" opacity="0%"/>
+        </part>
+        <part id="ideqz5">
+            <attribute name="level" value="0" opacity="0%"/>
+            <attribute name="level" value="1" opacity="0%"/>
+            <attribute name="level" value="2" opacity="0%"/>
+            <attribute name="level" value="3" opacity="0%"/>
+            <attribute name="level" value="4" opacity="0%"/>
+        </part>
+    </style>
+    
+	
+	<!-- style for A/V panel groups -->
+	<style id="AvPanelGroupStyle" padding="4" fill="url(#image.av.session.bg.bottom)"/>
+	
+	<!-- style for A/V session panel -->
+	<style id="icqAvSessionPanelStyle" tag="icqAvSessionPanel" inherits="#sGlbWindowBgColor" flex="1">
+        <part id="idMainContainer" flex="1" padding="0 5" margin="0 0 -5 0"/>        
+        
+		<part id="idContentArea" inherits="#sGlbMenuPopup" fill="url(#sGlbMenuGradientAvSession)" flex="1" maxHeight="auto" maxWidth="auto" minHeight="215" minWidth="130">
+			<attribute name="fullScreen" value="true" padding="0"/>
+		</part>
+
+        <part id="idParties" flex="1" minHeight="90" overflow="scroll" margin="-2 0 0 0"/>
+		<part id="idPartiesSep" height="1" margin="-4 2 0 2"/>		
+		<part id="idControlArea" hAlign="center" minHeight="75" maxHeight="75" padding="0"/>		
+        <part id="idOwnerBox" inherits="#sGblOwnerBox" width="103" maxWidth="103" height="45" maxHeight="45" vAlign="end" margin="0 0 6 0" padding="6 0 4 16"/>
+        <part id="idOwnerDevil" width="38" height="45"/>        
+        <part id="idEqualizer" margin="0 0 0 4"/>
+		<part id="idStatusContainer" vAlign="center" hAlign="center"/>
+		<part id="idStateText" inherits="#avPanelLabelStyle" textColor="#579da8" fontBold="true" margin="2 0"/>
+		<part id="idMinVolume" icon="url(#image.AvSessionPanel.MinVolume)" />
+		<part id="idMaxVolume" icon="url(#image.AvSessionPanel.MaxVolume)" />	
+		<part id="idOwnerArea" inherits="#AvPanelGroupStyle" hAlign="center" vAlign="end" padding="6 0 5 0"/>
+		<part id="idMuteMicLabel" inherits="#AvPanelLabelStyle"/>
+		<part id="idMuteSpeakerLabel" inherits="#AvPanelLabelStyle"/>				
+		
+		<part id="idVideoIndicator" icon="url(#image.AvSessionPanel.video)" marginLeft="12" zIndex="30"/>
+		<part id="idVideoErrorIndicator" icon="url(#image.AvSessionPanel.deviceError)" position="fixed" top="0" zIndex="40"/>
+		
+		<part id="idCall">
+			<part id="icon" icon="url(#image.AvSessionPanel.call_button_normal)">
+				<attribute name="animateCall" value="1" icon="url(#image.AvSessionPanel.call_button_animated)"/>
+				
+				<state name="pressed" icon="url(#image.AvSessionPanel.call_button_pressed)" colorSubstract="none"/>	
+				<state name="hovered" icon="url(#image.AvSessionPanel.call_button_hovered)" colorAdd="none">
+					<attribute name="animateCall" value="1" icon="url(#image.AvSessionPanel.call_button_animated)"/>
+				</state>
+				<state name="focused" icon="url(#image.AvSessionPanel.call_button_focused)" />
+				<state name="disabled" icon="url(#image.AvSessionPanel.call_button_disabled)" />
+				<state name="toggled" icon="url(#image.AvSessionPanel.pause_button_normal)">
+					<state name="pressed" icon="url(#image.AvSessionPanel.pause_button_pressed)" />
+					<state name="hovered" icon="url(#image.AvSessionPanel.pause_button_hovered)" />
+					<state name="focused" icon="url(#image.AvSessionPanel.pause_button_focused)" />
+					<state name="disabled" icon="url(#image.AvSessionPanel.call_button_disabled)" />
+				</state>
+			</part>
+		</part>
+					
+		<part id="idHangup">
+			<part id="icon" icon="url(#image.AvSessionPanel.hangup_button_normal)">
+				<state name="pressed" icon="url(#image.AvSessionPanel.hangup_button_pressed)" colorSubstract="none"/>
+				<state name="hovered" icon="url(#image.AvSessionPanel.hangup_button_hovered)" colorAdd="none"/>
+				<state name="focused" icon="url(#image.AvSessionPanel.hangup_button_focused)" />
+				<state name="disabled" icon="url(#image.AvSessionPanel.hangup_button_disabled)" />
+			</part>
+		</part>
+		
+        <part id="idSpeakerVolume" flex="1">
+			<part id="thumb">
+				<part id="gripper" fill="url(#image.AvSessionPanel.VolumeGrip)" minWidth="10*" minHeight="10*" maxWidth="10*" maxHeight="10*"/>
+			</part>
+		</part>
+        
+		<part id="idToggleMuteMic">
+			<part id="iconbox" icon="url(#image.AvSessionPanel.mic_on_normal)" fill="url(#image.main-button-normal)" fillrepeat="x" padding="3 4">
+				<state name="pressed" icon="url(#image.AvSessionPanel.mic_on_pressed)" fill="url(#image.main-button-press)" fillrepeat="x" />
+				<state name="hovered" icon="url(#image.AvSessionPanel.mic_on_hovered)" fill="url(#image.main-button-over)" fillrepeat="x"/>
+				<state name="disabled" icon="url(#image.AvSessionPanel.mic_on_disabled)" />
+				<state name="toggled" icon="url(#image.AvSessionPanel.mic_mute_normal)">
+					<state name="pressed" icon="url(#image.AvSessionPanel.mic_mute_pressed)" />
+					<state name="hovered" icon="url(#image.AvSessionPanel.mic_mute_hovered)" />
+				</state>
+			</part>
+		</part>
+		
+		<part id="idToggleMuteSpeaker">
+			<part id="iconbox" icon="url(#image.AvSessionPanel.speaker_on_normal)" fill="url(#image.main-button-normal)" fillrepeat="x" padding="3 4">
+				<state name="pressed" icon="url(#image.AvSessionPanel.speaker_on_pressed)" fill="url(#image.main-button-press)" fillrepeat="x" />
+				<state name="hovered" icon="url(#image.AvSessionPanel.speaker_on_hovered)" fill="url(#image.main-button-over)" fillrepeat="x" />
+				<state name="disabled" icon="url(#image.AvSessionPanel.speaker_on_disabled)" />
+				<state name="toggled" icon="url(#image.AvSessionPanel.speaker_mute_normal)">
+					<state name="pressed" icon="url(#image.AvSessionPanel.speaker_mute_pressed)" />
+					<state name="hovered" icon="url(#image.AvSessionPanel.speaker_mute_hovered)" />
+				</state>
+			</part>
+		</part>
+
+		<part id="idAccountBar" hAlign="center"/>
+    </style>
+    
+</library>

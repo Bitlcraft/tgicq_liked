@@ -1,0 +1,101 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Añadir contactos">
+<!ENTITY UserSearchDlg.title "Busca:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "E-mail">
+<!ENTITY UserSearchDlg.basicNick "Apodo">
+<!ENTITY UserSearchDlg.basic1stName "Nombre">
+<!ENTITY UserSearchDlg.basicLastName "Apellido">
+<!ENTITY UserSearchDlg.basicHintFormat "Escribe &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Busca:">
+<!ENTITY UserSearchDlg.btnSearch "Búsqueda">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "B">
+<!ENTITY UserSearchDlg.advancedTxt "Búsqueda avanzada">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Alternar búsqueda (Alt+E) ">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "e">
+<!ENTITY UserSearchDlg.basicTxt "Búsqueda básica">
+<!ENTITY UserSearchDlg.lblNickname "Apodo: ">
+<!ENTITY UserSearchDlg.lblFname "Nombre: ">
+<!ENTITY UserSearchDlg.lblLname "Apellido:">
+<!ENTITY UserSearchDlg.lblAge "Edad:">
+<!ENTITY UserSearchDlg.lblCountry "País:">
+<!ENTITY UserSearchDlg.lblGender "Sexo:">
+<!ENTITY UserSearchDlg.lblLanguage "Idioma:">
+<!ENTITY UserSearchDlg.maleBtn "Masculino">
+<!ENTITY UserSearchDlg.femaleBtn "Femenino">
+<!ENTITY UserSearchDlg.lblShowOnline "Mostrar sólo los usuarios conectados">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "o">
+
+<!ENTITY UserSearchDlg.addNonIcq "Si tus amigos no utilizan ICQ, puedes:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Añadirlos como contactos telefónicos">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Añadirlos como contactos telefónicos (Alt+T)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "t">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Nombre: ">
+<!ENTITY UserSearchDlg.lblPhone "Número telefónico:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Grupo:">
+<!ENTITY UserSearchDlg.btnAdd "Añadir ">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "A">
+<!ENTITY UserSearchDlg.addAolTooltip "Añadir un nombre de pantalla de AOL">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Añadir un contacto telefónico">
+
+<!ENTITY UserSearchDlg.addAolTitle "Añadir su nombre de pantalla de AOL">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Añadir su nombre de pantalla de AOL (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Nombre de pantalla: ">
+<!ENTITY UserSearchDlg.btnAolAdd "Añadir ">
+    
+<!ENTITY UserSearchDlg.prevBtn "Anterior">    
+<!ENTITY UserSearchDlg.nextBtn "Siguiente">    
+<!ENTITY UserSearchDlg.closeBtn "Cerrar">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "C">
+<!ENTITY UserSearchDlg.addAnotherBtn "Atrás">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "s">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "Número de ICQ">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Apodo ">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Nombre ">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Apellido">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "E-mail">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Sexo">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Ver el perfil de &#37;s">
+
+<!ENTITY UserSearchDlg.btnAddUser "Añadir usuario">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "u">
+<!ENTITY UserSearchDlg.btnSendMessage "Enviar mensaje">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "m">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Escribe un nombre.">
+<!ENTITY UserSearchDlg.MobileNumberError "Número telefónico no válido.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Ha añadido el contacto telefónico.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "No ha podido añadir el contacto telefónico.">
+<!ENTITY UserSearchDlg.EmptySearch "Introduce al menos un criterio de búsqueda.">
+<!ENTITY UserSearchDlg.NotConnected "¡Uy, te has desconectado de ICQ!">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s ya está en tu Lista de contactos">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Este número telefónico ya aparece para &#37;s. ¿Quieres añadir este contacto telefónico de todas maneras?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Introduce un nombre válido de pantalla de AOL">
+<!ENTITY UserSearchDlg.AimUserAdded "El nombre de pantalla de AOL ha sido añadido.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "No ha podido añadir el contacto de AOL.">
+<!ENTITY UserSearchDlg.InsertError "¡Uy, algo ha salido mal! &#37;s no ha sido añadido/a a tu Lista de contactos.">
+<!ENTITY UserSearchDlg.GroupError "¡Uy, algo ha salido mal! #USER# ha sido añadido/a al grupo General.">
+<!ENTITY UserSearchDlg.SearchError "¡Uy, tu búsqueda no se ha hecho! Vuelve a intentar más tarde.">
+<!ENTITY UserSearchDlg.Male "Masculino">
+<!ENTITY UserSearchDlg.Female "Femenino">
+<!ENTITY UserSearchDlg.EmptyResults "Lamentablemente, no hemos encontrado usuarios compatibles con tu búsqueda. Refina tu búsqueda y vuelve a intentar.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Tu nueva búsqueda suplantará a los resultados de la búsqueda actual. ¿Quieres seguir? ">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Ordenar por estado">
+<!ENTITY UserSearchDlg.SortByScreenName "Ordenar por UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Ordenar por apodo">
+<!ENTITY UserSearchDlg.SortByFirstName "Ordenar por nombre">
+<!ENTITY UserSearchDlg.SortByLastName "Ordenar por apellido">
+<!ENTITY UserSearchDlg.SortByEmail "Ordenar por e-mail">
+<!ENTITY UserSearchDlg.SortByGender "Ordenar por sexo">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

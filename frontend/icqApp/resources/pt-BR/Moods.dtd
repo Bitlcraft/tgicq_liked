@@ -1,0 +1,27 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Escreva seu aviso &lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "O texto de seu aviso é muito longo.">
+<!ENTITY MoodEditDlg.UnknownError "Erro interno.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Clique em &#34;&#37;s&#34; para continuar editando &#10;ou &#34;&#37;s&#34; para descartar as mudanças.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Tem certeza de que deseja remover este status pessoal?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Criar um status pessoal para que todos vejam!&lt;br&gt; Escolha o ícone que melhor descreve o seu humor&lt;br&gt;e/ou digite um aviso para que todos vejam">
+<!ENTITY MoodEditDlg.title "Gerente do Status do Pessoal">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Selecionar um ícone de status">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "Ícone padrão do ICQ">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ Padrão">
+<!ENTITY Moods.EmptyMoodMenuItem "Nenhum Aviso">
+<!ENTITY Moods.EmptyMoodButtonTitle "Redigir um aviso...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Baixar ícones adicionais...">
+<!ENTITY MoodsGallery.LSPTitle "Humor do &#37;s">
+<!ENTITY MoodsGallery.SponsoredTitle "Patrocinado por &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

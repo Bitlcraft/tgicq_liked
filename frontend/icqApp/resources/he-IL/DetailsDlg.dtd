@@ -1,0 +1,121 @@
+﻿<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "טלפון: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "הזן תאריך לידה חוקי.">
+<!ENTITY DetailsDialog.WWWInputError "הזן כתובת אינטרנט חוקית.">
+<!ENTITY DetailsDialog.NoteInputError "ההערה שלך ברשומת איש הקשר ארוכה מדי.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "מספר טלפון זה כבר קיים.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "מספר טלפון זה כבר קיים.">
+<!ENTITY DetailsDialog.DialogIsDirty "האם ברצונך לשמור את השינויים?">
+<!ENTITY DetailsDialog.InvalidNickName "עליך להזין כינוי.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "עצה! רמות הפרטיות השונות מאפשרות לך לשתף פרטים מסוימים (כתובת דואר אלקטרוני, מספרי טלפון וכו') רק עם אנשי הקשר שלך. לחץ על 'ראשי' &gt; 'אפשרויות' &gt; פרטיות כדי לשנות את רמת הפרטיות.&lt;BR&gt;לתשומת לבך, אם לא תקבע הגדרה אחרת, הפרטים שמסרת יתפרסמו במדריך ICQ ויהיו גלויים למשתמשים אחרים. כל משתמש יוכל לחפש אותך בעזרת הפרטים האלה.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "האם אתה בטוח שברצונך למחוק את פרטיך האישיים מ-ICQ?">
+
+<!ENTITY DetailsDialog.GeneralPanel "כללי">
+<!ENTITY DetailsDialog.ContactPanel "איש קשר">
+<!ENTITY DetailsDialog.PersonalPanel "אישי">
+<!ENTITY DetailsDialog.UgcPanel "המופע שלי">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "הפרופיל שלי &#37;s">
+<!ENTITY detailsDlg.UserDetails "הפרופיל של &#37;s &#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "הפרופיל של &#37;s">
+<!ENTITY detailsDlg.changeOwnerDevil "שנה את השדון שלי">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "מידע כללי">
+<!ENTITY DetailsDlg.EmailLabel "דואר אלקטרוני:">
+<!ENTITY DetailsDlg.PendingEmailLabel "דואר אלקטרוני חדש:">
+<!ENTITY DetailsDlg.UpdateEmail "עריכה">
+<!ENTITY DetailsDlg.AddEmail "הוסף">
+<!ENTITY DetailsDlg.EmptyEmail "ללא נתונים">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "ערוך או שנה כתובת דואר אלקטרוני (ע+Alt)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "ע">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "שלח שוב דואר אלקטרוני">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "לחץ כאן כדי לשלוח מחדש הודעת אימות לכתובת זו (א+Alt)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "א">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "שולח...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "הודעת אימות נשלחה אל &#37;s. פעל לפי ההוראות בהודעה כדי לאמת את הכתובת שלך.">
+
+<!ENTITY detailsDlg.NameLabel "שם: ">
+<!ENTITY detailsDlg.FirstNameLabel "שם פרטי:">
+<!ENTITY detailsDlg.LastNameLabel "שם משפחה:">
+<!ENTITY detailsDlg.NickNameLabel "כינוי:">
+<!ENTITY detailsDlg.ScreenNameLabel " מס':ICQ ">
+<!ENTITY detailsDlg.DisplayNameLabel "שם תצוגה:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "טלפון: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "עוד">
+<!ENTITY detailsDlg.AddPhoneEntry "הוסף מספר טלפון">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "הסר מספר טלפון">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "ה">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "הוסף מספר טלפון: ">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "ט">
+
+<!ENTITY detailsDlg.GenderLabel "מין:">
+<!ENTITY detailsDlg.BirhdayLabel "תאריך לידה:">
+<!ENTITY detailsDlg.DayLabel "יום">
+<!ENTITY detailsDlg.MonthLabel "חודש">
+<!ENTITY detailsDlg.YearLabel "שנה">
+<!ENTITY detailsDlg.AgeLabel "גיל: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose ")">
+
+<!ENTITY detailsDlg.AboutMeLabel "סטטוס אישי: ">
+<!ENTITY detailsDlg.NoteLabel "הערה לגבי איש קשר:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "כתובת הבית:">
+<!ENTITY detailsDlg.StreetAddressLabel "רחוב:">
+<!ENTITY detailsDlg.CityLabel "עיר:">
+<!ENTITY detailsDlg.StateLabel "אזור:">
+<!ENTITY detailsDlg.CountryLabel "מדינה:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "מקום הלידה שלי:">
+
+<!ENTITY detailsDlg.WorkHealine "עבודה:">
+<!ENTITY detailsDlg.CompanyLabel "חברה:">
+<!ENTITY detailsDlg.OcupationLabel "מקצוע:">
+<!ENTITY detailsDlg.PositionLabel "תפקיד:">
+<!ENTITY detailsDlg.WebSiteLabel "אתר אינטרנט:">
+
+<!ENTITY detailsDlg.IcqPage "הדף שלי:">
+<!ENTITY detailsDlg.MyIcqPage " הדף שלי באתר  ICQ (ד+Alt)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "ד">
+<!ENTITY detailsDlg.MoreWebContent "תוכני אינטרנט נוספים >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "הצג תוכני אינטרנט נוספים">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "שפות דיבור: ">
+<!ENTITY detailsDlg.InterestsLabel "תחומי עניין: ">
+<!ENTITY detailsDlg.HomePageLabel "דף הבית: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "בית">
+<!ENTITY detailsDlg.Work "עבודה">
+<!ENTITY detailsDlg.Mobile "נייד">
+<!ENTITY detailsDlg.Other "אחר">
+<!ENTITY detailsDlg.Default "ברירת מחדל">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "אישור">
+<!ENTITY detailsDlg.OK_toolTip "אישור">
+<!ENTITY detailsDlg.OK_accessKey "א">
+
+<!ENTITY detailsDlg.cancel "ביטול">
+<!ENTITY detailsDlg.cancel_toolTip "ביטול">
+<!ENTITY detailsDlg.cancel_accessKey "ב">
+
+<!ENTITY detailsDlg.Delete "מחק את הפרטים שלי">
+<!ENTITY detailsDlg.Delete_toolTip "מחק את הפרטים שלי">
+<!ENTITY detailsDlg.Delete_accessKey "מ">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

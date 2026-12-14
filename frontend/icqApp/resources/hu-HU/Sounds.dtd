@@ -1,0 +1,52 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Alapértelmezett">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Minden hang">
+  <!ENTITY SoundMode.All_accessKey						"a">
+<!ENTITY SoundMode.Standard					"Szabványos">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Néma">
+  <!ENTITY SoundMode.Silent_accessKey					"N">
+<!ENTITY SoundMode.Custom					"Egyéni">
+  <!ENTITY SoundMode.Custom_accessKey					"E">
+<!ENTITY SoundMode.None						"Nincs">
+<!ENTITY SoundMode.None_accessKey						"i">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"On-line értesítés">
+<!ENTITY SoundAlias.ContactSignOut			"Offline értesítés">
+<!ENTITY SoundAlias.ContactAdded			"Partner felvétele">
+<!ENTITY SoundAlias.AddedByContact			"Felvettek partnerként">
+<!ENTITY SoundAlias.IncomingIM				"Üzenet fogadása">
+<!ENTITY SoundAlias.IncomingSMS				"SMS fogadása">
+<!ENTITY SoundAlias.IncomingChat			"Meghívó csevegésbe">
+<!ENTITY SoundAlias.IncomingTzer			"tZer fogadása">
+<!ENTITY SoundAlias.IncomingXtra			"Meghívó az Xtra-ba">
+<!ENTITY SoundAlias.IncomingFile			"Fájl fogadása">
+<!ENTITY SoundAlias.IncomingMail			"E-mail fogadása">
+<!ENTITY SoundAlias.IncomingAlert			"Figyelmeztetés fogadása">
+<!ENTITY SoundAlias.OutgoingIM				"Üzenet küldése">
+<!ENTITY SoundAlias.TypingIM				"Gépelés">
+<!ENTITY SoundAlias.OutgoingSMS				"SMS küldése">
+<!ENTITY SoundAlias.FileTransferDone		"A fájlátvitel befejezodött">
+<!ENTITY SoundAlias.FileTransferFailed		"A fájlátvitel nem sikerült">
+<!ENTITY SoundAlias.UserSignIn				"Bejelentkezés">
+<!ENTITY SoundAlias.UserSignOut				"Kijelentkezés">
+<!ENTITY SoundAlias.IncomingCall			"Telefonhívás">
+<!ENTITY SoundAlias.DigitsPressed			"Számbillentyuzet">
+<!ENTITY SoundAlias.CallRinging				"Hívás...">
+<!ENTITY SoundAlias.CallBusy				"Foglalt">
+<!ENTITY SoundAlias.CallWaiting				"Várakozik">
+<!ENTITY SoundAlias.CallOnHold				"Felfüggesztve">
+<!ENTITY SoundAlias.CallHangup				"A hívásnak vége">
+<!ENTITY SoundAlias.CallError				"Híváshiba">
+<!ENTITY SoundAlias.System					"Általános hiba">
+<!ENTITY SoundAlias.BirthdayReminder		"Születésnapi emlékezteto">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Tárcsázógomb megnyomva">
+<!ENTITY SoundAlias.CallConnected			"A hívás kapcsolása folyamatban">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

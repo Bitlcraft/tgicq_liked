@@ -1,0 +1,122 @@
+﻿<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Телефон: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Въведете валидна дата на раждане.">
+<!ENTITY DetailsDialog.WWWInputError "Въведете валиден уеб адрес.">
+<!ENTITY DetailsDialog.NoteInputError "Вашата бележка за контакта е твърде дълга.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Този телефонен номер вече съществува.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Този телефонен номер вече съществува.">
+<!ENTITY DetailsDialog.DialogIsDirty "Желаете ли да я запишете промените?">
+<!ENTITY DetailsDialog.InvalidNickName "Трябва да въведете прякор.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Съвет! Имате различни нива на поверителност, които ви позволяват да показвате някои от вашите данни (имейл, телефонни номера и др.) само на вашите контакти. Щракнете върху Главно меню &gt; Опции &gt; Поверителност, за да промените нивото на поверителност.&lt;BR&gt;Отбележете, че освен ако не е зададено друго, вашите данни ще бъдат публикувани в указателя на ICQ и могат да бъдат видяни от другите потребители. Потребителите ще могат да ви търсят посредством тези данни.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Наистина ли искате да изтриете личните данни от ICQ'?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Общи">
+<!ENTITY DetailsDialog.ContactPanel "Контакт">
+<!ENTITY DetailsDialog.PersonalPanel "Лични">
+<!ENTITY DetailsDialog.UgcPanel "Моето шоу">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Моят профил #&#37;s">
+<!ENTITY detailsDlg.UserDetails "Профил &#37;s на #&#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "Профил на &#37;s">
+<!ENTITY detailsDlg.changeOwnerDevil "Промени моя дяволче">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Обща информация">
+<!ENTITY DetailsDlg.EmailLabel "Имейл:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Нов имейл:">
+<!ENTITY DetailsDlg.UpdateEmail "Редактиране">
+<!ENTITY DetailsDlg.AddEmail "Добави">
+<!ENTITY DetailsDlg.EmptyEmail "Няма данни ">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Редактиране и промяна на вашия имейл адрес (Alt+Р)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "Р">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "Изпрати имейла отново">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Щракнете тук, за да изпратите отново проверяващ имейл на този адрес (Alt+П)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "п">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Изпращане…">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "Проверяващ имейл беше изпратен на &#37;sСледвайте инструкциите в имейла, за да се провери вашия адрес.">
+
+<!ENTITY detailsDlg.NameLabel "Име: ">
+<!ENTITY detailsDlg.FirstNameLabel "Име:">
+<!ENTITY detailsDlg.LastNameLabel "Фамилия:">
+<!ENTITY detailsDlg.NickNameLabel "Прякор:">
+<!ENTITY detailsDlg.ScreenNameLabel "ICQ No:">
+<!ENTITY detailsDlg.DisplayNameLabel "Показвано име:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Телефон: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Още">
+<!ENTITY detailsDlg.AddPhoneEntry "Добавяне на телефонен номер">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Премахване на телефонен номер">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "П">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Добавяне на телефонен номер (Alt+Т)">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "т">
+
+<!ENTITY detailsDlg.GenderLabel "Пол:">
+<!ENTITY detailsDlg.BirhdayLabel "Рождена дата:">
+<!ENTITY detailsDlg.DayLabel "Ден">
+<!ENTITY detailsDlg.MonthLabel "Месец">
+<!ENTITY detailsDlg.YearLabel "Година">
+<!ENTITY detailsDlg.AgeLabel "Възраст: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "години)">
+
+<!ENTITY detailsDlg.AboutMeLabel "За: ">
+<!ENTITY detailsDlg.NoteLabel "Бележка за потребител:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Домашен адрес:">
+<!ENTITY detailsDlg.StreetAddressLabel "Улица:">
+<!ENTITY detailsDlg.CityLabel "Град:">
+<!ENTITY detailsDlg.StateLabel "Област:">
+<!ENTITY detailsDlg.CountryLabel "Държава:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Аз съм роден в:">
+
+<!ENTITY detailsDlg.WorkHealine "Работа:">
+<!ENTITY detailsDlg.CompanyLabel "Компания:">
+<!ENTITY detailsDlg.OcupationLabel "Професия:">
+<!ENTITY detailsDlg.PositionLabel "Длъжност:">
+<!ENTITY detailsDlg.WebSiteLabel "Уеб сайт:">
+
+<!ENTITY detailsDlg.IcqPage "ICQ страница:">
+<!ENTITY detailsDlg.MyIcqPage "Моята страница в уеб сайта на ICQ">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "б">
+<!ENTITY detailsDlg.MoreWebContent "Още уеб съдържание>>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Покажи още уеб съдържание">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Говорими езици: ">
+<!ENTITY detailsDlg.InterestsLabel "Интереси: ">
+<!ENTITY detailsDlg.HomePageLabel "Начална страница: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Домашен">
+<!ENTITY detailsDlg.Work "Служебен">
+<!ENTITY detailsDlg.Mobile "Мобилен">
+<!ENTITY detailsDlg.Other "Други">
+<!ENTITY detailsDlg.Default "По подразбиране">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "О">
+
+<!ENTITY detailsDlg.cancel "Отмени">
+<!ENTITY detailsDlg.cancel_toolTip "Отмени">
+<!ENTITY detailsDlg.cancel_accessKey "т">
+
+<!ENTITY detailsDlg.Delete "Изтрий моите данни">
+<!ENTITY detailsDlg.Delete_toolTip "Изтрий моите данни">
+<!ENTITY detailsDlg.Delete_accessKey "И">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,49 @@
+
+<!ENTITY AvSessionController.VoiceCall "Гласов разговор">
+<!ENTITY AvSessionController.VideoCall "Видео разговор">
+<!ENTITY AvSessionController.PhoneCall "Телефонен разговор">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "Вече провеждате разговор с &#37;s.Желаете ли да се обадите отново?">
+<!ENTITY AvSessionController.EndCallWarning "Вече провеждате разговор с &#37;s.Желаете ли да прекратите този разговор?">
+<!ENTITY AvSessionController.FatalError "Обаждането беше неуспешно. Да се повтори ли обаждането?">
+
+<!ENTITY AvSessionController.CallInitiated "Обаждане на &#37;s...">
+<!ENTITY AvSessionController.CallReceived "&#37;s се обажда...">
+<!ENTITY AvSessionController.CallWaiting "Чакащо обаждане от &#37;s...">
+<!ENTITY AvSessionController.CallConnecting "Свързване за разговор с &#37;s...">
+<!ENTITY AvSessionController.CallConnected "Вие говорите с &#37;s">
+<!ENTITY AvSessionController.CallDisconnected "Разговорът ви с &#37;s приключи &#37;s">
+<!ENTITY AvSessionController.CallRejected "&#37;s отхвърли вашето обаждане">
+<!ENTITY AvSessionController.CallDeclined "Отхвърлихте обаждане от &#37;s">
+<!ENTITY AvSessionController.CallCanceled "Отказахте разговор с &#37;s">
+<!ENTITY AvSessionController.CallTimeout "На вашето обаждане до &#37;s не беше отговорено">
+<!ENTITY AvSessionController.CallBusy "&#37;s е зает(а) и не може да ви отговори">
+<!ENTITY AvSessionController.CallMissed "Вие пропуснахте обаждане от &#37;s">
+<!ENTITY AvSessionController.CallFailed "Свързването ви с &#37;s беше неуспешно">
+
+<!ENTITY AvSessionController.Call "Обратно обаждане">
+<!ENTITY AvSessionController.Retry "Набери отново">
+<!ENTITY AvSessionController.Accept "Отговори">
+<!ENTITY AvSessionController.Reject "Отхвърли">
+<!ENTITY AvSessionController.Switch "Превключи">
+<!ENTITY AvSessionController.Cancel "Отмени">
+<!ENTITY AvSessionController.Hangup "Затвори">
+
+<!ENTITY AvSessionController.Call_AccelKey "О">
+<!ENTITY AvSessionController.Accept_AccelKey "т">
+<!ENTITY AvSessionController.Reject_AccelKey "х">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "З">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + О">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + Т">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + Х">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + З">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s е на &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Посочете номера, на който искате да се обадите">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,164 @@
+<!-- ICQ6 Owner Details Contact Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/content/MUICoreLib/CountryCombo.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqODPanelContact" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+	<parts>
+		<box:vbox s:flex="1">
+			<box:vbox style="sContactBorder">
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>		
+			<box:vbox style="sOwContactBox">
+				<box:aolLabel id="HomeAddressLabel" value="&detailsDlg.HomeAddressLabel;" />			
+				<box:vbox style="sOwContactsRowFrame" >
+					<box:hbox style="sOwContactsRow">
+						<box:hbox style="sOwContactsCol1">
+							<box:aolLabel id="StreetAddressLabel" value="&detailsDlg.StreetAddressLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol2">							
+							<box:aolInput id="StreetAddressInput" style="sOwContactsInput1"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol3">
+							<box:aolLabel id="StateLabel" value="&detailsDlg.StateLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol4">
+							<box:aolInput id="StateInput" style="sOwContactsInput2" />							
+						</box:hbox>
+					</box:hbox>
+					<box:hbox style="sOwContactsRow">				
+						<box:hbox style="sOwContactsCol1">							
+							<box:aolLabel id="CityLabel" value="&detailsDlg.CityLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol2">
+							<box:aolInput id="CityInput" style="sOwContactsInput1" maxlength="30"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol3">							
+							<box:aolLabel id="CountryLabel" value="&detailsDlg.CountryLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol4">														
+							<box:icqCountryCombo id="CountryCombo" style="sOwContactsSelect2" listHeight="200" maxWidthLabel="90"/>
+						</box:hbox>
+					</box:hbox>
+				</box:vbox>
+
+				<box:vbox style="sContactsSeperatorBox">
+					<box:icqSeparator col_left="false" col_right="false" />
+				</box:vbox>			
+				
+				<box:aolLabel id="IamOriginallyFromLabel" value="&detailsDlg.IamOriginallyFromLabel;"/>
+				
+				<box:vbox style="sOwContactsRowFrame" >
+					<box:hbox style="sOwContactsRow">
+						<box:hbox style="sOwContactsCol1">
+							<box:aolLabel id="StateLabel" value="&detailsDlg.StateLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>							
+						</box:hbox>
+						<box:hbox style="sOwContactsCol2">
+							<box:aolInput id="OrStateInput" style="sOwContactsInput1" />
+						</box:hbox>
+					</box:hbox>
+					<box:hbox style="sOwContactsRow">				
+						<box:hbox style="sOwContactsCol1">							
+							<box:aolLabel id="CityLabel" value="&detailsDlg.CityLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol2">
+							<box:aolInput id="OrCityInput" style="sOwContactsInput1" maxlength="30"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol3">							
+							<box:aolLabel id="CountryLabel" value="&detailsDlg.CountryLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol4">														
+							<box:icqCountryCombo id="OrCountryCombo" style="sOwContactsSelect2" listHeight="200" maxWidthLabel="90" />	
+						</box:hbox>
+					</box:hbox>
+				</box:vbox>
+				
+				<box:vbox style="sContactsSeperatorBox">
+					<box:icqSeparator col_left="false" col_right="false" />
+				</box:vbox>			
+				
+				<box:aolLabel id="WorkDetails" value="&detailsDlg.WorkHealine;"/>
+				
+				<box:vbox style="sOwContactsRowFrame" >
+					<box:hbox style="sOwContactsRow">
+						<box:hbox style="sOwContactsCol1">
+							<box:aolLabel id="CompanyLabel" value="&detailsDlg.CompanyLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox>
+							<box:aolInput id="CompanyInput" style="sOwContactsInput3"/>
+						</box:hbox>
+					</box:hbox>
+					<box:hbox style="sOwContactsRow">				
+						<box:hbox style="sOwContactsCol1">							
+							<box:aolLabel id="OcupationLabel" value="&detailsDlg.OcupationLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>							
+						</box:hbox>
+						<box:hbox style="sOwContactsCol2">
+							<box:icqConfigDataCombo id="OcupationCombo" dataFile="Industry" keyField="Code" valueField="Description" style="sOwContactsInput1" listHeight="150" maxWidthLabel="80"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol3">							
+							<box:aolLabel id="PositionLabel" value="&detailsDlg.PositionLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>							
+						</box:hbox>
+						<box:hbox style="sOwContactsCol4">														
+							<box:aolInput id="PositionInput" style="sOwContactsInput2"/>
+						</box:hbox>
+					</box:hbox>
+					<box:hbox style="sOwContactsRow">				
+						<box:hbox style="sOwContactsCol1">							
+							<box:aolLabel id="WebSiteLabel" value="&detailsDlg.WebSiteLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox>
+							<box:aolInput id="WebSiteInput" style="sOwContactsInput3"/>							
+						</box:hbox>
+					</box:hbox>
+					<box:hbox style="sOwContactsRow">
+						<box:hbox style="sOwContactsCol1">
+							<box:aolLabel id="StreetAddressLabel" value="&detailsDlg.StreetAddressLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol2">							
+							<box:aolInput id="WStreetAddressInput" style="sOwContactsInput1"/>													
+						</box:hbox>
+						<box:hbox style="sOwContactsCol3">
+							<box:aolLabel id="StateLabel" value="&detailsDlg.StateLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>							
+						</box:hbox>
+						<box:hbox style="sOwContactsCol4">
+							<box:aolInput id="WStateInput" style="sOwContactsInput2" />
+						</box:hbox>
+					</box:hbox>
+					<box:hbox style="sOwContactsRow">				
+						<box:hbox style="sOwContactsCol1">							
+							<box:aolLabel id="CityLabel" value="&detailsDlg.CityLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol2">
+							<box:aolInput id="WCityInput" style="sOwContactsInput1" maxlength="30"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol3">							
+							<box:aolLabel id="CountryLabel" value="&detailsDlg.CountryLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+						</box:hbox>
+						<box:hbox style="sOwContactsCol4">														
+							<box:icqCountryCombo id="WCountryCombo" style="sOwContactsSelect2" listHeight="200" maxWidthLabel="90"/>
+						</box:hbox>
+					</box:hbox>											
+				</box:vbox>								
+			</box:vbox>			
+			<box:vbox style="sContactBorder" >
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>	
+		</box:vbox>					
+	</parts>      
+    </gadget>
+
+</library>

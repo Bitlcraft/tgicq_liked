@@ -1,0 +1,31 @@
+<!ENTITY SMS.StatusFailed "שליחת ה-SMS נכשלה">
+<!ENTITY SMS.StatusSending "שולח...">
+<!ENTITY SMS.SentByText "ה-SMS נשלח על ידי ">
+<!ENTITY SMS.ActionResend "שלח שוב">
+
+<!ENTITY SMS.BalanceText "נותרו לך עוד &#37;d הודעות SMS">
+<!ENTITY SMS.URLDefineNumber "הזן מספר נייד עבור &#37;s">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "הזן מספר נייד">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "עוד מידע">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "קנה עוד">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "לחץ כאן">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "לחץ כאן כדי להפעיל את חשבונך">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "לחץ כאן כדי לקנות הודעות SMS">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "הצטרף עכשיו">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "לחץ כאן כדי להזין את פרטי החשבון">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "לחץ כאן">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "לחץ כאן">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

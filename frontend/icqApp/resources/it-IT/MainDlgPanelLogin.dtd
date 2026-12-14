@@ -1,0 +1,62 @@
+﻿<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Account:">
+<!ENTITY loginDlg.passwordLabel "Password:">
+
+<!ENTITY loginDlg.savePassword "Salva la mia password">
+<!ENTITY loginDlg.savePassword_toolTip "Ricorda la mia password al prossimo avvio di ICQ">
+<!ENTITY loginDlg.savePassword_accessKey "p">
+<!ENTITY loginDlg.autoLogin "Accesso automatico">
+<!ENTITY loginDlg.autoLogin_toolTip "Accedi automaticamente al prossimo avvio di ICQ">
+<!ENTITY loginDlg.autoLogin_accessKey "A">
+<!ENTITY loginDlg.guest "Non mi ricordare">
+<!ENTITY loginDlg.guest_toolTip "Non ricordare i miei dettagli ne la mia cronologia">
+<!ENTITY loginDlg.guest_accessKey "N">
+<!ENTITY loginDlg.startICQ "Apri all'avvio">
+<!ENTITY loginDlg.startICQ_toolTip "Apri ICQ all'avvio di Windows">
+<!ENTITY loginDlg.startICQ_accessKey "Q">
+<!ENTITY loginDlg.connectAs "Accedi">
+<!ENTITY loginDlg.connectAs_toolTip "Accedi ad ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "d">
+<!ENTITY loginDlg.cancel "Annulla">
+<!ENTITY loginDlg.cancel_toolTip "Annulla">
+<!ENTITY loginDlg.cancel_accessKey "u">
+
+<!ENTITY loginDlg.newAccount "Apri un nuovo account">
+<!ENTITY loginDlg.newAccount_toolTip "Se non possiedi un account ICQ, clicca qui per registrarti.">
+<!ENTITY loginDlg.removeAccount_toolTip "Rimuovi account">
+<!ENTITY loginDlg.retrievePassword "Ho dimenticato la password">
+<!ENTITY loginDlg.retrievePassword_toolTip "Clicca qui se hai dimenticato i dettagli del tuo account o la password.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s è stato rimosso dal computer">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Seleziona un account ICQ">
+<!ENTITY loginDlg.password_toolTip "Digita la tua password ICQ">
+<!ENTITY loginDlg.loginStatus_toolTip "Seleziona uno stato">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "disponibile una nuova versione. Devi installarla per accedere ad ICQ. Desideri installarla ora?">
+<!ENTITY LoginDlgError.EmptyPassword		"Digita una password.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Seleziona o digita un account.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Seleziona o immetti un account.">
+<!ENTITY LoginDlgError.InvalidPassword		"Account o password non validi.">
+<!ENTITY LoginDlgError.SignInFailed			"Qualcosa è andato storto. Prova ad accedere nuovamente.">
+
+<!ENTITY ConnectionStatus.Connecting		"Connessione in corso...">
+<!ENTITY ConnectionStatus.Challenging		"Connessione in corso...">
+<!ENTITY ConnectionStatus.Discovering		"Connessione in corso...">
+<!ENTITY ConnectionStatus.Validating		"Convalida in corso...">
+<!ENTITY ConnectionStatus.Transferring		"Avvio in corso...">
+<!ENTITY ConnectionStatus.Negotiating		"Avvio in corso...">
+<!ENTITY ConnectionStatus.Starting			"Avvio in corso...">
+<!ENTITY ConnectionStatus.Online			"Caricamento contatti in corso...">
+<!ENTITY ConnectionStatus.Disconnected		"Disconnesso">
+<!ENTITY ConnectionStatus.Standby			"Standby">
+<!ENTITY ConnectionStatus.Waiting			"In attesa...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Riconnessione tra &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Riconnessione tra &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Aggiornamento dati &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

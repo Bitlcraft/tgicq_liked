@@ -1,0 +1,28 @@
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		ConfigFile-bound image gadget
+		
+		attributes:
+			dataFile		: name of config file associated with combo (NOT full path)
+							  e.g "countries"
+							  
+			keyField		: name of config record field with item key ("Code" assumed)
+			valueField		: name of config record field with image alias value ("ImageAlias" assumed)
+			selectedKey		: key of currently displayed item (read/write)
+						 
+	****************************************************************************  -->
+    <gadget id="icqConfigDataImage" type="image" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" focusMode="ignore" keyField="Code" valueField="ImageAlias"/>
+		<behavior>
+            <reaction event="attributeSet" attributeName="selectedKey" action="gadget:OnSelectedKeyChanged();" />
+		</behavior>
+	</gadget>
+		
+</library>
+

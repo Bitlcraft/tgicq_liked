@@ -1,0 +1,49 @@
+
+<!ENTITY AvSessionController.VoiceCall "Röstsamtal">
+<!ENTITY AvSessionController.VideoCall "Videosamtal">
+<!ENTITY AvSessionController.PhoneCall "Telefonsamtal">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "Du har redan ett samtal med &#37;s. Vill du ringa ett nytt samtal?">
+<!ENTITY AvSessionController.EndCallWarning "Du har redan ett samtal med &#37;s. Vill du avsluta detta samtal?">
+<!ENTITY AvSessionController.FatalError "Samtalet misslyckades. Vill du försöka igen?">
+
+<!ENTITY AvSessionController.CallInitiated "Ringer &#37;s...">
+<!ENTITY AvSessionController.CallReceived "&#37;s ringer...">
+<!ENTITY AvSessionController.CallWaiting "Samtal från &#37;s väntar...">
+<!ENTITY AvSessionController.CallConnecting "Kopplar upp samtal med &#37;s...">
+<!ENTITY AvSessionController.CallConnected "Du talar med &#37;s">
+<!ENTITY AvSessionController.CallDisconnected "Ditt samtal med &#37;s avslutades &#37;s">
+<!ENTITY AvSessionController.CallRejected "&#37;s avvisade ditt samtal">
+<!ENTITY AvSessionController.CallDeclined "Du avvisade ett samtal från &#37;s">
+<!ENTITY AvSessionController.CallCanceled "Du avbröt ett samtal med &#37;s">
+<!ENTITY AvSessionController.CallTimeout "Inget svar på ditt samtal till &#37;s">
+<!ENTITY AvSessionController.CallBusy "&#37;s är upptagen och kan inte svara på ditt samtal">
+<!ENTITY AvSessionController.CallMissed "Du missade ett samtal från &#37;s">
+<!ENTITY AvSessionController.CallFailed "Ditt samtal med &#37;s misslyckades">
+
+<!ENTITY AvSessionController.Call "Ring tillbaka">
+<!ENTITY AvSessionController.Retry "Ring upp igen">
+<!ENTITY AvSessionController.Accept "Svara">
+<!ENTITY AvSessionController.Reject "Avvisa">
+<!ENTITY AvSessionController.Switch "Växla">
+<!ENTITY AvSessionController.Cancel "Avbryt">
+<!ENTITY AvSessionController.Hangup "Lägg på">
+
+<!ENTITY AvSessionController.Call_AccelKey "t">
+<!ENTITY AvSessionController.Accept_AccelKey "S">
+<!ENTITY AvSessionController.Reject_AccelKey "A">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "L">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + T">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + S">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + A">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + L">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s på &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Ange det nummer du vill ringa upp">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,104 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Zobraziť/Skryť">
+  <!ENTITY popup.ShowOrHide_accessKey "Z">
+
+<!ENTITY contacts.showHide.ShowGroups "Skupiny">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "S">
+<!ENTITY contacts.showHide.ShowOffline "Kontakty offline">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "f">
+
+<!ENTITY contacts.showHide.ShowContactLine "Rýchly prístup">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "R">
+<!ENTITY contacts.showHide.ShowContactDevil "Ikony">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "k">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Usporiadať podľa">
+    <!ENTITY popup.SortContacts_accessKey   "U">
+
+<!ENTITY contacts.sortContacts.ByName   "Meno">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "n">
+<!ENTITY contacts.sortContacts.ByStatus   "Stav">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "S">
+<!ENTITY contacts.sortContacts.ByPopularity   "Obľúbenosť">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "O">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Nedávny kontakt">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Nedávny kontakt">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Zoznamy ochrany súkromia">
+  <!ENTITY popup.PrivacyLists_accessKey   "s">
+<!ENTITY contacts.privacyLists.AddToVisible				"Pridať do zoznamu kontaktov, pre ktoré som viditeľný(á)">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"v">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Odstrániť zo zoznamu kontaktov, pre ktoré som viditeľný(á)">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"k">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Pridať do zoznamu kontaktov, pre ktoré som neviditeľný(á)">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"i">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Odstrániť zo zoznamu kontaktov, pre ktoré som neviditeľný(á)">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"s">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Pridať do zoznamu blokovaných kontaktov">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"b">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Odstrániť zo zoznamu blokovaných kontaktov">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"y">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Pridať do zoznamu kontaktov">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Pridať do zoznamu blokovaných kontaktov">
+<!ENTITY contacts.notInList.ReportAsSpam				"Nahlásiť ako nevyžiadanú správu">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Zmeniť môj stav">
+  <!ENTITY status.ChangeStatus_accessKey   "Z">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Spustiť...">
+  <!ENTITY popup.CommTools_accessKey  "S">
+<!ENTITY user.commTools.IM "Správa">
+  <!ENTITY user.commTools.IM_accessKey "p">
+<!ENTITY user.commTools.SMS "Správa SMS">
+  <!ENTITY user.commTools.SMS_accessKey "M">
+<!ENTITY user.commTools.VoiceCall "Hlasové volanie">
+  <!ENTITY user.commTools.VoiceCall_accessKey "H">
+<!ENTITY user.commTools.VideoCall "Audiovizuálne volanie">
+  <!ENTITY user.commTools.VideoCall_accessKey "A">
+<!ENTITY user.commTools.PhoneCall "Telefonický hovor">
+  <!ENTITY user.commTools.PhoneCall_accessKey "T">
+<!ENTITY user.commTools.FileTransfter "Prenos súboru">
+  <!ENTITY user.commTools.FileTransfter_accessKey "r">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Odstrániť">
+  <!ENTITY user.contact.Delete_accessKey "O">
+<!ENTITY user.contact.Rename "Premenovať">
+  <!ENTITY user.contact.Rename_accessKey "P">
+<!ENTITY user.contact.MoveToGroup "Presunúť">
+  <!ENTITY user.contact.MoveToGroup_accessKey "r">
+<!ENTITY user.contact.RequestAuthorization "Získať stav">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "Z">
+<!ENTITY user.contact.AddNotInListUser "Pridať do zoznamu kontaktov">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "d">
+<!ENTITY user.contact.ReportAsSpam "Nahlásiť ako nevyžiadanú správu">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "n">
+
+<!ENTITY user.receivePendingEvent "Otvoriť správy">
+<!ENTITY user.ignorePendingEvent "Zahodiť správy">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Skupiny">
+  <!ENTITY popup.Groups_accessKey "y">
+ <!ENTITY groups.NewGroup "Vytvoriť novú skupinu">
+  <!ENTITY groups.NewGroup_accessKey "n">
+<!ENTITY groups.CloseAll "Zbaliť všetky skupiny">
+  <!ENTITY groups.CloseAll_accessKey "k">
+<!ENTITY groups.OpenAll "Rozbaliť všetky skupiny">
+  <!ENTITY groups.OpenAll_accessKey "e">
+<!ENTITY groups.Rename "Premenovať">
+  <!ENTITY groups.Rename_accessKey "r">
+<!ENTITY groups.Delete "Odstrániť">
+  <!ENTITY groups.Delete_accessKey "t">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,17 @@
+﻿<!ENTITY  0 " " >
+<!ENTITY  1 "Tammikuu" >
+<!ENTITY  2 "Helmikuu" >
+<!ENTITY  3 "Maaliskuu" >
+<!ENTITY  4 "Huhtikuu" >
+<!ENTITY  5 "Toukokuu" >
+<!ENTITY  6 "Kesäkuu" >
+<!ENTITY  7 "Heinäkuu" >
+<!ENTITY  8 "Elokuu" >
+<!ENTITY  9 "Syyskuu" >
+<!ENTITY  10 "Lokakuu" >
+<!ENTITY  11 "Marraskuu" >
+<!ENTITY  12 "Joulukuu" >		
+	
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigMonths.dtd">
+%englishFallbackDTD;

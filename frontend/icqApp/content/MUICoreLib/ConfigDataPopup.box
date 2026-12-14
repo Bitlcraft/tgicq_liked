@@ -1,0 +1,57 @@
+
+<?import href="box://boxelyToolkit/content/listPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		ConfigFile-bound popup gadget
+		
+		attributes:
+			file			: name of config file associated with combo (NOT full path)
+							  e.g "countries"
+							  
+			keyField		: name of config record field with item key ("Code" assumed)
+			valueField		: name of config record field with item value ("Description" assumed)
+			imageField		: optional name of config record field with image alias (none assumed)
+			selectedKey		: key of currently selected item (read/write)
+			selectedIndex	: index of currently selected item (read/write)
+						 
+	****************************************************************************  -->
+    <gadget id="icqConfigDataPopup" language="nativeObject" code="MNObjFactory.createInstance" inherits="#comboPopup">
+		<attributes focusMode="ignore" blockEvents="false" keyField="Code" valueField="Description" s:overflow="scroll" s:maxWidth="auto"/>		
+		<parts>		
+		    <box:aolButton label="right click me" context="test" s:width="200"/>
+			<box:comboPopup id="test" s:width="200">
+
+			<box:box id="grid" view="datagrid" s:flex="1" s:overflow="scroll" s:maxHeight="200">
+				<box:columns header="false">
+					<box:aolColumn id="label" name="label" s:flex="1"/>
+				</box:columns>
+				<box:rows>
+					<box:binding collectionSource="_DataSource" method="oneWay" replication="recycle">
+						<box:template>
+							<box:aolListItem style="aolMenuItem">
+								<box:aolLabel value="{label}"/>
+							</box:aolListItem>
+						</box:template>
+					</box:binding>
+				</box:rows>
+			</box:box>
+			</box:comboPopup>
+		</parts>
+		<behavior>
+            <reaction event="initialized" action="gadget:OnPopping();" />
+            <reaction event="popping" action="gadget:OnPopping();" />
+            <reaction event="command" action="gadget:OnSelection();" />
+            <reaction event="attributeSet" attributeName="selectedIndex" action="gadget:OnSelectedIndexChanged();" />
+            <reaction event="attributeSet" attributeName="selectedKey" action="gadget:OnSelectedKeyChanged();" />
+		</behavior>
+	</gadget>
+		
+</library>
+

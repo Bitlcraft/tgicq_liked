@@ -1,0 +1,7 @@
+﻿<!ENTITY PromptDlg.SuppressNotification "Dit bericht niet meer tonen">
+<!ENTITY PromptDlg.SuppressQuestion "Mij dit niet meer vragen">
+<!ENTITY PromptDlg.SuppressWarning "Deze waarschuwing niet meer tonen">
+<!ENTITY PromptDlg.Suppress_accessKey "D">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

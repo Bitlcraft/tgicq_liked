@@ -1,0 +1,13 @@
+<gallery>
+	<galleryName>
+		<text language="en-us">KOLOBOK (animated)</text>
+	</galleryName>
+	
+	<emoticonSetList>
+		<emoticonSet id="hex:304b6f6c6f626f6b53657435"/>
+		<emoticonSet id="hex:304b6f6c6f626f6b53657436"/>
+		<emoticonSet id="hex:304b6f6c6f626f6b53657433"/>
+		<emoticonSet id="hex:304b6f6c6f626f6b53657434"/>
+	</emoticonSetList>
+	<previewIcon path="previewIcon.png"/>
+</gallery>

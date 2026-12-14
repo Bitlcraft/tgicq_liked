@@ -1,0 +1,96 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelPrivacy.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+    
+    <!-- The following two gadgets are used within the profile privacy area -->
+    <gadget id="PrivacyProfileDesc" type="box">
+		<attributes title="" />
+		<parts>
+			<box:vbox>
+				<box:aolLabel id="header" inherits="value=title" />
+				<box:content id="contentArea" />
+			</box:vbox>
+		</parts>
+    </gadget>
+    
+    <gadget id="PrivacyProfileDescItem" type="box">
+		<parts>
+			<box:hbox>
+				<box:image id="bullet" />
+				<box:aolLabel id="text" inherits="value=label" />
+			</box:hbox>
+		</parts>
+    </gadget>
+         
+    <!-- Privacy panel in owner preferences dialog -->
+    <gadget id="icqOPrefsPanelPrivacy" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes disableOwner="false" />
+		<parts>
+			<box:vbox s:flex="1">
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.privacy.headers.options;">
+						<box:aolCheckButton id="idBlockMessagesFromNonContacts" label="&ownerPrefsDlg.privacy.blockMessagesFromNonContacts;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey;" />
+						<box:aolCheckButton id="idBlockMessagesFromWebUsers" label="&ownerPrefsDlg.privacy.blockMessagesFromWebUsers;"  collapsed="true" disabled="true" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey;" />
+						<box:aolCheckButton id="idBlockCallsFromNonContacts" label="&ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey;" />
+						<box:aolCheckButton id="idDiscloseIdleTime" label="&ownerPrefsDlg.privacy.allowKnowingMyInactiveTime;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey;" />
+						<box:aolCheckButton id="idDiscloseLeavingSession" label="&ownerPrefsDlg.privacy.discloseLeavingSession;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.discloseLeavingSession_accessKey;" />
+						<box:aolCheckButton id="idShareStatus" label="&ownerPrefsDlg.privacy.shareMyStatusWithOthers;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey;" />
+					</box:icqPrefsGroupBox>
+					<!--	<box:hbox s:height="10"/>-->
+					<box:icqSeparator style="prefIcqSeparator" />
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.privacy.headers.profile;">
+						<box:hbox style="contProfilePrivacyLevel" >
+							<box:hbox style="leftImgSlider" />
+								<box:hbox style="CenterImgSlider">
+									<box:aolSlider id="idProfilePrivacyLevel" min="0" max="2" scale="1" axis="y" style="profilePrivacyLevelStyle"/>
+								</box:hbox>
+							<box:hbox style="rightImgSlider"/>
+							<box:deck id="idProfilePrivacyDesc" collapsed="false">						
+								<box:PrivacyProfileDesc title="&ownerPrefsDlg.privacy.profileName.high;">
+									<box:PrivacyProfileDescItem label="&ownerPrefsDlg.privacy.profileDesc.high;" />
+								</box:PrivacyProfileDesc>
+								<box:PrivacyProfileDesc title="&ownerPrefsDlg.privacy.profileName.medium;">
+									<box:PrivacyProfileDescItem label="&ownerPrefsDlg.privacy.profileDesc.medium1;" />
+									<box:PrivacyProfileDescItem label="&ownerPrefsDlg.privacy.profileDesc.medium2;" />
+								</box:PrivacyProfileDesc>	
+								<box:PrivacyProfileDesc title="&ownerPrefsDlg.privacy.profileName.low;">
+									<box:PrivacyProfileDescItem label="&ownerPrefsDlg.privacy.profileDesc.low;" />
+								</box:PrivacyProfileDesc>
+							</box:deck>
+						</box:hbox>
+					</box:icqPrefsGroupBox>
+					<box:icqSeparator style="prefIcqSeparator" />
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.privacy.headers.spamControl;">
+						<box:aolCheckButton id="idAskOnReceiveMessageFromNonContact" label="&ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey;"/>
+						<box:aolCheckButton id="idEnableAntiSpamFilter" label="&ownerPrefsDlg.privacy.enableAntiSpam;" style="sGlbaolCheckButtonPref-6" accessKey="&ownerPrefsDlg.privacy.enableAntiSpam_accessKey;"/>
+					</box:icqPrefsGroupBox>
+					
+					<box:icqSeparator style="prefIcqSeparator" />
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.privacy.headers.password;">
+						<box:aolTextButton id="idChangePassword" label="&ownerPrefsDlg.privacy.changePassword;" style="changePassword" toolTip="&ownerPrefsDlg.privacy.changePassword_toolTip;" accessKey="&ownerPrefsDlg.privacy.changePassword_accessKey;" />
+					</box:icqPrefsGroupBox>
+					
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" />
+					<box:hbox s:flex="1"/>					
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>							
+			</box:vbox>		
+		</parts>      
+    </gadget>
+
+</library>

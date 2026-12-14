@@ -1,0 +1,121 @@
+<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Telefon: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Indtast en gyldig fødselsdato.">
+<!ENTITY DetailsDialog.WWWInputError "Indtast en gyldig internetadresse.">
+<!ENTITY DetailsDialog.NoteInputError "Din notits om kontakten er for lang.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Dette telefonnummer findes allerede.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Dette telefonnummer findes allerede.">
+<!ENTITY DetailsDialog.DialogIsDirty "Ønsker du at gemme ændringerne?">
+<!ENTITY DetailsDialog.InvalidNickName "Du skal indtaste et kælenavn.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Tip! Du har forskellige private niveauer, så du kun deler detaljer (e-mail, telefonnumre m.v.) med nogle af dine kontakter. Klik på Hovedside &gt; Indstillinger &gt; Privat for at skifte dit private niveau.&lt;BR&gt;Bemærk, at medmindre du laver forskellige indstillinger, så vil de detaljer, du angiver, blive offentliggjort i ICQ-biblioteket og kan ses af andre. Brugere kan søge efter dig vha. disse oplysninger.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Er du sikker på, at du ønsker at slette dine personlige data fra ICQ?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Generelt">
+<!ENTITY DetailsDialog.ContactPanel "Kontakter">
+<!ENTITY DetailsDialog.PersonalPanel "Personlig">
+<!ENTITY DetailsDialog.UgcPanel "Mit show">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Min profil #&#37;s">
+<!ENTITY detailsDlg.UserDetails "&#37;s's profil #&#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "&#37;s's profil">
+<!ENTITY detailsDlg.changeOwnerDevil "Ændr My Devil">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Generelle oplysninger">
+<!ENTITY DetailsDlg.EmailLabel "E-mail:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Ny e-mail:">
+<!ENTITY DetailsDlg.UpdateEmail "Rediger">
+<!ENTITY DetailsDlg.AddEmail "Tilføj">
+<!ENTITY DetailsDlg.EmptyEmail "Ingen data">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Ændr eller skift din e-mail-adresse (Alt+E)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "e">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "Genfremsend e-mail">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Klik her for at genfremsende en godkendelses-e-mail til denne adresse (Alt+K)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "K">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Sender...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "Der er afsendt en bekræftelses-e-mail til &#37;s. Følg instrukserne i e-mailen for at godkende din adresse.">
+
+<!ENTITY detailsDlg.NameLabel "Efternavn: ">
+<!ENTITY detailsDlg.FirstNameLabel "Fornavn:">
+<!ENTITY detailsDlg.LastNameLabel "Efternavn:">
+<!ENTITY detailsDlg.NickNameLabel "Kælenavn:">
+<!ENTITY detailsDlg.ScreenNameLabel "ICQ#:">
+<!ENTITY detailsDlg.DisplayNameLabel "Displaynavn:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Telefon: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Mere">
+<!ENTITY detailsDlg.AddPhoneEntry "Tilføj et telefonnummer">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Fjern telefonnummer">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "F">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Tilføj et telefonnummer (Alt+T)">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "T">
+
+<!ENTITY detailsDlg.GenderLabel "Køn:">
+<!ENTITY detailsDlg.BirhdayLabel "Fødselsdag:">
+<!ENTITY detailsDlg.DayLabel "Dag">
+<!ENTITY detailsDlg.MonthLabel "Måned">
+<!ENTITY detailsDlg.YearLabel "År">
+<!ENTITY detailsDlg.AgeLabel "Alder: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "år gammel)">
+
+<!ENTITY detailsDlg.AboutMeLabel "Om: ">
+<!ENTITY detailsDlg.NoteLabel "Notat om kontakt:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Hjem-adresse:">
+<!ENTITY detailsDlg.StreetAddressLabel "Gade:">
+<!ENTITY detailsDlg.CityLabel "By:">
+<!ENTITY detailsDlg.StateLabel "Stat:">
+<!ENTITY detailsDlg.CountryLabel "Land:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Jeg kommer fra:">
+
+<!ENTITY detailsDlg.WorkHealine "Arbejde:">
+<!ENTITY detailsDlg.CompanyLabel "Virksomhed:">
+<!ENTITY detailsDlg.OcupationLabel "Beskæftigelse:">
+<!ENTITY detailsDlg.PositionLabel "Stilling:">
+<!ENTITY detailsDlg.WebSiteLabel "Websted:">
+
+<!ENTITY detailsDlg.IcqPage "Min side:">
+<!ENTITY detailsDlg.MyIcqPage "Min side på ICQ-webstedet (Alt+P)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "p">
+<!ENTITY detailsDlg.MoreWebContent "Mere web-indhold >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Se Mere web-indhold ">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Taler følgende sprog: ">
+<!ENTITY detailsDlg.InterestsLabel "Interesser: ">
+<!ENTITY detailsDlg.HomePageLabel "Hjemmeside: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Privat">
+<!ENTITY detailsDlg.Work "Arbejde">
+<!ENTITY detailsDlg.Mobile "Mobil">
+<!ENTITY detailsDlg.Other "Andet">
+<!ENTITY detailsDlg.Default "Standard">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Annuller">
+<!ENTITY detailsDlg.cancel_toolTip "Annuller">
+<!ENTITY detailsDlg.cancel_accessKey "A">
+
+<!ENTITY detailsDlg.Delete "Slet mine oplysninger">
+<!ENTITY detailsDlg.Delete_toolTip "Slet mine oplysninger">
+<!ENTITY detailsDlg.Delete_accessKey "S">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

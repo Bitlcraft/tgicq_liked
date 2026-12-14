@@ -1,0 +1,9 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Durch Schließen dieses Fensters wird der aktuelle Anruf beendet. Möchtest Du wirklich fortfahren?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Gruppe (ALT + G)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "G">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

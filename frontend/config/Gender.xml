@@ -1,0 +1,11 @@
+<r>
+	<fs>	
+		<f name="Code"	type="int" alias="c" index="true" />
+		<f name="Description" type="string" alias="d" localize="true" sortIndex="true"/>
+	</fs>
+	<is>
+		<i c="2"		d="Male"/>
+		<i c="1"		d="Female"/>		
+		<i c="0"		d="None"/>				
+	</is>
+</r>

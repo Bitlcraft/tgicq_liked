@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ICQ6 User Details dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICore/DetailsDlgGadgets.box"?>
+<?import href="box://icqApp/content/MUICore/UDPanelGeneral.box"?>
+<?import href="box://icqApp/content/MUICore/UDPanelContact.box"?>
+<?import href="box://icqApp/content/MUICore/UDPanelPersonal.box"?>
+<?import href="box://icqApp/content/MUICore/OUDPanelUgc.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" translucent="false" chromeless="true"
+	titleWidthPct="80%" maximizable="false"  minimizable="true" resizable="false"
+	name="dialog" hideTitleSeparator="true"
+	title="&detailsDlg.UserDetails;" style="sOwnerUserDetails" icon="#image.UserDetails.Main.Icon"
+	hasUgcTab="false" >
+
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+
+	<vbox s:flex="1">
+		<hbox s:flex="1">	
+			<vbox style="sMainArea">
+				<vbox style="sUserDevilBox">
+					<icqDevil id="UserDevil" style="sUserDevil"/>
+					<hbox style="sDisplayNameBox">
+						<hbox s:width="16" s:height="16" style="userStatus">
+							<icqUserStatus id="userStatus" hideName="false" style="sDisplayName"/>
+						</hbox>		
+				 		<!--<aolLabel id="DisplayNameW" value="" style="sDisplayName" />-->
+					</hbox>						
+				</vbox>
+				<hbox style="sTabsBox">
+					<icqTabs id="idDetailsTab" panels="iddeckPanels" axis="y" style="sTabsBoxBackground"/>
+				</hbox>
+				<hbox style="sTabsBottom"/>
+			</vbox>
+			<vbox s:flex="1">   
+				<aolTabPanels id="iddeckPanels" style="sDeckPanels">
+					<icqUDPanelGeneral id="idpanelGeneral" hasUgcLink="false">
+						<binding elementSource="_root" path="hasUgcTab" targetProperty="hasUgcLink" method="oneWay"/>
+					</icqUDPanelGeneral>	
+					<icqUDPanelContact id="idpanelContact"/>	
+					<icqUDPanelPersonal id="idpanelPersonal"/>	
+					<icqOUDPanelUgc id="idpanelUgc" collapsed="true">
+						<binding elementSource="_root" path="hasUgcTab" targetProperty="collapsed" method="oneWay" sourceTransformer="toolkit:not"/>
+					</icqOUDPanelUgc>
+				</aolTabPanels>
+			</vbox>
+		</hbox>
+	
+		<!-- Buttons -->
+		<hbox s:valign="end" s:halign="end" style="icqGroupBoxEx">
+			<icqPushButton id="OKButton" label="&detailsDlg.OK;" tooltip="&detailsDlg.OK_toolTip;" accessKey="&detailsDlg.OK_accessKey;" s:minWidth="50" s:hAlign="right" s:fontBold="false" name="OK"/>
+			<spacer s:width="10"/>		
+			<icqPushButton id="CancelButton" label="&detailsDlg.cancel;" tooltip="&detailsDlg.cancel_toolTip;" accessKey="&detailsDlg.cancel_accessKey;" name="cancel" s:minWidth="50"/>		
+		</hbox>
+		<hbox style="sBgFlowerBox">
+			<hbox  style="sBgFlower"/>
+		</hbox>				
+	</vbox>	
+</icqWindow>

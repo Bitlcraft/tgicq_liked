@@ -1,0 +1,304 @@
+﻿<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Suvandid">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"minutit">
+<!ENTITY ownerPrefsDlg.setPerContact						"Kontakti seaded">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"Teie kontakti eriseaded lähtestatakse.	 Kas olete kindel, et soovite jätkata?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"Muutuste rakendamiseks tuleb ICQ uuesti käivitada. Kas soovite praegu ICQ taaskäivitada?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"Muutuste rakendamiseks tuleb ICQ uuesti käivitada. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"Te peate sisestama numbri.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"Number &#37;d ei ole õige.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Üldine">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"Ava ICQ arvuti käivitamisel">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"A">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Kuva ekraanil 'Tervituspilt', kui ICQ käivitub">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"K">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"Näita ICQ-d alati pealmisena">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"N">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Kontaktide nimekiri">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"o">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Näita minu kontaktide mini-profiili">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"i">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Salvesta minu veebi otsinguajalugu">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"S">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"Kui ma topeltklõpsan oma kontaktide nimekirja">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"u">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Ava sõnum">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"v">
+<!ENTITY ownerPrefsDlg.general.startACall					"Alusta kõnet">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"l">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Oleku suvandid">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"d">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"Näita mind &quot;Eemal&quot;, kui olen olnud passiivne ... ">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"t">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"Näita mind &quot;Mind pole&quot;, kui olen olnud passiivne ... ">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"m">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"Näita mind &quot;Hõivatud&quot;, kui kasutan täisekraani rakendust">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"H">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Blokeeri teavitused ja keeldu automaatselt kutsetest, kui olen &quot;Hõivatud&quot;">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"j">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Edasta sõnumid mobiiltelefonile, kui olen olekus &quot;Mind pole&quot; või kui olen offlainis.">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "f">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Muuda number">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Aktiveeri Boss`i režiim">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"B">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Kestad">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Vali kest:">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"Veel kesti">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"Veel kesti (Alt+S)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"s">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Keeled">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"l">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Vali keel:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"Veel keeli">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"Veel keeli (Alt+V)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"V">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Helid">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"H">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Valida helirežiim:">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Vali helid:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"Veel helisid">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"Veel helisid (Alt+D)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"d">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Standartne kest">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"t">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Teavitused">
+<!ENTITY ownerPrefsDlg.notifications.show					"Näita teavitusi, kui:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"Kui sõnumiaken ei ole avatud">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"Sõnumiaken on avatud, kuid mitte pealmisena">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"o">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"Sõnum võetakse vastu">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"m">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"Saan sõnumi kasutajatelt, kes ei ole minu nimekirjas">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"n">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"Keegi helistab mulle">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"K">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"Keegi lisab mind">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"d">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"Failid võetakse vastu">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"F">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"Ma olen kutsutud Xtraz-le">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"Mulle on saadetud infohoiatused">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"u">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Näita teavitusi, kui kontakt:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"Logib sisse">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"L">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"Logib välja">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"g">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Lugemata kokkuvõte">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Näita lugemata kokkuvõtet:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Kontaktide nimekirja viited">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Näita indikaatorit, kui ma saan kontakti värskendused">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"Kui ma login ICQ-sse sisse">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"s">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"Kui naasen olekust &quot;Eemal&quot;, &quot;Mind pole&quot;, &quot;Hõivatud&quot;">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"e">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Tuleta mulle meelde iga">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"T">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Sõnumi kuvamine">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Näita emotikone">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"N">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Näita kohandatud emotikone">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"k">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"Mängi tZers`it automaatselt">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Tühista kontakti sõnumiseaded">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"h">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Kuva iga sõnumi kellaaega">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"u">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Grupeeri sõnumid, mis olid saadetud või vastu võetud samaaegselt">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"G">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Üldine">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Näita vestlusi:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"Samas aknas">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"a">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"Eraldi akendes">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"E">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Failid ">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Aktsepteeri automaatselt minu kontaktide failid">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"s">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Jätka failiedastamist peale seda, kui ma vestluse sulgen">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"J">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Salvesta failid: ">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Salvesta failid kontakti erikausta">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"o">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Kohandatud kaust">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "d">
+<!ENTITY ownerPrefsDlg.message.browse						"Sirvi">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Sirvi (Alt+V)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"v">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"Ajalugu">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Ajaloo haldamine">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Salvesta ajalugu">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "S">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"Kontaktid, mis ei ole minu nimekirjas">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"K">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Salvesta ajalugu:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Tekstsõnumid (IM, SMS &amp; tZers) ">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"T">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Kõned">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"n">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Lisakutsed">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"L">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Failid ">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"F">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Infoteavitused">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"I">
+<!ENTITY ownerPrefsDlg.history.other						"Muu">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"M">
+<!ENTITY ownerPrefsDlg.history.chat							"Vestlus">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"V">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Hoia ajalugu salvestatuna mälus:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 nädal">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 kuu">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 kuud">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 kuud">
+<!ENTITY ownerPrefsDlg.history.Forever						"Alatiseks">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Soorita ajaloohaldus kohe!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Soorita ajaloohaldus kohe! (Alt+J)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"j">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Tuleta mulle meelde, et sooritaksin halduse">
+<!ENTITY ownerPrefsDlg.history.every						"Iga ">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"g">
+<!ENTITY ownerPrefsDlg.history.months						"kuud">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Privaatsuse suvandid">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Aktsepteeri sõnumid ainult kontaktidelt">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"A">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Ära aktsepteeri sõnumeid veebikasutajatelt">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"r">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Aktsepteeri ainult kontaktide kõned">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"k">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Luba teistel näha, kui kaua ma olen passiivne olnud">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"L">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Teavita teisi, kui ma lahkun vestlusest">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"T">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Näita minu olekut ICQ-le ja veebikasutajatele">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"N">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Minu privaatsuse profiil">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Madal">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- Näita minu detaile kõigele">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Keskmine">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- Näita minu telefoni ja e-posti minu kontaktidele">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- Näita minu ülejäänud detaile kõikidele">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Kõrge">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Näita minu detaile ainult minu kontaktidele">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Spämmi kontroll">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Küsi eelnevalt minu nõusolekut tundmatute inimeste sõnumite kuvamiseks">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"e">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"Võimalda ICQ Anti-Spam'i spämmisõnumide väljafiltreerimist">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"V">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Parool">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Muuda minu parool">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Muuda minu parool (Alt+P) ">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"p">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"SMS allkiri">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"PC-2-Phone (arvutist telefoni)">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Muuda allkirja:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Vaikeallkiri">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Vaikeallkiri (Alt+V)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"V">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Allkirja eelvaatlus:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Ühenduse seaded">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Automaatsed ühenduse seaded">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"A">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Manuaalsed seaded">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"M">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"ICQ Server:">
+<!ENTITY ownerPrefsDlg.connection.host						"Host:">
+<!ENTITY ownerPrefsDlg.connection.port						"Port:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Määra oma proksiserver:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Ei ükski">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Autentimine nõutav:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"u">
+<!ENTITY ownerPrefsDlg.connection.userName					"Kasutajanimi:">
+<!ENTITY ownerPrefsDlg.connection.password					"Parool: ">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Taasta vaikeseaded">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Taasta vaikeseaded (Alt+T)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"T">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Palun sisesta kehtiv serveri aadress.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Palun sisesta kehtiv pordinumber.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Privaatnimekirjad">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Minu kontaktid:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Blokeeri">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Nähtamatu">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Nähtav">
+<!ENTITY ownerPrefsDlg.lists.notInList				"Kontaktid, mis ei ole minu nimekirjas:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Lisa kontakt">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Klõpsake siia, et lisada privaatnimekirja kontakt, mis ei ole minu kontaktide nimekirjas (Alt+K)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"K">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"See kontakt on juba sinu kontaktide nimekirjas.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Sõnumite täiustatud suvandid">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Kuva veebilinke automaatselt hüperlinkidena">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"K">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Näita ainult viimast">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"N">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"vestluse sõnumid">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Sulge vestlus peale sõnumi saatmist">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"S">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Ava ja minimeeri vastuvõetud sõnumid ">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"A">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Saada sõnum, vajutades Enter'i nuppu">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"E">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Konverdi tekst automaatselt Zlango-sse">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"Aktiveeri Top Searches`i (parimate otsingute) teenus">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"T">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Paketid">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Desinstalli paketid">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"D">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Desinstalli paketid (Alt+D)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"Muutuste rakendamiseks tuleb ICQ taaskäivitada. Kas soovite ICQ taaskäivitada praegu? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Klaviatuur">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Võimalda klaviatuuri kiirklahvid">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"V">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Üldine">
+<!ENTITY OwnerPrefsDlg.Skin				"Seadista minu ICQ">
+<!ENTITY OwnerPrefsDlg.Notifications	"Teavitused">
+<!ENTITY OwnerPrefsDlg.Message			"Sõnumid &amp; Failid">
+<!ENTITY OwnerPrefsDlg.History			"Ajalugu">
+<!ENTITY OwnerPrefsDlg.Privacy			"Privaatsus">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS &amp; Telefon">
+<!ENTITY OwnerPrefsDlg.Connection		"Ühendus">
+<!ENTITY OwnerPrefsDlg.Lists			"Privaatnimekirjad">
+<!ENTITY OwnerPrefsDlg.Advanced			"Täiustatud">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Kohandamine">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Privaatsus &amp; Turvalisus">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Täiustatud">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,17 @@
+﻿<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Noua versiune este în curs de descărcare">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Sunteţi sigur că doriţi să opriţi descărcarea noii versiuni?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"În curs">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Pachetul &#37;s este deja instalat. Doriţi să reinstalaţi?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ rulează în prezent sub &#37;s LSP. Dacă alegeţi să continuaţi, ICQ va dezinstala &#37;s. Doriţi să continuaţi?">
+<!ENTITY InstallPackage.DownloadingUpdates	"În curs de descărcare a actualizărilor...">
+<!ENTITY InstallPackage.DownloadToolBar		"În curs de descărcare a barei de instrumente...">
+<!ENTITY InstallPackage.Completed			"Instalare finalizată">
+<!ENTITY InstallPackage.RestartNeededMessage "Pentru a aplica modificările, va trebui să reporniţi ICQ. Doriţi să ca ICQ să repornească acum? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Aplicaţia de instalare a pachetelor a detectat o eroare. Pachetul va fi şters.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

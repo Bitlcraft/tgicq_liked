@@ -1,0 +1,12 @@
+<!ENTITY KnockKnockController.Title "הודעה">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (שאינו ברשימה שלך) שלח לך הודעה.">
+<!ENTITY KnockKnockController.Accepted "ההודעה מאת &#37;s נקראה.">
+
+<!ENTITY KnockKnockController.Accept "קרא">
+<!ENTITY KnockKnockController.Reject "השלך">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

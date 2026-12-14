@@ -1,0 +1,121 @@
+<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Téléphone : ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Veuillez saisir une date de naissance valide.">
+<!ENTITY DetailsDialog.WWWInputError "Veuillez saisir une adresse Web valide.">
+<!ENTITY DetailsDialog.NoteInputError "Votre note sur le contact est trop longue.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Ce numéro de téléphone existe déjà.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Ce numéro de téléphone existe déjà.">
+<!ENTITY DetailsDialog.DialogIsDirty "Souhaitez-vous enregistrer les modifications ?">
+<!ENTITY DetailsDialog.InvalidNickName "Vous devez saisir un surnom.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Astuce ! Vous avez différents niveaux de confidentialité qui vous permettent de partager certains détails (courrier électronique, numéros de téléphone, etc.) uniquement avec vos contacts. Cliquez sur Principal > Options > Confidentialité pour modifier votre niveau de confidentialité.<BR>Remarque :&lt;BR&gt;sauf autrement configuré, les détails fournis seront publiés sur le répertoire d'ICQ et pourront être consultés par les autres utilisateurs. Les utilisateurs pourront vous rechercher à l'aide de ces détails.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Etes-vous certain de vouloir supprimer vos données personnelles d'ICQ ?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Général">
+<!ENTITY DetailsDialog.ContactPanel "Contact">
+<!ENTITY DetailsDialog.PersonalPanel "Personnel">
+<!ENTITY DetailsDialog.UgcPanel "Mon Show">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Mon n° de profil&#37;s">
+<!ENTITY detailsDlg.UserDetails "N° de profil de &#37;s &#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "Profil de &#37;s">
+<!ENTITY detailsDlg.changeOwnerDevil "Changer Mon diable">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Informations générales">
+<!ENTITY DetailsDlg.EmailLabel "Courrier électronique :">
+<!ENTITY DetailsDlg.PendingEmailLabel "Nouveau courrier électronique :">
+<!ENTITY DetailsDlg.UpdateEmail "Modifier">
+<!ENTITY DetailsDlg.AddEmail "Ajouter">
+<!ENTITY DetailsDlg.EmptyEmail "Aucune donnée">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Modifier ou changer votre adresse électronique (Alt+M)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "M">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "Renvoyer un courrier électronique">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Cliquez ici pour renvoyer un courrier électronique de vérification à cette adresse (Alt+V)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "C">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Envoi en cours...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "Un courrier électronique de vérification a été envoyé à &#37;s Suivez les instructions décrites dans le courrier électronique pour vérifier votre adresse.">
+
+<!ENTITY detailsDlg.NameLabel "Nom : ">
+<!ENTITY detailsDlg.FirstNameLabel "Prénom :">
+<!ENTITY detailsDlg.LastNameLabel "Nom :">
+<!ENTITY detailsDlg.NickNameLabel "Surnom :">
+<!ENTITY detailsDlg.ScreenNameLabel "N° ICQ :">
+<!ENTITY detailsDlg.DisplayNameLabel "Nom d'affichage :">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Téléphone : ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Plus">
+<!ENTITY detailsDlg.AddPhoneEntry "Ajouter un numéro de téléphone">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Supprimer un numéro de téléphone">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "S">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Ajouter un numéro de téléphone (Alt+A)">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "A">
+
+<!ENTITY detailsDlg.GenderLabel "Sexe :">
+<!ENTITY detailsDlg.BirhdayLabel "Date d'anniversaire :">
+<!ENTITY detailsDlg.DayLabel "Jour">
+<!ENTITY detailsDlg.MonthLabel "Mois">
+<!ENTITY detailsDlg.YearLabel "Année">
+<!ENTITY detailsDlg.AgeLabel "Age : ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "ans)">
+
+<!ENTITY detailsDlg.AboutMeLabel "A propos de : ">
+<!ENTITY detailsDlg.NoteLabel "Note sur le contact :">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Adresse de domicile :">
+<!ENTITY detailsDlg.StreetAddressLabel "Rue :">
+<!ENTITY detailsDlg.CityLabel "Ville :">
+<!ENTITY detailsDlg.StateLabel "Etat :">
+<!ENTITY detailsDlg.CountryLabel "Pays :">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Je suis originaire de :">
+
+<!ENTITY detailsDlg.WorkHealine "Travail :">
+<!ENTITY detailsDlg.CompanyLabel "Entreprise :">
+<!ENTITY detailsDlg.OcupationLabel "Fonction :">
+<!ENTITY detailsDlg.PositionLabel "Poste :">
+<!ENTITY detailsDlg.WebSiteLabel "Site Web :">
+
+<!ENTITY detailsDlg.IcqPage "Ma page :">
+<!ENTITY detailsDlg.MyIcqPage "Ma page sur le site Web d'ICQ (Alt+W)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "W">
+<!ENTITY detailsDlg.MoreWebContent "Autres contenus Web >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Afficher d'autres contenus Web">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Langues parlées : ">
+<!ENTITY detailsDlg.InterestsLabel "Intérêts : ">
+<!ENTITY detailsDlg.HomePageLabel "Page d'accueil : ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Accueil">
+<!ENTITY detailsDlg.Work "Travail">
+<!ENTITY detailsDlg.Mobile "Portable">
+<!ENTITY detailsDlg.Other "Autre">
+<!ENTITY detailsDlg.Default "Par défaut">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Annuler">
+<!ENTITY detailsDlg.cancel_toolTip "Annuler">
+<!ENTITY detailsDlg.cancel_accessKey "n">
+
+<!ENTITY detailsDlg.Delete "Supprimer mes détails">
+<!ENTITY detailsDlg.Delete_toolTip "Supprimer mes détails">
+<!ENTITY detailsDlg.Delete_accessKey "u">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

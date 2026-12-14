@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!-- ICQ6 toaster Dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/ToasterDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUICore/ToasterDlg.gadgets.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/ToasterDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+
+<?import href="box://icqApp/theme/MUICoreLib/Messages.style.box"?>
+
+<icqToasterWindow style="icqToasterWindow"
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" translucent="true" chromeless="true"
+	title=""
+	minimizable="false" maximizable="false" resizable="false"
+	hidden="false"
+	name="dialog"	
+	alwaysOnTop="true"
+	allways_active="true"
+	onlineTransitionType="ripple" onlineTransitionDynamicType="none" onlineTransitionTime="500"
+	icon="" floating="true">
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+<!-- Input data box -->
+<vbox>
+	<vbox style="toaster" >
+		<hbox style="toasterTop" >			
+				<icqDevil id="UserDevil" style="toasterDevil" hidden="true" />					
+				<vbox style="toasterTop1">
+					<hbox id="MessageAreaClick" s:cursor="pointer" >								
+						<aolLabel multiline="true" wordwrap="true" id="Message" isBtn="false" autoTooltip="false" style="toasterMessage">						
+							<binding elementSource="Link1" targetProperty="isBtn" path="collapsed" targetTransformer="toolkit:not"/>
+						</aolLabel>
+					</hbox>	
+					<hbox style="toasterLinks1">	 
+						  <aolTextButton id="Link1" collapsed="true" style="toaster-link1">
+						     <binding elementSource="Link2" targetProperty="link2Exist" path="collapsed" targetTransformer="toolkit:not"/>
+						  </aolTextButton>						  
+						  <aolTextButton id="Link2" collapsed="true" style="toaster-link1"/>
+						  <aolTextButton id="Link3" collapsed="true" style="toaster-link1"/>
+						  <aolTextButton id="Link4" collapsed="true" style="toaster-link1"/>
+						  <aolTextButton id="Link5" collapsed="true" style="toaster-link1"/> 					 
+					</hbox >						  	
+			   </vbox>	 												
+		  </hbox>
+		 <hbox style="toasterBottom">
+				<toasterInput id="MessageText"/>
+				<toasterButton id="Send" label="&ToasterDlg.Send;" tooltip="&ToasterDlg.Send_toolTip;" 
+				   accessKey="&detailsDlg.Send_accessKey;" >
+				   <binding elementSource="MessageText" targetProperty="inputFocused" path="focused" method="oneWay" />
+				</toasterButton>
+		 </hbox>												
+	</vbox>																												
+</vbox>	
+
+</icqToasterWindow>

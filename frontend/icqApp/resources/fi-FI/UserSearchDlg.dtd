@@ -1,0 +1,101 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Lisää kontakteja">
+<!ENTITY UserSearchDlg.title "Mitä haetaan:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "Sähköposti">
+<!ENTITY UserSearchDlg.basicNick "Lempinimi">
+<!ENTITY UserSearchDlg.basic1stName "Etunimi">
+<!ENTITY UserSearchDlg.basicLastName "Sukunimi">
+<!ENTITY UserSearchDlg.basicHintFormat "Anna &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Mitä haetaan:">
+<!ENTITY UserSearchDlg.btnSearch "Haku">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "H">
+<!ENTITY UserSearchDlg.advancedTxt "Edistynyt haku">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Vaihda haku (Alt+V)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "V">
+<!ENTITY UserSearchDlg.basicTxt "Perushaku">
+<!ENTITY UserSearchDlg.lblNickname "Lempinimi: ">
+<!ENTITY UserSearchDlg.lblFname "Etunimi:">
+<!ENTITY UserSearchDlg.lblLname "Sukunimi:">
+<!ENTITY UserSearchDlg.lblAge "Ikä:">
+<!ENTITY UserSearchDlg.lblCountry "Maa:">
+<!ENTITY UserSearchDlg.lblGender "Sukupuoli:">
+<!ENTITY UserSearchDlg.lblLanguage "Kieli:">
+<!ENTITY UserSearchDlg.maleBtn "Mies">
+<!ENTITY UserSearchDlg.femaleBtn "Nainen">
+<!ENTITY UserSearchDlg.lblShowOnline "Näytä vain online käyttäjät">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "y">
+
+<!ENTITY UserSearchDlg.addNonIcq "Jos ystäväsi ei käytä ICQ:ta, voit:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Lisätä hänet puhelinkontaktiksi">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Lisätä hänet puhelinkontaktiksi (Alt+P)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "p">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Nimi:">
+<!ENTITY UserSearchDlg.lblPhone "Puhelinnumero:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Ryhmä:">
+<!ENTITY UserSearchDlg.btnAdd "Lisää">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "L">
+<!ENTITY UserSearchDlg.addAolTooltip "Lisää AOL-näyttönimi">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Lisää puhelinkontakti">
+
+<!ENTITY UserSearchDlg.addAolTitle "Lisää hänen AOL-näyttönimensä">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Lisää hänen AOL-näyttönimensä (Alt+E)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "e">
+<!ENTITY UserSearchDlg.lblAol "Näyttönimi:">
+<!ENTITY UserSearchDlg.btnAolAdd "Lisää">
+    
+<!ENTITY UserSearchDlg.prevBtn "Edellinen">    
+<!ENTITY UserSearchDlg.nextBtn "Seuraava">    
+<!ENTITY UserSearchDlg.closeBtn "Sulje">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "S">
+<!ENTITY UserSearchDlg.addAnotherBtn "Takaisin">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "T">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ-numero">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Lempinimi">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Etunimi">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Sukunimi">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "Sähköposti">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Sukupuoli">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Katso henkilön &#37;s profiili">
+
+<!ENTITY UserSearchDlg.btnAddUser "Lisää käyttäjä">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "j">
+<!ENTITY UserSearchDlg.btnSendMessage "Lähetä viesti">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "t">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Anna nimi.">
+<!ENTITY UserSearchDlg.MobileNumberError "Virheellinen puhelinnumero.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Puhelinkontaktin lisäys onnistui.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Lisääminen puhelinkontaktiksi ei onnistunut.">
+<!ENTITY UserSearchDlg.EmptySearch "Anna vähintään yksi hakukriteeri.">
+<!ENTITY UserSearchDlg.NotConnected "Oho, yhteys ICQ:hun on katkennut.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s on jo kontaktiluettelossasi">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Tämä puhelinnumero on jo olemassa henkilölle &#37;s. Haluatko lisätä tämän puhelinkontaktin kuitenkin?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Anna kelvollinen AOL-näyttönimi.">
+<!ENTITY UserSearchDlg.AimUserAdded "AOL-näyttönimen lisääminen onnistui.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "AOL-kontaktin lisääminen ei onnistunut.">
+<!ENTITY UserSearchDlg.InsertError "Oho, jokin meni pieleen. Henkilöä &#37;s ei lisätty kontaktiluetteloosi.">
+<!ENTITY UserSearchDlg.GroupError "Oho, jokin meni pieleen. #KÄYTTÄJÄ# lisättiin yleiseen ryhmään.">
+<!ENTITY UserSearchDlg.SearchError "Oho, hakuasi ei suoritettu. Yritä uudelleen myöhemmin.">
+<!ENTITY UserSearchDlg.Male "Mies">
+<!ENTITY UserSearchDlg.Female "Nainen">
+<!ENTITY UserSearchDlg.EmptyResults "Hakuasi vastaavia käyttäjiä ei löytynyt. Tarkenna hakua ja yritä uudelleen.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Uusi hakusi ohittaa nykyiset hakutulokset. Haluatko jatkaa?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Lajittelu statuksen mukaan">
+<!ENTITY UserSearchDlg.SortByScreenName "Lajittelu UIN:n mukaan">
+<!ENTITY UserSearchDlg.SortByNickname "Lajittelu lempinimen mukaan">
+<!ENTITY UserSearchDlg.SortByFirstName "Lajittelu etunimen mukaan">
+<!ENTITY UserSearchDlg.SortByLastName "Lajittelu sukunimen mukaan">
+<!ENTITY UserSearchDlg.SortByEmail "Lajittelu sähköpostin mukaan">
+<!ENTITY UserSearchDlg.SortByGender "Lajittelu sukupuolen mukaan">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,44 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Bol(-a) ste pridaný(-á)">
+<!ENTITY BeenAddedDlg.Header "Používateľ &#37;s si vás pridal do vlastného zoznamu kontaktov">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profil">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Odoslať správu">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "O">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Čo mám robiť?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Pridať do zoznamu kontaktov">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Pridať do zoznamu kontaktov">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Zdieľať môj stav">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Blokovať">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Blokovať a odstrániť zo zoznamu kontaktov">
+
+<!ENTITY BeenAddedDlg.Discard "Zahodiť">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Nahlásiť nevyžiadané správy">
+
+<!ENTITY BeenAddedDlg.UserAdded "Používateľ &#37;s bol pridaný do zoznamu kontaktov">
+<!ENTITY BeenAddedDlg.UserIgnored "Používateľ &#37;s bol pridaný do zoznamu blokovaných">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Bol(-a) ste pridaný(-á)">
+<!ENTITY AuthorizationController.SelfAddedTitle "Bol(-a) ste pridaný(-á)">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) – používateľ vás pridal do zoznamu">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) – používateľ vás pridal do zoznamu">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Pridali ste používateľa &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Pridali ste používateľa &#37;s k blokovaným">
+<!ENTITY AuthorizationController.DiscardToaster "Odstránili ste používateľa &#37;s">
+
+<!ENTITY AuthorizationController.Add "Pridať">
+<!ENTITY AuthorizationController.Share "Zdieľať">
+<!ENTITY AuthorizationController.Accept "Pridať">
+<!ENTITY AuthorizationController.Ignore "Blokovať">
+<!ENTITY AuthorizationController.Discard "Zahodiť">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

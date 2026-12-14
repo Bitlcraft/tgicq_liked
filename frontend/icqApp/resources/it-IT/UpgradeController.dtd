@@ -1,0 +1,23 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Aggiornamento ICQ disponibile">
+<!ENTITY UpgradeController.DownloadingUpgrade "Download dell'aggiornamento ICQ in corso...">
+<!ENTITY UpgradeController.UpgradeAvailable "È disponibile una nuova versione ICQ. Desideri installarla ora?">
+<!ENTITY UpgradeController.DownloadStarted "Download della nuova versione ICQ in corso. Clicca qui per vedere lo stato del download.">
+<!ENTITY UpgradeController.DownloadFinished "Nuova versione ICQ scaricata. Clicca qui per chiudere ICQ e installarlo ora.">
+<!ENTITY UpgradeController.DownloadFailed "Download della nuova versione ICQ non riuscito.">
+<!ENTITY UpgradeController.ClosingICQ "Chiusura di ICQ in corso...">
+<!ENTITY UpgradeController.InstallationPrompt "Nuova versione ICQ scaricata. Desideri chiudere ICQ e installarlo ora?">
+<!ENTITY UpgradeController.InstallationFailed "Installazione della nuova versione ICQ non riuscita.">
+
+<!ENTITY UpdateController.MessageTitle "Aggiornamento ICQ">
+<!ENTITY UpdateController.DownloadingFiles "Download degli aggiornamenti ICQ in corso...">
+<!ENTITY UpdateController.DownloadFinished "Aggiornamenti ICQ scaricati.">
+<!ENTITY UpdateController.DownloadFailed "Download degli aggiornamenti ICQ non riuscito.">
+<!ENTITY UpdateController.VersionUpdated "ICQ è aggiornato.">
+<!ENTITY UpdateController.InstallationPrompt "È stato scaricato un aggiornamento per ICQ. Clicca qui per chiudere ICQ e installarlo ora.">
+<!ENTITY UpdateController.ClosingICQ "Chiusura di ICQ in corso...">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

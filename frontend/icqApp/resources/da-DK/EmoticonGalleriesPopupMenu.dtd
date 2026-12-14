@@ -1,0 +1,34 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Håndter følelsesikoner...">
+	<!ENTITY emoticons.OpenManager_accessKey "H">
+<!ENTITY emoticons.Download "Download følelsesikoner...">
+	<!ENTITY emoticons.Download_accessKey "D">
+<!ENTITY emoticons.ShowCustomEmoticons "Vis brugerdefinerede følelsesikoner">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "V">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Håndter Mine følelsesikoner">
+<!ENTITY emoticonsManager.mainTitle "Håndter dine følelsesikoner">
+<!ENTITY emoticonsManager.download "Hent flere følelsesikoner...">
+	<!ENTITY emoticonsManager.download_accessKey "f">
+<!ENTITY emoticonsManager.browse "Søg efter følelsesikoner...">
+	<!ENTITY emoticonsManager.browse_accessKey "S">
+<!ENTITY emoticonsManager.emoticonTitle "Titel på følelsesikon:">
+<!ENTITY emoticonsManager.emoticonShortcut "Genvej:">
+<!ENTITY emoticonsManager.addEmoticon "Tilføj følelsesikon">
+<!ENTITY emoticonsManager.deleteEmoticon "Slet dette følelsesikon">
+<!ENTITY EmoticonsManager.browseDialogTitle "Slet billede">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Alle filer (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Indtast et følelsesikon med genvej">
+<!ENTITY EmoticonsManager.emptyTitle "Indtast et følelsesikonnavn">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Du har i øjeblikket ingen følelsesikoner">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "For at downloade/søge efter/tilføje følelsesikoner skal du højreklikke på meddelelsespanelet" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Dette galleri over følelsesikoner er en del af pakken og kan ikke slettes!">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

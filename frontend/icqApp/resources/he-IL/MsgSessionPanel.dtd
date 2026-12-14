@@ -1,0 +1,163 @@
+﻿<!-- ***** en-US\MsgPanel.dtd ***** -->
+
+<!-- Communication toolbar definitions -->
+<!ENTITY CommToolbar.AddUser_tooltip "הוסף איש קשר לשיחה הנוכחית (Alt+ה)">
+  <!ENTITY CommToolbar.AddUser_tooltip_accessKey "ה">
+<!ENTITY CommToolbar.IM_tooltip "שלח הודעה מיידית (Alt+מ)">
+  <!ENTITY CommToolbar.IM_tooltip_accessKey "מ">
+<!ENTITY CommToolbar.SMS_tooltip "שלח הודעת SMS‏ (Alt+ח)">
+  <!ENTITY CommToolbar.SMS_tooltip_accessKey "ח">
+<!ENTITY CommToolbar.Voice_tooltip "התחל שיחה קולית (ק+Alt)">
+  <!ENTITY CommToolbar.Voice_tooltip_accessKey "ע">
+<!ENTITY CommToolbar.Video_tooltip "התחל שיחת וידאו (ו+Alt)">
+  <!ENTITY CommToolbar.Video_tooltip_accessKey "ו">
+<!ENTITY CommToolbar.Phone_tooltip "התחל שיחת טלפון (ט+Alt)">
+  <!ENTITY CommToolbar.Phone_tooltip_accessKey "ט">
+<!ENTITY CommToolbar.FileTransfer_tooltip "שלח קובץ (ק+Alt)">
+  <!ENTITY CommToolbar.FileTransfer_tooltip_accessKey "ק">
+
+<!-- Message Panel definitions -->
+<!ENTITY MsgSessionPanel.Toolbar.AddUser_tooltip "הוסף איש קשר לשיחה זו">
+<!ENTITY MsgSessionPanel.Toolbar.AttachPanel_tooltip "החזר שיחה זו ללוח הראשי">
+<!ENTITY MsgSessionPanel.Toolbar.DetachPanel_tooltip "הפרד שיחה זו (פ+Alt)">
+<!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip "הפרד שיחה (ש+Alt)">
+  <!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip_accessKey "ש">
+
+<!ENTITY MsgSessionPanel.InviteToICQ "חבל שאתה לא משתמש בגירסה החדשה ביותר של ICQ, כי אני רוצה לשלוח לך משהו. היכנס לאתר http://www.icq.com/download והורד את הגירסה החדשה ביותר עכשיו.">
+
+<!-- Indicator's texts -->
+<!ENTITY MsgSessionPanel.TypingIndicator "&#37;s מקליד...">
+<!ENTITY MsgSessionPanel.OfflineIndicator "&#37;s לא מחובר">
+<!ENTITY MsgSessionPanel.OccupiedIndicator "&#37;s עסוק">
+<!ENTITY MsgSessionPanel.SessionClosedIndicator "&#37;s עזב את השיחה">
+<!ENTITY MsgSessionPanel.IdleIndicator "&#37;s לא נמצא">
+
+<!-- Spell Checker button -->
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip "בדיקת איות (F7)">
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip_accessKey "F7">
+
+<!-- Spell Checker menu items -->
+<!ENTITY MsgSessionPanel.SpellChecker.Languages_Menu "בחר שפה">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCheckOnSend "בדיקה אוטומטית לפני השליחה">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCorrectMisspeledWord "תיקון אוטומטי של שגיאות כתיב">
+<!ENTITY MsgSessionPanel.SpellChecker.EditCustomLexicon "התאם אישית מילונים">
+<!ENTITY MsgSessionPanel.SpellChecker.Options "אפשרויות איות נוספות">
+<!ENTITY MsgSessionPanel.SpellChecker.MoreLexicons "מילונים נוספים">
+
+
+<!-- Featured Tabs -->
+<!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp "שנה גופן (ג+Alt)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp_accessKey "ג">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp "הוסף פרצוף מחייך (ח+Alt)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp_accessKey "ח">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp "שלח tZer‏ (Alt+Z)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp_accessKey "Z">
+<!ENTITY MsgSessionPanel.FeaturedTabs.close_tab "סגור כרטיסייה">
+
+<!-- FontEffects Bar -->
+<!ENTITY MsgSessionPanel.barFontEffects.Bold "מודגש (Ctrl+B)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Bold_accessKey "B">
+<!ENTITY MsgSessionPanel.barFontEffects.Italic "נטוי (Ctrl+I)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Italic_accessKey "I">
+<!ENTITY MsgSessionPanel.barFontEffects.Underline "קו תחתון (Ctrl+U)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Underline_accessKey "U">
+<!ENTITY MsgSessionPanel.barFontEffects.TextColor_tooltip "צבע גופן">
+
+<!ENTITY MsgSessionPanel.AddContact "הוסף">
+<!ENTITY MsgSessionPanel.AddContact_tlp "הוסף איש קשר זה לרשימת אנשי הקשר שלי">
+<!ENTITY MsgSessionPanel.Ignore "חסום">
+<!ENTITY MsgSessionPanel.Ignore_tlp "הוסף איש קשר זה לרשימת ההתעלמות שלי">
+<!ENTITY MsgSessionPanel.Spam "דווח על Spam">
+<!ENTITY MsgSessionPanel.Spam_tlp "הודעה זו היא spam, דווח ל-ICQ על איש הקשר">
+
+<!ENTITY MsgSessionPanel.Request "קבל סטטוס">
+  <!ENTITY MsgSessionPanel.Request_accessKey "ס">
+<!ENTITY MsgSessionPanel.Request_tlp "לחץ כאן כדי לבקש מאיש הקשר לשתף סטטוס (ס+Alt)">
+
+<!ENTITY MsgSessionPanel.Send "שלח">
+  <!ENTITY MsgSessionPanel.Send_accessKey "ל">
+<!ENTITY MsgSessionPanel.Send_tlp "שלח את ההודעה">
+
+<!ENTITY MsgSessionPanel.HTMLErrorTemplate "&lt;DIV style=&quot;font-family:Tahoma;font-size:13px;margin-top:5px;font-weight:bold;color:red;&quot;&gt;שגיאה (&#37;X) &#37;s&lt;/DIV&gt;">
+
+<!-- <html><head><link rel="גיליון סגנונות" href="%s\\images\\icqMessageDlg\\Combined.css" type="text/css" /></head> -->
+<!-- <div id="head"><div id="divCurtain" class="D-Cur"></div></div><div id="תוכן"></div></html> -->
+<!ENTITY MsgSessionPanel.HistoryHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Combined.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;div id=&quot;head&quot;&gt;&lt;div id=&quot;divCurtain&quot; class=&quot;D-Cur&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;content&quot;&gt;&lt;/div&gt;&lt;/html&gt;">
+
+<!ENTITY MsgSessionPanel.ChatRolloverSeparator "&lt;HR&gt;">
+<!-- <div><div class="d-note-user"><b>&#37;s</b> has joined chat</div></div> -->
+<!ENTITY MsgSessionPanel.UserJoinedHtml "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; הצטרף לצ'אט&lt;/div&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.UserLeftChat "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; עזב אתת הצ'אט&lt;/div&gt;&lt;/div&gt;">
+
+<!-- <html><head><link rel="גיליון סגנונות" href="%s\\images\\icqMessageDlg\\Edit.css" type="text/css" /></head><body><font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font></body></html> -->
+<!ENTITY MsgSessionPanel.InputHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Edit.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;body dir=&#37;s&gt;&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;&lt;/body&gt;&lt;/html&gt;">
+<!-- <font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font> -->
+<!ENTITY MsgSessionPanel.NewMessageHTML "&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;">
+
+<!-- "משתמש: טקסט" <div><div class="d-note-user">%s, note:</div><div class="d-note-message">%s</div></div>-->
+<!ENTITY MsgSessionPanel.UserStatusHTML "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&#37;s, הערה:&lt;/div&gt;&lt;div class=&quot;d-note-message&quot;&gt;&#37;s&lt;/div&gt;&lt;/div&gt;">
+
+<!-- Area name, Local number -->
+<!ENTITY MsgSessionPanel.SMSNumberDisplayBrackets " (&#37;s-&#37;s)">
+<!ENTITY MsgSessionPanel.SMSNumberDisplay "&#37;s-&#37;s">
+
+<!-- Devil Toggler -->
+<!ENTITY MsgSessionPanel.ShowUserDevil "הצג שדון (ש+Alt)">
+  <!ENTITY MsgSessionPanel.ShowUserDevil_accessKey "ש">
+<!ENTITY MsgSessionPanel.HideUserDevil "הסתר שדון (ש+Alt)">
+<!ENTITY MsgSessionPanel.ShowOwnerDevil "הצג את השדון שלי (ן+Alt)">
+  <!ENTITY MsgSessionPanel.ShowOwnerDevil_accessKey "ד">
+<!ENTITY MsgSessionPanel.HideOwnerDevil "הסתר את השדון שלי (ן+Alt)">
+
+<!-- Shown if this was 1st incoming file(s) from user and Auto-Accept is OFF -->
+
+<!-- Show Devil -->
+<!ENTITY MsgSessionPanel.userDetails "הצג פרופיל">
+
+<!-- <div class="d-legal-bkg"><a class="d-2-link" href="http://filesPrefs">Click</a> to auto-accept files from &#37;s.</div> -->
+<!ENTITY MsgSessionPanel.YouCanAutoAccept "&lt;div class=&quot;d-legal-bkg&quot;&gt;&lt;a class=&quot;d-2-link&quot; href=&quot;http://filesPrefs&quot;&gt;לחץ&lt;/a&gt; כדי לקבל באופן אוטומטי קבצים מ&#37;s.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">This contact is offline.<br>The message will be delivered when the contact goes Online.</div> -->
+<!ENTITY MsgSessionPanel.MessageSentOffline "&lt;div class=&quot;d-legal-bkg&quot;&gt;איש קשר זה אינו מחובר.&lt;br&gt;ההודעה תועבר אליו כאשר יתחבר.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">Your conversations with &#37;s are currently being saved.<BR>To change this setting, <a class="d-2-link" href="http://historyprefs/">click here</a>.</div> -->
+<!ENTITY MsgSessionPanel.YouCanDisableHistory "&lt;div class=&quot;d-legal-bkg&quot;&gt;כרגע, השיחות שלך נשמרות.&lt;br&gt;כדי לשנות הגדרה זו, &lt;a class=&quot;d-2-link&quot; href=&quot;http://historyprefs/&quot;&gt;לחץ כאן&lt;/a&gt;.&lt;/div&gt;">
+
+<!-- Prompts -->
+<!ENTITY MsgSessionPanel.CloseAvSession "אתה כרגע בשיחה עם &#37;s. האם ברצונך לסיים שיחה זו?">
+<!ENTITY MsgSessionPanel.SaveExternalUser "האם ברצונך לשמור את המספר כאיש קשר טלפוני?">
+<!ENTITY MsgSessionPanel.CantSendMsgToOwner "אינך יכול לשלוח הודעה אל עצמך">
+<!ENTITY MsgSessionPanel.SwitchToChatCloseAvSession "אתה כרגע בשיחה עם &#37;s. מעבר לצ'אט מרובה-משתתפים יגרום לניתוק השיחה. האם ברצונך להמשיך?">
+<!ENTITY MsgSessionPanel.CloseChatSession "סגירת כרטיסייה זו תסיים את הפעלת הצ'אט שלך. האם ברצונך להמשיך?">
+<!ENTITY MsgSessionPanel.DontSaveHistoryWarrning "לפי ההגדרות שלך, ההיסטוריה של שיחה זו לא תיזכר לאחר שתסגור את החלון.">
+
+<!-- Nickname - Status text -->
+<!ENTITY MsgSessionPanel.PanelTitle "&#37;s - &#37;s">
+<!ENTITY MsgSessionPanel.EmptyChatRoomTitle "אתה לבד בחדר צ'אט זה">
+<!ENTITY MsgSessionPanel.ConnectingToChatRoomTitle "מקשר אל חדר צ'אט...">
+<!ENTITY MsgSessionPanel.DisconnectedChatRoomTitle "נותקת מחדר הצ'אט">
+
+<!-- Birthday -->
+<!-- <div class=\"d-note-user\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayUserHTML "&lt;div class=&quot;d-note-user&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayUser "&#37;s יש יום הולדת ל">
+<!-- <div class=\"d-note-title\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayTitleHTML "&lt;div class=&quot;d-note-title&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayTitle "היום יום ההולדת של &#37;s!">
+<!-- <div class=\"d-note-message\">%s <a href=\"http:\\greetings.icq.com\">%s</a></div> -->
+<!ENTITY MsgSessionPanel.BirthdayMessageHTML "&lt;div class=&quot;d-note-message&quot;&gt;&#37;s &lt;a href=&quot;http://greetings.icq.com&quot;&gt;&#37;s&lt;/a&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayMessage "שלח ל&#37;s">
+<!ENTITY MsgSessionPanel.GreetingCard "כרטיס ברכה">
+
+<!ENTITY MsgSessionPanel.WhiteLineColor "#FFFFFF">
+<!ENTITY MsgSessionPanel.GrayLineColor  "#F3F9F9">
+
+<!ENTITY MsgSessionPanel.zlango.alwaysAutoConvert	"המר תמיד טקסט ל-Zlango">
+<!ENTITY MsgSessionPanel.zlango.convertOn			"המרה אוטומטית מופעלת">
+<!ENTITY MsgSessionPanel.zlango.convertOff			"המרה אוטומטית מבוטלת">
+
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusChanged "&#37;s העלה הזנה חדשה.">
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusURLText "קרא אותו">
+
+<!ENTITY HistoryRecord.NickAndTime "&#37;s&nbsp;&lrm;&#37;s:">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionPanel.dtd">
+%englishFallbackDTD;

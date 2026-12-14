@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+		 xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	
+	<bitmap id="image.UserStatus.Available" src="box://icqApp/MUICore/ContactList/theme/Images/status_avail.png" />
+	<bitmap id="image.UserStatus.Offline" src="box://icqApp/MUICore/ContactList/theme/Images/status_off.png" />
+	<bitmap id="image.UserStatus.Away" src="box://icqApp/MUICore/ContactList/theme/Images/status_away.png" />
+	<bitmap id="image.UserStatus.Dnd" src="box://icqApp/MUICore/ContactList/theme/Images/status_dnd.png" />
+
+	<bitmap id="image.CommLine.Im" src="box://icqApp/MUICore/ContactList/theme/Images/im-ic.png" />
+	<bitmap id="image.CommLine.Sms" src="box://icqApp/MUICore/ContactList/theme/Images/sms-ic.png" />
+	<bitmap id="image.CommLine.Voice" src="box://icqApp/MUICore/ContactList/theme/Images/voice-ic.png" />
+	<bitmap id="image.CommLine.Video" src="box://icqApp/MUICore/ContactList/theme/Images/video-ic.png" />
+	<bitmap id="image.CommLine.Xfer" src="box://icqApp/MUICore/ContactList/theme/Images/filetransfer-ic.png" />
+	<bitmap id="image.CommLine.Phone" src="box://icqApp/MUICore/ContactList/theme/Images/phone-ic.png" />
+	<bitmap id="image.QuickIM" src="box://icqApp/MUICore/ContactList/theme/Images/quickim-ic.png" />
+	
+	<bitmap id="image.Avatar.Male" src="box://icqApp/MUICore/ContactList/theme/Images/male.png" />
+	<bitmap id="image.Avatar.Female" src="box://icqApp/MUICore/ContactList/theme/Images/female.png" />
+	
+	<style tag="icqDataBoundCL"
+			overflow="scroll"
+			maxWidth="auto"
+			maxHeight="auto"
+			flex="1" />
+        
+    <style tag="icqDataBoundCLUserCommLine" >
+        <part name="im" cursor="pointer">
+			<part name="icon" icon="url(#image.CommLine.Im)"/>
+        </part>
+        <part name="sms" cursor="pointer">
+			<part name="icon" icon="url(#image.CommLine.Sms)" />
+        </part>
+        <part name="voice" cursor="pointer">
+			<part name="icon" icon="url(#image.CommLine.Voice)"/>
+        </part>
+        <part name="video" cursor="pointer">
+			<part name="icon" icon="url(#image.CommLine.Video)"/>
+        </part>
+        <part name="phone" cursor="pointer">
+			<part name="icon" icon="url(#image.CommLine.Phone)"/>
+        </part>
+        <part name="xfer" cursor="pointer">
+			<part name="icon" icon="url(#image.CommLine.Xfer)"/>
+        </part>
+	</style>
+	
+    <style tag="icqCLUserTag">
+		<part name="label" inherits="#baseText" margin="2 4"/>
+		<part name="input" height="14" fontFamily="Tahoma" fontSize="11px" margin="0 0 0 2" />
+        <part name="image" marginTop="2" icon="url(#image.UserStatus.Available)">
+            <attribute name="statusCode" value="1" icon="url(#image.UserStatus.Offline)"/>
+            <attribute name="statusCode" value="2" icon="url(#image.UserStatus.Away)"/>
+            <attribute name="statusCode" value="3" icon="url(#image.UserStatus.Dnd)"/>
+        </part>
+	</style>
+	
+    <style tag="icqDataBoundCLUserItem" id="icqDataBoundCLUserStyle">
+        <state name="selected" fill="#AAED6A"/>
+		<state name="hovered" fill="#D5FFA9">
+			<state name="selected" fill="#AAED6A"/>
+		</state>
+        <part name="item" flex="1" fill="none" stroke="none"/>			
+        <part name="devil" width="32" height="32" vAlign="center" hAlign="end" marginTop="2"/>
+        <part name="quickim" opacity="0%" cursor="pointer" vAlign="top">
+			<state name="selected" opacity="100%"/>
+			<state name="hovered" opacity="100%"/>
+			<part name="icon" icon="url(#image.QuickIM)"/>
+        </part>
+        <part name="message" position="fixed" top="20" opacity="100%" textColor="gray">
+			<state name="selected" opacity="0%"/>
+			<state name="hovered" opacity="0%"/>
+        </part>
+        <part name="toolbar" position="fixed" top="18" layer="above" zIndex="2" opacity="0%">
+			<state name="selected" opacity="100%"/>
+			<state name="hovered" opacity="100%"/>
+        </part>
+    </style>
+    
+    <style id="icqDataBoundCLGroupStyle" inherits="#icqDataBoundCLUserStyle">
+		<state name="focused" stroke="none"/>
+    </style>
+    
+</library>

@@ -1,0 +1,11 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ВВОД">
+<!ENTITY InstallPackageOptionsDlg.title				"Установка пакета ICQ ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Что вы хотите установить с пакетом &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Сделать &#37;s поиском по умолчанию ">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Сделать &#37;s домашней страницей по умолчанию">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Установить инструментальную панель &#37;s ">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

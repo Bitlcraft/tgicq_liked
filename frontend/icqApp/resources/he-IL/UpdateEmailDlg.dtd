@@ -1,0 +1,22 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "ערוך כתובת">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "שנה את &#37;s ל:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "הזן כתובת דואר אלקטרוני:">
+<!ENTITY UpdateEmailDlg.EmailLabel "דואר אלקטרוני:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "אינך יכול להזין אותה כתובת פעמיים">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "מעבד...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "אישור">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "אישור">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "א">
+
+<!ENTITY UpdateEmailDlg.Cancel "ביטול">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "ביטול">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "ב">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

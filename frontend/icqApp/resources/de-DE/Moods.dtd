@@ -1,0 +1,26 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Schreibe Deine Notiz&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Der Notiztext ist zu lang.">
+<!ENTITY MoodEditDlg.UnknownError "Interner Fehler.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Auf &#34;&#37;s&#34; klicken, um mit der Bearbeitung fortzufahren &#10;oder auf &#34;&#37;s&#34; um die Änderungen zu verwerfen.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Möchtest Du diesen persönlichen Status wirklich entfernen?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Erzeuge einen persönlichen Status, den alle sehen können!&lt;br&gt;Wähle das Symbol, das Deine Laune wiedergibt&lt;br&gt;und/oder gib eine Notiz ein, die alle sehen sollen">
+<!ENTITY MoodEditDlg.title "Persönlicher Statusmanager">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Wähle ein Status-Symbol">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "ICQ Standardsymbol">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ-Standard">
+<!ENTITY Moods.EmptyMoodMenuItem "Keine Notiz">
+<!ENTITY Moods.EmptyMoodButtonTitle "Eine Notiz schreiben...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Weitere Symbole downloaden">
+<!ENTITY MoodsGallery.LSPTitle "&#37;s's Launen">
+<!ENTITY MoodsGallery.SponsoredTitle "Gesponsert von &#37;s">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

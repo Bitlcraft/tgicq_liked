@@ -1,0 +1,19 @@
+﻿<!-- Toaster -->
+<!ENTITY  ToasterDialog.UserOnlineEvent "&#37;s este online">
+<!ENTITY  ToasterDialog.UserOfflineEvent "&#37;s este offline">
+<!ENTITY  ToasterDialog.OnlineNotification "Contact online">
+<!ENTITY  ToasterDialog.OfflineNotification "Contact offline">
+
+<!ENTITY ToasterDlg.ReplyToText "Trimiteţi acum un răspuns pentru &#37;s">
+<!ENTITY ToasterDlg.ReplyToChatRoom "Trimiteţi acum un răspuns în camera de discuţii">
+<!ENTITY ToasterDlg.Next_toolTip "Mesajul următor">
+<!ENTITY ToasterDlg.Prev_toolTip "Mesajul anterior">
+<!ENTITY ToasterDlg.Send_toolTip "Trimite">
+	
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ToasterDlg.dtd">
+%englishFallbackDTD;

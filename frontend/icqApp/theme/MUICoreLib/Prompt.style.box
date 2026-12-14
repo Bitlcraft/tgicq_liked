@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: PromptDlg.style.box -->
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+	<!-- prompt level bitmaps -->
+	<bitmap id="image.PromptDlg.Information" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/information.png"/>
+	<bitmap id="image.PromptDlg.Question" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/question.png"/>
+	<bitmap id="image.PromptDlg.Warning" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/warning.png"/>
+	<bitmap id="image.PromptDlg.Error" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/error.png"/>
+	
+    <style id="icqPromptStyle" tag="icqPrompt">	
+		<part name="idContainer" flex="1"/>
+		<part name="idTextGroup" layer="stack" flex="1" paddingTop="-5" paddingLeft="-7"/>
+		<part name="idSuppressSpacerTop" height="10"/>
+		<part name="idSuppressSpacerBottom" height="10"/>
+		<part name="idBody" vSpace="5" paddingTop="0" />
+		<part name="idIconText" paddingLeft="20" />
+		<part name="idIcon" width="30" height="45" stretch="true" />
+		<part name="idWordWrapContainer" flex="1" maxWidth="auto" vAlign="center" overflow="hidden" paddingTop="15" paddingLeft="10"/>
+		<part name="idText" flex="1"/>
+		<part name="idSuppressGroup" paddingLeft="53" paddingTop="10" />
+		<part name="idSuppressCheck" paddingTop="5" hAlign="center"/>
+		<part name="idContent" paddingLeft="60" /> 
+		<part name="idSeparator" paddingTop="5" paddingBottom="2"/>
+		<part name="idButtonGroup" paddingTop="5" hAlign="center" hSpace="5"/>
+		<part name="idOk" minWidth="55"/>
+		<part name="idYes" minWidth="55"/>
+		<part name="idNo" minWidth="55"/>
+		<part name="idCancel" minWidth="55"/>
+	</style>
+
+</library>

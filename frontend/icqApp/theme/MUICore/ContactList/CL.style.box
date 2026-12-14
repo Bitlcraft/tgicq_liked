@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+<!-- images -->
+	<bitmap id="image.icqCL.addContact" src="../../images/Common/IcqIcons/WindowsIcons/win-icon-search-user.png" />	
+	<bitmap id="image.icqCL.group-arrow-right" src="../../images/ContactList/group-arrow-right.png" />
+	<bitmap id="image.icqCL.group-arrow-down" src="../../images/ContactList/group-arrow-down.png" />	
+	<bitmap id="image.icqCL.quickIM-ic.old" src="../../images/ContactList/quickIM-ic.png" />
+	<bitmap id="image.icqCL.quickIM-ic" src="../../images/ContactList/quickIM-ic.png" />
+	<bitmap id="image.icqCL.quickIM-ic-ov" src="../../images/ContactList/quickIM-ic-over.png" />
+	<bitmap id="image.icqCL.quickIM-ic-pr" src="../../images/ContactList/quickIM-ic-press.png" />
+	<bitmap id="image.icqCL.buddy_feed_indicator" src="../../images/Common/IcqIcons/SpecificIcons/ContactList/buddy_feed_alert_icon_ani.gif" />
+
+	<imageBrush id="image.common.buddy-pressed" fill="../../images/Common/menu-press.png" fillSlice="5"/>
+	<imageBrush id="image.common.buddy-hovered" fill="../../images/Common/menu-over.png" fillSlice="5"/>
+	
+<!-- styles -->
+
+	<!-- icqCLStyle -->
+	<style id="icqCLStyle" tag="icqCL" flex="1" marginTop="-1" maxWidth="auto" maxHeight="auto" fill="url(#image.bgClSkin)" fillrepeat="x">
+		<part name="idAddContactVBox" hAlign="center" flex="1" paddingTop="5" />
+		<part name="idSearchImage" fill="url(#image.icqCL.addContact)" cursor="pointer">
+			<state name="disabled" value="true" cursor="arrow" />
+		</part>
+		<part name="idAddContacts" width="auto" maxWidth="auto" paddingTop="5" cursor="pointer">
+			<state name="disabled" value="true" textColor="sysColorGrayText" cursor="arrow" />
+			<state name="hovered" textColor="#00745d" />
+		</part>
+		<part name="idShowOfflineContacts" width="auto" maxWidth="auto" fontSize="8" paddingTop="5" cursor="pointer">
+			<state name="hovered" textColor="#00745d" />
+		</part>
+		<part name="idGoOnline" width="auto" maxWidth="auto" fontSize="8" paddingTop="5" cursor="pointer" >
+			<state name="hovered" textColor="#00745d" />
+		</part>
+		<part name="partTreeRows" flex="1" overflow="scroll" maxWidth="auto" maxHeight="auto" paddingRight="1" />
+	</style>
+
+	<!-- icqCLItemGroupStyle -->
+	<style id="icqCLItemGroupStyle" tag="icqCLItemGroup" orient="vertical">
+		<part name="partLabelBox"  vAlign="center" margin="4 0 0 0">
+			<attribute name="navigActive" value="0">
+		  		<attribute name="navigSelected" value="0">
+			  		<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBg" />
+			  		<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgOver" />
+				</attribute>
+		  		<attribute name="navigSelected" value="1">
+					<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBgDis" />
+					<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgDisOver" />
+				</attribute>
+			</attribute>
+	  		<attribute name="navigActive" value="1">
+		  		<attribute name="navigSelected" value="0">
+					<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBg" />
+					<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgOver" />
+				</attribute>
+		  		<attribute name="navigSelected" value="1" >
+					<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBgPress" />
+					<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgPressOver" />
+				</attribute>
+			</attribute>
+		</part>
+		<part name="partTwistyKnob" margin="0 1 0 3"  padding="0" width="9" height="9" fill="url(#image.icqCL.group-arrow-right)">
+	        <state name="toggled"  width="9" height="9" fill="url(#image.icqCL.group-arrow-down)"/>
+		</part>		
+		<part name="partLabel" inherits="#sGroupLabel" marginLeft="2" crop="right" flex="1" width="50" maxWidth="auto"/>
+	</style>
+
+	<style id="sCountsLabel" inherits="#sGroupCount" marginRight="4" crop="right" maxWidth="50"/>
+
+	<style id="sGroupRenameInput" fill="url(#brash.icq_input_trans)" flex="1" width="85" margin="0 3 0 0" padding="1 3"/>
+
+	<!-- icqCLItemUserStyle -->
+	<style id="icqCLItemUserStyle" tag="icqCLItemUser" margin="0" padding="2 0 2 0">
+		<attribute name="navigActive" value="0">
+		  	<attribute name="navigSelected" value="0">
+			  	<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBg" />
+			  	<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgOver" />
+			</attribute>
+		  	<attribute name="navigSelected" value="1">
+				<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBgDis" />
+				<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgDisOver" />
+			</attribute>
+		</attribute>
+	  	<attribute name="navigActive" value="1">
+		  	<attribute name="navigSelected" value="0">
+				<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBg" />
+				<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgOver" />
+			</attribute>
+		  	<attribute name="navigSelected" value="1" >
+				<attribute name="navigHilited" value="0" inherits="#sGlbCLRowBgPress" />
+				<attribute name="navigHilited" value="1" inherits="#sGlbCLRowBgPressOver" />
+			</attribute>
+		</attribute>
+
+		<part name="HeadingBox" vAlign="center" padding="2 3"/>
+		
+		<part name="partBuddyFeedIcon" position="fixed" top="-2" left="-3" width="6" padding="2" cursor="pointer">
+			<state name="hovered" colorAdd="#00000000" fill="url(#image.common.buddy-hovered)"/>
+			<state name="pressed" colorSubtract="#00000000" fill="url(#image.common.buddy-pressed)"/>
+		</part>
+
+		<part name="partUserStatus" position="fixed" left="8" top="-1"/>
+		<part name="partBirthdayIcon" marginLeft="28" marginRight="-25"/>
+		<part name="partLabel" textColor="black" crop="right" width="30" maxWidth="auto" marginLeft="28"/>
+	    <part name="quickIMBtn" hAlign="right">
+			<attribute name="expanded" value="false" width="1" height="1" margin="2 0"/>
+			<attribute name="expanded" value="true" width="10" height="9" margin="0" fill="url(#image.icqCL.quickIM-ic)">
+		        <state name="hovered" fill="url(#image.icqCL.quickIM-ic-ov)" shadowColor="#0044aa" shadowOpacity="50%" shadowRadius="1" shadowLeft="0" shadowTop="1" shadowKeying="alpha"/>
+		        <state name="pressed" fill="url(#image.icqCL.quickIM-ic-pr)" colorAdd="none" paddingLeft="0" paddingTop="-2" shadowLeft="0" shadowTop="0"/>
+			</attribute>
+		</part>
+
+		<part name="CommunicationBox" maxWidth="auto" height="18" maxHeight="18" overflow="hidden">
+	  		<attribute name="quickIMMode" value="true" paddingLeft="8"/>
+	  		<attribute name="quickIMMode" value="false" paddingLeft="8"/>
+	  	</part>
+	</style>
+
+	<style id="sContactDevil" width="23" maxWidth="23" height="29" maxHeight="29" margin="4 2"/>
+	<style id="stsMessage" textColor="gray" width="80" crop="right"/>
+
+	<style id="sUserEditable" flex="1" marginLeft="28" maxWidth="auto" width="10"/>
+	<style id="sUserRenameInput" fill="url(#brash.icq_input_trans)" width="10" margin="0 5 0 0" padding="1 3"/>
+
+</library>

@@ -1,0 +1,21 @@
+<r>
+	<fs>
+		<f name="Code" type="int" alias="c" index="true" />		
+		<f name="Description" type="string" alias="n" localize="true" sortIndex="false"/>
+	</fs>
+	<is>
+		<i c="0" n=" " />
+		<i c="1" n="January" />
+		<i c="2" n="February" />
+		<i c="3" n="March" />
+		<i c="4" n="April" />
+		<i c="5" n="May" />
+		<i c="6" n="June" />
+		<i c="7" n="July" />
+		<i c="8" n="August" />
+		<i c="9" n="September" />
+		<i c="10" n="October" />
+		<i c="11" n="November" />
+		<i c="12" n="December" />		
+	</is>
+</r>

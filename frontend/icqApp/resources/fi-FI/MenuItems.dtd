@@ -1,0 +1,12 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "Katso profiilia">
+  <!ENTITY user.contact.UserDetails_accessKey "K">
+<!ENTITY user.contact.History "Katso historiaa">
+  <!ENTITY user.contact.History_accessKey "h">
+<!ENTITY user.contact.Files "Katso tiedostoja">
+  <!ENTITY user.contact.Files_accessKey "t">
+<!ENTITY user.contact.moreXtraz "Lisää...">
+  <!ENTITY user.contact.moreXtraz_accessKey "L">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

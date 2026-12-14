@@ -1,0 +1,52 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"Instalacja pakietu ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Co chcesz zainstalować z pakietem &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Ustaw &#37;s jako domyślny mechanizm wyszukiwania">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Ustaw &#37;s jako domyślną stronę główną">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Zainstaluj pasek narzędzi &#37;s">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Pobieranie nowej wersji">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Czy na pewno chcesz przerwać pobieranie nowej wersji?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"W toku">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Pakiet &#37;s został już zainstalowany. Czy chcesz go zainstalować ponownie?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ aktualnie działa z pakietem &#37;s. Jeśli wybierzesz opcję kontynuacji, ICQ odinstaluje &#37;s. Czy chcesz kontynuować?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Pobieranie uaktualnień...">
+<!ENTITY InstallPackage.DownloadToolBar		"Pobieranie paska narzędzi...">
+<!ENTITY InstallPackage.Completed			"Instalacja zakończona">
+<!ENTITY InstallPackage.RestartNeededMessage "Aby zastosować zmiany, ponownie uruchom ICQ. Czy chcesz teraz ponownie uruchomić ICQ? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Instalator pakietu wykrył błąd. Operacja zostanie anulowana.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Usuń pakiet">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Czy na pewno chcesz usunąć pakiet &#37;s?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Usuń">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Przywróć">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Ta czynność spowoduje usunięcie pakietu">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Pakiet zostanie usunięty po ponownym uruchomieniu ICQ">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Uruchom ponownie">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Czy na pewno chcesz ponownie uruchomić ICQ? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"Ten pakiet zawiera ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Istniejące dodatki">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Wszystkie wprowadzone zmiany zostaną zastosowane po ponownym uruchomieniu ICQ.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Skórka">
+<!ENTITY PackageDescription.Sound		"Dźwięk">
+<!ENTITY PackageDescription.Language	"Język">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Emotikony">
+<!ENTITY PackageDescription.Tzers		"tZers">
+<!ENTITY PackageDescription.Dictionary	"Słownik">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

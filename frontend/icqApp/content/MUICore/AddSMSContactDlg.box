@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!-- ICQ6 Login dialog Box file -->
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Phone.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/MiscWindows.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/Phone.dtd">
+
+<aolDialog style="icqLoginDialog"
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" style="sAddSmsCD" 
+	translucent="false" chromeless="true"
+	title="&AddSMSContact.title;"
+    minimizable="true" resizable="true"
+	name="dialog"
+	icon="#image.Login.icon"
+>
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" name="code link" />
+	<hbox s:vAlign="center" style="sAddSmsCD_1" >
+		<aolLabel id="name" value="Contact Name:" />
+		<aolInput id="input" s:flex="1" />	
+	</hbox>
+
+	<icqPhoneNumber id="SMSNumber" phoneType="&Phone.cellular;" />
+	
+	<hbox id="buttons" style="sAddSmsCD_2">
+		<aolButton id="okButton" label="OK" style="sAddSmsCD_2_1" />
+		<aolButton id="cancelButton" label="Cancel" />
+	</hbox>
+	
+</aolDialog>
+

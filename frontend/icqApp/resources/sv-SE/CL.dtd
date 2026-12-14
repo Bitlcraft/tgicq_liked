@@ -1,0 +1,35 @@
+<!ENTITY CLItemGroup.OpenGroup "Visa grupp">
+<!ENTITY CLItemGroup.CloseGroup "Dölj grupp">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Gruppnamnet du angav är ogiltigt.">
+<!ENTITY GroupNameError.TooLong "Gruppnamnet du angav är för långt.">
+<!ENTITY GroupNameError.Exists "Det finns redan en grupp med detta namn.">
+<!ENTITY Group.InitialNewName "Ny grupp">
+<!ENTITY Group.InitialNewNameNextTemplate "Ny grupp &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Visningsnamnet du angav är ogiltigt.">
+<!ENTITY UserDisplayNameError.TooLong "Visningsnamnet du angav är för långt.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Klicka här för att söka efter och lägga till kontakter">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Du har offline-kontakter. Klicka här för att visa dem">
+<!ENTITY EmptyCLBox.GoOnline				"Du är inte ansluten till ICQ. Klicka här för att logga in">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s har lagts till i din blockeringslista">
+<!ENTITY IgnoreList.AddUserFailed "Det gick inte att lägga till &#37;s i din blockeringslista">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s har tagits bort ur din blockeringslista">
+<!ENTITY IgnoreList.RemoveUserFailed "Det gick inte att ta bort &#37;s ur din blockeringslista">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s har lagts till i din lista med osynliga">
+<!ENTITY InvisibleList.AddUserFailed "Det gick inte att lägga till &#37;s i din lista med osynliga">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s har tagits bort ur din lista med osynliga">
+<!ENTITY InvisibleList.RemoveUserFailed "Det gick inte att ta bort &#37;s ur din lista med osynliga">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s har lagts till i din lista med synliga">
+<!ENTITY VisibleList.AddUserFailed "Det gick inte att lägga till &#37;s i din lista med synliga">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s har tagits bort ur din lista med synliga">
+<!ENTITY VisibleList.RemoveUserFailed "Det gick inte att ta bort &#37;s ur din lista med synliga">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,11 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ZADAJTE">
+<!ENTITY InstallPackageOptionsDlg.title				"Inštalácia balíčka aplikácie ICQ">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Čo chcete nainštalovať s balíčkom &#37;s?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Nastaviť &#37;s ako predvolený vyhľadávač">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Nastaviť &#37;s ako domovskú stránku">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Inštalovať panel nástrojov &#37;s">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

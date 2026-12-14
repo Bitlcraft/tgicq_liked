@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DOCUMENT>
+<RESSET TYPE="SMILEYSET" ID="Kolobok">
+  <NAME LANG="EN" TEXT="Kolobok" /> 
+  <PALETTE_ICON /> 
+
+	
+
+	<RESREC TYPE="SMILEY" FONT="3" FILE="air_kiss.gif">
+		<KEY TEXT="*KISSED*" /> 
+		<NAME LANG="EN" TEXT="Kissed" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="lol.gif">
+		<KEY TEXT="*LOL*" />
+		<NAME LANG="EN" TEXT="Laughing out loud (LOL)" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="ireful.gif">
+		<KEY TEXT="*STOP*" />	
+		<KEY TEXT="*IREFUL*" />
+		<NAME LANG="EN" TEXT="Stop/Ireful" /> 
+	</RESREC>
+
+
+	<RESREC TYPE="SMILEY" FONT="3" FILE="man_in_love.gif">
+		<KEY TEXT="*IN LOVE*" /> 
+		<NAME LANG="EN" TEXT="In love" />
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="biggrin.gif">
+		<KEY TEXT=":-D" /> 
+		<KEY TEXT=":D" />
+		<KEY TEXT="=D" />
+		<NAME LANG="EN" TEXT="Laughing" /> 
+	</RESREC>
+
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="pardon.gif">
+		<KEY TEXT="*PARDON*" />	
+		<KEY TEXT="=]" />
+		<NAME LANG="EN" TEXT="Pardon" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="wacko1.gif">
+		<KEY TEXT="%)" />	
+		<KEY TEXT="%-)" />
+		<KEY TEXT=":$" />
+		<NAME LANG="EN" TEXT="Wacko" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="hang1.gif">
+		<KEY TEXT="X-)" />	
+		<KEY TEXT="X)" />
+		<NAME LANG="EN" TEXT="Hang" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="yahoo.gif">
+		<KEY TEXT="*YAHOO*" />	
+		<KEY TEXT="*YAHOO!*" />
+		<NAME LANG="EN" TEXT="Yahoo!" /> 
+	</RESREC>
+
+
+    	<RESREC TYPE="SMILEY" FONT="3" FILE="give_heart.gif">
+		<KEY TEXT="*GIVE_HEART*" />	
+		<NAME LANG="EN" TEXT="Give heart" /> 
+	</RESREC>
+
+
+    	<RESREC TYPE="SMILEY" FONT="3" FILE="hi.gif">
+		<KEY TEXT="*HI*" />	
+		<NAME LANG="EN" TEXT="Hi" /> 
+	</RESREC>
+
+
+    	<RESREC TYPE="SMILEY" FONT="3" FILE="bye2.gif">
+		<KEY TEXT="*BYE*" />	
+		<NAME LANG="EN" TEXT="Bye" /> 
+	</RESREC>
+
+
+    	<RESREC TYPE="SMILEY" FONT="3" FILE="nea.gif">
+		<KEY TEXT="*NO*" />	
+		<NAME LANG="EN" TEXT="No" /> 
+	</RESREC>
+
+
+    	<RESREC TYPE="SMILEY" FONT="3" FILE="yes.gif">
+		<KEY TEXT="*YES*" />	
+		<NAME LANG="EN" TEXT="Yes" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="scratch_one-s_head.gif">
+		<KEY TEXT="*SCRATCH*" />	
+		<NAME LANG="EN" TEXT="Scratch the head" /> 
+	</RESREC>
+
+
+
+  </RESSET>
+  </DOCUMENT>

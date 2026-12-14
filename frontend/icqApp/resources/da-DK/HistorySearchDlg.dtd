@@ -1,0 +1,70 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Historik">
+
+<!ENTITY HistorySearchDlg.title "Søg efter meddelelser, opkald, filer eller andet:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Søg">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "S">
+<!ENTITY HistorySearchDlg.advancedTxt "Avanceret søgning">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "A">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Ændre søgning (Alt+A)">
+<!ENTITY HistorySearchDlg.basicTxt "Standardsøgning">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Ingen historik fundet. Indsnævr søgningen, og forsøg igen.">
+<!ENTITY HistorySearchDlg.lblFromTo "Kontakter:"> 
+<!ENTITY HistorySearchDlg.lblType "Type:">
+<!ENTITY HistorySearchDlg.lblDirection "Se under:">
+<!ENTITY HistorySearchDlg.lblFrom "Fra dato:">
+<!ENTITY HistorySearchDlg.lblUntil "Til dato:">
+<!ENTITY HistorySearchDlg.lblFreeText "Søg efter:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Alle brugere">
+
+<!ENTITY HistorySearchDlg.direction.From "Fra">
+<!ENTITY HistorySearchDlg.direction.To "Til">
+<!ENTITY HistorySearchDlg.direction.Both "Alle">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Alle">
+<!ENTITY HistorySearchDlg.msgType.IM "Meddelelser">
+<!ENTITY HistorySearchDlg.msgType.SMS "SMS-meddelelser">
+<!ENTITY HistorySearchDlg.msgType.Call "Opkald">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Tilføj meddelelser">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Tilføj meddelelser">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Filer">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Xtra-invitationer">
+<!ENTITY HistorySearchDlg.msgType.Alert "Info-alarmer">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Straks-meddelelse">
+<!ENTITY HistorySearchDlg.SMS_tooltip "SMS-meddelelse">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "ChatInvitation">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Fødselsdagsreminder">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Filoverførsel">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Telefonopkald">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Stemmeopkald">
+<!ENTITY HistorySearchDlg.Video_tooltip "Videoopkald">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Advarsel">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Kontakt tilføjet">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Kontakt sendt">
+   
+<!ENTITY HistorySearchDlg.closeBtn "Luk">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "k">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Type">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Indkommende/Udgående">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Kontakter">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Dato &amp; Klokkeslæt">
+<!ENTITY HistorySearchDlg.Columns.Preview "Visning af meddelelse">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Er du sikker på, at du vil slette alle de valgte oversigts-emner?">
+<!ENTITY HistorySearchDlg.resultsFormat "&#37;d fundne historik-emner">
+<!ENTITY HistorySearchDlg.singleResult "1 historik-emne fundet">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Se din og &#37;s's chat-historik">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

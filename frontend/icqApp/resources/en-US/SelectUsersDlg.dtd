@@ -1,0 +1,8 @@
+<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "Invite contact">
+<!ENTITY MultiChat.Select "Add">
+<!ENTITY MultiChat.Cancel "Cancel">
+<!ENTITY MultiChat.ClearAll "Clear All">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+

@@ -1,0 +1,26 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Kirjoita viestisi&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Viestisi teksti on liian pitkä.">
+<!ENTITY MoodEditDlg.UnknownError "Sisäinen virhe.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Napsauta &#34;&#37;s&#34; jatkaaksesi muokkausta &#10;tai &#34;&#37;s&#34; jättääksesi muutokset huomiotta.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Haluatko varmasti poistaa tämän henkilökohtaisen tilan?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Luo henkilökohtainen tila, joka kaikki näkevät!&lt;br&gt; Valitse kuvake, joka parhaiten kuvaa mielialaasi&lt;br&gt;ja/tai anna viesti, jonka haluat kaikkien näkevän">
+<!ENTITY MoodEditDlg.title "Henkilökohtainen tilanhallinta">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Valitse tilakuvake">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "ICQ:n vakiokuvake">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ Vakio">
+<!ENTITY Moods.EmptyMoodMenuItem "Ei viestiä">
+<!ENTITY Moods.EmptyMoodButtonTitle "Kirjoita viesti...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Lataa lisää kuvakkeita...">
+<!ENTITY MoodsGallery.LSPTitle "Henkilön &#37;s mielialat">
+<!ENTITY MoodsGallery.SponsoredTitle "Sponsori: &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

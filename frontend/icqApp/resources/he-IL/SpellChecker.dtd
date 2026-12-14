@@ -1,0 +1,17 @@
+<!ENTITY SpellCheckerLang.EnglishUS		"אנגלית (ארה&quot;ב)">
+<!ENTITY SpellCheckerLang.EnglishUK		"אנגלית (בריטניה)">
+<!ENTITY SpellCheckerLang.French		"צרפתית">
+<!ENTITY SpellCheckerLang.German		"גרמנית">
+<!ENTITY SpellCheckerLang.Spanish		"ספרדית">
+<!ENTITY SpellCheckerLang.Italian		"איטלקית">
+<!ENTITY SpellCheckerLang.Danish		"דנית">
+<!ENTITY SpellCheckerLang.Dutch			"הולנדית">
+<!ENTITY SpellCheckerLang.Finnish		"פינית">
+<!ENTITY SpellCheckerLang.Norwegian		"נורווגית">
+<!ENTITY SpellCheckerLang.Portuguese	"פורטוגזית">
+<!ENTITY SpellCheckerLang.PortugueseBr	"פורטוגל (ברזיל)">
+<!ENTITY SpellCheckerLang.Swedish		"שוודית">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellChecker.dtd">
+%englishFallbackDTD;

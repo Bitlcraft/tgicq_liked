@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Contul:">
+<!ENTITY loginDlg.passwordLabel "Parola:">
+
+<!ENTITY loginDlg.savePassword "Salvează parola">
+<!ENTITY loginDlg.savePassword_toolTip "Memorează parola pentru următoarea lansare a ICQ">
+<!ENTITY loginDlg.savePassword_accessKey "t">
+<!ENTITY loginDlg.autoLogin "Autentificare automată">
+<!ENTITY loginDlg.autoLogin_toolTip "Doresc să intru direct în cont la următoarea lansare a ICQ">
+<!ENTITY loginDlg.autoLogin_accessKey "r">
+<!ENTITY loginDlg.guest "Nu memora datele mele">
+<!ENTITY loginDlg.guest_toolTip "Nu memora detaliile sau istoricul contului meu">
+<!ENTITY loginDlg.guest_accessKey "d">
+<!ENTITY loginDlg.startICQ "Lansare în momentul pornirii">
+<!ENTITY loginDlg.startICQ_toolTip "Lansează ICQ când pornesc Windows">
+<!ENTITY loginDlg.startICQ_accessKey "a">
+<!ENTITY loginDlg.connectAs "Autentificare">
+<!ENTITY loginDlg.connectAs_toolTip "Intrare în contul ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "Q">
+<!ENTITY loginDlg.cancel "Revocare">
+<!ENTITY loginDlg.cancel_toolTip "Revocare">
+<!ENTITY loginDlg.cancel_accessKey "c">
+
+<!ENTITY loginDlg.newAccount "Creare cont">
+<!ENTITY loginDlg.newAccount_toolTip "Dacă nu aveţi un cont ICQ, faceţi clic aici pentru a obţine unul.">
+<!ENTITY loginDlg.removeAccount_toolTip "Ştergere cont">
+<!ENTITY loginDlg.retrievePassword "Mi-am uitat parola">
+<!ENTITY loginDlg.retrievePassword_toolTip "Faceţi clic aici dacă aţi uitat detaliile legate contului sau parola.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s a fost şters din calculatorul dumneavoastră">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Selectaţi un cont ICQ">
+<!ENTITY loginDlg.password_toolTip "Introduceţi parola dvs. ICQ">
+<!ENTITY loginDlg.loginStatus_toolTip "Selectaţi o stare">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "A apărut o nouă versiune. Trebuie să o instalaţi pentru a putea intra în contul dvs. ICQ. Doriţi să o instalaţi acum?">
+<!ENTITY LoginDlgError.EmptyPassword		"Introduceţi o parolă.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Selectaţi sau introduceţi un cont.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Selectaţi sau introduceţi un cont valid.">
+<!ENTITY LoginDlgError.InvalidPassword		"Contul sau detaliile parolei dumneavoastră sunt incorecte.">
+<!ENTITY LoginDlgError.SignInFailed			"Oops, s-a produs o eroare. Încercaţi să vă autentificaţi mai târziu.">
+
+<!ENTITY ConnectionStatus.Connecting		"În curs de conectare...">
+<!ENTITY ConnectionStatus.Challenging		"În curs de conectare...">
+<!ENTITY ConnectionStatus.Discovering		"În curs de conectare...">
+<!ENTITY ConnectionStatus.Validating		"În curs de validare...">
+<!ENTITY ConnectionStatus.Transferring		"În curs de lansare...">
+<!ENTITY ConnectionStatus.Negotiating		"În curs de lansare...">
+<!ENTITY ConnectionStatus.Starting			"În curs de lansare...">
+<!ENTITY ConnectionStatus.Online			"Se încarcă lista de contacte...">
+<!ENTITY ConnectionStatus.Disconnected		"Deconectat">
+<!ENTITY ConnectionStatus.Standby			"Standby">
+<!ENTITY ConnectionStatus.Waiting			"În aşteptare...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Conectarea se va relua în &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Conectarea se va relua în &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Se actualizează datele &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

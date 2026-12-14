@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: MiniUserProfileDlg.box -->
+
+<?import href="box://icqApp/content/MUICore/ContactList/MiniUserProfileDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlgPanelLogin.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<icqMiniUserProfileWindow 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        accRole="window"
+	    id="window"
+	    width="auto" height="auto"
+		translucent="false" chromeless="true" floating="true" focusMode="ignore"
+		hidden="true" alwaysOnTop="true">
+	
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+</icqMiniUserProfileWindow>

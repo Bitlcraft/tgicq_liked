@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: StatusMsg.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+  <bitmap id="image.icqError" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/Question.png"/>
+  
+  <style id="updEmailInputAreaStyle" paddingLeft="10" width="265"></style>
+  <style id="updEmailQstnMarkPic" width="30" height="45" margin="18 0 0 10"></style>
+  <style id="updEmailInputAreaHeader" width="205" paddingLeft="15" paddingTop="10"></style>
+  <style id="updEmailReplaceLabel" maxWidth="200" crop="right" textColor="url(#Brush.sGlbLabel11Black)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"></style>
+
+  <style id="updEmailLabel" maxWidth="50" crop="right" textColor="url(#Brush.sGlbLabel11Black)" fontSize="11" fontFamily="Tahoma" fontWeight="normal"></style>
+
+  <style id="updEmailLabelBox" vAlign="center" marginTop="20"></style>
+  <style id="updEmailLabelInput" width="100" inherits="#aolInput"></style>
+
+  <style id="updStatusBox" width="250" hAlign="center" marginTop="30" maxHeight="10"></style>
+  <style id="updStatus" hAlign="center" fontBold="true"></style>
+
+  <style id="updEmailSeparatorBox" marginBottom="10" marginTop="10" hAlign="center"></style>
+
+  <style id="updEmailSeparator" width="275"></style>
+  <style id="updEmailButtonsBox" width="250" hAlign="center"></style>
+  <style id="updEmailButtonsMargin" marginRight="10"></style>
+</library>

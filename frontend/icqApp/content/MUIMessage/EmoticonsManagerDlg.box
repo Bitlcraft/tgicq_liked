@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+ 
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIMessage/EmoticonsManagerDlg.style.box"?>
+<?import href="box://icqApp/content/MUIMessage/BeenAddedDlg.gadgets.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/EmoticonGalleriesPopupMenu.dtd">
+
+<icqWindow
+		xmlns="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd"
+		xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		id="window" translucent="false" 
+		chromeless="true" title="&emoticonsManager.windowTitle;" 
+		style="windowSize" maximizable="false" resizable="false"
+		icon="#image.windowIcon">
+	
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+	<vbox style="sEmtcMainBox">
+		<hbox id="idMainTitle" style="sEmtcMainTitle">
+			<aolLabel style="sGlbTitleBlue" value="&emoticonsManager.mainTitle;" />
+		</hbox>
+		<vbox style="sListBox1">
+			<hbox style="sEmtcTopLabel">
+				<icqBeenAddedButton style="sEmtcDownloadBtn" label="&emoticonsManager.download;" command="cmdDownloadEmoticons"
+					icon="#image.getEmoticonsIcon" accessKey="&emoticonsManager.download_accessKey;" />
+				<icqBeenAddedButton style="sEmtcBrowseBtn" label="&emoticonsManager.browse;" command="cmdBrowse" icon="#image.browseEmoticonsIcon"
+					accessKey="&emoticonsManager.browse_accessKey;" />
+			</hbox>
+			<vbox id="idEmoticonGalleryContainer" style="sEmtcGalleryContainer" emptyGallery="false" >
+				<vbox style="emtcScrollVbox">
+					<binding elementSource="idEmoticonGalleryContainer" targetProperty="collapsed" path="emptyGallery" method="oneWay" sourceTransformer="toolkit:not" />
+					<aolLabel style="sGlbTitleBlue" value="&emoticonsManager.emptyGalleryTitle;" s:paddingTop="10" />
+					<aolLabel style="emtcNoIconsTitle" value="&emoticonsManager.emptyGalleryInstructions;" />
+				</vbox>
+				<vbox style="emtcIconsContainer">
+					<hflow style="emtcIconsScrollBox"  id="idEmoticonsBar"  clickedItemId="">
+						<binding elementSource="idEmoticonGalleryContainer" targetProperty="collapsed" path="emptyGallery" method="oneWay" />
+					</hflow>
+				</vbox>
+			</vbox>
+			<vbox style="sEmtcManageEmoticonBox" id="idManageEmoticonBox">
+				<vbox style="sMsgPreviewBoxIn1">
+					<hbox>
+						<aolLabel style="sEmtcInfoLabel" value="&emoticonsManager.emoticonTitle;" />
+						<aolInput style="sEmtcInfoInput" id="idEmoticonTitle" />
+						<hbox style="sEmtcDeleteIconLabel">
+							<icqBeenAddedButton id="idAddEmoticonBtn" disabled="true" style="sEmtcDelMoreBtn" label="&emoticonsManager.addEmoticon;" command="cmdAddEmoticon"
+								accessKey="" />
+						</hbox>						
+					</hbox>
+					<hbox style="emtcEmotiInfoBox2">
+						<aolLabel style="sEmtcInfoLabel" value="&emoticonsManager.emoticonShortcut;" />
+						<aolInput style="sEmtcInfoInput" id="idEmoticonShortcut" />
+						<hbox style="sEmtcDeleteIconLabel">
+							<icqBeenAddedButton id="idDelEmoticonBtn" style="sEmtcDelMoreBtn" disabled="true" label="&emoticonsManager.deleteEmoticon;" command="cmdDeleteEmoticon"
+								icon="#image.delEmoticonsIcon" accessKey="" />
+						</hbox>
+					</hbox>
+				</vbox>
+			</vbox>
+		</vbox>
+		<hbox style="sEmtcSeparator">
+			<icqSeparator style="icqSeparator" s:width="470" />
+		</hbox>
+		<hbox style="sEmtcButtons" id="line7">
+			<icqPushButton style="sEmtcOkBtn" id="idOK" label="OK" tooltip="" accessKey="" />
+			<icqPushButton style="sEmtcCancelBtn" id="idCancel" label="Cancel" tooltip="" accessKey="" />
+		</hbox>
+	</vbox>
+</icqWindow>

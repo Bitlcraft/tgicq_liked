@@ -1,0 +1,53 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"Installera ICQ-paket">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Vad vill du installera med &#37;s-paketet?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Gör &#37;s till förvald sökmotor">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Gör &#37;s till förvald hemsida">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Installera &#37;s-verktygsfält">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Hämtar ny version">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Vill du verkligen avbryta hämtningen av den nya versionen?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Pågår">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s-paketet är redan installerat. Vill du installera om det?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ körs för närvarande med paketet &#37;s. Om du fortsätter kommer ICQ att avinstallera &#37;s. Vill du fortsätta?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Hämtar uppdateringar...">
+<!ENTITY InstallPackage.DownloadToolBar		"Hämtar verktygsfält...">
+<!ENTITY InstallPackage.Completed			"Installationen är klar">
+<!ENTITY InstallPackage.RestartNeededMessage "ICQ måste startas om för att ändringarna ska gälla. Vill du starta om ICQ nu? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Paketinstallationsprogrammet detekterade ett fel. Åtgärden avbryts.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Ta bort paket">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Vill du verkligen ta bort &#37;s paket?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Ta bort">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Återställ">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Denna åtgärd tar bort paketet">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Paketet tas bort när ICQ startas om">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Starta om">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Vill du verkligen starta om ICQ nu? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"Detta paket omfattar ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Befintliga tillägg">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Alla ändringar du har gjort används när ICQ har startats om.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Skal">
+<!ENTITY PackageDescription.Sound		"Ljud">
+<!ENTITY PackageDescription.Language	"Språk">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Uttryckssymboler">
+<!ENTITY PackageDescription.Tzers		"Tzers">
+<!ENTITY PackageDescription.Dictionary	"Ordlista">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

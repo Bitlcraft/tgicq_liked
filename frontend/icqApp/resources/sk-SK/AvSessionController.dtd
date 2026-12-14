@@ -1,0 +1,49 @@
+
+<!ENTITY AvSessionController.VoiceCall "Hlasové volanie">
+<!ENTITY AvSessionController.VideoCall "Audiovizuálne volanie">
+<!ENTITY AvSessionController.PhoneCall "Telefonický hovor">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "Spojenie s používateľom &#37;s v rámci volania už bolo uskutočnené. Chcete uskutočniť nové volanie?">
+<!ENTITY AvSessionController.EndCallWarning "Spojenie s používateľom &#37;s v rámci volania už bolo uskutočnené. Chcete toto volanie ukončiť?">
+<!ENTITY AvSessionController.FatalError "Volanie sa nepodarilo. Opakova? volanie?">
+
+<!ENTITY AvSessionController.CallInitiated "Pokus o spojenie s používateľom &#37;s...">
+<!ENTITY AvSessionController.CallReceived "Volá používateľ &#37;s...">
+<!ENTITY AvSessionController.CallWaiting "Čaká volanie od používateľa &#37;s...">
+<!ENTITY AvSessionController.CallConnecting "Prebieha pripájanie s používateľom &#37;s...">
+<!ENTITY AvSessionController.CallConnected "Hovoríte s používateľom &#37;s">
+<!ENTITY AvSessionController.CallDisconnected "Volanie s používateľom &#37;s ukončil používateľ &#37;s">
+<!ENTITY AvSessionController.CallRejected "Používateľ &#37;s volanie odmietol">
+<!ENTITY AvSessionController.CallDeclined "Odmietli ste volanie od používateľa &#37;s">
+<!ENTITY AvSessionController.CallCanceled "Zrušili ste hovor s používateľom &#37;s">
+<!ENTITY AvSessionController.CallTimeout "Volanie používateľa &#37;s nebolo prijaté">
+<!ENTITY AvSessionController.CallBusy "Používateľ &#37;s je zaneprázdnený a nemôže odpovedať na volanie">
+<!ENTITY AvSessionController.CallMissed "Zmeškali ste volanie od používateľa &#37;s">
+<!ENTITY AvSessionController.CallFailed "Volanie s používateľom &#37;s sa nepodarilo uskutočniť">
+
+<!ENTITY AvSessionController.Call "Spätné volanie">
+<!ENTITY AvSessionController.Retry "Opakovať vytáčanie">
+<!ENTITY AvSessionController.Accept "Prijať">
+<!ENTITY AvSessionController.Reject "Odmietnuť">
+<!ENTITY AvSessionController.Switch "Prepnúť">
+<!ENTITY AvSessionController.Cancel "Zrušiť">
+<!ENTITY AvSessionController.Hangup "Zavesiť">
+
+<!ENTITY AvSessionController.Call_AccelKey "S">
+<!ENTITY AvSessionController.Accept_AccelKey "P">
+<!ENTITY AvSessionController.Reject_AccelKey "O">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "Z">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + S">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + P">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + O">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + Z">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s pri &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Zadajte číslo, na ktoré chcete zavolať">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

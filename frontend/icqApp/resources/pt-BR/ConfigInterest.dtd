@@ -1,0 +1,54 @@
+﻿<!ENTITY   137  "Anos 50" >
+<!ENTITY   134  "Anos 60" >
+<!ENTITY   135  "Anos 70" >
+<!ENTITY   136  "Anos 80" >
+<!ENTITY   100  "Arte" >
+<!ENTITY   128  "Astronomia" >
+<!ENTITY   147  "Audiovisual" >
+<!ENTITY   125  "Negócios" >
+<!ENTITY   146  "Serviços corporativos" >
+<!ENTITY   101  "Automóveis" >
+<!ENTITY   102  "Fãs de celebridades" >
+<!ENTITY   130  "Roupas" >
+<!ENTITY   103  "Coleções" >
+<!ENTITY   104  "Computadores" >
+<!ENTITY   105  "Cultura" >
+<!ENTITY   122  "Ecologia" >
+<!ENTITY   139  "Entretenimento" >
+<!ENTITY   138  "Finanças e Corporações" >
+<!ENTITY   106  "Educação física" >
+<!ENTITY   142  "Saúde e Beleza" >
+<!ENTITY   108  "Hobbies" >
+<!ENTITY   150  "Automação doméstica" >
+<!ENTITY   144  "Produtos para o lar" >
+<!ENTITY   107  "Jogos" >
+<!ENTITY   124  "Governo" >
+<!ENTITY   109  "ICQ - Ajuda" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Estilo de vida" >
+<!ENTITY   145  "Catálogo para compras pelo correio" >
+<!ENTITY   143  "Mídia" >
+<!ENTITY   112  "Cinema e TV" >
+<!ENTITY   113  "Música" >
+<!ENTITY   126  "Misticismo" >
+<!ENTITY   123  "Notícias e Mídia" >
+<!ENTITY   114  "Ar livre" >
+<!ENTITY   115  "Educação dos filhos" >
+<!ENTITY   131  "Festas" >
+<!ENTITY   116  "Animais de estimação" >
+<!ENTITY   149  "Editoração" >
+<!ENTITY   117  "Religião" >
+<!ENTITY   141  "Lojas de varejo" >
+<!ENTITY   118  "Ciências" >
+<!ENTITY   119  "Habilidades" >
+<!ENTITY   133  "Ciências sociais" >
+<!ENTITY   129  "Espaço" >
+<!ENTITY   148  "Esportes e Atletismo" >
+<!ENTITY   120  "Esportes" >
+<!ENTITY   127  "Viagens" >
+<!ENTITY   121  "Design para a internet" >
+<!ENTITY   132  "Mulheres" >
+<!ENTITY   0  	" Não especificado" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

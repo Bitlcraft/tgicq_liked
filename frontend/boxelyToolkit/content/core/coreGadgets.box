@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/content/core/coreGadgets.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   coreGadgets.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+<?boxely version="1.0"?>
+
+<!DOCTYPE window SYSTEM "box://boxelyToolkit/resources/localization.dtd">
+
+
+
+<?import href="box://boxelyToolkit/content/styles.box"?>
+<?import href="box://boxelyToolkit/content/behaviors.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+
+
+
+    <gadget id="aolButton" type="control" >
+        <attributes accRole="pushButton" hideLabel="false" hideIcon="false" hideContentArea="false"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon,collapsed=hideIcon" ornament="true"/>
+            <box:text id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText"  ornament="true"/>
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+            <box:box id="preLightLayer" inherits="focused,defaultButton" ornament="true"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolPushButton" type="control">
+        <attributes toggleMode="two" accRole="checkButton" accDefaultAction="Check" hideLabel="false" hideIcon="false" hideContentArea="false"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon,collapsed=hideIcon"/>
+            <box:text id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey" />
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+            <box:box id="preLightLayer" inherits="focused,defaultButton" ornament="true"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+
+
+    <gadget id="aolCheckButton" type="control">
+        <attributes autoToolTip="label" toggleMode="two" axis="x" accRole="checkButton" autoHighlight="default" hideLabel="false" hideContentArea="false"/>
+        <parts>
+            <box:checkmark id="checkmark"/>
+            <box:text id="label" s:flex="1" inherits="value=label,icon,collapsed=hideLabel,accelChar=accessKey"/>
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#checkbutton"/>
+    </gadget>
+
+
+    <gadget id="radioBox" type="select">
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#radioBox"/>
+        <attributes accRole="radioGroup" selectOnMouseUp="true"/>
+    </gadget>
+
+
+    <gadget id="aolRadioButton" type="control">
+        <attributes toggleMode="two" axis="x" selectableMode="item" focusMode="defer" accRole="radioButton" autoHighlight="default" hideLabel="false" hideContentArea="false"/>
+        <parts>
+            <box:checkmark id="checkmark"/>
+            <box:text id="label" s:flex="1" inherits="value=label,icon,collapsed=hideLabel,accelChar=accessKey"/>
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#checkbutton"/>
+    </gadget>
+
+
+    <gadget id="imageButton" type="control">
+        <attributes focusMode="ignore" accRole="pushButton"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon"/>
+            <box:text id="label" inherits="value=label,accelChar=accessKey"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+
+
+    <gadget id="aolImageButton" type="control">
+        <attributes accRole="pushButton" />
+        <parts>
+            <box:box id="iconbox">
+                <box:image id="icon" inherits="src=icon"/>
+            </box:box>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolImageOnlyButton" type="control">
+        <attributes accRole="pushButton"/>
+        <parts>
+            <box:vbox id="iconbox">
+                <box:image id="icon" inherits="src=icon"/>
+            </box:vbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolTextButton" type="control">
+        <attributes accRole="pushButton" autoToolTip="text"/>
+        <parts>
+            <box:aolLabel id="text" inherits="value=label,disabled,$fontBold=fontBold,$fontSize=fontSize,$fontFamily=fontFamily,$textColor=textColor,plainText">
+                <box:binding elementSource="_gadget" targetProperty="$flex" path="$flex"/>
+                <box:binding elementSource="_gadget" targetProperty="$crop" path="$crop"/>
+            </box:aolLabel>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+
+
+
+
+    <gadget id="menuPopup" type="popup" language="jscript" code="box://boxelyToolkit/content/core/menupopup.js">
+        <attributes translucent="true" focusMode="ignore" accRole="menuPopup" accNameAt="menuLabel" overflowYAfterAdjust="false"/>
+        <parts>
+            <box:vbox id="container">
+                <box:hbox id="scrollUp" collapsed="true" blockEvents="true" s:stroke="#888888" s:strokeWidth="1"
+                    on:mouseOver="gadget:onMouseOver(true);" on:mouseOut="gadget:onMouseOut(true);" >
+                    <box:box s:flex="1"/>
+                    <box:image src="#chevron.up"/>
+                    <box:box s:flex="1"/>
+                </box:hbox>
+                <box:content/>
+                <box:hbox id="scrollDown" collapsed="true" blockEvents="true" s:stroke="#888888" s:strokeWidth="1"
+                    on:mouseOver="gadget:onMouseOver(false);" on:mouseOut="gadget:onMouseOut(false);">
+                    <box:box s:flex="1"/>
+                    <box:image src="#chevron.down"/>
+                    <box:box s:flex="1"/>
+                </box:hbox>
+            </box:vbox>
+        </parts>
+        <behavior>
+            <reaction event="attributeSet" attributeName="overflowYAfterAdjust" action="gadget:onPopupVerticalOverflowChange();"/>
+            <reaction event="shutting" action="gadget:onShutting();"/>
+            <reaction event="keyPress" keyCode="UP" action="gadget:onUp();"/>
+            <reaction event="keyPress" keyCode="DOWN" action="gadget:onDown();"/>
+        </behavior>
+    </gadget>
+
+
+
+    <gadget id="aolMenuItem" type="control">
+        <attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true"
+                    accRole="menuItem" accNameAt="menuLabel" accAcceleratorAt="acceleratorText"/>
+        <parts>
+            <box:box id="leftGutter">
+                <box:image id="icon" inherits="src=icon"/>
+            </box:box>
+            <box:text id="menuLabel" s:flex="1" inherits="plaintext,value=label,$fontFamily=fontFamily,accelChar=accessKey"/>
+            <box:text id="acceleratorText" inherits="value=acceltext,$fontFamily=fontFamily"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+    </gadget>
+
+
+
+    <gadget id="text" type="text">
+        <attributes focusMode="ignore" accRole="staticText"/>
+    </gadget>
+
+
+    <gadget id="aolLabel" type="text">
+        <attributes focusMode="ignore" accRole="staticText" autoTooltip="aolLabel" autoHighlight="default"/>
+    </gadget>
+
+
+    <gadget id="aolNativeLabel" type="nativeText">
+        <attributes readonly="true" focusMode="ignore" engaged="false" accRole="staticText"/>
+    </gadget>
+
+
+    <gadget id="aolInput" type="nativeText" language="jscript" code="box://boxelyToolkit/content/core/aolInput.js">
+        <attributes engaged="true" hscrollable="true" accRole="text" context="_inputContext"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#input">
+            <reaction event="contextMenu" action="gadget:onContextMenu();"/>
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolPromptInput" type="nativeText" language="jscript" code="box://boxelyToolkit/content/core/aolInput.js">
+        <attributes engaged="true" hscrollable="true" accRole="text" context="_inputContext"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#input">
+            <reaction event="focus" action="toolkit:SelectAllText"/>
+            <reaction event="contextMenu" action="gadget:onContextMenu();"/>
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolPasswordInput" type="nativeText" language="jscript" code="box://boxelyToolkit/content/core/aolInput.js">
+        <attributes password="true" accRole="text" context="_inputContext" capsLockOn="false" useDefaultWarningStyle="true"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#input">
+            <reaction event="focus" action="gadget:onPasswordInputFocus();"/>
+            <reaction event="contextMenu" action="gadget:onContextMenu();"/>
+            <reaction event="constructed" action="gadget:onCheckCapsLockOn();"/>
+            <reaction event="keyDown" keyCode="CAPSLOCK" action="gadget:onCheckCapsLockOn();"/>
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolSlider" type="range">
+        <attributes view="range" axis="x" engaged="true" blockEvents="false" accRole="slider"/>
+        <parts>
+            <box:thumb id="thumb" engaged="true" inherits="axis" focusMode="defer"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#slider"/>
+    </gadget>
+
+    <gadget id="track" type="range">
+        <attributes view="range" engaged="true" blockEvents="false"/>
+    </gadget>
+
+    <gadget id="aolScrollButton" type="control" inherits="#imageButton">
+        <attributes message="increase" focusMode="ignore"/>
+    </gadget>
+    
+    <gadget id="scrollbar" type="control" language="jscript" code="box://boxelyToolkit/content/core/scrollbar.js">
+        <attributes blockEvents="false" focusMode="ignore" command="scroll" scrollBoth="-17" accRole="scrollbar" rtl="false"/>
+        <parts>
+            <box:aolScrollButton id="buttonUp" inherits="axis"
+                on:mouseDown="gadget:onClickUp();"
+                on:mouseUp="gadget:onMouseUp();"
+                on:mouseOut="gadget:onMouseUp();"/>
+            <box:track id="track" inherits="axis,min,max,scale,rtl" s:flex="1" focusMode="ignore" on:mouseDown="gadget:onTrackClick();" on:mouseUp="gadget:onMouseUp();" on:mouseOut="gadget:onMouseUp();">
+                <box:binding elementSource="_gadget" targetProperty="value" path="value" method="twoWay"/>
+                <box:binding elementSource="_gadget" targetProperty="pageNumRows" path="pageNumRows" method="twoWay"/>
+                <box:thumb id="thumb" focusMode="ignore" engaged="true" inherits="axis"/>
+            </box:track>
+            <box:aolScrollButton id="buttonDown" inherits="axis"
+                on:mouseDown="gadget:onClickDown();"
+                on:mouseUp="gadget:onMouseUp();"
+                on:mouseOut="gadget:onMouseUp();"/>
+        </parts>
+        <behavior>
+            <reaction event="firstFrame" action="gadget:onFrame();"/>
+            <reaction event="doubleClick" action="toolkit:StopEventPropagation"/>
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolProgressBar" type="select" language="jscript" code="box://boxelyToolkit/content/core/aolProgress.js">
+        <attributes axis="x" focusMode="ignore" accRole="progressBar" min="0" max="100"/>
+        <parts>
+            <box:box id="numeratorStroke" collapsed="true">
+                <box:binding elementSource="_gadget" path="value" sourceTransformer="gadget:onSetValue();" method="oneWay"/>
+            </box:box>
+            <box:box id="numeratorContainer" collapsed="true">
+                <box:binding elementSource="_gadget" path="value" sourceTransformer="gadget:onSetValue();" method="oneWay"/>
+                <box:box id="numerator"/>
+            </box:box>
+        </parts>
+        <behavior>
+            <reaction event="presented" action="gadget:onPresented();" />
+            <reaction event="attributeSet" attributeName="value" action="gadget:onSetValue();" />
+        </behavior>
+    </gadget>
+
+
+
+    <gadget id="handle" type="handle"/>
+
+
+    <gadget id="aolResizer" type="handle">
+        <attributes transform="scale" accRole="grip"/>
+    </gadget>
+
+
+    <gadget id="aolSplitter" type="handle">
+        <attributes transform="split" focusMode="ignore" target="_prevSibling"
+                    next="_nextSibling" axis="y" blockEvents="true" accRole="grip"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon"/>
+        </parts>
+    </gadget>
+
+
+
+    <gadget id="splitterHBox"/>
+
+
+    <gadget id="splitterVBox"/>
+
+
+    <gadget id="dropmark" type="image">
+        <attributes accRole="pushButton" accName="Open" accDefaultAction="Open" accKeyboardShortcut="Alt+Down Arrow"/>
+    </gadget>
+
+
+    <gadget id="checkmark" type="image"/>
+
+
+    <gadget id="thumb" type="control">
+        <attributes dragMode="move"/>
+        <parts>
+            <box:vbox>
+                <box:spacer s:flex="1"/>
+                <box:box id="gripper" inherits="axis"/>
+                <box:spacer s:flex="1" />
+            </box:vbox>
+        </parts>
+    </gadget>
+
+
+    <gadget id="window" type="window">
+        <attributes resizable="true" accRole="window" icon="#bmp.icon.default"/>
+    </gadget>
+
+
+
+    <gadget id="popup" type="popup"/>
+
+
+    <gadget id="tooltipPopup" type="popup" language="jscript" code="box://boxelyToolkit/content/core/tooltipPopup.js" >
+        <attributes popupAlign="after_point" blockEvents="true" translucent="true" showNoActivate="ignoreInput"/>
+        <parts>
+            <box:box id="container">
+                <box:text id="toolText" inherits="value=tooltipText,$textColor=textColor"/>
+            </box:box>
+        </parts>
+        <behavior>
+            <reaction event="boxCreated" action="gadget:onBoxCreated();"/>
+        </behavior>
+    </gadget>
+
+
+
+    <gadget id="deck" type="deck"/>
+
+
+        <gadget id="spacer" type="spacer"/>
+
+
+    <gadget id="separator" type="spacer">
+        <attributes accRole="separator"/>
+    </gadget>
+
+
+    <gadget id="grid" type="select">
+        <attributes view="grid"/>
+    </gadget>
+
+
+    <gadget id="gbox" type="box">
+        <attributes view="grid"/>
+    </gadget>
+
+
+    <gadget id="hflow" type="box">
+        <attributes view="flow"/>
+    </gadget>
+
+
+    <gadget id="vflow" type="box">
+        <attributes view="flow"/>
+    </gadget>
+
+
+    <gadget id="image" type="image"/>
+
+
+    <gadget id="object" type="object">
+        <attributes accRole="object" />
+    </gadget>
+
+
+    <gadget id="sceneBox" type="embeddedScene">
+        <attributes accRole="grouping" />
+    </gadget>
+
+
+    <gadget id="dhtml" type="dhtml">
+        <attributes accRole="dhtml" />
+    </gadget>
+
+
+
+    <gadget id="aolFileIcon" type="image"  language="jscript" code="box://boxelyToolkit/content/core/aolFileIcon.js">
+        <attributes filePath="" type="16x16" />
+        <behavior>
+            <reaction event="attributeSet" attributeName="filePath" action="gadget:onAttributeSet();" />
+            <reaction event="attributeSet" attributeName="type" action="gadget:onAttributeSet();" />
+        </behavior>
+    </gadget>
+    
+
+    <gadget id="MDIParent" type="MDIContainer">
+        <attributes view="mdi" />
+    </gadget>
+    
+
+    <gadget id="MDIChild" type="embeddedScene">
+        <attributes accRole="grouping" />
+    </gadget>
+    
+</library>

@@ -1,0 +1,12 @@
+<!ENTITY SpellCheckerDlg.WindowTitle			"ICQ Message Spell Check">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Not in Dictionary:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Change To:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Suggestions:">
+<!ENTITY SpellCheckerDlg.Close					"Close">
+<!ENTITY SpellCheckerDlg.Help					"Help">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignore">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Ignore All">
+<!ENTITY SpellCheckerDlg.Change					"Change">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Change All">
+<!ENTITY SpellCheckerDlg.Add					"Add">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"No spelling errors found.">

@@ -1,0 +1,31 @@
+<!ENTITY CLItemGroup.OpenGroup "Expand group">
+<!ENTITY CLItemGroup.CloseGroup "Collapse group">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "The group name you entered is invalid.">
+<!ENTITY GroupNameError.TooLong "The group name you entered is too long.">
+<!ENTITY GroupNameError.Exists "A group with this name already exists.">
+<!ENTITY Group.InitialNewName "New Group">
+<!ENTITY Group.InitialNewNameNextTemplate "New Group &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "The display name you entered is invalid.">
+<!ENTITY UserDisplayNameError.TooLong "The display name you entered is too long.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Click here to search and add contacts">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"You have offline contacts, click here to display them">
+<!ENTITY EmptyCLBox.GoOnline				"You are not connected to ICQ, click here to sign in">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s was added to your block list">
+<!ENTITY IgnoreList.AddUserFailed "Failed to add &#37;s to your block list">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s was removed from your block list">
+<!ENTITY IgnoreList.RemoveUserFailed "Failed to remove &#37;s from your block list">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s was added to your invisible list">
+<!ENTITY InvisibleList.AddUserFailed "Failed to add &#37;s to your invisible list">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s was removed from your invisible list">
+<!ENTITY InvisibleList.RemoveUserFailed "Failed to remove &#37;s from your invisible list">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s was added to your visible list">
+<!ENTITY VisibleList.AddUserFailed "Failed to add &#37;s to your visible list">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s was removed from your visible list">
+<!ENTITY VisibleList.RemoveUserFailed "Failed to remove &#37;s from your visible list">

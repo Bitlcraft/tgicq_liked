@@ -1,0 +1,23 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Modifica e-mail">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Cambia &#37;s in:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Immetti un indirizzo e-mail">
+<!ENTITY UpdateEmailDlg.EmailLabel "E-mail:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Non puoi immettere lo stesso indirizzo e-mail due volte">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Elaborazione in corso...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Annulla">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Annulla">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "A">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,311 @@
+<!-- Boxely gadget libraries !-->
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/content/MUICoreLib/CountryCombo.box"?>
+<?import href="box://icqApp/content/MUICore/UserSearchDlg.gadgets.box"?>
+<?import href="box://icqApp/content/MUICore/PhoneEntry.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+<?import href="box://icqApp/theme/MUICore/UserSearchDlg.style.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/UserSearchDlg.dtd">
+
+<icqWindow	  xmlns="http://www.aol.com/boxely/box.xsd"
+			  xmlns:s="http://www.aol.com/boxely/style.xsd"
+			  xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+			  advancedSearch="false"
+			  chromeless="true"  translucent="false" maximizable="false" resizable="false"
+			  title="&UserSearchDlg.lblHeaderTitle;" style="sUserSearchDlg" icon="#image.UserSearchDlg.Main.Icon">
+
+  <code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+
+  <binding elementSource="idAdvancedSearch" targetProperty="advancedSearch" path="collapsed" method="oneWay"
+			sourceTransformer="toolkit:not"/>
+    
+  <vbox style="sSearchExtBox">
+    <vbox>
+      <hbox style="sSearchTitleLabel" >
+        <aolLabel style="sUserSearchDlg.title" wordwrap="true" value="&UserSearchDlg.title;"/>
+      </hbox>
+		<hbox id="idBasicSearchLinkGroup" style="sSearchExtBox_1">
+			<binding elementSource="_root" targetProperty="disabled" path="advancedSearch" method="oneWay"/>
+						
+			<!--
+			<aolLabel inherits="#sGlbLabel11Black"  id="idLblScreenName" s:crop="right" s:maxWidth="70" value="&UserSearchDlg.lblScreenName;" />
+			-->
+			<aolTextButton id="idBasicSearchICQ" label="&UserSearchDlg.basicICQ;" collapsed="true" command="cmdBasicSearchICQ"/>
+			<aolLabel style="sGlbTitleBlue" id="idBasicSearchICQSelected" value="&UserSearchDlg.basicICQ;" collapsed="false"/>
+			<hbox style="idBasicSearchSpacer"/>
+
+			<aolTextButton id="idBasicSearchEmail" label="&UserSearchDlg.basicEmail;" command="cmdBasicSearchEmail"/>
+			<aolLabel style="sGlbTitleBlue" id="idBasicSearchEmailSelected" value="&UserSearchDlg.basicEmail;" collapsed="true"/>
+			<hbox style="idBasicSearchSpacer"/>
+
+			<aolTextButton id="idBasicSearchNick" label="&UserSearchDlg.basicNick;" command="cmdBasicSearchNick"/>
+			<aolLabel style="sGlbTitleBlue" id="idBasicSearchNickSelected" value="&UserSearchDlg.basicNick;" collapsed="true"/>
+			<hbox style="idBasicSearchSpacer"/>
+
+			<aolTextButton id="idBasicSearch1stName" label="&UserSearchDlg.basic1stName;" command="cmdBasicSearch1stName"/>
+			<aolLabel style="sGlbTitleBlue" id="idBasicSearch1stNameSelected" value="&UserSearchDlg.basic1stName;" collapsed="true"/>
+			<hbox style="idBasicSearchSpacer"/>
+
+			<aolTextButton id="idBasicSearchLastName" label="&UserSearchDlg.basicLastName;" command="cmdBasicSearchLastName"/>
+			<aolLabel style="sGlbTitleBlue" id="idBasicSearchLastNameSelected" value="&UserSearchDlg.basicLastName;" collapsed="true"/>
+		</hbox>
+      <hbox>
+		<binding elementSource="_root" targetProperty="disabled" path="advancedSearch" method="oneWay"/>
+		
+        <hbox>
+      <!--
+          <image src="#image.common.icq-ic" style="sBasicImg" />
+          <hbox style="sSearchExtBox_1">
+            <aolLabel inherits="#sGlbLabel11Black"  id="idLblScreenName" s:crop="right" s:maxWidth="70" value="&UserSearchDlg.lblScreenName;" />
+          </hbox>
+      -->
+          <aolHintInput id="idKeyword" maxlength="60" style="sBasicInput" hintText="" />
+        </hbox>
+        <hbox style="sBasicBtn">
+          <icqPushButton id="idSearch" label="&UserSearchDlg.btnSearch;" defaultButton="true" command="cmdSearch" tooltip="&UserSearchDlg.btnSearch;" accessKey="&UserSearchDlg.btnSearch_accessKey;"/>
+        </hbox>
+        <binding elementSource="idBasicSearchLinkGroup" targetProperty="disabled" path="disabled" method="oneWay"/>
+      </hbox>
+      <vbox>
+        <hbox id="idSearchTypeBox" style="sSearchBaseOrAdv" advancedSearch="false">
+          <icqSeparator style="sSearchSpLine" col_left="true" col_right="false" />
+          <hbox style="sSearchLblOptions" >
+            <icqTextAndTwistyButton label="&UserSearchDlg.basicTxt;" style="advSearchStyle" toggledLabel="&UserSearchDlg.advancedTxt;" command="cmdChangeSearchType" toolTip="&UserSearchDlg.advancedTxt_toolTip;" accessKey="&UserSearchDlg.advancedTxt_accessKey;">
+              <binding elementSource="idSearchTypeBox" targetProperty="btnToggled" path="advancedSearch" method="oneWay" sourceTransformer="toolkit:not"/>
+            </icqTextAndTwistyButton>
+          </hbox>
+        </hbox>
+      </vbox>
+    </vbox>
+    <vbox id="idAdvancedSearch">
+      <binding elementSource="idSearchTypeBox" targetProperty="collapsed" path="advancedSearch" method="oneWay"	sourceTransformer="toolkit:not" />
+      <vbox style="sAdvContainer">
+        <hbox style="sAdvRow">
+          <spacer style="sAdvSpacer" />
+          <hbox style="sAdvFirstCol">
+            <aolLabel id="idNickNameLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblNickname;" style="sGlbMaxWidth_70" />
+          </hbox>
+          <hbox style="sAdvSecondCol" >
+            <aolInput id="idNickNameTxt" maxlength="20" style="sAdvInp" />
+          </hbox>
+        </hbox>
+        <hbox style="sAdvRow">
+          <spacer style="sAdvSpacer"/>
+          <hbox style="sAdvFirstCol">
+            <aolLabel id="idFirstNameLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblFname;" style="sGlbMaxWidth_70" />
+          </hbox>
+          <hbox style="sAdvSecondCol">
+            <aolInput id="idFirstNameTxt" maxlength="20" style="sAdvInp" />
+          </hbox>
+          <hbox style="sAdvThirdCol">
+            <aolLabel id="idLastNameLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblLname;" style="sGlbMaxWidth_80" />
+          </hbox>
+          <hbox style="sAdvFourthCol"> 
+            <aolInput id="idLastNameTxt" maxlength="20" style="sAdvInp" />
+          </hbox>
+        </hbox>
+        <hbox style="sAdvRow">
+          <spacer style="sAdvSpacer"/>
+          <hbox style="sAdvFirstCol">
+            <aolLabel id="idAgeLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblAge;" style="sGlbMaxWidth_70" />
+          </hbox>
+          <hbox style="sAdvSecondCol">
+            <icqConfigDataCombo listHeight="100" maxWidthLabel="65" id="idAgeSelect" style="sAdvCombo" dataFile="AgeGroups" keyField="GroupId"/>
+          </hbox>
+          <hbox style="sAdvThirdCol">
+            <aolLabel id="idGenderLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblGender;" style="sGlbMaxWidth_80" />
+          </hbox>
+          <hbox style="sAdvFourthCol">
+            <icqConfigDataCombo listHeight="100" maxWidthLabel="65" id="idGenderRadio" style="sAdvCombo" dataFile="Gender" keyField="Code"/>
+          </hbox>
+        </hbox>
+        <hbox style="sAdvRow">
+          <spacer style="sAdvSpacer"/>
+          <hbox style="sAdvFirstCol">
+            <aolLabel id="idCountryLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblCountry;" style="sGlbMaxWidth_70" />
+          </hbox>
+          <hbox style="sAdvSecondCol" >
+            <icqCountryCombo listHeight="200" maxWidthLabel="65" id="idCountrySelect" style="sAdvCombo" />
+          </hbox>
+          <hbox style="sAdvThirdCol">
+            <aolLabel id="idLangLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblLanguage;" style="sGlbMaxWidth_80" />
+          </hbox>
+          <hbox style="sAdvFourthCol">
+            <icqConfigDataCombo listHeight="150" maxWidthLabel="65" id="idLangSelect" style="sAdvCombo" dataFile="Languages" keyField="Code" selectedKey="0" />
+          </hbox>
+        </hbox>
+        <hbox style="sAdvRowLast">
+          <spacer style="sAdvSpacerShow"/>
+          <hbox>
+            <aolCheckButton id="idShowOnlineCheck"  label="&UserSearchDlg.lblShowOnline;" accessKey="&UserSearchDlg.lblShowOnline_accessKey;" style="sGlbMaxWidth_220"/>
+            <!--<hbox style="sAdvFirstColShow">
+							<aolTextButton id="idShowOnlineLbl" style="showOnlineOnlyLabelStyle"  label="&UserSearchDlg.lblShowOnline;" s:crop="right" s:maxWidth="70" command="cmdShowOnlineOnly" accessKey="&UserSearchDlg.lblShowOnline_accessKey;"/>	
+						</hbox>-->
+          </hbox>
+          <hbox style="sAdvSearchBtn">
+            <icqPushButton id="idSearch2" label="&UserSearchDlg.btnSearch;" command="cmdSearch" tooltip="&UserSearchDlg.btnSearch;" accessKey="&UserSearchDlg.btnSearch_accessKey;"/>
+          </hbox>
+        </hbox>
+      </vbox>
+      <vbox style="idAdvancedSearch-1"></vbox>
+      <icqSeparator col_left="false" col_right="false" />
+    </vbox>
+
+    <vbox id="idBottomBox">
+      <vbox id="idAddUsersArea" collapsed="false" style="sIdAddUsersArea">
+        <vbox style="sMobileTitleRow">
+          <aolLabel id="idAddNonIcq" inherits="#sGlbTitleBlue" value="&UserSearchDlg.addNonIcq;" style="sGlbMaxWidth_350"/>
+        </vbox>
+        <vbox id="idAddPhoneArea">
+          <hbox>
+            <image src="#image.UserSearchDlg.mobile-ic" />
+            <hbox style="sMobileTitleRow1">
+              <aolLabel inherits="#sGlbLabel11Black" value="&UserSearchDlg.addPhoneTitleStart;"/>
+              <icqTextAndTwistyButton label="&UserSearchDlg.addPhoneTitle;" style="userSearchNoICQ" toggledLabel="&UserSearchDlg.addPhoneTitle;" command="cmdShowAddPhone" toolTip="&UserSearchDlg.addPhoneTitle_toolTip;" accessKey="&UserSearchDlg.addPhoneTitle_accessKey;">
+                <binding elementSource="idAddPhoneForm" targetProperty="btnToggled" path="collapsed" method="oneWay" />
+              </icqTextAndTwistyButton>
+            </hbox>
+          </hbox>
+          <hbox id="idAddPhoneForm" collapsed="true" >
+            <hbox>
+              <hbox style="sMobileLeft1" >
+              </hbox>
+              <hbox style="sMobileLeft2" >
+              </hbox>
+            </hbox>
+            <vbox style="sMobileRight" >
+              <hbox style="sMobileFirstRow">
+                <spacer style="sMobileSpacer" />
+                <hbox style="sMobileFirstCol">
+                  <aolLabel id="idPhoneDisplayNameLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblPhoneDisplayName;" style="sGlbMaxWidth_90" />
+                </hbox>
+                <aolInput id="idPhoneDisplayNameTxt" style="sMobileNameTxt" maxlength="20" />
+              </hbox>
+              <hbox style="sMobileOtherRow">
+                <spacer style="sMobileSpacer" />
+                <hbox style="sMobileFirstCol">
+                  <aolLabel id="idPhoneLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblPhone;" style="sGlbMaxWidth_90" />
+                </hbox>
+                <hbox>
+                  <icqPhoneNumberInput id="idPhoneEntry" />
+                </hbox>
+              </hbox>
+              <hbox style="sMobileOtherRow">
+                <spacer style="sMobileSpacer" />
+                <hbox style="sMobileFirstCol">
+                  <aolLabel id="idPhoneGroupLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblPhoneGroup;" style="sGlbMaxWidth_90" />
+                </hbox>
+                <hbox style="sMobileFirstCol1">
+                  <aolEditableCombobox id="idPhoneGroup" maxWidthLabel="65" style="sMobileGroupCombo" />
+                </hbox>
+                <hbox style="sMobileAddCol">
+                  <icqPushButton id="idAddPhone" label="&UserSearchDlg.btnAdd;" tooltip="&UserSearchDlg.addPhoneTooltip;" accessKey="&UserSearchDlg.btnAdd_accessKey;"/>
+                </hbox>
+              </hbox>
+              <hbox style="sMobileLastRow">
+                <icqSeparator s:flex="1" col_left="true" col_right="false" style="sMobileLastRowSeparator"/>
+              </hbox>
+            </vbox>
+          </hbox>
+        </vbox>
+
+        <vbox id="idAddAolArea" style="sAolAreaTitleRow">
+          <hbox>
+            <image src="#image.common.aol-ic" />
+            <hbox style="sAolAreaTitleRow1">
+
+              <aolLabel inherits="#sGlbLabel11Black" value="&UserSearchDlg.addAolTitleStart;" />
+              <icqTextAndTwistyButton label="&UserSearchDlg.addAolTitle;" style="userSearchNoICQ" toggledLabel="&UserSearchDlg.addAolTitle;" command="cmdShowAddAol" toolTip="&UserSearchDlg.addAolTitle_toolTip;" accessKey="&UserSearchDlg.addAolTitle_accessKey;">
+                <binding elementSource="idAddAolForm" targetProperty="btnToggled" path="collapsed" method="oneWay" />
+              </icqTextAndTwistyButton>
+            </hbox>
+          </hbox>
+          <hbox id="idAddAolForm" collapsed="true">
+            <hbox>
+              <hbox style="sAolAreaLeft1" >
+              </hbox>
+              <hbox style="sAolAreaLeft2" >
+              </hbox>
+            </hbox>
+            <vbox style="sAolAreaRight" >
+              <hbox style="sAolAreaFirstRow">
+                <spacer style="sAolAreaSpacer" />
+                <hbox style="sAolAreaFirstCol" >
+                  <aolLabel id="idAolLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblAol;" style="sAolAreaFirstCol_1"/>
+                </hbox>
+                <hbox style="sAolAreaSecondCol">
+                  <aolInput id="idAolScreenName" style="sAolAreaInput" maxlength="62"/>
+                </hbox>
+              </hbox>
+              <hbox style="sAolAreaOtherRow">
+                <spacer style="sAolAreaSpacer" />
+                <hbox style="sAolAreaFirstCol">
+                  <aolLabel id="idAolGroupLbl" inherits="#sGlbLabel11Black" value="&UserSearchDlg.lblPhoneGroup;" style="sAolAreaFirstCol_1"/>
+                </hbox>
+                <hbox style="sAolAreaSecondCol">
+                  <aolEditableCombobox id="idAolGroup" maxWidthLabel="66" style="sAolGroupCombo" />
+                </hbox>
+                <hbox style="sAolAreaAddCol">
+                  <icqPushButton id="idAddAolBtn" label="&UserSearchDlg.btnAdd;" tooltip="&UserSearchDlg.addAolTooltip;" accessKey="&UserSearchDlg.btnAdd_accessKey;"/>
+                </hbox>
+              </hbox>
+            </vbox>
+          </hbox>
+        </vbox>
+      </vbox>
+
+      <vbox id="idSearchArea" collapsed="true">
+        <hbox id="idSearchAnimation" collapsed="true">
+          <image src="#image.UserSearchDlg.search-anim1"/>
+          <image src="#image.UserSearchDlg.search-anim2"/>
+          <image src="#image.UserSearchDlg.search-anim3"/>
+        </hbox>
+        <vbox id="idSearchErrorBox" collapsed="true">
+          <aolMultilineStatic id="idSearchErrorLabel" />
+        </vbox>
+        <vbox id="idResultsBox" style="sSearchMainBox">
+          <vbox style="sResultGridBox">
+            <icqSearchResultsGrid id="idResultsList" style="sResultGrid"/>
+          </vbox>
+          <hbox id="idPagingBox" style="sSearchNextPrevLine">
+            <hbox style="sSearchNextPrevLineMiddle">
+              <hbox style="sSearchNavCol">
+                <hbox style="sSearchNavCol-1">
+                  <summaryPrevBut id="idPrevBtn" style="sSearchNextPrev" command="cmdPrevPage" tooltip="&UserSearchDlg.prevBtn;"/>
+                </hbox>
+                <aolLabel id="idPageNum" style="sSearchCurPage" />
+                <hbox style="sSearchNavCol-1">
+                  <summaryNextBut id="idNextBtn" style="sSearchNextPrev" command="cmdNextPage" tooltip="&UserSearchDlg.nextBtn;"/>
+                </hbox>
+              </hbox>
+              <hbox id="idUserActionBtnArea" style="sSearchBtnCol">
+                <searchButtonWithImage id="idAddUserBtn" disabled="true" label="&UserSearchDlg.btnAddUser;" command="cmdAddUser" style="sAddUserIcon" labelWidth="100" tooltip="&UserSearchDlg.btnAddUser;" accessKey="&UserSearchDlg.btnAddUser_accessKey;"/>
+                <spacer style="sUserSearchDlg.btnAddUser"/>
+                <searchButtonWithImage id="idMsgBtn" label="&UserSearchDlg.btnSendMessage;"  command="cmdSendMsg" style="sSendMsgIcon" labelWidth="100" tooltip="&UserSearchDlg.btnSendMessage;" accessKey="&UserSearchDlg.btnSendMessage_accessKey;"/>
+              </hbox>
+            </hbox>
+          </hbox>
+        </vbox>
+      </vbox>
+    </vbox>
+
+    <hbox style="sBottomSpLineClose" >
+      <binding elementSource="idAddAolForm" targetProperty="collapsed" path="collapsed" method="oneWay" sourceTransformer="toolkit:not" />
+      <icqSeparator col_left="true" col_right="false" style="sBottomSpLineClose"/>
+    </hbox>
+    <hbox style="sBottomSpLineOpen">
+      <binding elementSource="idAddAolForm" targetProperty="collapsed" path="collapsed" method="oneWay" />
+      <icqSeparator col_left="true" col_right="false" style="sBottomSpLineClose" />
+    </hbox>
+
+    <hbox style="sBottomBtn">
+      <icqPushButton id="idAddAnotherBtn" collapsed="true" label="&UserSearchDlg.addAnotherBtn;" tooltip="&UserSearchDlg.addAnotherBtn;" accessKey="&UserSearchDlg.addAnotherBtn_accessKey;"/>
+      <spacer style="sBottomSpacer" />
+      <icqPushButton id="idOk" label="&UserSearchDlg.closeBtn;" tooltip="&UserSearchDlg.closeBtn;" accessKey="&UserSearchDlg.closeBtn_accessKey;"/>
+    </hbox>
+  </vbox>
+</icqWindow>

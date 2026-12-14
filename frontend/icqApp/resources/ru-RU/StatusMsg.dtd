@@ -1,0 +1,61 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- status message edit dialog -->
+<!ENTITY statusMsgEditDlg.title "Редактор сообщений о статусе">
+<!ENTITY statusMsgEditDlg.showAlways "Показывать редактор при вводе нового заголовка сообщения о статусе">
+  <!ENTITY statusMsgEditDlg.showAlways_accessKey "к">
+
+<!-- new status message headers -->
+<!ENTITY statusMsg.headerEnterTitle "Ввести заголовок сообщения:">
+<!ENTITY statusMsg.headerEnterMessage "Ввести текст сообщения:">
+
+<!-- new status message buttons under scroll box -->
+<!ENTITY statusMsg.buttonAdd "Добавить">
+	<!ENTITY statusMsg.buttonAdd_accessKey "И">
+	<!ENTITY statusMsg.buttonAdd_toolTip "Добавить новое сообщение о статусе">
+<!ENTITY statusMsg.buttonRemove "Удалить">
+	<!ENTITY statusMsg.buttonRemove_accessKey "А">
+	<!ENTITY statusMsg.buttonRemove_toolTip "Добавить выбранное сообщение о статусе">
+
+<!ENTITY statusMsg.buttonSave "ОК">
+  <!ENTITY statusMsg.buttonSave_accessKey "Т">
+
+<!-- new status message -->
+<!ENTITY statusMsgNew.writeNewMessage "Хотите направить сообщение друзьям перед изменением статуса?">
+<!ENTITY statusMsgNew.writeNewMessageInput "Написать сообщение...">
+<!ENTITY statusMsgNew.initialNewTitle "Новое сообщение ">
+<!ENTITY statusMsgNew.initialNewTitleNextTemplate "Новое сообщение &#37;d">
+
+<!-- status message popup menu -->
+<!ENTITY statusMsgMenu.dropButtonTooltip "Изменить сообщение о статусе">
+<!ENTITY statusMsgMenu.noMessage "Нет сообщения о статусе">
+  <!ENTITY statusMsgMenu.noMessage_accessKey "О">
+<!ENTITY statusMsgMenu.moreMessages "Добавить сообщение о статусе">
+<!ENTITY statusMsgMenu.manage "Редактор сообщений о статусе">
+  <!ENTITY statusMsgMenu.manage_accessKey "C">
+<!ENTITY statusMsgMenu.add "Добавить новое сообщение">
+  <!ENTITY statusMsgMenu.add_accessKey "В">
+
+<!-- status message errors -->
+<!ENTITY statusMsgError.titleEmpty "К сообщению нужно добавить заголовок.">
+<!ENTITY statusMsgError.titleTooLong "Заголовок слишком длинный.">
+<!ENTITY statusMsgError.titleExists "Этот заголовок уже существует.">
+<!ENTITY statusMsgError.bodyTooLong "Текст сообщения слишком длинный.">
+<!ENTITY statusMsgError.chooseOkOrCancel "&#10;&#10;Щелкните &#34;&#37;s&#34; чтобы продолжить редактирование &#10;или &#34;&#37;s&#34; чтобы отклонить изменения.">
+
+<!-- preset owner status messages -->
+<!ENTITY statusMsg.presetMessageCount "3">
+<!ENTITY statusMsg.presetMessageTitle1 "Отсутствую">
+<!ENTITY statusMsg.presetMessageBody1 "В настоящее время меня нет на месте. Оставьте cообщение.">
+<!ENTITY statusMsg.presetMessageTitle2 "Ззз...">
+<!ENTITY statusMsg.presetMessageBody2 "Я вздремнул или погрузился в полуденный сон. Прочту ваше сообщение, как только проснусь.">
+<!ENTITY statusMsg.presetMessageTitle3 "Занят, не могу говорить">
+<!ENTITY statusMsg.presetMessageBody3 "Занят. Очень занят. Поговорим позже.">
+
+<!-- status message choice dialog -->
+<!ENTITY statusMsgChoiceDlg.title "Сообщение о статусе">
+<!ENTITY statusMsgChoiceDlg.suppressNotification "Больше не показывать это сообщение">
+  <!ENTITY statusMsgChoiceDlg.suppressNotification_accessKey "Р">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/StatusMsg.dtd">
+%englishFallbackDTD;

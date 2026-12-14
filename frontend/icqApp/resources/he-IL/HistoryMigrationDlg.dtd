@@ -1,0 +1,18 @@
+<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"העברת היסטוריית הודעות">
+<!ENTITY HistoryMigrationDlg.Header						"יש לך היסטוריה מגירסאות קודמות. לחץ על 'התחל' כדי להעביר את ההיסטוריה אל גירסת ICQ החדשה שלך:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"שם: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"איש קשר: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"זמן שנותר: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"חודש: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* הפעולה עשויה להימשך מספר דקות">
+<!ENTITY HistoryMigrationDlg.Start						"התחל">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"אל תשאל אותי שוב">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d אנשי קשר הועברו.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d אנשי קשר הועברו. לא הייתה אפשרות להעביר חלק מהקבצים.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" האם אתה בטוח שברצונך לצאת?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" לא תוכל להמשיך את העברת ההיסטוריה אחר כך. האם אתה בטוח שברצונך לצאת?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

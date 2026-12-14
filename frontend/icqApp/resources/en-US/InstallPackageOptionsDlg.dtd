@@ -1,0 +1,8 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ Package Installation">
+<!ENTITY InstallPackageOptionsDlg.explenation		"What do you want to install with &#37;s package?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Make &#37;s my default search">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Make &#37;s my default homepage">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Install &#37;s toolbar">
+

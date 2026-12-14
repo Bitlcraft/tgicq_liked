@@ -1,0 +1,35 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Gestionare emoticonuri...">
+	<!ENTITY emoticons.OpenManager_accessKey "m">
+<!ENTITY emoticons.Download "Descarcă emoticonuri...">
+	<!ENTITY emoticons.Download_accessKey "u">
+<!ENTITY emoticons.ShowCustomEmoticons "Afişează emoticonurile implicite ">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "A">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Gestionează-mi emoticonurile">
+<!ENTITY emoticonsManager.mainTitle "Gestionaţi-vă emoticonurile">
+<!ENTITY emoticonsManager.download "Obţineţi mai multe emoticonuri...">
+	<!ENTITY emoticonsManager.download_accessKey "O">
+<!ENTITY emoticonsManager.browse "Caută emoticonuri...">
+	<!ENTITY emoticonsManager.browse_accessKey "C">
+<!ENTITY emoticonsManager.emoticonTitle "Titlul emoticonului:">
+<!ENTITY emoticonsManager.emoticonShortcut "Acces rapid:">
+<!ENTITY emoticonsManager.addEmoticon "Adaugă emoticon">
+<!ENTITY emoticonsManager.deleteEmoticon "Şterge acest emoticon">
+<!ENTITY EmoticonsManager.browseDialogTitle "Selectaţi imaginea">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Toate fişierele (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Introduceţi o combinaţie de taste pentru emoticon">
+<!ENTITY EmoticonsManager.emptyTitle "Introduceţi un nume pentru emoticon">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Nu aveţi emoticonuri în acest moment">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Pentru a descărca/a căuta/a adăuga emoticonuri, faceţi clic-dreapta pe panoul de mesaje." >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Galeria de emoticonuri face parte dintr-un pachet şi nu poate fi ştearsă!">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

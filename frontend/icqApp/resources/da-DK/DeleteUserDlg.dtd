@@ -1,0 +1,10 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Slet kontakt">
+<!ENTITY DeleteUserDlg.Message "Er du sikker på, at du ønsker at slette &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Flyt &#37;s til din ignorer-liste">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "F">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Flyt til din ignorer-liste (Alt+F)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

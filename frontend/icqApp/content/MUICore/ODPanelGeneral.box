@@ -1,0 +1,222 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataLabel.box"?>
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/content/MUICore/PhoneEntry.box"?>
+<?import href="box://icqApp/content/MUICoreLib/CountryCombo.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+     xmlns:box="http://www.aol.com/boxely/box.xsd"
+     xmlns:s="http://www.aol.com/boxely/style.xsd"
+     xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+     persists="true">
+
+<gadget id="icqODPanelGeneral" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+  <attributes hasUgcLink="false" />
+<parts>
+
+  <box:vbox s:flex="1">
+    <box:vbox style="sContactBorder">
+      <box:icqSeparator col_left="true" col_right="false" />
+    </box:vbox>
+
+    <box:vbox style="sOwContactBox">
+		<box:aolLabel id="HomeAddressLabel" value="&detailsDlg.GeneralInformation;"/>
+      <box:hbox style="sOwGeneralRow">
+        <box:hbox style="sOwGeneralCol1">
+          <box:aolLabel id="NickNameLabel" value="&detailsDlg.NickNameLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+        </box:hbox>
+        <box:hbox style="sOwGeneralCol2">
+          <box:aolInput id="NickNameInput" style="sOwGeneralInp1"/>
+        </box:hbox>
+        <box:hbox style="sOwGeneralCol3">
+          <box:aolLabel id="ScreenNameLabel" value="&detailsDlg.ScreenNameLabel;" style="screenNameStyle" inherits="#sGlbLabel11Black"/>
+        </box:hbox>
+        <box:hbox>
+          <box:aolInput id="ScreenNameInput" readonly="true" s:fill="none" value=""/>
+        </box:hbox>
+      </box:hbox>
+
+      <box:hbox style="sOwGeneralRow">
+        <box:hbox style="sOwGeneralCol1">
+           <box:aolLabel id="FirstNameLabel" value="&detailsDlg.FirstNameLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+         </box:hbox>
+         <box:hbox style="sOwGeneralCol2">
+           <box:aolInput id="FirstNameInput" style="sOwGeneralInp1" />
+         </box:hbox>
+         <box:hbox style="sOwGeneralCol3">
+           <box:aolLabel id="LastNameLabel" value="&detailsDlg.LastNameLabel;" style="lastNameStyle" inherits="#sGlbLabel11Black"/>
+         </box:hbox>
+         <box:hbox>
+           <box:aolInput id="LastNameInput" style="sOwGeneralInp1"/>
+         </box:hbox>
+       </box:hbox>
+
+       <!-- VALIDATED EMAIL -->
+       <box:hbox id="ValidatedEmailGroup" style="sOwGeneralRow">
+         <box:hbox style="sOwGeneralCol1">
+           <box:aolLabel value="&DetailsDlg.EmailLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_40"/>
+         </box:hbox>
+         <box:hbox style="sOwGeneralCol5">
+           <box:aolLabel id="EmailLabelW" style__="sGlbMaxWidth_100" value="" s:flex="1" s:crop="right"/>
+         </box:hbox>
+         <box:hbox style="sOwGeneralCol3">
+           <box:aolTextButton id="UpdateEmailButton" style="UpdateEmailButtonStyle" s:flex="1" label="&DetailsDlg.UpdateEmail;" toolTip="&DetailsDlg.UpdateEmail_toolTip;" accessKey="&DetailsDlg.UpdateEmail_accessKey;" />
+         </box:hbox>
+       </box:hbox>
+
+
+       <!-- PENDING EMAIL -->
+       <box:hbox id="PendingEmailGroup" style="sOwGeneralRow">
+         <box:hbox style="sOwGeneralCol1">
+           <box:aolLabel id="PendingEmailLabel" style="sGlbMaxWidth_60" value="&DetailsDlg.PendingEmailLabel;" inherits="#sGlbLabel11Black"/>
+         </box:hbox>
+         <box:hbox style="sOwGeneralCol6">
+           <box:aolLabel id="PendingEmailLabelW" value="" s:flex="1" s:crop="right"/>
+         </box:hbox>
+         <box:hbox style="sOwGeneralCol7">
+           <box:aolTextButton id="UpdateEmailButton2" style="sGlbMaxWidth_70" s:flex="1" label="&DetailsDlg.UpdateEmail;" toolTip="&DetailsDlg.UpdateEmail_toolTip;" accessKey="&DetailsDlg.UpdateEmail_accessKey;"/>
+         </box:hbox>
+         <box:hbox style="sMailLinksSeparator"/>
+         <box:hbox style="sOwGeneralCol4">
+           <box:aolTextButton id="ResendEmailActivationButton" style="sGlbMaxWidth_100" s:flex="1" label="&DetailsDlg.ResendEmailActivation;" s:cursor="pointer" tooltip="&DetailsDlg.ResendEmailActivation;" accessKey="&DetailsDlg.ResendEmailActivation_accessKey;"/>
+           <box:spacer style="sGlbSpacerW_10px"/>
+           <box:aolLabel id="ResendEmailActivationStatus" value="&DetailsDlg.ResendEmailActivationStatus;" hidden="true" s:fontBold="true" />
+        </box:hbox>
+
+       </box:hbox>
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <!-- Details -->
+  <box:hbox style="sOwGeneralRow">
+         <box:hbox style="sOwGeneralCol1">
+           <box:aolLabel id="BirthdayLabel" value="&detailsDlg.BirhdayLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+         </box:hbox>
+         <box:hbox>
+           <box:icqInPlaceEditBox id="EditBirthday">
+             <box:hbox style="sOwGeneralCol2">
+               <box:aolCombobox id="DayCombo" listHeight="150"/>
+               <box:icqConfigDataCombo id="MonthCombo" style="monthStyle" dataFile="Months" keyField="Code" sortitems="false" valueField="Description" listHeight="150"/>
+               <box:aolCombobox id="YearCombo" listHeight="150"/>
+             </box:hbox>
+           </box:icqInPlaceEditBox>
+           <box:spacer style="sGlbSpacerW_10px"/>
+           <box:aolLabel id="AgeLabel" value="&detailsDlg.AgeLabel;" inherits="#sGlbLabel11Black" style="ageLabelStyle"/>
+           <box:aolLabel id="AgeLabelW" value="" style="ageLabelNumStyle"/>
+         </box:hbox>
+       </box:hbox>
+       <box:hbox style="sOwGeneralRow">
+         <box:hbox style="sOwGeneralCol1">
+           <box:aolLabel id="GenderLabel" value="&detailsDlg.GenderLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+         </box:hbox>
+         <box:hbox style="sOwGeneralCol2">
+           <box:icqConfigDataCombo id="GenderCombo" dataFile="Gender" keyField="Code" valueField="Description" listHeight="150" />
+         </box:hbox>
+         <box:hbox>
+           <box:aolImageButton id="ZodiacSignImage" style="sZodiacSI"/>
+         </box:hbox>
+
+         <box:hbox style="countryGeneralHbox" collapsed="true">
+           <box:hbox style="sOwContactsCol3">
+             <box:aolLabel id="CountryLabelGeneral" value="&detailsDlg.CountryLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+           </box:hbox>
+           <box:hbox style="sOwContactsCol4">
+             <box:icqCountryCombo id="CountryComboGeneral" style="sOwContactsSelect2" listHeight="200" maxWidthLabel="90"/>
+           </box:hbox>
+         </box:hbox>
+       </box:hbox>
+ 
+ <box:hbox style="sOwPersonalRowBtm_2_2">
+         <box:hbox style="sOwPersonalRowBtm_1">
+           <box:aolLabel id="AboutMeLabel" value="&detailsDlg.AboutMeLabel;" inherits="#sGlbLabel11Black" style="sGlbMaxWidth_60"/>
+         </box:hbox>
+         <box:hbox>
+           <box:aolMultilineInput id="AboutMeInput" style="sOwPersonalRowBtm_2_1"/>
+         </box:hbox>
+       </box:hbox>
+ <!-- Details -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+       
+
+       <box:vbox style="sContactBorder-1-5">
+         <box:icqSeparator col_left="false" col_right="false" />
+       </box:vbox>
+
+       
+ 
+<box:hbox style="sOwGeneralRow">
+<box:hbox style="sOwGeneralCol1">
+<box:aolLabel id="PhoneNoLabel" value="&detailsDlg.PhoneNoLabel;"/>
+</box:hbox>
+<box:vbox style="sOwGeneralColPhone">
+<box:icqPhoneEntry id="PhoneEntry1"/>
+<box:icqPhoneEntry id="PhoneEntry2"/>
+<box:icqPhoneEntry id="PhoneEntry3"/>
+<box:icqPhoneEntry id="PhoneEntry4"/>
+</box:vbox>
+</box:hbox>
+ 
+ 
+ 
+
+
+        
+       
+
+       <box:vbox style="sContactBorder-1-4">
+         <box:icqSeparator col_left="true" col_right="false" />
+       </box:vbox>
+       
+       <box:hbox style="sContactBorder-1">
+         <box:hbox style="sContactBorder-1-1">
+           <box:aolLabel value="&detailsDlg.IcqPage;" style="myIcqPageHeader"/>
+         </box:hbox>
+         <box:hbox style="sContactBorder-1-2">
+           <box:aolTextButton id="HomePageButton" s:cursor="pointer" tooltip="&detailsDlg.MyIcqPage;" accessKey="&detailsDlg.MyIcqPage_accessKey;"/>
+           <box:aolTextButton id="MoreWebContentButton" s:paddingLeft="20" s:cursor="pointer" label="&detailsDlg.MoreWebContent;" tooltip="&detailsDlg.MoreWebContent_tooltip;">
+				<box:binding elementSource="_gadget" path="hasUgcLink" targetProperty="collapsed" method="oneWay" sourceTransformer="toolkit:not"/>
+           </box:aolTextButton>
+         </box:hbox>
+       </box:hbox>
+      
+     </box:vbox>
+
+     <box:vbox style="sContactBorder">
+       <box:icqSeparator col_left="true" col_right="false" />
+     </box:vbox>
+   </box:vbox>
+ </parts>
+</gadget>
+
+</library>

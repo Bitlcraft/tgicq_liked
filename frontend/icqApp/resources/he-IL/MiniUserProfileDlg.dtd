@@ -1,0 +1,20 @@
+<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "שם מסך ב-AOL:">
+
+<!ENTITY miniUserDetails.idleLogin "לא פעיל: ">
+
+<!ENTITY miniUserDetails.lastLogin "מחובר: ">
+
+<!ENTITY miniUserDetails.moodTitle "מצב אישי:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "הצג פרופיל מלא">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "הצמד למספר ICQ">
+
+<!ENTITY miniUserDetails.autoSmsLine "כל ההודעות יועברו ל-SMS">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

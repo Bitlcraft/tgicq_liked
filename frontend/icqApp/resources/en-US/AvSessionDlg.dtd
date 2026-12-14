@@ -1,0 +1,6 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Closing this window will hang up the current call. Are you sure you want to continue?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Group (Alt+G)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "g">

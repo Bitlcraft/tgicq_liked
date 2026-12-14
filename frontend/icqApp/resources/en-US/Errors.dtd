@@ -1,0 +1,112 @@
+
+<!ENTITY ErrorBalloon.Title   "Oops, ICQ has a problem!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Click here to refine your connection settings.">
+
+<!ENTITY Error.ErrorGeneric		"General Error (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "You can not add anymore groups or users to your Contact List.">
+<!ENTITY Error.0x80040201   "Sorry, but your message is too long. Write a shorter message.">
+<!ENTITY Error.0x80040202   "Sorry, we can not perform your request.">
+<!ENTITY Error.0x80040203   "Oops, something went wrong. Try again later.">
+<!ENTITY Error.0x80040204   "Sorry, we can not perform your request.">
+<!ENTITY Error.0x80040205   "Sorry, we can not perform your request.">
+<!ENTITY Error.0x80040210   "Sorry, you've tried to perform the action too many times. Please try again later.">
+<!ENTITY Error.0x80040211   "You are disconnected from ICQ so we couldn't perform your request.">
+<!ENTITY Error.0x80040213   "Wrong password or ICQ account.">
+<!ENTITY Error.0x80040214   "Sorry, we can not perform your request.">
+<!ENTITY Error.0x80040215   "Sorry, we can not perform your request.">
+<!ENTITY Error.0x80040218   "ReleaseChat: The current user is not permitted to perform this operation.">
+<!ENTITY Error.0x80040220   "The file you are trying to send cannot be found.">
+<!ENTITY Error.0x80040221   "The file could not be saved.">
+<!ENTITY Error.0x80040222   "Wrong password or ICQ account.">
+<!ENTITY Error.0x80040223   "The file could not be received.">
+<!ENTITY Error.0x80040224   "The file you received seems to be corrupted.">
+<!ENTITY Error.0x80040225   "Sorry, you cannot send messages.">
+<!ENTITY Error.0x80040226   "Sorry, call could not be established.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Oops, something went wrong. Please try again.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "The hostname specified for the server is invalid. ">
+<!ENTITY Error.0x80040231   "Could not connect to server.">
+<!ENTITY Error.0x80040232   "The hostname specified for the proxy is invalid.">
+<!ENTITY Error.0x80040233   "Could not connect to proxy.">
+<!ENTITY Error.0x80040234   "Invalid proxy server username or password.">
+<!ENTITY Error.0x80040235   "The hostname specified for the HTTP tunnel is invalid.">
+<!ENTITY Error.0x80040236   "Could not connect to the HTTP tunnel."> 
+<!ENTITY Error.0x80040237   "Someone has signed in to your account from a different computer.">
+<!ENTITY Error.0x8004023f   "Connection to the ICQ network was lost."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "You cannot sign in since your account has been suspended.">
+<!ENTITY Error.0x80040241   "Sorry, you must download the latest ICQ version in order to sign in.">
+<!ENTITY Error.0x80040242   "Your SecureID number is invalid."> 
+<!ENTITY Error.0x80040243   "Sorry, age restrictions prevent you from signing in.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "ReleaseChat: The session is full, no more users can be added."> 
+<!ENTITY Error.0x80040254   "ReleaseChat: The name specified for this session was invalid."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "ReleaseChat: The specified invitee is blocked by you.">
+<!ENTITY Error.0x80040261   "Sorry, it seems your contact doesn't support this feature.">
+<!ENTITY Error.0x80040262   "This contact cannot receive offline messages.">
+<!ENTITY Error.0x80040263   "Sorry, we cannot perform your request due to the contact's parental control restrictions.">
+<!ENTITY Error.0x80040267   "You can report spammers only if they sent you a message.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "The contact has rejected your invitation.">
+<!ENTITY Error.0x80040271   "The contact is away therefore cannot accept your invitation.">
+<!ENTITY Error.0x80040272   "Sorry, we cannot perform your request.">
+<!ENTITY Error.0x80040273   "Sorry, we cannot perform your request.">
+<!ENTITY Error.0x80040274   "The contact is busy therefore cannot accept your invitation.">
+<!ENTITY Error.0x80040278   "Invitation cancelled. Please invite this contact again.">
+<!ENTITY Error.0x80040279   "Your invitation has timed out.">
+<!ENTITY Error.0x8004027a   "Sorry, we cannot perform your request."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "ReleaseVoiceChat: The session was closed by its owner.">
+<!ENTITY Error.0x80040281   "ReleaseVoiceChat: The session exceeded the time limit.">
+<!ENTITY Error.0x80040282   "ReleaseVoiceChat: The session ended because the server is being taken down.">
+<!ENTITY Error.0x80040283   "ReleaseVoiceChat: The participant was ejected by another user.">
+<!ENTITY Error.0x8004028f   "Your request cannot be performed, session is currently being connected, please try again later.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Make sure the microphone or camera are properly installed.">
+<!ENTITY Error.0x80040324   "The multimedia device is being used by another application."> 
+<!ENTITY Error.0x80042006   "Sorry, we could not establish your call."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Sorry, we could not add the contact.">
+<!ENTITY Error.0x80040628   "You can not add yourself to your own Contact List.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Sorry, the ICQ Preview version gates are closed. You need to be invited or register when available.">
+<!ENTITY Error.0x80040901   "The contact is away therefore cannot accept your invitation.">
+<!ENTITY Error.0x80040902   "It seems you lost your Internet connection.">
+<!ENTITY Error.0x80040903   "To use this feature you must have Flash installed. To download Flash now &lt;a href=http://www.macromedia.com&gt;Click Here&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"This email is already in use by another ICQ number.">
+<!ENTITY Error.0x80040941	"Please enter a valid email address.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "You only have #&#37;s SMS messages left to send.">
+<!ENTITY Error.0x80040951   "Please enter a valid mobile phone number.">
+<!ENTITY Error.0x80040952   "You currently can not send SMS messages to this country or cellular network.">
+<!ENTITY Error.0x80040953   "You can not send anymore SMS messages today. Come back tomorrow.">
+<!ENTITY Error.0x80040954   "You must activate your account to send SMS messages.">
+<!ENTITY Error.0x80040955   "You can not send anymore SMS messages.">
+<!ENTITY Error.0x80040956   "You must sign up to the service to send SMS messages.">
+<!ENTITY Error.0x80040957   "You must enter your account details to send SMS messages.">
+<!ENTITY Error.0x80040958   "Your account is currently suspended.">
+<!ENTITY Error.0x80040959   "You can not send anymore SMS messages.">
+<!ENTITY Error.0x80040960   "You must enter your account details to send SMS messages.">
+<!ENTITY Error.0x80040961   "You can not send anymore SMS messages.">
+<!ENTITY Error.0x80040962   "You must enter a mobile number to send SMS messages.">
+<!ENTITY Error.0x00040951   "No SMS messages left. HK$0.8 have been charged.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "The Xtra could not load.">

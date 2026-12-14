@@ -1,0 +1,13 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "Visa profil">
+  <!ENTITY user.contact.UserDetails_accessKey "V">
+<!ENTITY user.contact.History "Visa historik">
+  <!ENTITY user.contact.History_accessKey "h">
+<!ENTITY user.contact.Files "Visa filer">
+  <!ENTITY user.contact.Files_accessKey "f">
+<!ENTITY user.contact.moreXtraz "Mer...">
+  <!ENTITY user.contact.moreXtraz_accessKey "M">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

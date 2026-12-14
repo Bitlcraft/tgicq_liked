@@ -1,0 +1,20 @@
+<root>
+	<Settings>
+		<Active value="0"/>
+	</Settings>
+
+	<UI>
+		<Dialog type="MainDlg">
+			<Commands>
+				<Command name="cmdMyDetails" gadgetId="" srpId="MyDetails" />
+			</Commands>
+			<Events>
+				<Event name="Initialized" gadgetId="idMenuContacts" srpId="MenuContacts_Initialized" />
+				<Event name="Initialized" gadgetId="idSubMenuSwitchUser" srpId="SubMenuSwitchUser_Initialized" />
+			</Events>
+			<Handlers>
+				<Handler name="OnBoxEvent_mouseDown" gadgetId="idCL" srpId="ContactClicked" />
+			</Handlers>		
+		</Dialog>
+	</UI>
+</root>

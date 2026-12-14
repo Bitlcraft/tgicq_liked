@@ -1,0 +1,35 @@
+﻿
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Gestisci faccette...">
+	<!ENTITY emoticons.OpenManager_accessKey "G">
+<!ENTITY emoticons.Download "Scarica faccette...">
+	<!ENTITY emoticons.Download_accessKey "S">
+<!ENTITY emoticons.ShowCustomEmoticons "Mostra faccette personalizzate">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "M">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Gestisci mie faccette">
+<!ENTITY emoticonsManager.mainTitle "Gestisci tue faccette">
+<!ENTITY emoticonsManager.download "Ottieni altre faccette...">
+	<!ENTITY emoticonsManager.download_accessKey "O">
+<!ENTITY emoticonsManager.browse "Ricerca faccette...">
+	<!ENTITY emoticonsManager.browse_accessKey "R">
+<!ENTITY emoticonsManager.emoticonTitle "Titolo faccetta:">
+<!ENTITY emoticonsManager.emoticonShortcut "Collegamento:">
+<!ENTITY emoticonsManager.addEmoticon "Aggungi Faccetta">
+<!ENTITY emoticonsManager.deleteEmoticon "Elimina questa faccetta">
+<!ENTITY EmoticonsManager.browseDialogTitle "Seleziona immagine">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Tutti i file (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Si prega di immettere un collegamento di Faccetta">
+<!ENTITY EmoticonsManager.emptyTitle "Si prega di immettere un nome di Faccetta">
+<!ENTITY emoticonsManager.emptyGalleryTitle "Attualmente non hai alcuna faccetta">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "Per scaricare/ricercare/aggiungere faccette, clicca con il tasto destro del mouse sul pannello del messaggio" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Questa galleria di faccette è parte di un pacchetto e non può essere eliminate!">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

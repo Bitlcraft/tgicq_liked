@@ -1,0 +1,14 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "Tjänsten ICQ-Phone är inte tillgänglig i ditt land">
+<!ENTITY AvServiceController.ProviderLabelFormat "Drivs av &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Ditt saldo: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Kontofrågan misslyckades">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Köp kredit">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Kontoinformation">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Samtalshistorik">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Inställningar">
+<!ENTITY AvServiceAccountBar.menuItem.About "Om ICQ-Phone">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

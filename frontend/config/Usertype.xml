@@ -1,0 +1,13 @@
+<r>
+	<fs>
+		<f name="Code" type="int" alias="c" index="true" />
+		<f name="IconIndex" type="string" alias="x" />
+		<f name="Description" type="string" alias="n" />
+	</fs>
+	<is>
+		<i c="1" x="tempuser" n="temp" />	
+		<i c="2" x="contact" n="contact" />		
+		<i c="3" x="pending" n="pending" />				
+		<i c="4" x="friend" n="friend" />
+	</is>
+</r>

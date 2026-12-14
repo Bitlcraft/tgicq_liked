@@ -1,0 +1,13 @@
+﻿<!ENTITY KnockKnockController.Title "Messaggio">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (non nel tuo elenco) ti ha inviato un messaggio.">
+<!ENTITY KnockKnockController.Accepted "Il messaggio da &#37;s è stato letto.">
+
+<!ENTITY KnockKnockController.Accept "Letto">
+<!ENTITY KnockKnockController.Reject "Ignora">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

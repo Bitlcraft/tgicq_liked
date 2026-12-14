@@ -1,0 +1,12 @@
+﻿<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Şterge grupul">
+<!ENTITY DeleteGroupDlg.Message "Sunteţi sigur că doriţi să ştergeţi grupul '&#37;s'?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Mută contactele la:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Şterge toate contactele din '&#37;s'">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Mută contactele pe lista de ignorare">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "M">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

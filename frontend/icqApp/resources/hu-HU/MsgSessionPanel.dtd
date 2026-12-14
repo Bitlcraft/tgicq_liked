@@ -1,0 +1,163 @@
+<!-- ***** en-US\MsgPanel.dtd ***** -->
+
+<!-- Communication toolbar definitions -->
+<!ENTITY CommToolbar.AddUser_tooltip "Partner felvétele a beszélgetésbe (Alt+A)">
+  <!ENTITY CommToolbar.AddUser_tooltip_accessKey "a">
+<!ENTITY CommToolbar.IM_tooltip "Azonnali üzenet küldése (Alt+K)">
+  <!ENTITY CommToolbar.IM_tooltip_accessKey "k">
+<!ENTITY CommToolbar.SMS_tooltip "SMS küldése (Alt+S)">
+  <!ENTITY CommToolbar.SMS_tooltip_accessKey "S">
+<!ENTITY CommToolbar.Voice_tooltip "Hangos hívás (Alt+H)">
+  <!ENTITY CommToolbar.Voice_tooltip_accessKey "H">
+<!ENTITY CommToolbar.Video_tooltip "Videohívás (Alt+V)">
+  <!ENTITY CommToolbar.Video_tooltip_accessKey "V">
+<!ENTITY CommToolbar.Phone_tooltip "Telefonálás (Alt+T)">
+  <!ENTITY CommToolbar.Phone_tooltip_accessKey "T">
+<!ENTITY CommToolbar.FileTransfer_tooltip "Fájl küldése (Alt+F)">
+  <!ENTITY CommToolbar.FileTransfer_tooltip_accessKey "F">
+
+<!-- Message Panel definitions -->
+<!ENTITY MsgSessionPanel.Toolbar.AddUser_tooltip "Partner felvétele a beszélgetésbe">
+<!ENTITY MsgSessionPanel.Toolbar.AttachPanel_tooltip "A beszélgetés visszahelyezése a fo panelre">
+<!ENTITY MsgSessionPanel.Toolbar.DetachPanel_tooltip "A beszélgetés leválasztása (Alt+X)">
+<!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip "A hívás leválasztása (Alt+H)">
+  <!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip_accessKey "h">
+
+<!ENTITY MsgSessionPanel.InviteToICQ "Kár, hogy nem az ICQ legújabb verzióját használod, mert küldeni szerettem volna valamit. A http://www.icq.com/download webhelyen letöltheted a legújabb verziót.">
+
+<!-- Indicator's texts -->
+<!ENTITY MsgSessionPanel.TypingIndicator "&#37;s üzenetet ír...">
+<!ENTITY MsgSessionPanel.OfflineIndicator "&#37;s jelenleg offline">
+<!ENTITY MsgSessionPanel.OccupiedIndicator "&#37;s nem ér rá">
+<!ENTITY MsgSessionPanel.SessionClosedIndicator "&#37;s kilépett a beszélgetésbol">
+<!ENTITY MsgSessionPanel.IdleIndicator "&#37;s nincs a gép mellett">
+
+<!-- Spell Checker button -->
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip "Helyesírás-ellenorzés (F7)">
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip_accessKey "F7">
+
+<!-- Spell Checker menu items -->
+<!ENTITY MsgSessionPanel.SpellChecker.Languages_Menu "Nyelv kiválasztása">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCheckOnSend "Automatikus ellenorzés küldés elott">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCorrectMisspeledWord "Elírt szavak automatikus javítása">
+<!ENTITY MsgSessionPanel.SpellChecker.EditCustomLexicon "Egyéni szótárak">
+<!ENTITY MsgSessionPanel.SpellChecker.Options "További ellenorzési beállítások">
+<!ENTITY MsgSessionPanel.SpellChecker.MoreLexicons "További szótárak">
+
+
+<!-- Featured Tabs -->
+<!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp "Betutípus módosítása (Alt+B)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp_accessKey "B">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp "Hangulatjel hozzáadása (Alt+J)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp_accessKey "j">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp "tZer küldése (Alt+Z)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp_accessKey "Z">
+<!ENTITY MsgSessionPanel.FeaturedTabs.close_tab "Ablaktábla bezárása">
+
+<!-- FontEffects Bar -->
+<!ENTITY MsgSessionPanel.barFontEffects.Bold "Félkövér (Ctrl+F)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Bold_accessKey "F">
+<!ENTITY MsgSessionPanel.barFontEffects.Italic "Dolt (Ctrl+D)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Italic_accessKey "D">
+<!ENTITY MsgSessionPanel.barFontEffects.Underline "Aláhúzott (Ctrl+A)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Underline_accessKey "A">
+<!ENTITY MsgSessionPanel.barFontEffects.TextColor_tooltip "Betuszín">
+
+<!ENTITY MsgSessionPanel.AddContact "Hozzáadás">
+<!ENTITY MsgSessionPanel.AddContact_tlp "Partner felvétele a partnerlistába">
+<!ENTITY MsgSessionPanel.Ignore "Letiltás">
+<!ENTITY MsgSessionPanel.Ignore_tlp "Partner felvétele a letiltottak listájába">
+<!ENTITY MsgSessionPanel.Spam "Spam jelentése">
+<!ENTITY MsgSessionPanel.Spam_tlp "Ez spam, jelentsd a partnert az ICQ-nál">
+
+<!ENTITY MsgSessionPanel.Request "Állapot lekérése">
+  <!ENTITY MsgSessionPanel.Request_accessKey "a">
+<!ENTITY MsgSessionPanel.Request_tlp "Ide kattintva megkérheted a partnert az állapotának mutatására (Alt+A)">
+
+<!ENTITY MsgSessionPanel.Send "Küldés">
+  <!ENTITY MsgSessionPanel.Send_accessKey "s">
+<!ENTITY MsgSessionPanel.Send_tlp "Üzenet elküldése">
+
+<!ENTITY MsgSessionPanel.HTMLErrorTemplate "&lt;DIV style=&quot;font-family:Tahoma;font-size:13px;margin-top:5px;font-weight:bold;color:red;&quot;&gt;Error (&#37;X) &#37;s&lt;/DIV&gt;">
+
+<!-- <html><head><link rel="stylesheet" href="%s\images\icqMessageDlg\Combined.css" type="text/css" /></head> -->
+<!-- <div id="head"><div id="divCurtain" class="D-Cur"></div></div><div id="content"></div></html> -->
+<!ENTITY MsgSessionPanel.HistoryHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Combined.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;div id=&quot;head&quot;&gt;&lt;div id=&quot;divCurtain&quot; class=&quot;D-Cur&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;content&quot;&gt;&lt;/div&gt;&lt;/html&gt;">
+
+<!ENTITY MsgSessionPanel.ChatRolloverSeparator "&lt;HR&gt;">
+<!-- <div><div class="d-note-user"><b>&#37;s</b> has joined chat</div></div> -->
+<!ENTITY MsgSessionPanel.UserJoinedHtml "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; bejelentkezett a csevegésbe&lt;/div&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.UserLeftChat "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; kilépett a csevegésbol&lt;/div&gt;&lt;/div&gt;">
+
+<!-- <html><head><link rel="stylesheet" href="%s\images\icqMessageDlg\Edit.css" type="text/css" /></head><body><font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font></body></html> -->
+<!ENTITY MsgSessionPanel.InputHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Edit.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;body dir=&#37;s&gt;&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;&lt;/body&gt;&lt;/html&gt;">
+<!-- <font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font> -->
+<!ENTITY MsgSessionPanel.NewMessageHTML "&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;">
+
+<!-- "Felhasználó: Szöveg" <div><div class="d-note-user">%s, note:</div><div class="d-note-message">%s</div></div>-->
+<!ENTITY MsgSessionPanel.UserStatusHTML "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&#37;s, note:&lt;/div&gt;&lt;div class=&quot;d-note-message&quot;&gt;&#37;s&lt;/div&gt;&lt;/div&gt;">
+
+<!-- Area name, Local number -->
+<!ENTITY MsgSessionPanel.SMSNumberDisplayBrackets " (&#37;s-&#37;s)">
+<!ENTITY MsgSessionPanel.SMSNumberDisplay "&#37;s-&#37;s">
+
+<!-- Devil Toggler -->
+<!ENTITY MsgSessionPanel.ShowUserDevil "Avatar mutatása (Alt+A)">
+  <!ENTITY MsgSessionPanel.ShowUserDevil_accessKey "A">
+<!ENTITY MsgSessionPanel.HideUserDevil "Avatar elrejtése (Alt+A)">
+<!ENTITY MsgSessionPanel.ShowOwnerDevil "Saját avatar megjelenítése (Alt+S)">
+  <!ENTITY MsgSessionPanel.ShowOwnerDevil_accessKey "S">
+<!ENTITY MsgSessionPanel.HideOwnerDevil "Saját avatar elrejtése (Alt+S)">
+
+<!-- Shown if this was 1st incoming file(s) from user and Auto-Accept is OFF -->
+
+<!-- Show Devil -->
+<!ENTITY MsgSessionPanel.userDetails "Profil megtekintése">
+
+<!-- <div class="d-legal-bkg"><a class="d-2-link" href="http://filesPrefs">Click</a> to auto-accept files from &#37;s.</div> -->
+<!ENTITY MsgSessionPanel.YouCanAutoAccept "&lt;div class=&quot;d-legal-bkg&quot;&gt;&lt;a class=&quot;d-2-link&quot; href=&quot;http://filesPrefs&quot;&gt;Kattints az &lt;/a&gt; elemre &#37;s fájljainak automatikus elfogadásához.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">This contact is offline.<br>The message will be delivered when the contact goes Online.</div> -->
+<!ENTITY MsgSessionPanel.MessageSentOffline "&lt;div class=&quot;d-legal-bkg&quot;&gt;Ez a partner jelenleg offline.&lt;br&gt;Az üzenetet akkor kapja meg, amikor legközelebb kapcsolódik.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">Your conversations with &#37;s are currently being saved.<BR>To change this setting, <a class="d-2-link" href="http://historyprefs/">click here</a>.</div> -->
+<!ENTITY MsgSessionPanel.YouCanDisableHistory "&lt;div class=&quot;d-legal-bkg&quot;&gt;A beszélgetések mentés alatt állnak.&lt;br&gt;A beállítás módosításához &lt;a class=&quot;d-2-link&quot; href=&quot;http://historyprefs/&quot;&gt;kattints ide&lt;/a&gt;.&lt;/div&gt;">
+
+<!-- Prompts -->
+<!ENTITY MsgSessionPanel.CloseAvSession "&#37;s jelenleg vonalban van. Megszakítod a hívást?">
+<!ENTITY MsgSessionPanel.SaveExternalUser "Szeretnéd menteni a partner telefonszámát?">
+<!ENTITY MsgSessionPanel.CantSendMsgToOwner "Saját magadnak nem küldhetsz üzenetet">
+<!ENTITY MsgSessionPanel.SwitchToChatCloseAvSession "&#37;s jelenleg vonalban van. Ha átváltasz konferenciacsevegésre, megszakad a vonal. Szeretnéd folytatni?">
+<!ENTITY MsgSessionPanel.CloseChatSession "Az ablaktábla bezárásával véget vetsz a beszélgetésnek. Szeretnéd folytatni?">
+<!ENTITY MsgSessionPanel.DontSaveHistoryWarrning "A beállításoknak megfeleloen a beszélgetés elozményeit az ablak bezárása után nem orzi meg a program.">
+
+<!-- Nickname - Status text -->
+<!ENTITY MsgSessionPanel.PanelTitle "&#37;s - &#37;s">
+<!ENTITY MsgSessionPanel.EmptyChatRoomTitle "Egyedül vagy a csetszobában.">
+<!ENTITY MsgSessionPanel.ConnectingToChatRoomTitle "Csatlakozás csetszobához...">
+<!ENTITY MsgSessionPanel.DisconnectedChatRoomTitle "Megszakadt a kapcsolat a csetszobával">
+
+<!-- Birthday -->
+<!-- <div class=\"d-note-user\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayUserHTML "&lt;div class=&quot;d-note-user&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayUser "&#37;s partnerednek születésnapja van">
+<!-- <div class=\"d-note-title\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayTitleHTML "&lt;div class=&quot;d-note-title&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayTitle "Ma van &#37;s születésnapja!">
+<!-- <div class=\"d-note-message\">%s <a href=\"http:\\greetings.icq.com\">%s</a></div> -->
+<!ENTITY MsgSessionPanel.BirthdayMessageHTML "&lt;div class=&quot;d-note-message&quot;&gt;&#37;s &lt;a href=&quot;http://greetings.icq.com&quot;&gt;&#37;s&lt;/a&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayMessage "Küldj &#37;s">
+<!ENTITY MsgSessionPanel.GreetingCard "részére üdvözlolapot">
+
+<!ENTITY MsgSessionPanel.WhiteLineColor "#FFFFFF">
+<!ENTITY MsgSessionPanel.GrayLineColor  "#F3F9F9">
+
+<!ENTITY MsgSessionPanel.zlango.alwaysAutoConvert	"Mindig konvertálja a szöveget Zlangoba">
+<!ENTITY MsgSessionPanel.zlango.convertOn			"Automatikus konvertálás be">
+<!ENTITY MsgSessionPanel.zlango.convertOff			"Automatikus konvertálás ki">
+
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusChanged "&#37;s új feedet töltött fel.">
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusURLText "Elolvasás">
+
+<!ENTITY HistoryRecord.NickAndTime "&#37;s&nbsp;&lrm;&#37;s:">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionPanel.dtd">
+%englishFallbackDTD;

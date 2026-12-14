@@ -1,0 +1,12 @@
+﻿<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "Мулти чат">
+<!ENTITY MultiChat.Select "Добави">
+<!ENTITY MultiChat.Cancel "Отмени">
+<!ENTITY MultiChat.ClearAll "Изчисти всички">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SelectUsersDlg.dtd">
+%englishFallbackDTD;

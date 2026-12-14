@@ -1,0 +1,9 @@
+<!ENTITY Tzer.PreviewLabel "Предварительный просмотр">
+<!ENTITY MessageController.TzerToaster "Вам отправлен tZer: &#37;s">
+<!ENTITY MessageController.TzerInHistory "Вам отправлен tZer: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.TzerOutHistory "Вы отправили tZer: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.FirstTzerMsg "Вы можете отключить автоматическое проигрывание tZer в &lt;a href=&quot;http://tzersPrefs&quot;&gt;настройках окна сообщений&lt;/a&gt;">
+<!ENTITY MessageController.NoFlashInstalled "Для проигрывания tZer необходимо установить Flash. Flash можно загрузить на сайте &lt;a href=&quot;http://www.macromedia.com/&quot;&gt;Macromedia&lt;/a&gt; ">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Tzer.dtd">
+%englishFallbackDTD;

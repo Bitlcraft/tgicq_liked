@@ -1,0 +1,10 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Dein ICQ Nachrichtenverlauf">
+<!ENTITY HistoryMigration.MessageBody					"Klick hier, um Deinen alten Nachrichtenverlauf in der neuen ICQ-Version anzuzeigen.">
+<!ENTITY HistoryMigration.FinishPrompt					"Verlaufsmigration abgeschlossen. Möchtest Du Deine alten Verlaufsdateien löschen?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Verlaufsmigration abgeschlossen, aber einige Deiner Dateien konnten nicht migriert werden. Möchtest Du Deine alten Verlaufsdateien löschen?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Es tut uns leid, aber wir konnten Deine alten Verlaufsdateien nicht löschen.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

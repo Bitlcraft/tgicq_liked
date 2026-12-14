@@ -1,0 +1,71 @@
+﻿<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d שיחות - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "העתק">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "גזור">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "נקה">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "הדבק">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "בחר הכל">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "חפש את #PHRASE# באינטרנט">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "נתק את לוח ההודעות">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "סגור את לוח ההודעות">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "הקודם">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "הבא">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "עוד שיחות" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "בחר קבצים">
+<!ENTITY MsgSessionDlg.FileXferFilter "All Files (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "איש קשר זה משתמש בגירסה שאינה תומכת בהעברת קבצים.">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "שלח שוב">
+<!ENTITY MsgSessionDlg.SendMessageFailed "שליחת ההודעה נכשלה">
+<!ENTITY MsgSessionDlg.SendErrorColor "אדום" >
+
+<!ENTITY Error.EmptyMessage "אין אפשרות לשלוח הודעה ריקה.">
+<!ENTITY Error.MessageIsTooLong "מצטערים, ההודעה שלך ארוכה מדי. קצר את ההודעה.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "סגירת חלון זה תגרום לסגירת כל השיחות הפעילות">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "האם ברצונך להמשיך בהעברת הקבצים למרות שחלון ההודעות סגור?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "האם אתה בטוח שברצונך לחסום איש קשר זה? זכור, לא תוכל לקבל אירועים מאנשי קשר חסומים.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "האם אתה בטוח שברצונך לדווח על משתמש זה?">
+
+<!-- "שלח/קבל איש קשר" (AKA "שיתוף חברים") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "אינך יכול לשלוח אנשי קשר לחבר זה. איש קשר זה אינו מחובר או שהוא משתמש בגירסה שאינה תומכת בשיתוף אנשי קשר.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "אין אפשרות לשלוח את רשומת איש הקשר של משתמש למשתמש עצמו.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "אינך יכול לשלוח את איש הקשר הזה למשתמש.">
+<!ENTITY SendContact.MsgSucceeded "ערכת היכרות בין &#37;s ל-&#37;s">
+<!ENTITY SendContact.MsgFailed "נכשלה ההיכרות בין &#37;s ל&#37;s">
+<!ENTITY SendContact.MsgFailedError "נכשל">
+<!ENTITY ReceiveContact.Msg "&#37;s עורך לך היכרות עם &#37;s">
+<!ENTITY ReceiveContact.InContactList "רשומת הקשר של &#37;s נמצאת ברשימת אנשי הקשר שלך">
+<!ENTITY ReceiveContact.InBlockList "רשומת הקשר של &#37;s נמצאת ברשימת ההתעלמות שלך!">
+<!ENTITY ReceiveContact.ToasterTitle "היכרות בין אנשי קשר">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s שלח לך איש קשר">
+
+<!ENTITY SendContactLinks.Resend "שלח רשומת איש קשר מחדש">
+
+<!ENTITY ReceiveContactLinks.AddUser "הוסף משתמש">
+<!ENTITY ReceiveContactLinks.ViewProfile "הצג פרופיל">
+<!ENTITY ReceiveContactLinks.SendMsg "שלח הודעה">
+<!ENTITY ReceiveContactLinks.OpenMsg "קרא">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "חגיגת יום הולדת">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "היום יום ההולדת של &#37;s!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

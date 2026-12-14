@@ -1,0 +1,72 @@
+﻿<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Vestlused - &#37;s ">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopeeri">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Lõika">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Tühjenda">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Kustuta">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Kleebi">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Vali kõik">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Otsi veebist #PHRASE#-i">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Degrupeeri sõnumipaneel">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Sulge sõnumipaneel">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Tagasi">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Järgmine">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Veel vestlusi" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Vali failid">
+<!ENTITY MsgSessionDlg.FileXferFilter "Kõik failid (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Kontakt kasutab versiooni, mis ei toeta faili edastamist">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Saada uuesti ">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Sõnumi saatmine ebaõnnestus">
+<!ENTITY MsgSessionDlg.SendErrorColor "punane" >
+
+<!ENTITY Error.EmptyMessage "Tühja sõnumit ei saa saata.">
+<!ENTITY Error.MessageIsTooLong "Vabandust, aga teie sõnum on liiga pikk. Kirjutage lühem sõnum.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Käesoleva akna sulgemine katkestab kõik jooksvad vestlused.">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Kas soovite jätkata faili edastamist isegi siis, kui sõnumiaken on suletud?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Kas olete kindel, et soovite selle kontakti blokeerida? Pidage meeles, et blokeeritud kontaktidelt ei ole teil võimalik mistahes sündmusi vastu võtta. ">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Kas olete kindel, et soovite selle kasutaja kohta ettekande esitada?">
+
+<!-- "Saada/Võta vastu kontakt" (AKA "Ühiskasutus sõbraga ") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Sellele sõbrale pole võimalik kontakte saata. Sõber on offlainis või kasutab versiooni, mis ei toeta kontaktide ühiskasutamist.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Teil ei ole võimalik kasutaja kontakti talle endale saata.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Teil ei ole võimalik käesolevat kontakti kasutajale saata.">
+<!ENTITY SendContact.MsgSucceeded "te tutvustasite &#37;s-le &#37;s-t">
+<!ENTITY SendContact.MsgFailed "&#37;s-e tutvustamine &#37;s-le ebaõnnestus ">
+<!ENTITY SendContact.MsgFailedError "Ebaõnnestus">
+<!ENTITY ReceiveContact.Msg "&#37;s tutvustas teile &#37;s-t">
+<!ENTITY ReceiveContact.InContactList "&#37;s-e kontakt on teie kontaktide nimekirjas">
+<!ENTITY ReceiveContact.InBlockList "&#37;s-e kontakt on teie blokeeritud kontaktide nimekirjas!">
+<!ENTITY ReceiveContact.ToasterTitle "Kontakti tutvustamine">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s on teile kontakti saatnud">
+
+<!ENTITY SendContactLinks.Resend "Saada kontakt uuesti">
+
+<!ENTITY ReceiveContactLinks.AddUser "Lisa kasutaja">
+<!ENTITY ReceiveContactLinks.ViewProfile "Vaata profiili">
+<!ENTITY ReceiveContactLinks.SendMsg "Saada sõnum">
+<!ENTITY ReceiveContactLinks.OpenMsg "Loe">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Sünnipäevaõnnitlus">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "&#37;s-l on sünnipäev!">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

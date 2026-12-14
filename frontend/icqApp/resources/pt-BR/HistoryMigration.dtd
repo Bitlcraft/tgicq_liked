@@ -1,0 +1,10 @@
+﻿<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Seu Histórico de mensagens ICQ">
+<!ENTITY HistoryMigration.MessageBody					"Clique aqui para exibir seu histórico de mensagens antigas em sua nova versão do ICQ.">
+<!ENTITY HistoryMigration.FinishPrompt					"Migração do histórico completada. Gostaria de excluir seus arquivos históricos antigos?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Migração do histórico completada, mas alguns de seus arquivos não puderam ser migrados. Gostaria de excluir seus arquivos históricos antigos?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Não foi possível excluir seus arquivos históricos antigos.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

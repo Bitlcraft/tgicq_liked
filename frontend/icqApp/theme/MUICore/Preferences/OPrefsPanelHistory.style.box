@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelHistory.style.box -->
+
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OwnerPrefsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+
+    <style id="icqOPrefsPanelHistory" tag="icqOPrefsPanelHistory" >
+		<part name="idSaveConversations" maxWidth="120" width="120" paddingLeft="2" />
+		<!--<part name="idSaveCallLogs" maxWidth="120" width="120" paddingLeft="2" />  --> 
+	</style>
+	<style id="saveForBox" paddingLeft="20" ></style>
+	<style id="keepHistoryBox" paddingLeft="10" ></style>
+	<style id="historyMaintenanceBox" paddingLeft="10" vSpace="5" paddingTop="5" ></style>
+	<style id="MaintenanceRemaindBox" paddingLeft="10" ></style>
+	<style id="MaintenanceRemaindLab" padding="6 0 0 10" maxWidth="90" crop="right"></style>
+	<style id="MaintenanceRemaindCombobox" paddingTop="3" ></style>
+	<style id="saveConversationsStyle" vAlign="center"></style>
+	<style id="spaceStyle" width="10"></style>
+	<style id="sPrefEditCombo" width="100" ></style>
+	<style id="acceptFilesStyle" vAlign="center" ></style>
+
+  <style id="historySetPerContact">
+    <part name="text" maxwidth="220" crop="right"/>
+  </style>
+	
+	
+	
+	       	         
+</library>

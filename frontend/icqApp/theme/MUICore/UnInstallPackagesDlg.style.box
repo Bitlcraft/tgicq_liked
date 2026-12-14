@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % opDlg SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+  %common;
+  %opDlg;
+]>
+
+<!-- Filename: EnterPassword.style.box -->
+
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<bitmap id="image.SearchUsers.userInfo" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/userInfo.png"/>
+	<imageBrush id="image.UnInstall.grid.header" fill="../images/UserSearchDlg/sl-all-bg.png" fillSlice="19 224 0 224" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="image.UnInstall.grid.footer" fill="../images/UserSearchDlg/sl-all-bg-bottom.png" fillSlice="19 225 0 225" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<bitmap id="image.UnInstall.failed" src="../images/IcqMessageDlg/failed.gif"/>
+	
+	
+	<style id="sInstallPackageDlg" width="500" height="430" />
+	
+	<!--/* style for unInstallPackagesDlg.box */-->
+	<style id="sMainInstallWindow" maxHeight="auto" maxWidth="auto" flex="1" padding="12"/>
+	<style id="sMainInstallTitleBox" padding="5 0 5 5"/>
+	<style id="sMainInstallTitle" inherits="#sGlbLabel11BoldBlack"/>
+	<style id="sMainInstallChanges" inherits="#sGlbLabel11Black"/>
+	<style id="sMainInstallWindowGridBox" hAlign="center" margin="0" minWidth="auto" maxHeight="auto" flex="1"/>
+	<style id="sMainInstallWindowGridBoxFooter" fill="url(#image.UnInstall.grid.footer)" minHeight="22" maxHeight="29" maxWidth="448" margin="0 0 0 3"/>
+	<style id="sMainInstallWindowSep" flex="1" maxWidth="auto"/>
+
+	<!--/* style for UnInstallPackagesDlg.Gadgets.box */-->
+	<style id="icqPackagePropertiesRow" tag="icqPackagePropertiesRow" flex="1">
+		<part name="PackageRow" flex="1" width="auto" vAlign="center"/>
+		<part name="PackageRowImageNameBox" flex="1" padding="2 0 2 10" maxHeight="25"/>
+		<part name="icon" padding="3 0"/>
+		<part name="typeIcon" padding="0" width="1"/>
+		<part name="idItemLabel" padding="3 0 0 0" inherits="#sGlbLabel11BoldBlack"/>
+		<part name="idItemFailed"  fill="url(#image.UnInstall.failed)" margin="2 0 0 2" minWidth="16" minHeight="16"/>
+		<part name="PackageRowInfo" flex="1" padding="0" hAlign="start" maxWidth="auto" width="auto" margin="-5 0 0 32" minHeight="30"/>
+		<part name="PackageRowInfoText" minWidth="305" marginTop="5"/>
+		<part name="idDescription" hAlign="end" padding="5 3 0 3" maxWidth="300" crop="right"/>
+		<part name="idUninstallText"/>
+	</style>
+	
+	<style id="icqInstalledPackagesGrid" tag="icqInstalledPackagesGrid">
+		<part name="idPackagesGrid" flex="1" fill="url(#image.UnInstall.grid.header)" padding="0 1"/>
+		<part name="nameCol" paddingLeft="5"/>
+		<part name="idColumName" minWidth="445" height="19" vAlign="end"/>
+		<part name="idRowsGrid" maxWidth="auto" minWidth="auto"/>
+		<part name="icqPackagePropertiesRowGrid" minWidth="auto" maxHeight="50"/>
+	</style>
+
+	<style id="icqPushButtonInUn" name="icqPushButtonInUn"/>
+	
+	<style id="sortCombo" padding="0 0 1 0" height="14" width="110" maxWidth="134" vAlign="stretch" hAlign="start" fill="none">
+        <part name="icon" padding="0" marginLeft="5"/>
+        <part name="label" flex="1" stroke="none" fill="none" padding="0 3" maxWidth="134" crop="right" minWidth="auto" width="auto" minHeight="auto" fontSize="11" textColor="#000000" fontFamily="Tahoma"/>
+        <part name="separator" minWidth="1" />
+        <part name="dropdown" width="7" height="6" fill="url(#image.dropDownArrow)" />
+        <part name="menuArea" vAlign="center" hAlign="center" width="10" >
+            <state name="pressed" fill="none"/>
+            <state name="popped" fill="none"/>
+            <state name="hovered" fill="none">
+                <state name="pressed" fill="none"/>
+                <state name="popped" fill="none"/>
+            </state>
+        </part>
+        <state name="pressed" fill="none"/>
+        <state name="popped" fill="none"/>
+        <state name="hovered" fill="none">
+            <state name="pressed" fill="none"/>
+            <state name="popped" fill="none"/>
+        </state>
+    </style>
+
+	<!-- datagrid style-->
+	<style id="sGridRowItem" flex="1" paddingLeft="3">
+		<part name="icon" minWidth="10" margin="5 0 0 0"  />
+		<part name="typeIcon" minWidth="10" margin="5 0 0 0"  />
+		<part name="idItemLabel" margin="2 0 0 0" minWidth="auto" maxWidth="auto" crop="right" flex="1"/>
+		<part name="idUninstallText" maxWidth="auto" crop="right"/>
+	</style>
+	
+	<style id="oneRow" vAlign="start" padding="0" flex="1" maxHeight="auto"/>
+	<style id="nameCol" minWidth="445" height="19" vAlign="end" />
+
+	<style name="rowContainer" padding="5 0 0 5">			
+		<state name="hovered" inherits="#sGlbCLRowBgOver"/>
+		<state name="pressed" inherits="#sGlbCLRowBgPress"/>
+		<state name="selected" inherits="#sGlbCLRowBgPress">
+			<state name="hovered" fill=""/>
+		</state>
+	</style>		
+	
+	<style id="instPkgMainBox" layer="stack" hAlign="left" />
+	<style id="instPkgSecBox" vAlign="end" paddingLeft="10" paddingTop="10" />
+	<style id="instPkgLabelStyle" hAlign="begin" paddingTop="0" paddingLeft="10" />
+	<style id="instPkgBoxSeparator" padding="5 10 10 10"/>
+	<style id="instPkgBoxLabel" padding="10 5 5 5" hAlign="start"/>
+	<style id="pkgOptionsButtonSpace" hAlign="end" layer="stack" padding="5 10 10 0" hspace="10" />
+	<style id="instPkgCancelButton" />
+	<style id="instPkgBottomLine" width="340" stroke="blue" strokeWidth="5"/>
+
+</library>

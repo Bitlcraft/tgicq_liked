@@ -1,0 +1,91 @@
+<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Hoofd">
+	<!ENTITY mainMenu.Main_accessKey "H">
+
+	<!ENTITY mainMenu.main.MyDetails "Mijn profiel bewerken">
+	<!ENTITY mainMenu.main.ViewMyDetails "Mijn profiel bekijken">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "M">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Mijn Devil wijzigen">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "D">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Mijn status wijzigen">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "s">
+
+	<!ENTITY mainMenu.main.Options "Opties">
+    <!ENTITY mainMenu.main.Options_accessKey "O">
+
+<!ENTITY mainMenu.main.Customize "Mijn ICQ tweaken">
+  <!ENTITY mainMenu.main.Customize_accessKey "t">
+
+<!ENTITY mainMenu.main.Dock "Mijn ICQ plaatsen">
+  <!ENTITY mainMenu.main.Dock_accessKey "p">
+
+		<!ENTITY mainMenu.main.DockLeft "Links">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "L">
+
+		<!ENTITY mainMenu.main.DockRight "Rechts">
+      <!ENTITY mainMenu.main.DockRight_accessKey "R">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Welkom bij ICQ">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "W">
+
+	<!ENTITY mainMenu.Help "Help">
+		<!ENTITY mainMenu.Help_accessKey "e">
+		<!ENTITY mainMenu.help.IcqHelp "ICQ Help">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "Q">
+		<!ENTITY mainMenu.help.AboutIcq "Over ICQ">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "O">
+
+	<!ENTITY mainMenu.main.SwitchUser "Van account veranderen">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "V">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Afsluiten">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "f">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Afmelden &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "m">
+
+	<!ENTITY mainMenu.Contacts "Contactpersonen">
+  	<!ENTITY mainMenu.Contacts_accessKey "C">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Contacten toevoegen">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Uitnodigen op ICQ">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "U">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Contacten importeren/exporteren">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "e">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Uit een bestand importeren">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "i">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Naar een bestand exporteren">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "x">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Groepen sorteren">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "G">
+
+	<!ENTITY mainMenu.contacts.History "Geschiedenis bekijken">
+    <!ENTITY mainMenu.contacts.History_accessKey "j">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "Afmelden">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "d">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "U moet minstens een groep in uw lijst van contactpersonen hebben. Tip - op het menu Contacten kunt u groepen verbergen.">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Mijn details verbergen (Alt+V)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "v">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Mijn details tonen (Alt+T)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "t">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

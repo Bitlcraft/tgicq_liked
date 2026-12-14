@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Tietoja ICQ:sta">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Mene ICQ:n nettisivuille">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Palvelun ehdot">
+<!ENTITY AboutDlg.icqLegal_toolTip "Palvelun ehdot">
+
+<!ENTITY AboutDlg.Label "ICQ-versio:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, ICQ-logo, kukkakuvio ja muut merkit (katso ICQ:n palvelun ehdot osoitteesta http://www.icq.com/legal/) ovat ICQ Inc:n tavaramerkkejä.&lt;br&gt;&lt;br&gt;Muut yritys-, brändi-, tuote- ja palvelunimet ovat omistajiensa tavaramerkkejä tai rekisteröityjä tavaramerkkejä.&lt;br&gt;Tässä ohjelmassa olevat viittaukset muiden yritysten tavaramerkkeihin eivät sisällä suosituksia tai yhteyksiä tämän ohjelmiston tai ICQ:n kanssa.">
+
+<!ENTITY AboutDlg.TextLineSecond "Tämä ICQ-versio sisältää Adobe Systems Incorporatedin Adobe&#174; Flash&#174; Player -ohjelman, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Kaikki oikeudet pidätetään. Adobe ja Flash ovat Adobe Systems Incorporatedin tavaramerkkejä.">
+
+<!ENTITY AboutDlg.TextLineThird "Infected Mushroom tarjoaa ja esittää tämän version äänet.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Tarkasta aina saatavissa olevat palvelun ehtojen päivitykset  ">
+
+
+<!ENTITY AboutDlg.TextBuild "Koontiversio: ">
+<!ENTITY AboutDlg.TextLicenseVer "Lisenssiversio: Huhtikuu, 2006*">
+<!ENTITY AboutDlg.TextRights "Kaikki oikeudet pidätetään.">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Yhdysvaltalainen patentti 6.449.344 koskee tätä ohjelmaa">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

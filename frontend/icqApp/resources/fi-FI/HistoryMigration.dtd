@@ -1,0 +1,10 @@
+﻿<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"ICQ-viestihistoria">
+<!ENTITY HistoryMigration.MessageBody					"Napsauta tästä, kun haluat katsella vanhojen viestien historiaa uudella ICQ-versiolla.">
+<!ENTITY HistoryMigration.FinishPrompt					"Historian siirtäminen valmis. Haluatko poistaa vanhan historian tiedostot?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Historian siirtäminen valmis mutta joitakin tiedostojasi ei voitu siirtää. Haluatko poistaa vanhan historian tiedostot?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Emme voineet valitettavasti poistaa vanhan historian tiedostoja.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

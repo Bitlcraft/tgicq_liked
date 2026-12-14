@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Prompt.style.box"?>
+
+<!DOCTYPE common SYSTEM "box://icqApp/resources/common.dtd">
+
+<library	xmlns="http://www.aol.com/boxely/resource.xsd" 
+			xmlns:box="http://www.aol.com/boxely/box.xsd"
+			xmlns:s="http://www.aol.com/boxely/style.xsd" 
+			xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+			persists="true"
+>
+	<gadget id="icqPrompt">
+		<attributes blockEvents="false" 			
+					promptLevel="information" 
+					promptIcon="#image.PromptDlg.Information" 
+					hideOk="false"
+					hideCancel="true" 
+					hideYesNo="true" 
+					okText="&common.dialog.ok;" 
+					yesText="&common.dialog.yes;"
+					noText="&common.dialog.no;" 
+					cancelText="&common.dialog.cancel;" 
+					hideSuppress="true" 
+					suppressed="false"
+		/>
+		<parts>
+			<box:binding elementSource="_root" targetProperty="promptLevel" path="promptLevel" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="promptIcon" path="promptIcon" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="promptMessage" path="promptMessage" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="hideOk" path="hideOk" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="hideCancel" path="hideCancel" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="hideYesNo" path="hideYesNo" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="okText" path="okText" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="yesText" path="yesText" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="noText" path="noText" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="cancelText" path="cancelText" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="hideSuppress" path="hideSuppress" method="twoWay" />
+			<box:binding elementSource="_root" targetProperty="suppressText" path="suppressText" method="oneWay" />
+			<box:binding elementSource="_root" targetProperty="suppressed" path="suppressed" method="twoWay" />
+					
+			<box:vbox id="idContainer">
+				<!-- put the text in a centered hbox so that it properly wraps, but is centered for shorter strings -->
+				<box:vbox id="idTextGroup">
+					<box:spacer id="idSuppressSpacerTop" inherits="collapsed=hideSuppress"/>
+					
+					<box:vbox id="idBody">
+						<box:hbox id="idIconText">
+							<box:image id="idIcon" inherits="src=promptIcon"/>
+							<box:vbox id="idWordWrapContainer">
+								<box:aolLabel id="idText" wordwrap="true" inherits="value=promptMessage"/>
+							</box:vbox>
+						</box:hbox>
+					</box:vbox>
+					
+					<box:vbox id="idContent">
+						<box:content/>
+					</box:vbox>										
+					
+					<box:hbox id="idSuppressGroup" inherits="collapsed=hideSuppress">
+						<box:aolCheckButton id="idSuppressCheck" style="sGlbMaxWidth_250" toggled="false" inherits="label=suppressText" accessKey="&PromptDlg.Suppress_accessKey;">
+							<box:binding elementSource="_gadget" targetProperty="toggled" path="suppressed" method="twoWay" />
+						</box:aolCheckButton>
+					</box:hbox>
+				</box:vbox>
+				
+				<box:spacer id="idSuppressSpacerBottom" inherits="collapsed=hideSuppress"/>
+				
+				<box:icqSeparator id="idSeparator" />
+				
+				<box:hbox id="idButtonGroup">
+					<box:icqPushButton id="idOk" label="&common.dialog.ok;" command="cmdOk" accessKey="&common.dialog.ok_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="label" path="okText" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideOk" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideYesNo" sourceTransformer="toolkit:not"
+							method="oneWay" />
+					</box:icqPushButton>
+					<box:icqPushButton id="idYes" label="&common.dialog.yes;" command="cmdYes" collapsed="true" accessKey="&common.dialog.yes_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="label" path="yesText" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideYesNo" method="oneWay" />
+					</box:icqPushButton>
+					<box:icqPushButton id="idNo" label="&common.dialog.no;" command="cmdNo" collapsed="true" accessKey="&common.dialog.no_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="label" path="noText" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideYesNo" method="oneWay" />
+					</box:icqPushButton>
+					<box:icqPushButton id="idCancel" label="&common.dialog.cancel;" command="cmdCancel" collapsed="true" cancelButton="true"
+						accessKey="&common.dialog.cancel_accessKey;">
+						<box:binding elementSource="_gadget" targetProperty="label" path="cancelText" method="oneWay" />
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideCancel" method="oneWay" />
+					</box:icqPushButton>
+				</box:hbox>
+			</box:vbox>				
+		</parts>
+	</gadget>
+		
+</library>

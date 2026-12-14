@@ -1,0 +1,14 @@
+<!ENTITY SpellCheckerLang.EnglishUS		"English (US)">
+<!ENTITY SpellCheckerLang.EnglishUK		"English (UK)">
+<!ENTITY SpellCheckerLang.French		"French">
+<!ENTITY SpellCheckerLang.German		"German">
+<!ENTITY SpellCheckerLang.Spanish		"Spanish">
+<!ENTITY SpellCheckerLang.Italian		"Italian">
+<!ENTITY SpellCheckerLang.Danish		"Danish">
+<!ENTITY SpellCheckerLang.Dutch			"Dutch">
+<!ENTITY SpellCheckerLang.Finnish		"Finnish">
+<!ENTITY SpellCheckerLang.Norwegian		"Norwegian">
+<!ENTITY SpellCheckerLang.Portuguese	"Portuguese">
+<!ENTITY SpellCheckerLang.PortugueseBr	"Portuguese (Brasil)">
+<!ENTITY SpellCheckerLang.Swedish		"Swedish">
+

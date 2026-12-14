@@ -1,0 +1,91 @@
+<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "ראשי">
+	<!ENTITY mainMenu.Main_accessKey "ר">
+
+	<!ENTITY mainMenu.main.MyDetails "ערוך את הפרופיל שלי">
+	<!ENTITY mainMenu.main.ViewMyDetails "הצג את הפרופיל שלי">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "פ">
+
+	<!ENTITY mainMenu.main.ChangeDevil "שנה את השדון שלי">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "ו">
+
+	<!ENTITY mainMenu.main.ChangeStatus "שנה את הסטטוס שלי">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "ס">
+
+	<!ENTITY mainMenu.main.Options "אפשרויות">
+    <!ENTITY mainMenu.main.Options_accessKey "א">
+
+<!ENTITY mainMenu.main.Customize "התאם את ה-ICQ שלי">
+  <!ENTITY mainMenu.main.Customize_accessKey "ת">
+
+<!ENTITY mainMenu.main.Dock "עגון את ה-ICQ שלי">
+  <!ENTITY mainMenu.main.Dock_accessKey "ע">
+
+		<!ENTITY mainMenu.main.DockLeft "שמאל">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "ש">
+
+		<!ENTITY mainMenu.main.DockRight "ימין">
+      <!ENTITY mainMenu.main.DockRight_accessKey "י">
+
+	<!ENTITY mainMenu.main.IcqWelcome "ברוך הבא ל-ICQ">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "ב">
+
+	<!ENTITY mainMenu.Help "עזרה">
+		<!ENTITY mainMenu.Help_accessKey "ע">
+		<!ENTITY mainMenu.help.IcqHelp "עזרה של ICQ">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "ר">
+		<!ENTITY mainMenu.help.AboutIcq "אודות ICQ">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "א">
+
+	<!ENTITY mainMenu.main.SwitchUser "שנה חשבון">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "ח">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "יציאה">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "צ">
+	<!ENTITY mainMenu.main.LogoutMenuItem "התנתק &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "נ">
+
+	<!ENTITY mainMenu.Contacts "אנשי קשר">
+  	<!ENTITY mainMenu.Contacts_accessKey "ק">
+
+	<!ENTITY mainMenu.contacts.FindContacts "הוסף אנשי קשר">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "הזמן חבר ל-ICQ">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "ז">
+
+	<!ENTITY mainMenu.contacts.ImportExport "ייבוא/ייצוא של אנשי קשר">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "צ">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "ייבא מקובץ">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "ב">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "ייצא לקובץ">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "ל">
+
+	<!ENTITY mainMenu.contacts.SortGroups "מיין קבוצות">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "ק">
+
+	<!ENTITY mainMenu.contacts.History "הצג היסטוריה">
+    <!ENTITY mainMenu.contacts.History_accessKey "ה">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "מתנתק">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "נ">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "רשימת אנשי הקשר שלך חייבת לכלול קבוצה אחת לפחות. עצה - ניתן להסתיר קבוצות מתוך תפריט 'אנשי קשר'.">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "הסתר את הפרטים שלי (פ+Alt)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "פ">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "הצג את הפרטים שלי (ש+Alt)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "ש">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,23 @@
+<!ENTITY  2 "Земеделие">
+<!ENTITY  3 "Изкуство">
+<!ENTITY  4 "Конструиране">
+<!ENTITY  5 "Масови стоки">
+<!ENTITY  6 "Корпоративни услуги">
+<!ENTITY  7 "Образования">
+<!ENTITY  8 "Финанси">
+<!ENTITY  9 "Правителство">
+<!ENTITY  10 "Високи технологии">
+<!ENTITY  11 "Юридически">
+<!ENTITY  12 "Производство">
+<!ENTITY  13 "Медии">
+<!ENTITY  14 "Медицина и здравеопазване">
+<!ENTITY  15 "Организации с идеална цел">
+<!ENTITY  16 "Отдих, пътуване и забавление">
+<!ENTITY  17 "Услуги">
+<!ENTITY  18 "Транспорт">
+<!ENTITY  19 "Други">				
+<!ENTITY  0 " Не е посочено">					
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

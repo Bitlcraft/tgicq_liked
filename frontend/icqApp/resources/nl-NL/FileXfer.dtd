@@ -1,0 +1,94 @@
+
+<!ENTITY FileXfer.IncomingSingle "&#37;s heeft u een bestand gestuurd">
+<!ENTITY FileXfer.IncomingMulti "&#37;s heeft u &#37;d bestanden gestuurd (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "U hebt &#37;s een bestand gestuurd">
+<!ENTITY FileXfer.OutgoingMulti "U hebt &#37;d bestanden gestuurd naar &#37;s (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "Inkomend bestand">
+
+<!ENTITY FileXfer.Elapsed "Verstreken">
+<!ENTITY FileXfer.Remaining "Resterend">
+<!ENTITY FileXfer.BytesText " Bytes">
+<!ENTITY FileXfer.KbText " KB">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Annuleren">
+<!ENTITY FileXfer.ActionAccept "Aanvaarden">
+<!ENTITY FileXfer.ActionReject "Weigeren">
+<!ENTITY FileXfer.ActionSaveAs "Opslaan als">
+<!ENTITY FileXfer.ActionResend "Opnieuw verzenden">
+<!ENTITY FileXfer.ActionOpenFile "Openen">
+<!ENTITY FileXfer.ActionOpenFolder "Bladeren naar">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Bladeren naar">
+<!ENTITY FileXfer.ActionCopyTo "Opslaan als">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Bestand wordt verzonden">
+<!ENTITY FileXfer.BeforeSendTitleMulti "&#37;d bestanden worden verzonden">
+<!ENTITY FileXfer.BeforeSendTotal "Totaal">
+<!ENTITY FileXfer.BeforeSendStatus "Wachten...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Inkomend bestand">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "&#37;d inkomende bestanden ">
+<!ENTITY FileXfer.BeforeRecvTotal "Totaal">
+<!ENTITY FileXfer.BeforeRecvStatus "Wachten...">
+
+<!ENTITY FileXfer.NewFileSend "Bestand &#37;d / &#37;d wordt verzonden">
+<!ENTITY FileXfer.NewFileRecv "Bestand &#37;d / &#37;d wordt ontvangen">
+<!ENTITY FileXfer.NewFileTotal "Totaal">
+<!ENTITY FileXfer.NewFileStatusSend "Snelheid ">
+<!ENTITY FileXfer.NewFileStatusRecv "Snelheid ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d bestand verzonden">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d bestanden verzonden">
+<!ENTITY FileXfer.DoneSendTotal "Totaal">
+<!ENTITY FileXfer.DoneSendStatus "Klaar.">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d bestand ontvangen">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d bestanden ontvangen">
+<!ENTITY FileXfer.DoneRecvTotal "Totaal">
+<!ENTITY FileXfer.DoneRecvStatus "Klaar.">
+
+<!ENTITY FileXfer.CanceledSendTitle "Bestandsoverdracht is geannuleerd">
+<!ENTITY FileXfer.CanceledSendStatus "Geannuleerd">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Bestandsoverdracht is geannuleerd">
+<!ENTITY FileXfer.CanceledRecvStatus "Geannuleerd">
+
+<!ENTITY FileXfer.RejectedSendTitle "Bestandsoverdracht is geweigerd">
+<!ENTITY FileXfer.RejectedSendStatus "Geweigerd">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Bestandsoverdracht is geweigerd">
+<!ENTITY FileXfer.RejectedRecvStatus "Geweigerd">
+
+<!ENTITY FileXfer.FailedSendTitle "Verzending bestanden mislukt">
+<!ENTITY FileXfer.FailedSendStatus "Mislukt">
+
+<!ENTITY FileXfer.FailedRecvTitle "Ontvangst bestanden mislukt">
+<!ENTITY FileXfer.FailedRecvStatus "Mislukt">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Verzending bestanden wordt voorbereid">
+<!ENTITY FileXfer.ConnectingSendStatus "Wachten...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Ontvangst bestanden wordt voorbereid">
+<!ENTITY FileXfer.ConnectingRecvStatus "Wachten...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "U hebt een bestand van &#37;s ontvangen">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "U hebt &#37;d bestanden van &#37;s ontvangen">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "U hebt &#37;s een bestand verzonden">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "U hebt &#37;d bestanden naar &#37;s verzonden">
+<!ENTITY FileXfer.XferCompleteTitle "Inkomend bestand">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Pad niet gevonden">
+<!ENTITY FileXfer.AcceptedFileUnknown "Geen enkel programma op uw computer is aan dit bestandstype gekoppeld">
+<!ENTITY FileXfer.VirusWarning "Zoals u weet kunnen sommige bestanden schadelijk zijn voor uw computer.&lt;br&gt;Voor u een bestand aanvaardt, moet u controleren of de verzender de persoon is die u denkt dat hij is.&lt;br&gt;Wij raden ook aan dat u antivirussoftware gebruikt voor u bestanden opent.">
+
+<!ENTITY XferCollision.Skip "Overslaan">
+<!ENTITY XferCollision.Replace "Vervangen">
+<!ENTITY XferCollision.Rename "Hernoemen">
+<!ENTITY XferCollision.ApplyToAllFiles "Op alle bestanden toepassen">
+<!ENTITY XferCollision.Prompt "Bestand &#37;s bestaat maar heeft een andere inhoud. Wat wilt u doen?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

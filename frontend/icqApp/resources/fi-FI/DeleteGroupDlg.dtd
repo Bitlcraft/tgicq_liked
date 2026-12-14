@@ -1,0 +1,12 @@
+<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Poista ryhmä">
+<!ENTITY DeleteGroupDlg.Message "Haluatko varmasti poistaa ryhmän '&#37;s'?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Siirrä kontaktit:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Poista kaikki kontaktit kohdasta '&#37;s'">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Siirrä kontaktit sivuutettavien luetteloon">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "S">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

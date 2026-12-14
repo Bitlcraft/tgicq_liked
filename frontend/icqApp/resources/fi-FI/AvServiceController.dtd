@@ -1,0 +1,13 @@
+﻿<!ENTITY AvServiceController.Pc2PhoneUnavailable "ICQ-Phone-palvelu ei ole vielä saatavilla maassasi.">
+<!ENTITY AvServiceController.ProviderLabelFormat "Tekninen toteutus: &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Saldosi: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Tilikysely epäonnistui">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Osta saldoa">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Tilitiedot">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Puheluhistoria">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Määritykset">
+<!ENTITY AvServiceAccountBar.menuItem.About "Tietoja ICQ-Phonesta">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

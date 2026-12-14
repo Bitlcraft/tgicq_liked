@@ -1,0 +1,24 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "הסר חשבון">
+
+<!ENTITY removeOwnerDlg.basicRemove "הסרה פשוטה:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "הסר את החשבון מרשימת חשבונות הכניסה.">
+<!ENTITY removeOwnerDlg.fullRemove "הסרה מלאה:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "הסר את כל פרטי החשבון ממחשב זה.">
+<!ENTITY removeOwnerDlg.passwordLabel "סיסמת החשבון:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "הקלד את סיסמת החשבון">
+<!ENTITY removeOwnerDlg.cancel_toolTip "ביטול (ב+Alt)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "ב">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "מאמת סיסמה...">
+<!ENTITY RemoveOwnerDlg.Failed	  "אין אפשרות להסיר את החשבון">
+<!ENTITY RemoveOwnerDlg.Header	  "הסר">
+<!ENTITY RemoveOwnerDlg.Header_2  "ממחשב זה:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "הקלד סיסמה">
+<!ENTITY RemoveOwnerDlg.WrongPassword "סיסמה לא חוקית">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

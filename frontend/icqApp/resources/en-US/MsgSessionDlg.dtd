@@ -1,0 +1,68 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Conversations - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Copy">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Cut">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Clear">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Paste">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Select All">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Search the web for #PHRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Ungroup message panel">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Close message panel">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Back">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Next">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "More conversations" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Select files">
+<!ENTITY MsgSessionDlg.FileXferFilter "All Files (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "This contact is using a version that does not support file transfer">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Resend">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Failed to send message">
+<!ENTITY MsgSessionDlg.SendErrorColor "red" >
+
+<!ENTITY Error.EmptyMessage "You cannot send an empty message.">
+<!ENTITY Error.MessageIsTooLong "Sorry, but your message is too long. Write a shorter message.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Closing this window will close all current conversations">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Do you want to continue the file transfer even though the message window is closed?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Are you sure you want to block this contact? Remember, you will not receive any events from blocked contacts.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Are you sure you would like to report this user?">
+
+<!-- "Send/Receive Contact" (AKA "Buddy Sharing") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "You cannot send contacts to this buddy. The buddy is offline or using a version that does not support contact sharing.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "You cannot send a user's contact to himself.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "You cannot send this contact to the user.">
+<!ENTITY SendContact.MsgSucceeded "you have introduced &#37;s to &#37;s">
+<!ENTITY SendContact.MsgFailed "&#37;s's introduction to &#37;s has failed">
+<!ENTITY SendContact.MsgFailedError "Failed">
+<!ENTITY ReceiveContact.Msg "&#37;s is being introduced to you by &#37;s">
+<!ENTITY ReceiveContact.InContactList "&#37;s's contact is in your contact list">
+<!ENTITY ReceiveContact.InBlockList "&#37;s's contact is in your block list!">
+<!ENTITY ReceiveContact.ToasterTitle "Contact Introduction">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s has sent you a contact">
+
+<!ENTITY SendContactLinks.Resend "Resend Contact">
+
+<!ENTITY ReceiveContactLinks.AddUser "Add User">
+<!ENTITY ReceiveContactLinks.ViewProfile "View Profile">
+<!ENTITY ReceiveContactLinks.SendMsg "Send Message">
+<!ENTITY ReceiveContactLinks.OpenMsg "Read">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Birthday Celebration">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Its &#37;s's birthday!">

@@ -1,0 +1,41 @@
+<!ENTITY trayPopupMenu.openIcq "Otvoriť aplikáciu ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "O">
+<!ENTITY trayPopupMenu.minimize "Minimalizovať">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Prihlásiť">
+  <!ENTITY trayPopupMenu.signIn_accessKey "s">
+<!ENTITY trayPopupMenu.signOut "Odhlásiť">
+  <!ENTITY trayPopupMenu.signOut_accessKey "d">
+<!ENTITY trayPopupMenu.exit "Koniec">
+<!ENTITY trayPopupMenu.open "Otvoriť">
+<!ENTITY trayPopupMenu.accept "Prijať">
+<!ENTITY trayPopupMenu.decline "Odmietnuť">
+<!ENTITY trayPopupMenu.openAll "Otvoriť všetko">
+<!ENTITY trayPopupMenu.discard "Zahodiť">
+<!ENTITY trayPopupMenu.discardAll "Zahodiť všetko">
+<!ENTITY TrayIcon.OpenMessage "Otvoriť správu">
+<!ENTITY TrayIcon.DiscardMessage "Zahodiť správu">
+<!ENTITY trayPopupMenu.statusMenu "Zmeniť môj stav">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "Z">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Neprečítaná správa">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d neprečítaných správ">
+
+<!ENTITY TrayIcon.LoginTooltip "Prihlásiť sa k aplikácii ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ – online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ – neprítomný">
+<!ENTITY TrayIcon.BusyTooltip "ICQ – zaneprázdnený">
+<!ENTITY TrayIcon.NaTooltip "ICQ – nie som k dispozícii">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ – offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Nasledovať ma">
+
+<!ENTITY TrayIcon.MsgTooltip "Používateľ &#37;s vám niečo odoslal">
+<!ENTITY TrayIcon.ConnectingTooltip "Prihlasovanie…">
+<!ENTITY TrayIcon.StandbyTooltip "V pohotovostnom režime......">
+<!ENTITY TrayIcon.WaitingTooltip "Obnovovanie pripojenia...">
+<!ENTITY TrayIcon.BirthdayTooltip "Používateľ &#37;s má narodeniny">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ – neviditeľný">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

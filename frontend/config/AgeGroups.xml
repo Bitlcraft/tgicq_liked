@@ -1,0 +1,17 @@
+<r>
+	<fs>
+		<f name="GroupId" type="int" alias="i" index="true" />
+		<f name="Description" type="string" alias="d" />
+		<f name="From" type="int" alias="f" index="true" />
+		<f name="To" type="int" alias="t" index="true" />
+	</fs>
+	<is>
+		<i i="0" d=" " f="0" t="0"/>
+		<i i="1" d="18-22" f="18" t="22"/>
+		<i i="2" d="23-29" f="23" t="29"/>
+		<i i="3" d="30-39" f="30" t="39"/>
+		<i i="4" d="40-49" f="40" t="49"/>
+		<i i="5" d="50-59" f="50" t="59"/>
+		<i i="6" d="60 and above" f="60" t="120"/>
+	</is>
+</r>

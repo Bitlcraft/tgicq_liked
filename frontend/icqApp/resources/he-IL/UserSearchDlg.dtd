@@ -1,0 +1,101 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "הוסף אנשי קשר">
+<!ENTITY UserSearchDlg.title "חפש את:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "דואר אלקטרוני">
+<!ENTITY UserSearchDlg.basicNick "כינוי">
+<!ENTITY UserSearchDlg.basic1stName "שם פרטי">
+<!ENTITY UserSearchDlg.basicLastName "שם משפחה">
+<!ENTITY UserSearchDlg.basicHintFormat "הזן &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "חפש את:">
+<!ENTITY UserSearchDlg.btnSearch "חיפוש">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "ח">
+<!ENTITY UserSearchDlg.advancedTxt "חיפוש מתקדם">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "החלף מצב חיפוש (מ+Alt)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "מ">
+<!ENTITY UserSearchDlg.basicTxt "חיפוש בסיסי">
+<!ENTITY UserSearchDlg.lblNickname "כינוי: ">
+<!ENTITY UserSearchDlg.lblFname "שם פרטי:">
+<!ENTITY UserSearchDlg.lblLname "שם משפחה:">
+<!ENTITY UserSearchDlg.lblAge "גיל:">
+<!ENTITY UserSearchDlg.lblCountry "מדינה:">
+<!ENTITY UserSearchDlg.lblGender "מין:">
+<!ENTITY UserSearchDlg.lblLanguage "שפה:">
+<!ENTITY UserSearchDlg.maleBtn "זכר">
+<!ENTITY UserSearchDlg.femaleBtn "נקבה">
+<!ENTITY UserSearchDlg.lblShowOnline "מחובר בלבד">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "ב">
+
+<!ENTITY UserSearchDlg.addNonIcq "אם החבר שלך אינו משתמש ב-ICQ באפשרותך:">
+<!ENTITY UserSearchDlg.addPhoneTitle "להוסיף אותו/אותה כאיש קשר טלפוני">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "להוסיף אותו/אותה כאיש קשר טלפוני (ט+Alt)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "ט">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "שם:">
+<!ENTITY UserSearchDlg.lblPhone "מספר טלפון:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "קבוצה:">
+<!ENTITY UserSearchDlg.btnAdd "הוסף">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "ה">
+<!ENTITY UserSearchDlg.addAolTooltip "הוסף שם מסך של AOL">
+<!ENTITY UserSearchDlg.addPhoneTooltip "הוסף טלפון של איש קשר">
+
+<!ENTITY UserSearchDlg.addAolTitle "הוסף את שם המסך שלו/שלה ב-AOL">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "הוסף את שם המסך שלו/שלה ב-AOL‏ (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "ש">
+<!ENTITY UserSearchDlg.lblAol "שם מסך:">
+<!ENTITY UserSearchDlg.btnAolAdd "הוסף">
+    
+<!ENTITY UserSearchDlg.prevBtn "הקודם">    
+<!ENTITY UserSearchDlg.nextBtn "הבא">    
+<!ENTITY UserSearchDlg.closeBtn "סגור">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "ס">
+<!ENTITY UserSearchDlg.addAnotherBtn "הקודם">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "ק">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "מספר ICQ">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "כינוי">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "שם פרטי">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "שם משפחה">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "דואר אלקטרוני">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "מין">
+<!ENTITY UserSearchDlg.UserInfoTooltip "הצג את הפרופיל של &#37;s">
+
+<!ENTITY UserSearchDlg.btnAddUser "הוסף משתמש">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "U">
+<!ENTITY UserSearchDlg.btnSendMessage "שלח הודעה">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "ד">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "הזן שם.">
+<!ENTITY UserSearchDlg.MobileNumberError "מספר טלפון לא חוקי.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "הוספת איש הקשר הטלפוני התבצעה בהצלחה.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "הוספת איש הקשר הטלפוני נכשלה.">
+<!ENTITY UserSearchDlg.EmptySearch "הזן לפחות קריטריון חיפוש אחד.">
+<!ENTITY UserSearchDlg.NotConnected "אופס, אינך מחובר ל-ICQ">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s כבר מופיע ברשימת אנשי הקשר שלך">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "מספר טלפון זה כבר מופיע עבור &#37;s. האם ברצונך להוסיף את איש הקשר הטלפוני בכל זאת?">
+<!ENTITY UserSearchDlg.InvalidScreenName "הקלד שם מסך חוקי של AOL">
+<!ENTITY UserSearchDlg.AimUserAdded "הוספת שם מסך של AOL בוצעה בהצלחה.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "הוספת איש קשר של AOL נכשלה.">
+<!ENTITY UserSearchDlg.InsertError "אופס, משהו השתבש. &#37;s לא התווסף לרשימת אנשי הקשר שלך.">
+<!ENTITY UserSearchDlg.GroupError "אופס, משהו השתבש. #USER# התווסף לקבוצה 'כללי'.">
+<!ENTITY UserSearchDlg.SearchError "אופס, החיפוש שלך לא בוצע. נסה שוב מאוחר יותר.">
+<!ENTITY UserSearchDlg.Male "זכר">
+<!ENTITY UserSearchDlg.Female "נקבה">
+<!ENTITY UserSearchDlg.EmptyResults "מצטערים, לא נמצאו משתמשים התואמים את החיפוש שלך. הגדר את החיפוש באופן ממוקד יותר ונסה שוב.">
+<!ENTITY UserSearchDlg.LoseSearchResults "החיפוש החדש ידרוס את תוצאות החיפוש הנוכחי. האם ברצונך להמשיך?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "מיין לפי סטטוס">
+<!ENTITY UserSearchDlg.SortByScreenName "מיין לפי UIN">
+<!ENTITY UserSearchDlg.SortByNickname "מיין לפי כינוי">
+<!ENTITY UserSearchDlg.SortByFirstName "מיין לפי שם פרטי">
+<!ENTITY UserSearchDlg.SortByLastName "מיין לפי שם משפחה">
+<!ENTITY UserSearchDlg.SortByEmail "מיין לפי דואר אלקטרוני">
+<!ENTITY UserSearchDlg.SortByGender "מיין לפי מין">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

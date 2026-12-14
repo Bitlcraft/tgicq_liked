@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/theme/toolkit.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   toolkit.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+<?boxely version="1.0"?>
+
+
+
+<?import href="box://boxelyToolkit/theme/coreStyles.box"?>
+<?import href="box://boxelyToolkit/theme/editorGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/theme/extraGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/theme/windowGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/theme/listGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/theme/inputGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/theme/tabGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/theme/menuGadgetStyles.box"?>
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+ 
+</library>

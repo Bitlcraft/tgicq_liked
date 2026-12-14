@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: MultiChatDlg.style.box -->
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<?import href="box://icqApp/theme/MUICoreLib/Statuses.style.box"?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+         
+    <!-- General Images -->
+	<bitmap id="image.AddUserDlg.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-add-user.png"/>
+    <bitmap id="image.SelectUsers.win-icon-search" src="../images/UserSearchDlg/win-icon-search.png"/>
+    <bitmap id="image.SelectUsers.OnLine" src="../images/Common/IcqIcons/StatusIcons/status_avail.png"/>
+   	<bitmap id="image.MultiChat.connecting" src="../images/Common/IcqIcons/SpecificIcons/AvSession/connecting-ani.gif" />
+		
+	<bitmap id="image.icqCL.group-arrow-right" src="../images/ContactList/group-arrow-right.png" />
+	<bitmap id="image.icqCL.group-arrow-down" src="../images/ContactList/group-arrow-down.png" />													
+	<!--
+	<bitmap id="bmp.aoltwistyOpen" src="../images/ContactList/group-arrow-right.png"/>
+    <bitmap id="bmp.aoltwistyClosed" src="../images/ContactList/group-arrow-down.png"/>
+    <bitmap id="bmp.aoltwistyOpenSm" src="../images/ContactList/group-arrow-right.png"/>
+    <bitmap id="bmp.aoltwistyClosedSm" src="../images/ContactList/group-arrow-down.png"/>
+	-->
+	
+   	<!-- Suggest Multi chat -->
+	<imageBrush id="image.MultiChat.search-field-nomal" 	fill="../images/ContactList/Suggest/search-field.png" fillSlice="12 26 12 12"/>
+	<imageBrush id="image.MultiChat.search-field-focus" 	fill="../images/ContactList/Suggest/search-field-focus.png" fillSlice="12 26 12 12"/>
+	<imageBrush id="image.MultiChat.search-field-over.png" 	fill="../images/ContactList/Suggest/search-field-over.png" fillSlice="12 26 12 12"/>
+	
+	<!-- General background -->
+	<imageBrush id="image.cl-border-frame" 	fill="../images/ContactList/cl-border-frame.png" fillSlice="8 4 8 6"/>
+	
+	
+   	<style id="sMultiChatDlg" width="240" minWidth="240" maxWidth="auto" height="370" minHeight="370" maxHeight="auto" separator_width="240"/>
+	<style id="icqCLborder" tag="icqCLborder" fill="url(#image.cl-border-frame)" flex="1" maxWidth="auto" maxHeight="auto" />
+	<style id="sListBox"	flex="1" padding="0 1 0 2"  minWidth="160" maxWidth="auto" crop="right"/>
+	
+	<style id="icqTreeCell" tag="icqTreeCell" minWidth="145" maxWidth="auto" flex="1" crop="right">
+	</style>
+	
+	<style id="sGroupItem" flex="1" paddingLeft="3" maxHeight="20" height="20">
+		<part name="icon" minWidth="10" margin="5 0 0 0"/>
+		<part name="mood" minWidth="16" margin="0 0 0 0" crop="right" maxWidth="20"/>
+		<part name="idItemLabel" margin="2 0 0 5" inherits="#sGroupLabel" minWidth="auto" maxWidth="auto" crop="right" flex="1"/>
+		<part name="checkbutton" maxWidth="15" minWidth="15"/>
+		<part name="labelBox" flex="1" maxWidth="auto" minWidth="auto" crop="right"/>
+	</style>
+	
+	<style id="sItem" flex="1" paddingLeft="15" maxHeight="20" height="20">
+		<part name="icon" minWidth="18" margin="3 0 0 0"/>
+		<part name="mood" minWidth="16" margin="0 0 0 0" crop="right" maxWidth="20"/>
+		<part name="idItemLabel" margin="6 0 0 5" inherits="#sGlbLabel11Black" minWidth="auto" maxWidth="auto" crop="right" flex="1"/>
+		<part name="checkbutton" maxWidth="15" minWidth="15"/>
+		<part name="labelBox" flex="1" maxWidth="auto" minWidth="auto" crop="right"/>
+	</style>
+
+	<style id="icqThinCLView" flex="1" hAlign="center"/>
+
+	<style id="sThinCLGridColumn" minWidth="160" maxWidth="auto" crop="right" flex="1">
+        <part name="name" flex="1" maxWidth="auto" margin="0 -1" hAlign="start" minWidth="5" maxHeight="19" minHeight="19" padding="0 10 0 5" fill="red" strokeWidth="0" >
+            <attribute name="toggled" value="true" fill="" />
+            <state name="pressed" fill=""/>
+            <state name="popped" fill="none"/>
+            <state name="hovered" fill="">
+                <attribute name="toggled" value="true" fill=""/>
+                <state name="pressed" fill=""/>
+            	<state name="popped" fill=""/>
+            </state>
+            <state name="disabled" fill="none"/>
+            <part name="label" hAlign="start" flex="1" minWidth="0" fontSize="11" textColor="#000000" fontFamily="Tahoma">
+                <state name="disabled" textColor="black" textShadowColor="white" textShadowOffsetX="1" textShadowOffsetY="1"/>
+            </part>
+        </part>
+        <part name="image" icon="" >
+            <attribute name="sortIcon" value="ascending" icon=""/>
+            <attribute name="sortIcon" value="descending" icon=""/>
+        </part> 
+        <part name="splitter" maxHeight="15" stroke="#C4CAD0" strokeWidth="0" clip="0 1" minWidth="2" margin="0 -1" padding="1" fillSlice="15" hAlign="center" opacity="100" layer="above">
+            <part name="icon" width="2" icon=""/>
+            <attribute name="axis" value="y" hAlign="center" fill="#D3E9E9" fillSize="both" width="2"/>
+        </part>
+    </style>
+    
+	
+	<!-- Suggest multi chat -->
+	<style id="icqMultiSuggestIconTextButton" tag="icqSuggestIconTextButton" inherits="#controlNoFocus,#suggestBoxFill" margin="0" padding="2 0 2 0" vAlign="center" cursor="pointer" maxWidth="auto" flex="1" >
+		<part name="leftGutter" width="12" margin="0 0 0 8"/>
+		<part name="idDisplay" inherits="#controlTextNoFocus" hAlign="start" crop="right" overflow="hidden" maxWidth="350" width="150" padding="0 0 0 2">
+			<attribute name="current" value="true" textColor="black">
+				<state name="disabled" inherits="#sGlbSuggestLabelDisable"/>
+			</attribute>
+		</part>
+		<part name="idHeader" hAlign="end" flex="1" margin="0 2 0 0">
+			<attribute name="web" inherits="#sGlbSuggestWebLabel" fontBold="true">
+				<attribute name="web" value="true" inherits="#sGlbSuggestWebLabel" fontBold="true" />
+				<attribute name="web" value="false" inherits="#sGlbSuggestLabelDisable" fontBold="true" />
+			</attribute>
+			<attribute name="icq" value="true" inherits="#sGlbSuggestLabel" fontBold="true" />
+		</part>
+		<attribute name="icq" value="true" inherits__="#suggestBoxFillSelected" />
+		<attribute name="current" value="true" textColor="black" inherits="#suggestBoxFillSelected"/>
+	</style>
+
+	<style id="icqMultiSuggest" width="auto" maxWidth="auto" flex="1" tag="icqMultiSuggest" inherits="#controlNoFocus" maxHeight="23">
+		<part name="aroundInput" flex="1" fill="url(#image.MultiChat.search-field-nomal)" minWidth="190" height="23" minHeight="23" maxHeight="23">
+			<attribute name="gadgetFocused" value="true" fill="url(#image.MultiChat.search-field-focus)"  height="23" minHeight="23"/>
+			<attribute name="gadgetFocused" value="false" fill="url(#image.MultiChat.search-field-nomal)"  height="23" minHeight="23"/>
+		</part>
+	</style>
+	
+   <style id="inputFieldStyle" tag="aolInput" fill="white" padding="0" cursor="text"  
+   		margin="5 27 1 5" width="auto" maxWidth="auto"
+        fontFamily="tahoma" hAlign="center" vAlign="center" crop="right" textColor="#000000" overflow="scroll" flex="1">
+        <part name="selection" textColor="#ffffff" fill="#4da3de">
+        </part>
+        <state name="disabled" textColor="#a5a5a5" fill="white" />
+        <state name="focused" fill="white"/>
+        <attribute name="invalidInput" animate="url(#inputInvalid)"/>
+        <attribute name="invalidData" value="true" fill="url(#brush.input_invalid.focused)"/>
+        <attribute name="search" value="true" fill="url(#brush.input_search)" >
+            <state name="disabled" textColor="#94C37F" fill="url(#brush.input_search.disabled)" />
+            <state name="focused" fill="white"/>
+        </attribute>
+    </style>
+	
+	<style id="clearMultiHistoryBtn" tag="icqClearHistoryButton" inherits="#controlNoFocus,#suggestBoxFill" margin="0" padding="1 0 1 9"  vAlign="center" cursor="pointer">
+		<part name="leftGutter" width="12"/>
+		<part name="idDisplay" inherits="#controlTextNoFocus,#sGlbSuggestClearHistoryLink" hAlign="start" crop="right" overflow="hidden" maxWidth="350" width="150">
+			<attribute name="current" value="true" inherits="#sGlbSuggestClearHistoryLinkOver"/>
+		</part>
+	</style>
+	
+	<style id="icqMultiSuggestHeader" bold="true" textColor="#00aaaa" valign="center" fontSize="11" />
+	<style id="idClearHistoryStyle" textColor="#222222" name="idClearHistoryStyle" hAlign="right" cursor="pointer"/>
+	
+    <style tag="icqMultiSuggestSeparator" type="box">
+		<part name="spaceBox" height="1" flex="1" stroke="#a9bdbb" strokeWidth="1" strokePattern="dotted"/>		
+    </style>
+</library>

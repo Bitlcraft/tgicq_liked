@@ -1,0 +1,8 @@
+<!ENTITY PromptDlg.SuppressNotification "Túto správu nabudúce nezobrazovať">
+<!ENTITY PromptDlg.SuppressQuestion "Túto otázku nabudúce nezobrazovať">
+<!ENTITY PromptDlg.SuppressWarning "Toto upozornenie nabudúce nezobrazovať">
+<!ENTITY PromptDlg.Suppress_accessKey "T">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,92 @@
+<!-- ***** en-US\MainDlg.dtd ***** -->
+
+<!-- Window Title -->
+<!ENTITY window.Title "ICQ">
+
+<!-- Main Menu Items Text and Accelerators -->
+<!ENTITY mainMenu.Main "Hlavný">
+	<!ENTITY mainMenu.Main_accessKey "H">
+
+	<!ENTITY mainMenu.main.MyDetails "Upraviť profil">
+	<!ENTITY mainMenu.main.ViewMyDetails "Zobraziť môj profil">
+    <!ENTITY mainMenu.main.MyDetails_accessKey "Z">
+
+	<!ENTITY mainMenu.main.ChangeDevil "Zmeniť moju ikonu">
+    <!ENTITY mainMenu.main.ChangeDevil_accessKey "i">
+
+	<!ENTITY mainMenu.main.ChangeStatus "Zmeniť môj stav">
+    <!ENTITY mainMenu.main.ChangeStatus_accessKey "s">
+
+	<!ENTITY mainMenu.main.Options "Možnosti">
+    <!ENTITY mainMenu.main.Options_accessKey "M">
+
+<!ENTITY mainMenu.main.Customize "Prispôsobiť nastavenie ICQ">
+  <!ENTITY mainMenu.main.Customize_accessKey "t">
+
+<!ENTITY mainMenu.main.Dock "Dokovať ICQ">
+  <!ENTITY mainMenu.main.Dock_accessKey "D">
+
+		<!ENTITY mainMenu.main.DockLeft "Vľavo">
+      <!ENTITY mainMenu.main.DockLeft_accessKey "ľ">
+
+		<!ENTITY mainMenu.main.DockRight "Vpravo">
+      <!ENTITY mainMenu.main.DockRight_accessKey "p">
+
+	<!ENTITY mainMenu.main.IcqWelcome "Vitajte v aplikácii ICQ">
+	  <!ENTITY mainMenu.main.IcqWelcome_accessKey "k">
+
+	<!ENTITY mainMenu.Help "Pomocník">
+		<!ENTITY mainMenu.Help_accessKey "P">
+		<!ENTITY mainMenu.help.IcqHelp "Pomocník k aplikácii ICQ">
+      <!ENTITY mainMenu.help.IcqHelp_accessKey "m">
+		<!ENTITY mainMenu.help.AboutIcq "O aplikáciu ICQ">
+		  <!ENTITY mainMenu.help.AboutIcq_accessKey "O">
+
+	<!ENTITY mainMenu.main.SwitchUser "Prepnúť účty">
+		<!ENTITY mainMenu.main.SwitchUser_accessKey "P">
+		<!ENTITY mainMenu.main.SwitchUserFormat "&#37;s - &#37;s">
+	<!ENTITY mainMenu.main.ShutDown "Koniec">
+    <!ENTITY mainMenu.main.ShutDown_accessKey "K">
+	<!ENTITY mainMenu.main.LogoutMenuItem "Odhlásiť používateľa &#37;s">
+    <!ENTITY mainMenu.main.LogoutMenuItem_accessKey "O">
+
+	<!ENTITY mainMenu.Contacts "Kontakty">
+  	<!ENTITY mainMenu.Contacts_accessKey "K">
+
+	<!ENTITY mainMenu.contacts.FindContacts "Pridať kontakty">
+	<!ENTITY mainMenu.contacts.FindContacts_accelText "F5">
+	<!ENTITY mainMenu.contacts.FindContacts_accessKey "F5">
+
+	<!ENTITY mainMenu.contacts.InviteIcq "Napísať o službe ICQ potenciálnemu používateľovi">
+    <!ENTITY mainMenu.contacts.InviteIcq_accessKey "N">
+
+	<!ENTITY mainMenu.contacts.ImportExport "Import/export kontaktov">
+    <!ENTITY mainMenu.contacts.ImportExport_accessKey "t">
+
+	<!ENTITY mainMenu.contacts.ImportContactList "Import zo súboru">
+    <!ENTITY mainMenu.contacts.ImportContactList_accessKey "I">
+
+	<!ENTITY mainMenu.contacts.ExportContactList "Export do súboru">
+    <!ENTITY mainMenu.contacts.ExportContactList_accessKey "x">
+
+	<!ENTITY mainMenu.contacts.SortGroups "Radené skupiny">
+    <!ENTITY mainMenu.contacts.SortGroups_accessKey "R">
+
+	<!ENTITY mainMenu.contacts.History "Zobraziť históriu">
+    <!ENTITY mainMenu.contacts.History_accessKey "Z">
+	
+	<!ENTITY MainDlgTransitionPanel.LogOut "Odhlasovanie používateľa">
+    <!ENTITY MainDlgTransitionPanel.LogOut_accessKey "n">
+
+<!--  Errors -->
+	<!ENTITY MainDlgInfo.CannotDeleteLastGroup "V zozname kontaktov musí byť aspoň jedna skupina. Rada: V ponuke Kontakty môžete nastaviť skrytie skupín.">
+
+<!--Hide/Show Owner Bar-->
+<!ENTITY mainMenu.ownerBar.HideOwnerBar_toolTip "Skryť moje údaje (Alt+D)">
+  <!ENTITY mainMenu.ownerBar.HideOwnerBar_accessKey "d">
+<!ENTITY mainMenu.ownerBar.ShowOwnerBar_toolTip "Zobraziť moje údaje (Alt+J)">
+  <!ENTITY mainMenu.ownerBar.ShowOwnerBar_accessKey "j">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlg.dtd">
+%englishFallbackDTD;

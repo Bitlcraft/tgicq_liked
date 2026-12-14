@@ -1,0 +1,36 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "За ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Отидете на уеб сайта на ICQ">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Условия на услугата">
+<!ENTITY AboutDlg.icqLegal_toolTip "Условия на услугата">
+
+<!ENTITY AboutDlg.Label "Версия на ICQ">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, емблемата на ICQ с цветето и всички други символи (вж. Условия на услугата ICQ на адрес http://www.icq.com/legal/) са запазена марка на ICQ Inc.&lt;br&gt;&lt;br&gt;Другите имена на компании, марки, продукти и услуги са запазени марки, търговски марки или регистрирани търговски марки на съответните им притежатели.&lt;br&gt;Споменаването или посочването на търговски марки на други компании в този софтуер не означава одобрение или някакви търговски връзки с този софтуер или ICQ.">
+
+<!ENTITY AboutDlg.TextLineSecond "Тази версия на ICQ съдържа софтуера Adobe&#174; Flash&#174; Player от Adobe Systems Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Всички права запазени. Adobe и Flash са търговски марки на Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Звуците в тази версия са осигурени и записани от Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Винаги проверявайте за налични актуализации на условията за ползване на услугата ">
+
+
+<!ENTITY AboutDlg.TextBuild "Компилация: ">
+<!ENTITY AboutDlg.TextLicenseVer "Версия на лиценза: април, 2006*">
+<!ENTITY AboutDlg.TextRights "Всички права запазени">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Този софтуер е защитен с патент (в САЩ) 6 449 344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "О">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

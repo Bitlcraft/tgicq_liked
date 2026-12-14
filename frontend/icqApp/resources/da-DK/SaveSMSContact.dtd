@@ -1,0 +1,12 @@
+﻿<!ENTITY SaveSMSContactDlg.windowTitle "Gem SMS-kontakt">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Ønsker du at gemme denne bruger på din kontaktliste?">
+<!ENTITY SaveSMSContact.Nickname "Navn:">
+<!ENTITY SaveSMSContact.Group "Gruppe:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Spørg aldrig om SMS-kontakter skal gemmes">
+<!ENTITY SaveSMSContact.Yes "Ja">
+<!ENTITY SaveSMSContact.No "Nej">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

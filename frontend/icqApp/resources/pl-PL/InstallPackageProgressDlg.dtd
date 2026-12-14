@@ -1,0 +1,17 @@
+﻿<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Pobieranie nowej wersji">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Czy na pewno chcesz przerwać pobieranie nowej wersji?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"W toku">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Pakiet &#37;s został już zainstalowany. Czy chcesz go zainstalować ponownie?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ aktualnie działa jako &#37;s LSP. Jeśli wybierzesz opcję kontynuacji, ICQ odinstaluje &#37;s. Czy chcesz kontynuować?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Pobieranie uaktualnień...">
+<!ENTITY InstallPackage.DownloadToolBar		"Pobieranie paska narzędzi...">
+<!ENTITY InstallPackage.Completed			"Instalacja zakończona">
+<!ENTITY InstallPackage.RestartNeededMessage "Aby zastosować zmiany, ponownie uruchom ICQ. Czy chcesz teraz ponownie uruchomiæ ICQ? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Instalator pakietu wykrył błąd. Pakiet zostanie usunięty.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,13 @@
+<!ENTITY UserCommLine.tooltip.im "Invia un messaggio immediato">
+<!ENTITY UserCommLine.tooltip.sms "Invia un messaggio SMS">
+<!ENTITY UserCommLine.tooltip.voice "Avvia una chiamata">
+<!ENTITY UserCommLine.tooltip.video "Avvia una videochiamata">
+<!ENTITY UserCommLine.tooltip.phone "Avvia una chiamata telefonica">
+<!ENTITY UserCommLine.tooltip.filetransfer "Invia un file">
+<!ENTITY UserCommLine.tooltip.moreTools "Altri &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Inizia a digitare per inviare un QuickIM">
+<!ENTITY UserCommLine.tooltip.feed "Visualizza nuove trasmissioni da questo contatto">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

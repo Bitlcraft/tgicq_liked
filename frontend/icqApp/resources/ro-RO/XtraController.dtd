@@ -1,0 +1,47 @@
+<!-- Strings which are dynamically loaded by the Xtra controller -->
+
+<!ENTITY XtraController.InvitationReceived "&lt;B&gt;&#37;s&lt;/B&gt; v-a trimis o invitaţie la &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationSent "Aţi trimis către &lt;B&gt;&#37;s&lt;/B&gt; o invitaţie la &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationAccepted "&lt;B&gt;&#37;s&lt;/B&gt; a acceptat invitaţia dumneavoastră la &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationAcceptedReciever "Aţi acceptat invitaţia trimisă de către &lt;B&gt;&#37;s&lt;/B&gt;' la &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationCanceled "Aţi anulat invitaţia trimisă de către &lt;B&gt;&#37;s's&lt;/B&gt; la &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationCanceledReciever "Aţi ratat o invitaţie de la &lt;B&gt;&#37;s&lt;/B&gt; la &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationRejected "&lt;B&gt;&#37;s&lt;/B&gt; a respins invitaţia dumneavoastră la &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationRejectedReciever "Aţi respins invitaţia de la &lt;B&gt;&#37;s&lt;/B&gt;'s la &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.MessageReceived "&lt;B&gt;&#37;s&lt;/B&gt; v-a trimis &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.MessageSent "Aţi trimis &lt;B&gt;&#37;s&lt;/B&gt; către &lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationToasterTitle "ICQ Xtra">
+<!ENTITY XtraController.MessageToasterTitle "ICQ Xtra">
+
+<!ENTITY XtraController.XtraNotAvailable "Xtra nu este disponibil">
+<!ENTITY XtraController.DesktopShortcutPrompt "Doriţi să introduceţi pe desktop pictograma de acces rapid pentru &#37;s?">
+<!ENTITY XtraController.DefaultDesktopShortcutName "ICQ Xtra">
+
+<!ENTITY XtraController.ActionAccept "Acceptă">
+<!ENTITY XtraController.ActionDecline "Refuză">
+<!ENTITY XtraController.ActionOpen "Deschide">
+<!ENTITY XtraController.ActionDiscard "Ştergere">
+<!ENTITY XtraController.ActionCancel "Revocare">
+<!ENTITY XtraController.ActionResend "Retrimitere">
+
+<!ENTITY XtraController.Accept_AccelKey "A">
+<!ENTITY XtraController.Decline_AccelKey "z">
+<!ENTITY XtraController.Open_AccelKey "D">
+<!ENTITY XtraController.Discard_AccelKey "g">
+<!ENTITY XtraController.Cancel_AccelKey "Esc">
+<!ENTITY XtraController.Resend_AccelKey "m">
+
+<!ENTITY XtraController.Accept_AccelText "Alt + A">
+<!ENTITY XtraController.Decline_AccelText "Alt + Z">
+<!ENTITY XtraController.Open_AccelText "Alt + D">
+<!ENTITY XtraController.Discard_AccelText "Alt + G">
+<!ENTITY XtraController.Cancel_AccelText "Esc">
+<!ENTITY XtraController.Resend_AccelText "Alt + M">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraController.dtd">
+%englishFallbackDTD;

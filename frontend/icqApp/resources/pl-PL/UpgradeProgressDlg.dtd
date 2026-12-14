@@ -1,0 +1,9 @@
+﻿<!-- Upgrade progress dialog strings -->
+
+<!ENTITY UpgradeProgressDlg.Title "Pobieranie nowej wersji">
+<!ENTITY UpgradeProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY UpgradeProgressDlg.Cancel "Anuluj">
+<!ENTITY UpgradeProgressDlg.AbortDownload "Czy na pewno chcesz przerwać pobieranie nowej wersji?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeProgressDlg.dtd">
+%englishFallbackDTD;

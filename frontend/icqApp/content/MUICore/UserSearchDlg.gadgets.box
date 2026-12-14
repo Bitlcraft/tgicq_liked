@@ -1,0 +1,214 @@
+<!-- ICQ6 User Search Dialog gadgets box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/UserSearchDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/listGadgetStyles.box"?>
+<?import href="box://boxelyToolkit/content/behaviors.box"?>
+<?import href="box://icqApp/theme/MUICore/UserSearchDlg.style.box"?>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+	<gadget id="icqSearchResultRow" > 
+		<attributes />	
+		<parts>			
+			<box:aolImageButton icon="#image.SearchUsers.userInfo" inherits="tooltip=vInfoTooltip" command="cmdUserInfo" s:marginTop="-5"/>
+			<box:aolImageButton inherits="icon=vUserStatusIcon" style="sSearchResultBtn" s:marginTop="-5"/>	
+			<box:vbox>
+				<box:hbox>
+					<box:aolLabel inherits="value=vFirstName"  style="sGlbLabel11BoldBlack" />
+					<box:spacer s:width="7"/>
+					<box:aolLabel inherits="value=vLastName" style="sGlbLabel11BoldBlack"/>
+				</box:hbox>
+				<box:hbox>
+					<box:aolLabel inherits="value=vRowId" />
+					<box:aolLabel value="," style="sCom" >
+						<box:binding elementSource="gadget:vNickname" targetProperty="collapsed" path="value" sourceTransformer="toolkit:empty" method="oneWay"/>
+					</box:aolLabel>
+					<box:aolLabel id="vNickname" inherits="value=vNickname" isEmpty="true" />
+
+					<box:aolLabel value="," style="sCom" >
+						<box:binding elementSource="gadget:vGender" targetProperty="collapsed" path="value" sourceTransformer="toolkit:empty" method="oneWay"/>
+					</box:aolLabel>
+					<box:aolLabel id="vGender" inherits="value=vGender" isEmpty="true" style="sGlbMaxWidth_100"/>
+
+          <box:aolLabel value="," style="sCom">
+						<box:binding elementSource="gadget:vAge" targetProperty="collapsed" path="value" sourceTransformer="toolkit:empty" method="oneWay"/>
+					</box:aolLabel>
+					<box:aolLabel id="vAge" inherits="value=vAge" isEmpty="true"/>
+					
+					<box:aolLabel value="," style="sCom">
+						<box:binding elementSource="gadget:vCountry" targetProperty="collapsed" path="value" sourceTransformer="toolkit:empty" method="oneWay"/>
+					</box:aolLabel>
+					<box:aolLabel id="vCountry" inherits="value=vCountry" style="sGlbLabel11BoldBlue" />															
+				</box:hbox>				
+			</box:vbox>			
+		</parts>
+	</gadget>	
+
+	<gadget id="icqSearchResultsGrid" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" accRole="list"  rightMouseMode="cursor"/>
+		<parts>
+				<box:aolButton id="idAddUser" command="cmdAddUser" collapsed="true"/>
+				<box:aolButton id="idSelectedUser" command="cmdSelectedUserChanged" collapsed="true"/>
+				<box:aolButton id="idUserInfo" command="cmdUserInfo" collapsed="true"/>	
+				<box:aolListBox id="idResultsSelect" view="datagrid" style="sListBox" on:doubleClick="gadget:OnRowDoubleClicked();" on:select="gadget:OnSelectedIndexChanged();">
+					<box:columns id="idColumns" header="true">
+						<box:hbox style="nameCol" s:paddingLeft="5">
+			                <box:aolComboBox id="idSortCombo" style="sortCombo" on:command="gadget:OnSortResults();" inherits="disabled=disableSort">
+			                    <box:aolMenuItem label="&UserSearchDlg.SortByStatus;" value="1" selected="true"/>
+			                    <box:aolMenuItem label="&UserSearchDlg.SortByScreenName;" value="2"/>
+			                    <box:aolMenuItem label="&UserSearchDlg.SortByNickname;" value="3"/>
+			                    <box:aolMenuItem label="&UserSearchDlg.SortByFirstName;" value="4"/>
+			                    <box:aolMenuItem label="&UserSearchDlg.SortByLastName;" value="5"/>
+			                    <box:aolMenuItem label="&UserSearchDlg.SortByEmail;" value="6"/>
+			                    <box:aolMenuItem label="&UserSearchDlg.SortByGender;" value="7"/>
+			                </box:aolComboBox>
+						</box:hbox>
+					</box:columns>
+					<box:rows id="idRows">
+						<box:binding collectionSource="_DataSource" targetProperty="content" method="oneWay" replication="full">
+							<box:template>
+								<box:aolListItem id="{rowId}" style="rowContainer" blockEvents="false" >
+									<box:hbox style="oneRow">
+										<box:icqSearchResultRow vUserStatusIcon="{userStatus}"  vFirstName="{firstName}"  vLastName="{lastName}" vRowId="{screenName}" vGender="{gender}" vAge="{age}" vCountry="{country}" vNickname="{nickName}" vInfoTooltip="{infoTooltip}"/>
+									</box:hbox>
+								</box:aolListItem>
+							</box:template>
+						</box:binding>
+					</box:rows>
+				</box:aolListBox>
+		</parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="gadget:OnRowDoubleClicked();" />
+        </behavior>
+	</gadget>	
+		
+    <gadget id="icqListItem" type="control">
+        <attributes focusMode="defer" selectableMode="item" engaged="true" blockEvents="false" accRole="listItem"/>
+    </gadget>
+	
+    <gadget id="icqColumn" language="jscript" code="box://boxelyToolkit/content/aolColumn.js">
+        <parts>
+            <box:icqColumnButton id="name" focusMode="ignore" blockEvents="true" s:flex="1" s:maxWidth="auto" inherits="label=name,focused,toggled,tooltip,style">
+                <box:image id="image">
+                    <box:binding elementSource="_gadget" targetProperty="sortIcon" path="sortIcon"/>
+                </box:image>
+            </box:icqColumnButton>
+            <box:aolSplitter id="splitter" focusMode="ignore" blockEvents="true"/>
+        </parts>
+        <behavior>
+            <reaction event="attributeSet" attributeName="collapsed" action="gadget:onCollapsed();"/>
+        </behavior>
+    </gadget>
+	
+    <gadget id="icqCell" type="text">
+        <attributes focusMode="ignore" autoTooltip="aolCell" accRole="staticText" tooltipAlign="overlap"/>
+    </gadget>
+	
+    <gadget id="icqColumnButton" type="control" >
+        <attributes accRole="pushButton" hideLabel="false" hideIcon="false" hideContentArea="false"/>
+        <parts>
+            <box:image id="icon" inherits="src=icon,collapsed=hideIcon" ornament="true"/>
+            <box:text id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText"  ornament="true"/>
+            <box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+                <box:content/>
+            </box:hbox>
+            <box:box id="preLightLayer" inherits="focused,defaultButton" ornament="true"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>	
+	<!-- ****************************************************************************
+		Icq Search Button with image gadget
+		Author:
+			Chico Habardelass		
+		attributes:
+			Button: create icq Search Button with image according to icq 6 design
+			
+	****************************************************************************  -->
+	
+    <gadget id="searchButtonWithImage" type="control" >
+        <attributes accRole="pushButton" hideLabel="false" hideIcon="false" hideContentArea="false"/>
+        <parts>
+			<box:hbox id="middleBox">
+				<box:hbox id="iconBox"> 
+					<box:image id="icon" inherits="src=icon,collapsed=hideIcon" ornament="true"/>
+				</box:hbox> 
+				<box:text id="label" inherits="value=label,focused,collapsed=hideLabel,accelChar=accessKey,plainText,$width=width"  ornament="true"/>
+					<box:hbox id="contentContainer" inherits="collapsed=hideContentArea">
+					<box:content/>
+				</box:hbox>
+			</box:hbox>		
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+
+    <gadget id="icqTextAndTwistyButton" type="control" >
+        <attributes accRole="pushButton"/>
+        <parts>
+			<box:hbox id="labelBox">
+            <box:aolLabel id="lbl1" inherits="value=label,disabled,$fontBold=fontBold,$fontSize=fontSize,$fontFamily=fontFamily,$textColor=textColor,plainText">
+                <box:binding elementSource="_gadget" targetProperty="$flex" path="$flex"/>
+                <box:binding elementSource="_gadget" targetProperty="$crop" path="$crop"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="twoWay" />
+            </box:aolLabel>
+            <box:aolLabel id="lbl2" inherits="value=toggledLabel,disabled,$fontBold=fontBold,$fontSize=fontSize,$fontFamily=fontFamily,$textColor=textColor,plainText">
+                <box:binding elementSource="_gadget" targetProperty="$flex" path="$flex"/>
+                <box:binding elementSource="_gadget" targetProperty="$crop" path="$crop"/>
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="twoWay" sourceTransformer="toolkit:not"/>
+            </box:aolLabel>
+            <box:image id="img1" src="#image.common.arrow-up">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="oneway" />
+            </box:image>
+            <box:image id="img2" src="#image.common.arrow-down">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="oneway" sourceTransformer="toolkit:not"/>
+            </box:image>
+            </box:hbox >
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+
+	<gadget id="icqSearchTwisty" type="box">
+		<attributes focusMode="defer" icon="" expanded="true" btnToggled="false" />
+		<parts>
+			<box:hbox id="labelBox">
+				<box:aolTextButton style="searchTypeStyle" toggleMode="two" id="lbl1" inherits="label,$fontSize=fontSize,$fontBold=fontBold,dragMode,command" s:flex="1">
+		            <box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled"	method="twoWay"  />
+			        <box:binding elementSource="_gadget" targetProperty="toggled" path="btnToggled"	method="twoWay"  />
+				</box:aolTextButton>
+				<box:aolTextButton style="searchTypeStyle" toggleMode="two" id="lbl2" inherits="label=toggledLabel,$fontSize=fontSize,$fontBold=fontBold,dragMode,command" s:flex="1">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="btnToggled" method="twoWay"  sourceTransformer="toolkit:not"/>
+					<box:binding elementSource="_gadget" targetProperty="toggled" path="btnToggled"	method="twoWay"  />
+				</box:aolTextButton>
+				<box:icqImageButton id="twisty1" focusMode="ignore" selectableMode="block" inherits="accName,command" icon="#image.common.arrow-up">
+					<box:binding elementSource="lbl1" targetProperty="collapsed" path="collapsed" />
+				</box:icqImageButton>
+				<box:icqImageButton id="twisty2" focusMode="ignore" selectableMode="block" inherits="accName,command" icon="#image.common.arrow-down">
+					<box:binding elementSource="lbl2" targetProperty="collapsed" path="collapsed"  />
+				</box:icqImageButton>
+
+			</box:hbox>
+		</parts>
+		<behavior>
+			<reaction event="doubleClick" action="toolkit:Command"/>
+		</behavior>
+	</gadget>
+
+	<gadget id="icqTwisty" type="control">
+		<attributes focusMode="ignore" message="expand" toggleMode="two" small="false" accRole="pushButton" accName="Open" accDefaultAction="Open"/>
+		<parts>
+			<box:binding elementSource="_gadget" targetProperty="toggled" path="expanded" method="twoWay"/>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+	</gadget>
+  
+</library>

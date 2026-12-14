@@ -1,0 +1,133 @@
+/* SMS Curtain CSS*/
+HTML {border:0px; padding:0px; margin:0px; overflow:auto; height:100%; max-height: 100%}
+BODY {
+SCROLLBAR-FACE-COLOR:#CBF3D1; 
+SCROLLBAR-HIGHLIGHT-COLOR:#ffffff;
+SCROLLBAR-SHADOW-COLOR:#A7D5B8; 
+SCROLLBAR-3DLIGHT-COLOR:#A7D5B8; 
+SCROLLBAR-ARROW-COLOR:#0D5880; 
+SCROLLBAR-TRACK-COLOR:#F4FDFC; 
+SCROLLBAR-DARKSHADOW-COLOR:#97CCAC;
+border:0px; padding:0px; margin:0px; OVERFLOW:hidden; height: 100%; max-height: 100%; word-wrap:break-word;}
+
+#content {border-color:white; border-style:solid; border-width:1; position:absolute;width:100%;display: block; padding:0px; margin:0px; z-index:3; overflow-x:hidden; overflow-y:auto; height:100%; max-height:100%; filter:alpha(opacity=93);}
+#head {display: block; z-index:5; margin: 0px; width:100%; position: fixed; top: 0px; height:100px}
+HTML #head {position:absolute}
+
+/*.MAIN{position:absolute; margin:0px; top:0px; width:100%; border:0px red solid; filter:progid:DXImageTransform.Microsoft.Stretch(stretchstyle=SPIN)}*/
+.D-Cur{position:absolute;width:100%; padding:0px 33px 0px 15px; font-size:11px; font-family:tahoma;}
+.D-Cur-1{position:absolute;margin:0px; top:0px; padding:0px; height:7px; z-index:-1; font-size:1px; background-position: top;}
+.D-Cur-1-1{position:relative; left:0px; float:left; height:100%; width:5px; font-size:1px; background-position: top; }
+.D-Cur-1-3{position:relative; right:0px; float:right; height:100%; width:5px; font-size:1px; background-position: top;}
+.D-Cur-2{position:relative;margin:0px; padding:0px; height:21px; background:#CDEFF2; filter:alpha(opacity=93);}
+.D-Cur-2-4{position:relative;left:0px; float:left; width:92%; padding:0px 0px 0px 4px;}
+.D-Cur-2-1-2{position:relative;left:0px; float:left; padding:4px 0px;color:#10556B; font-size:11px; font-family:tahoma; line-height:1.2;}
+.D-Cur-2-1-2-1{font-weight:bold; width:100%; color:#10556B; font-size:10px; font-family:tahoma; line-height:1.2;}
+.D-Cur-2-1-2-2{padding:4px 0px;}
+.D-Cur-2-1-1{position:relative;left:0px;  z-Index:10;  top:0px; float:left; width:20px; height:100%; border:0px red solid;}
+.D-Cur-2-X{right:3px; top:3px; float:right; width:13px; height:13px;}
+.D-Cur-2-1{position:relative; left:0px; float:left; height:100%; width:5px; font-size:1px; background-position: top;}
+.D-Cur-2-3{position:relative; right:0px; float:right; height:100%; width:5px; font-size:1px; background-position: top;  }
+
+.D-Cur-3{position:relative;margin:0px 2px; padding:0px; z-index:-1; height:5px; font-size:1px;}
+.D-Cur-3-1{position:relative; left:-2px; float:left; height:5px; width:5px; font-size:1px; background-position: top; background-repeat:no-repeat;}
+.D-Cur-3-2{position:absolute; left:0px;  float:left; height:5px; width:100%; font-size:1px; filter:alpha(opacity=93);}
+.D-Cur-3-3{position:relative; right:-2px; float:right; height:5px; width:5px; font-size:1px; background-position: top; background-repeat:no-repeat; border:0px solid green;}
+
+.S-2-1-1-1{position:relative; float:left;}
+.S-2-1-1-2{position:relative; float:left; top:0px; padding: 0px 4px;}
+.S-2-1-1-3{position:relative; float:left;}
+.S-2-1-1-4{position:relative;  float:left; width:72px; height:12px; top:2px; padding-left:5px;}
+.S-2-1-1-5{position:absolute; right:0px; float:right; text-align:right; top:5px;}
+.LNK:link,.LNK:visited ,.LNK:hover { font-family:tahoma; font-size:11px; color:#035ebb; text-decoration: underline; font-weight:none}
+
+
+
+/* File Transfer CSS*/
+.d{position:relative;width:100%;left:0px; top:0px; height:80px;margin-top:1px; font-size:11px;font-family:verdana,tahoma,arial;} /*background-color:#F3F9F9;*/
+.d-tbl{position:relative; margin:0px; cellpadding:1px; cellspacing:1px; width:98%; font-size:11px;font-family:verdana,tahoma,arial;border:solid red 0px;}
+.d-tbl-1{width:35px; vertical-align:top;}
+.d-1{left:0px;top:0px;width:35px;float:left;border:0px red solid;} 
+.d-tbl-2{width:auto;  vertical-align:top;}
+.d-tbl-3{width:150px; vertical-align:top;}
+.d-2-1-1{color:#FF0000;font-weight:bold; } 
+.d-2-1-2{color:#FF0103;} 
+.d-2{position:absolute;padding:0px; border:0px solid red; top:7px; width:95%;}
+.d-2-1{position:relative; border:0px yellow solid; float:left;color:#579da8; width:95%; font-weight:bold;} 
+.d-2-2{position:relative;left:0px;margin:0px; color:#579DA8; border:0px green solid; width:100%;}
+.d-tbl_info{position:relative;right:0px; cellpadding:0px; cellspacing:0px; height:17px; padding:0px; border:0px solid red; border-collapse:collapse; width:100%; font-size:11px;font-family:verdana,tahoma,arial;table-layout:fixed;}
+.d-2-2-file{float:left;left:0px; border:0px orange solid; vertical-align:top; text-align:left; color:#579DA8; text-overflow:ellipsis; overflow:hidden;}
+.d-2-2-size{float:left; border:0px green solid;  vertical-align:top; text-align:left; color:#579DA8; font-size:10px;}
+.d-2-2-cut{position:relative; float:left; border:0px red solid; color:#227c89}
+.d-2-2-links{position:relative; float:left; border:0px green solid; width:95%}
+.d-2-2-1{font-size:9px;} 
+.d-2-3{float:left;color:#227c89;}
+.d-2-4{color:#227c89;}
+.d-2-link:link,.d-2-link:visited,.d-2-link:hover {font-size:11px;color:#035ebb;text-decoration:underline;} 
+
+
+.d-3{position:relative;border:0px green solid;top:1px;width:160px;height:75px;color:#579DA9;font-size:10px;display:none;} 
+.d-3-1{position:absolute;left:2px;top:0px;color:#579da8;} 
+.d-3-1-1{position:absolute;left:5px;float:left;top:1px;width:12px;}
+.d-3-1-2{position:absolute;left:17px;float:left;top:0px;width:60px;}
+.d-3-1-3{position:absolute;left:84px;float:left;top:1px;width:12px;}
+.d-3-1-4{position:absolute;left:96px;float:left;top:0px;width:60px;}
+.d-3-2{position:absolute;left:0px;top:18px;} 
+.d-3-2-1{position:absolute;left:6px;text-align:center;z-index:2;top:2px;width:146px;color:#598B50; font-weight:bold; font-size:9px;} 
+.d-3-2-2{position:absolute;left:6px;z-index:1;top:0px;background-position:top left;background-repeat:no-repeat;height:16px;width:146px;} 
+.d-3-2-2-1{position:absolute;left:3px;top:3px;} 
+.d-3-3{position:absolute;left:0px;top:36px;} 
+.d-3-3-1{position:absolute;left:6px;text-align:center;z-index:2;top:2px;width:146px;color:#598B50; font-weight:bold;font-size:9px;} 
+.d-3-3-2{position:absolute;left:6px;z-index:1; top:0px;background-position:top left;background-repeat:no-repeat;height:16px;width:146px;} 
+.d-3-3-2-1{position:absolute;left:3px;top:3px;} 
+.d-3-4{position:absolute;left:0px;top:60px;font-size:10px;} 
+.d-3-4-5{position:absolute;left:0px;top:45px;font-size:10px;}
+.d-3-4-1{position:absolute;left:125px;top:0px;width:120px;color:#b1b1b1;font-weight:bold;}
+.d-3-4-2{position:absolute;left:108px;top:0px;} 
+
+.d-4{position:absolute;right:8px; text-align:left;top:59px;height:23px;font-size:10px;font-weight:bold;color:#b1b1b1;}
+.d-4-r{position:absolute;left:8px; text-align:left;top:59px;height:23px;font-size:10px;font-weight:bold;color:#b1b1b1;}
+.d-4-1{left:5px;padding-top:3px;float:left;} 
+.d-4-2{right:6px;width:16px; padding:1px; top:1px; float:left;}
+.d-4-3{float:left;width:auto;padding-top:3px;}
+.d-4-4{float:left;}
+
+/* SMS Helper CSS*/
+.dSmsErr{position:relative;left:0px; top:0px; width:100%; height:auto; margin=0px; padding=5px 10px 3px 2px; font-size:11px;font-family:verdana,tahoma,arial; }
+.dSmsErr_1{position:relative;top:0px; width:100%; height:auto; float:left; color:#579DA9;left:0px; }
+.dSmsErr_1-link:link,.dSmsErr_1-link:visited ,.dSmsErr_1-link:hover {font-size: 11px; color: #035ebb; text-decoration: underline;left:10px}
+.dSmsErr_1-1{position:relative; left:0px;  top:0px; font-weight:bold; width:240px;}
+.dSmsErr_1-2{position:relative; width:100%; min-height:30px; height:auto;color:#227c89; word-wrap:break-word;}
+.dSmsErr_1-3{position:relative;color:#227c89;height:10px; white-space:nowrap;}
+.dSmsErr_1-4{position:relative;white-space:nowrap; height:20px;}
+.dSmsErr_1-3-1{position:absolute; top:40px;}
+.dSmsErr_2{float:right;right:5px; text-align:left; top:59px; height:20px; font-size: 10px; font-weight:bold; color:#b1b1b1;}
+.dSmsErr_2-1{right:10px; top:0px; float:right;}
+.dSmsErr_2-2{right:10px; width:15px; top:1px; float:right;}
+
+/* Legal messages */
+.d-legal-bkg{left:0px; top:0px; padding=0px 0px 0px 2px; font-size:11px;font-family:verdana,tahoma,arial;color:#227c89;} /*background-color:#F3F9F9;*/
+
+/* Away message */
+.d-note-user{font-family:Tahoma; font-size:11px; font-weight:bold; color:#DD5404; padding:2px 5px; margin=0px -3px 0px -3px; margin-top:5px;} 
+.d-note-title{font-family:Tahoma; font-size:11px; font-weight:bold; color:#3B7EC2; padding:2px 5px; margin=0px -3px 0px -3px; } 
+.d-note-message{font-family:Tahoma; font-size:11px; color:#227c89; padding:0px 5px; margin=0px -3px 0px -3px;} 
+
+/* Zlango related styles */
+.cZlangoTable { display:inline; position:relative; direction:ltr; top:7}
+.cZlangoTd { font-weight:bold; width:100%; color:#939598; font-size:10px; font-family:arial; }
+
+/* Drag and Drop User */
+/*span{font-family:verdana,tahoma,arial; color:#579da8; font-size:11px;}*/
+.mainDiv{width:auto; font-family:verdana,tahoma,arial; color:#579da8; font-size:11px; padding-bottom:10px;}
+.boldText{font-weight:bold;}
+.failedStyle{float:right; vertical-align:middle; padding-right:5}
+.failedImage{vertical-align:middle; }
+.linkPos{padding-left:12; padding-top:0;}
+.linkPos a{margin-right:11px;}
+#stsIcon{float:left; margin-left:12; margin-right:12;}
+#myLinks{margin-top:14; margin-left:1;}
+#innerDiv{width:auto; word-wrap:normal; padding-top:15px;}
+    #innerDiv span{width:auto; word-wrap:normal;}
+#failedText{font-family:Tahoma; color:red;}
+span:title{color:Red; background-color:Green;}

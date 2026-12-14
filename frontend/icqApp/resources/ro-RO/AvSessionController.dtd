@@ -1,0 +1,48 @@
+
+<!ENTITY AvSessionController.VoiceCall "Apel de voce">
+<!ENTITY AvSessionController.VideoCall "Apel video">
+<!ENTITY AvSessionController.PhoneCall "Apel telefonic">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "Purtaţi deja o convorbire cu &#37;s. Doriţi să iniţiaţi un nou apel?">
+<!ENTITY AvSessionController.EndCallWarning "Aveţi un apel în derulare cu &#37;s. Doriţi să încheiaţi acest apel?">
+<!ENTITY AvSessionController.FatalError "Apelul nu a reuşit. Mai încercaţi?">
+
+<!ENTITY AvSessionController.CallInitiated "Apel către &#37;s...">
+<!ENTITY AvSessionController.CallReceived "&#37;s apelează...">
+<!ENTITY AvSessionController.CallWaiting "Apel în aşteptare din partea utilizatorului &#37;s...">
+<!ENTITY AvSessionController.CallConnecting "Vi se face legătura cu &#37;s...">
+<!ENTITY AvSessionController.CallConnected "Purtaţi o convorbire cu &#37;s">
+<!ENTITY AvSessionController.CallDisconnected "Convorbirea dumneavoastră cu &#37;s  s-a încheiat &#37;s">
+<!ENTITY AvSessionController.CallRejected "&#37;s a respins apelul dumneavoastră">
+<!ENTITY AvSessionController.CallDeclined "Aţi respins un apel iniţiat de &#37;s">
+<!ENTITY AvSessionController.CallCanceled "Aţi anulat o convorbire cu utilizatorul &#37;s">
+<!ENTITY AvSessionController.CallTimeout "Apelul dumneavoastră către &#37;s nu a primit răspuns">
+<!ENTITY AvSessionController.CallBusy "Utilizatorul &#37;s este ocupat şi nu poate răspunde acum la telefon">
+<!ENTITY AvSessionController.CallMissed "Aţi pierdut un apel iniţiat de &#37;s">
+<!ENTITY AvSessionController.CallFailed "Convorbirea dumneavoastră cu &#37;s nu a reuşit.">
+
+<!ENTITY AvSessionController.Call "Sună înapoi">
+<!ENTITY AvSessionController.Retry "Formează din  nou numărul">
+<!ENTITY AvSessionController.Accept "Răspunde">
+<!ENTITY AvSessionController.Reject "Respinge">
+<!ENTITY AvSessionController.Switch "Comută">
+<!ENTITY AvSessionController.Cancel "Revocare">
+<!ENTITY AvSessionController.Hangup "Închide">
+
+<!ENTITY AvSessionController.Call_AccelKey "a">
+<!ENTITY AvSessionController.Accept_AccelKey "R">
+<!ENTITY AvSessionController.Reject_AccelKey "n">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "h">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + A">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + R">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + N">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + H">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s la &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Vă rugăm să menţionaţi numărul pe care doriţi să îl apelaţi">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Filename: OPrefsPanelNotifications.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OwnerPrefsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+		Details Dialog Resources
+	****************************************************************************  -->
+
+  <style id="icqOPrefsPanelNotifications" tag="icqOPrefsPanelNotifications" >
+		<part name="idShowVBox" paddingLeft="10" />
+		<part name="idShowWhenVBox" paddingLeft="0" marginTop="5" />
+		<part name="idShowSummaryVBox" paddingLeft="0" paddingTop="5" />
+		<part name="idInputRemindMeEvery" inherits="#minutesComboBox" />
+	</style>
+  <style id="prefsGroupLable" marginTop="5" maxWidth="340" crop="right"/>
+  <style id="notSumBox" paddingTop="0" />
+	<style id="notSumLab" paddingTop="5" maxWidth="340" crop="right"/>
+
+  <style id="NotifyCheckAlign" vAlign="center"/>
+  <style id="NotifyCheckAlign1" vAlign="center" padding="0 0 0 0"/>
+    
+</library>

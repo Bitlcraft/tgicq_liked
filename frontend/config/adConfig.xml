@@ -1,0 +1,9 @@
+<root>
+	<server serverid="0" url="http://ar.atwola.com/html/%MN%/%TIME%/aol?SNM=HIBVDF&amp;TZ=%TZ%&amp;WM=window&amp;width=%WIDTH%&amp;height=%HEIGHT%&amp;hw=docw" protocol="AMS" />
+	<server serverid="1" url="http://im.adtech.de/adxml/3.0/544/%MN%/0/16/ADTECH;type=serv;header=no;" protocol="ADTECH" />
+
+	<spot ruleset="1" dlgid="MessageDialog" spotid="1" serverid="0" rt="60" ex="0" width="468" height="60" />
+	<spot ruleset="2" dlgid="MainWindowDialog" spotid="1" serverid="0" rt="300" ex="240" width="120" height="90" delay="20" />
+	<spot ruleset="3" dlgid="MessageDialog" spotid="2" serverid="1" rt="1800" ex="60" width="120" height="90"  active="false" no_ad_refresh="18000" int_refresh="14400" max_per_day="1" max_house_per_day="1" max_errors="2" />
+	<spot ruleset="2" dlgid="AvSessionDialog" spotid="1" serverid="0" rt="60" ex="0" width="300" height="250" />
+</root>

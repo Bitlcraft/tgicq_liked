@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICore/PhoneEntry.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+		PhoneEntry Gadget Resources
+	****************************************************************************  -->         
+	
+    <bitmap id="image.Phone-del-btn" src="../images/Common/IcqOverWriteElem/delete-icon.png"/>
+	<!-- Sam cancel
+    <bitmap id="image.Phone-call" src="../images/Phone/call.png"/>	
+    <bitmap id="image.Phone-call-ov" src="../images/Phone/call-over.png"/>
+    <bitmap id="image.Phone-call-pr" src="../images/Phone/call-press.png"/>
+    <bitmap id="image.Phone-call-fc" src="../images/Phone/call-focus.png"/>
+	-->
+	
+	<!-- userMiniInfo images -->	
+   <style tag="icqPhoneEntry" id="icqPhoneEntryStyle" >
+   
+   		<part name="DisplayPhoneArea" height="20" valign="center"/>
+        <part name="PhoneTypeImage"  marginleft="3" />
+		<part name="PhoneNumberLabelW" fill="none" marginLeft="3" fontSize="9" />
+		
+		<part name="CallPhoneArea" vAlign="start" />
+		<!-- Sam cancel
+		<part name="CallNumberButton"  margin="0 5 0 2" >
+			<part name="icon" fill="url(#image.Phone-call)">
+	            <state name="pressed" fill="url(#image.Phone-call-pr)"/>
+	            <state name="hovered" fill="url(#image.Phone-call-ov)"/>
+    	        <state name="focused" fill="url(#image.Phone-call-fc)"/>
+			</part>
+		</part>
+		-->
+		<part name="DeleteNumberButton" vAlign="start" hAlign="center" margin="3 0" padding="0" hSpace="3" vSpace="0"
+        strokeWidth="0" fill="none" minWidth="2" height="17" cursor="pointer">
+			<part name="icon" fill="url(#image.Phone-del-btn)" margin="0"/>
+			<part name="label" textColor="#035ebb" fontUnderline="true"  />
+	        <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="none">
+	        </part>			
+		</part>
+    </style>
+  
+  <!--<style id="sPhoneEntry" padding="0" margin="0">
+    <part name="text" maxWidth="100" crop="right">
+  </style>-->
+
+  <style id="sPhoneEntry" cursor="pointer" paddingLeft="0">
+    <part name="text" padding="0" margin="0" inherits="#sGlbLink" maxWidth="240" crop="right">
+      <state name="hovered" inherits="#sGlbLinkOver"/>
+      <state name="pressed">
+        <state name="hovered" inherits="#sGlbLinkPress"/>
+      </state>
+      <state name="focused" />
+      <state name="disabled" />
+    </part>
+  </style>
+
+  <style id="PhoneNumberLabelW" maxWidth="100" crop="right"/>
+  
+	<style id="sPhoneEntry_1" width="0" height="0"/> 
+</library>

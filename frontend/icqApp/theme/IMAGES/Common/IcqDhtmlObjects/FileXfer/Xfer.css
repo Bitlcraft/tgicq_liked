@@ -1,0 +1,39 @@
+/* 	This style control the Transfer file component "content\MUIMessage\icqFileXferHelper.js".
+	lastUpDate:02.11.2006 Version:TF0001
+	Author:Sam */
+body{padding:0px; margin:0px;}
+.d{position:relative;left:0px; top:0px; height:80px;margin:2px; font-size:11px;font-family:verdana,tahoma,arial;background-color:#F3F9F9;} 
+.d-1{position:absolute;left:10px;top:10px;width:35px;float:left;height:50px;} 
+.d-2{position:absolute;left:55px; right:145px; min-width:80%; top:6px; float:left; color:#579DA9;line-height:17px;} 
+.d-2-1{position:absolute;float:left;color:#579da8; width:180px; font-weight:bold;} 
+.d-2-1-1{color:#FF0000;font-weight:bold; } 
+.d-2-1-2{color:#FF0103;} 
+.d-2-2{float:left;color:#579DA8; white-space:nowrap;}
+.d-2-2-cut{float:left;width:62%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#227c89}
+.d-2-2-1{font-size:9px;} 
+.d-2-3{float:left;color:#227c89;}
+.d-2-4{color:#227c89;}
+.d-2-link:link,.d-2-link:visited,.d-2-link:hover {font-size:11px;color:#035ebb;text-decoration:underline;} 
+.d-3{position:absolute;right:0px;top:6px;width:160px;height:75px;color:#579DA9;font-size:10px;display:none;background-color:#F3F9F9;} 
+.d-3-1{position:absolute;left:2px;top:0px;color:#579da8;} 
+.d-3-1-1{position:absolute;left:5px;float:left;top:1px;width:12px;}
+.d-3-1-2{position:absolute;left:17px;float:left;top:0px;width:60px;}
+.d-3-1-3{position:absolute;left:84px;float:left;top:1px;width:12px;}
+.d-3-1-4{position:absolute;left:96px;float:left;top:0px;width:60px;}
+.d-3-2{position:absolute;left:0px;top:18px;} 
+.d-3-2-1{position:absolute;left:6px;text-align:center;z-index:2;top:2px;width:146px;color:#598B50; font-weight:bold; font-size:9px;} 
+.d-3-2-2{position:absolute;left:6px;z-index:1;top:0px;background-position:top left;background-repeat:no-repeat;height:16px;width:146px;} 
+.d-3-2-2-1{position:absolute;left:3px;top:3px;} 
+.d-3-3{position:absolute;left:0px;top:36px;} 
+.d-3-3-1{position:absolute;left:6px;text-align:center;z-index:2;top:2px;width:146px;color:#598B50; font-weight:bold;font-size:9px;} 
+.d-3-3-2{position:absolute;left:6px;z-index:1; top:0px;background-position:top left;background-repeat:no-repeat;height:16px;width:146px;} 
+.d-3-3-2-1{position:absolute;left:3px;top:3px;} 
+.d-3-4{position:absolute;left:0px;top:60px;font-size:10px;} 
+.d-3-4-5{position:absolute;left:0px;top:45px;font-size:10px;}
+.d-3-4-1{position:absolute;left:125px;top:0px;width:120px;color:#b1b1b1;font-weight:bold;}
+.d-3-4-2{position:absolute;left:108px;top:0px;} 
+.d-4{position:absolute;right:8px; text-align:left;top:59px;height:23px;font-size:10px;font-weight:bold;color:#b1b1b1;}
+.d-4-1{left:5px;top:0px;float:left;} 
+.d-4-2{right:5px;width:16px; top:1px; float:left;}
+.d-4-3{float:left;width:auto;}
+.d-4-4{float:left;}

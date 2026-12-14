@@ -1,0 +1,141 @@
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/resources/en-US/localization.dtd
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   localization.dtd
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+
+<!ENTITY aolFontbar.justifyLeft "Left">
+<!ENTITY aolFontbar.justifyCenter "Center">
+<!ENTITY aolFontbar.justifyRight "Right">
+<!ENTITY aolFontbar.numberSelection "Numbering">
+<!ENTITY aolFontbar.bulletSelection "Bullets">
+<!ENTITY aolFontbar.increaseIndent "Increase Indent">
+<!ENTITY aolFontbar.decreaseIndent "Decrease Indent">
+<!ENTITY aolFontbar.horizontalRule "Horizontal Rule">
+<!ENTITY aolFontbar.setCustomColor "Set Custom Color">
+<!ENTITY aolFontbar.changeSmileys "Change Smiley">
+<!ENTITY aolFontbar.fontName.toolTip "Set Font">
+<!ENTITY aolFontbar.fontSize.toolTip "Set Font Size">
+<!ENTITY aolFontbar.bold.toolTip "Bold Text">
+<!ENTITY aolFontbar.italic.toolTip "Italic Text">
+<!ENTITY aolFontbar.underline.toolTip "Underline Text">
+<!ENTITY aolFontbar.paragraphFormat.toolTip "Paragraph Format">
+<!ENTITY aolFontbar.listFormat.toolTip "List Format">
+<!ENTITY aolFontbar.textColor.toolTip "Text Color">
+<!ENTITY aolFontbar.textHighlightColor.toolTip "Text Highlight Color">
+<!ENTITY aolFontbar.backgroundColor.toolTip "Background Color">
+<!ENTITY aolFontbar.favorites.toolTip "Insert Favorite Place">
+<!ENTITY aolFontbar.fontList "Arial,Arial Black,Comic Sans MS,Courier New,Lucida Console,Tahoma,Times New Roman,Verdana">
+<!ENTITY aolFontbar.fontDefualt "Arial">
+<!ENTITY aolFontbar.moreFonts "More Fonts">
+<!ENTITY aolFontbar.selectFont "Select Font...">
+
+<!ENTITY aolColorPanel.clear "None">
+
+<!ENTITY menu.smiley.standard.label.standard "Standard">
+<!ENTITY menu.smiley.standard.label.Smile ":-)">
+<!ENTITY menu.smiley.standard.label.Smile.acceltext "Ctrl + 1">
+<!ENTITY menu.smiley.standard.label.Wink ";-)">
+<!ENTITY menu.smiley.standard.label.Wink.acceltext "Ctrl + 2">
+<!ENTITY menu.smiley.standard.label.Frown ":-(">
+<!ENTITY menu.smiley.standard.label.Frown.acceltext "Ctrl + 3">
+<!ENTITY menu.smiley.standard.label.Tongue ":-P">
+<!ENTITY menu.smiley.standard.label.Tongue.acceltext "Ctrl + 4">
+<!ENTITY menu.smiley.standard.label.UhOh "=-O">
+<!ENTITY menu.smiley.standard.label.UhOh.acceltext "Ctrl + 5">
+<!ENTITY menu.smiley.standard.label.Kiss ":-*">
+<!ENTITY menu.smiley.standard.label.Kiss.acceltext "Ctrl + 6">
+<!ENTITY menu.smiley.standard.label.Yell ">:o">
+<!ENTITY menu.smiley.standard.label.Yell.acceltext "Ctrl + 7">
+<!ENTITY menu.smiley.standard.label.Grin ":-D">
+<!ENTITY menu.smiley.standard.label.Grin.acceltext "Ctrl + 8">
+<!ENTITY menu.smiley.standard.label.MoneyWhereMouth ":-$">
+<!ENTITY menu.smiley.standard.label.MoneyWhereMouth.acceltext "Ctrl + Shift + 1">
+<!ENTITY menu.smiley.standard.label.FootInMouth ":-!">
+<!ENTITY menu.smiley.standard.label.FootInMouth.acceltext "Ctrl + Shift + 2">
+<!ENTITY menu.smiley.standard.label.Blush ":-[">
+<!ENTITY menu.smiley.standard.label.Blush.acceltext "Ctrl + Shift + 3">
+<!ENTITY menu.smiley.standard.label.Angel "O:-)">
+<!ENTITY menu.smiley.standard.label.Angel.acceltext "Ctrl + Shift + 4">
+<!ENTITY menu.smiley.standard.label.Hmmmm ":-\">
+<!ENTITY menu.smiley.standard.label.Hmmmm.acceltext "Ctrl + Shift + 5">
+<!ENTITY menu.smiley.standard.label.Cry ":'(">
+<!ENTITY menu.smiley.standard.label.Cry.acceltext "Ctrl + Shift + 6">
+<!ENTITY menu.smiley.standard.label.LipsSealed ":-X">
+<!ENTITY menu.smiley.standard.label.LipsSealed.acceltext "Ctrl + Shift + 7">
+<!ENTITY menu.smiley.standard.label.JoeCool "8-)">
+<!ENTITY menu.smiley.standard.label.JoeCool.acceltext "Ctrl + Shift + 8">
+<!ENTITY menu.smiley.ToolTip "Insert Smiley">
+
+
+<!ENTITY aolIMEditTools.textTools "Text Tools">
+<!ENTITY aolIMEditTools.warnUser "Warn User">
+<!ENTITY aolIMEditTools.blockUser "Block User">
+
+
+<!ENTITY editURL.dialog.title "Edit Hyperlink">
+<!ENTITY editURL.label.uri "Hyperlink URL:">
+<!ENTITY editURL.label.description "Descriptive Text:">
+<!ENTITY editURL.label.uri "Hyperlink URL:">
+<!ENTITY editURL.invalidChar.Prefix "">
+<!ENTITY editURL.invalidChar.Sufix "">
+<!ENTITY editURL.invalidChar.Warning "Invalid Character(s) found.  They will be encoded.">
+<!ENTITY editURL.Warning.Color "red">
+
+<!ENTITY dialog.title "Dialog">
+<!ENTITY dialog.button.yes "Yes">
+<!ENTITY dialog.button.no "No">
+<!ENTITY dialog.button.ok "OK">
+<!ENTITY dialog.button.cancel "Cancel">
+
+
+<!ENTITY searchInput.clearButtonLabel "Clear">
+<!ENTITY searchInput.goButtonLabel "Go">
+
+<!ENTITY windowControl.close "Close">
+<!ENTITY windowControl.maximize "Maximize">
+<!ENTITY windowControl.minimize "Minimize">
+<!ENTITY windowControl.restore "Restore Down">
+
+<!ENTITY editor.keyCode.Italic "I">
+<!ENTITY editor.keyCode.Bold "B">
+<!ENTITY editor.keyCode.Underline "U">
+<!ENTITY editor.keyCode.Font "D">

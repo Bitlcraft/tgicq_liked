@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "Открыть программу ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "Т">
+<!ENTITY trayPopupMenu.minimize "Свернуть">
+  <!ENTITY trayPopupMenu.minimize_accessKey "Р">
+<!ENTITY trayPopupMenu.signIn "Вoйти">
+  <!ENTITY trayPopupMenu.signIn_accessKey "В">
+<!ENTITY trayPopupMenu.signOut "Выйти">
+  <!ENTITY trayPopupMenu.signOut_accessKey "В">
+<!ENTITY trayPopupMenu.exit "Выход">
+<!ENTITY trayPopupMenu.open "Открыть">
+<!ENTITY trayPopupMenu.accept "Принять">
+<!ENTITY trayPopupMenu.decline "Отклонить">
+<!ENTITY trayPopupMenu.openAll "Открыть все ">
+<!ENTITY trayPopupMenu.discard "Проигнорировать ">
+<!ENTITY trayPopupMenu.discardAll "Проигнорировать все ">
+<!ENTITY TrayIcon.OpenMessage "Открыть сообщение ">
+<!ENTITY TrayIcon.DiscardMessage "Проигнорировать сообщение">
+<!ENTITY trayPopupMenu.statusMenu "Изменить мой статус">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "С">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Непрочитанное сообщение">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d непрочитанных сообщений">
+
+<!ENTITY TrayIcon.LoginTooltip "Вoйти в ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - В сети">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Нет на месте">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Занят">
+<!ENTITY TrayIcon.NaTooltip "ICQ - Недоступен ">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Не в сети">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - следовать за мной">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s отправил вам что-то">
+<!ENTITY TrayIcon.ConnectingTooltip "Вход...">
+<!ENTITY TrayIcon.StandbyTooltip "Ожидание...">
+<!ENTITY TrayIcon.WaitingTooltip "Повтор соединения...">
+<!ENTITY TrayIcon.BirthdayTooltip "У &#37;s день рождения">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Невидимый">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

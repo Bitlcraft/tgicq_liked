@@ -1,0 +1,70 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Geschiedenis">
+
+<!ENTITY HistorySearchDlg.title "Berichten, oproepen, bestanden en andere events zoeken:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Zoeken">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "Z">
+<!ENTITY HistorySearchDlg.advancedTxt "Geavanceerd zoeken">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "G">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Zoeken schakelen (Alt+G)">
+<!ENTITY HistorySearchDlg.basicTxt "Eenvoudig zoeken">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Geen geschiedenis gevonden. Pas uw zoekopdracht aan en probeer opnieuw.">
+<!ENTITY HistorySearchDlg.lblFromTo "Contact:"> 
+<!ENTITY HistorySearchDlg.lblType "Type:">
+<!ENTITY HistorySearchDlg.lblDirection "Zoeken in:">
+<!ENTITY HistorySearchDlg.lblFrom "Vanaf datum:">
+<!ENTITY HistorySearchDlg.lblUntil "Tot datum:">
+<!ENTITY HistorySearchDlg.lblFreeText "Zoeken naar:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Alle gebruikers">
+
+<!ENTITY HistorySearchDlg.direction.From "Van">
+<!ENTITY HistorySearchDlg.direction.To "Aan">
+<!ENTITY HistorySearchDlg.direction.Both "Alle">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Alle">
+<!ENTITY HistorySearchDlg.msgType.IM "Berichten ">
+<!ENTITY HistorySearchDlg.msgType.SMS "SMS-berichten">
+<!ENTITY HistorySearchDlg.msgType.Call "Oproepen">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Berichten toevoegen">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Berichten toevoegen">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Bestanden">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Uitnodigingen voor Xtra">
+<!ENTITY HistorySearchDlg.msgType.Alert "Info-alarmen">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Instant Message">
+<!ENTITY HistorySearchDlg.SMS_tooltip "SMS-berichten">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Uitnodiging voor chat">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Herinnering aan verjaardag">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Bestandsoverdracht">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Telefoonoproep">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Stemoproep">
+<!ENTITY HistorySearchDlg.Video_tooltip "Video-oproep">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Alarm">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Contact toegevoegd">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Contact verzonden">
+   
+<!ENTITY HistorySearchDlg.closeBtn "Sluiten">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "S">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Type">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Inkomend/uitgaand">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Contact">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Datum &amp; uur">
+<!ENTITY HistorySearchDlg.Columns.Preview "Berichtvoorbeeld">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Weet u zeker dat u alle geselecteerde items uit de geschiedenis wilt verwijderen?">
+<!ENTITY HistorySearchDlg.resultsFormat "&#37;d oude items gevonden.">
+<!ENTITY HistorySearchDlg.singleResult "1 oud item gevonden">
+
+<!ENTITY HistorySearchDlg.openChatWindow "De chat-geschiedenis van u en &#37;s bekijken">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

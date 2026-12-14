@@ -1,0 +1,24 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Supprimer un compte">
+
+<!ENTITY removeOwnerDlg.basicRemove "Suppression simple :">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Supprimer le compte de la liste des comptes d'identification.">
+<!ENTITY removeOwnerDlg.fullRemove "Suppression totale :">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Supprimer tout rappel du compte de cet ordinateur.">
+<!ENTITY removeOwnerDlg.passwordLabel "Mot de passe du compte :">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Saisir le mot de passe du compte">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Annuler (Alt+A)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "A">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Vérification du mot de passe en cours...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Le compte n'a pas pu être supprimé">
+<!ENTITY RemoveOwnerDlg.Header	  "Supprimer">
+<!ENTITY RemoveOwnerDlg.Header_2  "de cet ordinateur :">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Veuillez saisir un mot de passe">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Mot de passé invalide">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

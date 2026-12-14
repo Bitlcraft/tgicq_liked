@@ -1,0 +1,33 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Tilføj kontakt">
+<!ENTITY AddUserDlg.Title "Tilføj &#37;s til min kontaktliste">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Skriv en meddelelse til &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Del min status">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "s">
+<!ENTITY addUserDlg.groupLabel "Tilføj til gruppe:">
+
+<!ENTITY addUserDlg.cancelButton "Annuller">
+<!ENTITY addUserDlg.cancelButton_accessKey "A">
+<!ENTITY addUserDlg.cancelButtonTooltip "Annuller">
+<!ENTITY addUserDlg.addButton "Tilføj">
+<!ENTITY addUserDlg.addButton_accessKey "T">
+<!ENTITY addUserDlg.addButtonTooltip "Tilføj">
+
+<!ENTITY AddUserDlg.CantAddOwner "Du kan ikke tilføje dig selv til din egen kontaktliste.">
+<!ENTITY AddUserDlg.FailedAddingUser "Ups, noget gik galt. &#37;s blev ikke tilføjet i din kontaktliste.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Du kan ikke tilføje flere brugere til din kontaktliste.">
+<!ENTITY AddUserBaseDlg.GroupError "Ups, noget gik galt. &#37;s blev ikke tilføjet til general gruppe.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s findes allerede på din kontaktliste">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s blev tilføjet til din kontaktliste.">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

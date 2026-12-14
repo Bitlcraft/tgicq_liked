@@ -1,0 +1,17 @@
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Új verzió letöltése">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Biztosan le szeretnéd állítani az új verzió letöltését?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Folyamatban">
+<!ENTITY InstallPackage.AlreadyExistWarning	"A &#37;s csomag már telepítve van. Újra szeretnéd telepíteni?">
+<!ENTITY InstallPackage.LspExistWarning		"Az ICQ jelenleg &#37;s LSP alatt fut. Ha eltávolítod az ICQ-t, azzal törlöd a(z) &#37;s programot is. Folytatod?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Frissítések letöltése...">
+<!ENTITY InstallPackage.DownloadToolBar		"Eszköztár letöltése...">
+<!ENTITY InstallPackage.Completed			"A telepítés kész">
+<!ENTITY InstallPackage.RestartNeededMessage "A módosítások életbe léptetéséhez újra kell indítani az ICQ-t. Újraindítod most? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "A csomagtelepíto hibát észlelt, ezért eltávolítja a csomagot.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

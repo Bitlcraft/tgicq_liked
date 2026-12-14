@@ -1,0 +1,32 @@
+<!ENTITY SMS.StatusFailed "Det gick inte att skicka SMS">
+<!ENTITY SMS.StatusSending "Skickar...">
+<!ENTITY SMS.SentByText "SMS skickades av ">
+<!ENTITY SMS.ActionResend "Skicka igen">
+
+<!ENTITY SMS.BalanceText "Du har &#37;d SMS-meddelanden kvar">
+<!ENTITY SMS.URLDefineNumber "Ange ett mobilnummer för &#37;s">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Ange ett mobilnummer">
+
+<!-- Texts for action link in the curtain  -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "Mer information">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Köp mer">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Klicka här">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Klicka här för att aktivera ditt konto">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Klicka här för att köpa SMS-meddelanden">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Anmäl dig nu">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Klicka här för att ange kontoinformation">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Klicka här">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Klicka här">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

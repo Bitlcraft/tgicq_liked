@@ -1,0 +1,34 @@
+<!ENTITY CLItemGroup.OpenGroup "Expandir grupo">
+<!ENTITY CLItemGroup.CloseGroup "Condensar grupo">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "El nombre de grupo que has escrito no es válido.">
+<!ENTITY GroupNameError.TooLong "El nombre de grupo que has escrito es demasiado largo.">
+<!ENTITY GroupNameError.Exists "Ya hay un grupo con ese nombre.">
+<!ENTITY Group.InitialNewName "Nuevo grupo">
+<!ENTITY Group.InitialNewNameNextTemplate "Nuevo grupo &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "El nombre de presentación que has escrito no es válido.">
+<!ENTITY UserDisplayNameError.TooLong "El nombre de presentación que has escrito es demasiado largo.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Pincha aquí para buscar y añadir contactos">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Tienes contactos desconectados, pincha aquí para mostrarlos">
+<!ENTITY EmptyCLBox.GoOnline				"No estás conectado a ICQ, pincha aquí para conectarte">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s ha sido añadido/a a tu lista de bloqueados. ">
+<!ENTITY IgnoreList.AddUserFailed "No ha podido añadir a &#37;s a tu lista de bloqueados">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s ha sido quitado/a de tu lista de bloqueados. ">
+<!ENTITY IgnoreList.RemoveUserFailed "No ha podido quitar a &#37;s de tu lista de bloqueados ">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s ha sido añadido/a a tu lista de invisibles. ">
+<!ENTITY InvisibleList.AddUserFailed "No ha podido añadir a &#37;s a tu lista de invisibles ">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s ha sido quitado/a de tu lista de invisibles. ">
+<!ENTITY InvisibleList.RemoveUserFailed "No ha podido quitar a &#37;s de tu lista de invisibles ">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s ha sido añadido/a a tu lista de visibles. ">
+<!ENTITY VisibleList.AddUserFailed "No ha podido añadir a &#37;s a tu lista de visibles ">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s ha sido quitado/a de tu lista de visibles. ">
+<!ENTITY VisibleList.RemoveUserFailed "No ha podido quitar a &#37;s de tu lista de visibles">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

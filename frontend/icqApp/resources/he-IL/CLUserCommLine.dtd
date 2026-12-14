@@ -1,0 +1,12 @@
+<!ENTITY UserCommLine.tooltip.im "שלח הודעה מיידית">
+<!ENTITY UserCommLine.tooltip.sms "שלח הודעת SMS">
+<!ENTITY UserCommLine.tooltip.voice "התחל שיחה קולית">
+<!ENTITY UserCommLine.tooltip.video "התחל שיחת וידאו">
+<!ENTITY UserCommLine.tooltip.phone "התחל שיחת טלפון">
+<!ENTITY UserCommLine.tooltip.filetransfer "שלח קובץ">
+<!ENTITY UserCommLine.tooltip.moreTools "עוד &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "התחל להקליד כדי לשלוח QuickIM">
+<!ENTITY UserCommLine.tooltip.feed "הצג הזנות חדשות מאיש קשר זה">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

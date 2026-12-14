@@ -1,0 +1,133 @@
+<!-- ICQ6 User Details Personal Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/DetailsDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataLabel.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+     
+    <gadget id="icqUDPanelPersonal" type="box" language="nativeObject" code="MNObjFactory.createInstance" s:layer="stack" s:fill="none">	
+	<parts>
+		<box:vbox s:flex="1">
+			<box:vbox style="sContactBorder">
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>	
+				
+			<box:vbox style="sPersonalBox">
+				<box:hbox style="sPersonalColHeight2">
+					<box:aolLabel id="HomePageLabel" value="&detailsDlg.HomePageLabel;"/>
+					<box:aolTextButton id="HomePageInput" style="HomePageInputStyle">
+						<box:binding elementSource="_self" targetProperty="tooltip" path="value" method="oneWay" />							
+					</box:aolTextButton> 
+				</box:hbox>
+				
+				<box:vbox style="sContactsSeperatorBox">
+					<box:icqSeparator col_left="false" col_right="false" />
+				</box:vbox>
+				
+				<box:vbox style="sPersonalColHeight">
+					<box:aolLabel id="InterestsLabel" value="&detailsDlg.InterestsLabel;"/>
+					<box:vbox style="InterestsPadStyle">
+
+						<box:vbox style="InterestsHeaderStyle">
+								<box:hbox>					
+									<box:icqConfigDataLabel id="Interest1Combo" dataFile="Interest" keyField="Code" valueField="Description" style="HeaderMargins" />
+									<box:binding elementSource="gadget:Interest1Combo" targetProperty="collapsed" path="isEmpty" method="oneWay"/>
+									<box:aolLabel value=":">
+									<box:binding elementSource="_nextSibling" targetProperty="collapsed" path="value" method="oneWay" sourceTransformer="toolkit:empty"/>
+									</box:aolLabel>
+								</box:hbox>
+							<box:aolInput readonly="true" s:fill="none" id="Interest1Input" style="sInterestDesc" isEmpty="true"/>
+						</box:vbox>
+
+						<box:vbox style="InterestsHeaderStyle">
+								<box:hbox>					
+									<box:icqConfigDataLabel id="Interest2Combo" dataFile="Interest" keyField="Code" valueField="Description" style="HeaderMargins"/>
+									<box:binding elementSource="gadget:Interest2Combo" targetProperty="collapsed" path="isEmpty" method="oneWay"/>							
+									<box:aolLabel value=":">
+									<box:binding elementSource="_nextSibling" targetProperty="collapsed" path="value" method="oneWay" sourceTransformer="toolkit:empty"/>
+									</box:aolLabel>		
+								</box:hbox>
+							<box:aolInput readonly="true" s:fill="none" id="Interest2Input" style="sInterestDesc"/>
+						</box:vbox>
+
+						<box:vbox style="InterestsHeaderStyle">
+							<box:hbox>
+								<box:icqConfigDataLabel id="Interest3Combo" dataFile="Interest" keyField="Code" valueField="Description" style="HeaderMargins"/>
+								<box:binding elementSource="gadget:Interest3Combo" targetProperty="collapsed" path="isEmpty" method="oneWay"/>
+								<box:aolLabel value=":">
+									<box:binding elementSource="_nextSibling" targetProperty="collapsed" path="value" method="oneWay" sourceTransformer="toolkit:empty"/>
+								</box:aolLabel>
+							</box:hbox>
+							<box:aolInput readonly="true" s:fill="none" id="Interest3Input" style="sInterestDesc"/>
+						</box:vbox>
+
+						<box:vbox>
+								<box:hbox>
+									<box:icqConfigDataLabel id="Interest4Combo" dataFile="Interest" keyField="Code" valueField="Description" style="HeaderMargins"/>
+									<box:binding elementSource="gadget:Interest4Combo" targetProperty="collapsed" path="isEmpty" method="oneWay"/>							
+									<box:aolLabel value=":">
+									<box:binding elementSource="_nextSibling" targetProperty="collapsed" path="value" method="oneWay" sourceTransformer="toolkit:empty"/>
+									</box:aolLabel>
+								</box:hbox>
+							<box:aolInput readonly="true" s:fill="none" id="Interest4Input" style="sInterestDesc"/>
+						</box:vbox>
+
+					</box:vbox>
+				</box:vbox>
+				
+				<box:vbox style="sContactsSeperatorBox">
+					<box:icqSeparator col_left="false" col_right="false" />
+				</box:vbox>
+			
+				<box:vbox style="sPersonalColHeight3">
+					<box:aolLabel id="AboutMeLabel" value="&detailsDlg.AboutMeLabel;"/>
+					<box:hbox>
+						<box:aolMultilineInput readonly="true" s:fill="none" id="AboutMeInput"/>				
+					</box:hbox>
+				</box:vbox>
+				
+				<box:vbox style="sContactsSeperatorBox">
+					<box:icqSeparator col_left="false" col_right="false" />
+				</box:vbox>
+			
+				<box:vbox style="sPersonalColHeight">
+					<box:aolLabel id="SpokenLanguagesLabel" value="&detailsDlg.SpokenLanguagesLabel;"/>
+					<box:hbox style="LangAlignment">
+						<box:icqConfigDataLabel id="Language1Combo" dataFile="Languages" keyField="Code" valueField="Description">
+							<box:binding elementSource="_self" targetProperty="collapsed" path="isEmpty" method="oneWay"/>
+						</box:icqConfigDataLabel>						
+						<box:aolLabel value=", " id="Language2ComboComma" >
+							<box:binding elementSource="_nextSibling" targetProperty="collapsed" path="isEmpty" method="oneWay"/>
+						</box:aolLabel>
+						<box:icqConfigDataLabel id="Language2Combo" dataFile="Languages" keyField="Code" valueField="Description">
+							<box:binding elementSource="_self" targetProperty="collapsed" path="isEmpty" method="oneWay" />
+						</box:icqConfigDataLabel>
+						<box:aolLabel value=", " id="LanguageComboComma">					
+							<box:binding elementSource="_nextSibling" targetProperty="collapsed" path="isEmpty" method="oneWay"/>
+						</box:aolLabel>
+						<box:icqConfigDataLabel id="Language3Combo" dataFile="Languages" keyField="Code" valueField="Description">
+							<box:binding elementSource="_self" targetProperty="collapsed" path="isEmpty" method="oneWay" />
+						</box:icqConfigDataLabel>						
+					</box:hbox>	
+				</box:vbox>
+			</box:vbox>			
+			<box:vbox style="sContactBorder">
+				<box:icqSeparator col_left="true" col_right="false" />		
+			</box:vbox>		
+		</box:vbox>				
+	</parts>      
+    </gadget>
+
+</library>

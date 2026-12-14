@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?boxely version="1.0"?>
+<library xmlns="http://www.aol.com/boxely/resource.xsd" accStyles="box://icqApp/theme/MUITOOLKIT/accInputGadgetStyles.box">
+<!-- =============== General Bgcolor ===================================================== -->	
+<solidBrush id="Brush.sGlbWindowBgColor" fill="#ECFEF2"/>
+<solidBrush id="Brush.sGlbWindowBgColorContactL" fill="#ECFEF2"/>
+<solidBrush id="Brush.sGlbWindowBgColorGradient" fill="#ECFEF2"/>
+<solidBrush id="Brush.sGlbAvSessionBgColor" fill="#ECFEF2"/>
+<!-- =============== Widths & Heights ==================================================== -->
+<solidBrush id="Brush.sGlbSpacerW_10px" width="10"/>
+<!-- =============== Global defines ====================================================== -->
+<solidBrush id="Brush.sGlbVerticalBorderColor.Stroke" fill="#8ec5cc"/>	
+<solidBrush id="Brush.sGlbCellMenuBackgroundHover" fill="#ACE86C"/>	
+<!-- ########## Big dot color -->
+<solidBrush id="Brush.sGlbDotBackground" fill="#1C6166" />
+<!-- =============== Fonts =============================================================== -->		 
+<solidBrush id="Brush.sGlbLabelWindowTitle" fill="#FFFFFF" />
+<solidBrush id="Brush.sGlbLabelXtraWindowTitle" fill="#FFFFFF" />
+<solidBrush id="Brush.sGlbLabel11Black" fill="#000000"/>
+<solidBrush id="Brush.sGlbLabel11BoldBlack" fill="#000000"/>	
+<solidBrush id="Brush.sGlbLabel11Blue" fill="#0c86a9" />	
+<solidBrush id="Brush.sGlbLabel11BoldBlue" fill="#0c86a9"/>
+<solidBrush id="Brush.sGlbTitleBlue" fill="#0c86a9"/>	
+<solidBrush id="Brush.sGlLabelbInput" fill="#000000"/>	
+<solidBrush id="Brush.sGlbLabelComboTitle" fill="#000000"/>	
+<solidBrush id="Brush.sGlbLabelMenuPoUp" fill="#C195E9"/>	
+<solidBrush id="Brush.sGlbLabelMenuPoUpOver" fill="blue"/>	
+<solidBrush id="Brush.sGlbLabelComboOrMenuOver" fill="#000000"/>	
+<solidBrush id="Brush.sGlbControlText" fill="blue"/>	
+<solidBrush id="Brush.sGlbLabelPopUpWithSub" fill="#000000"/>	
+<solidBrush id="Brush.sGlbLabelPopUpWithSubOver" fill="#000000"/>
+<solidBrush id="Brush.sGroupLabel" fill="#287b77"/>
+<solidBrush id="Brush.sGroupCount" fill="#287b77"/>
+<!-- ########## Input/text colors & styles -->
+<solidBrush id="Brush.sGblInputBaseText" fill="#000000"/>
+<!-- ########## Tabs Colors in Message window -->
+<solidBrush id="Brush.sGlbTabLabel" fill="#287B77"/>
+<solidBrush id="Brush.sGlbTabLabelover" fill="#2ba600"/>
+<solidBrush id="Brush.sGlbTabLabelPress" fill="#2ba600"/>
+<solidBrush id="Brush.sGlbTabLabelSelect" fill="#136360"/>
+<solidBrush id="Brush.sGlbTabLabeldisable" fill="#CCCCCC"/>
+<!-- ########## Main menu style -->
+<solidBrush id="Brush.sGlbMainMenu" fill="#348487"/>
+<solidBrush id="Brush.sGlbMainMenuPress" fill="green"/>
+<solidBrush id="Brush.sGlbMainMenuDis" fill="blue"/>
+<!-- ########## Contact List User details style-->
+<solidBrush id="Brush.sOwnerDisplayName" fill="#287b77"/>
+<solidBrush id="Brush.sStatusMsgBar" fill="#287b77"/>
+<!-- ########## ICQ Typing Indicator in Message window -->
+<solidBrush id="Brush.sTypingIndicatorBG" fill="#D3E9E7"/>
+<solidBrush id="Brush.sTypingIndicatorLabel" fill="#579CAB"/>
+<pen id="Brush.sTypingIndicatorStroke" color="#BFDEE0"/>
+<!-- ########## SMS Progress BarIndicator in Message window -->
+<solidBrush id="Brush.sGlbSmsProgressBar" fill="#ECFEF2"/>
+<solidBrush id="Brush.sGlbSmsProgressBarBox" fill="#A9FF92"/>
+<!-- ########## Multi Chat borders in Message window -->
+<pen id="Brush.sGlbMultiChatBorder.Stroke" color="#659CA9"/>
+<!-- =============== Links =============================================================== -->	
+<solidBrush id="Brush.sGlbLink" fill="#035ebb" />
+<solidBrush id="Brush.sGlbLinkOver" fill="#2ba600"/>
+<!-- ########## History links -->
+<solidBrush id="Brush.sGlbHistoryLink" fill="#035ebb" />
+<solidBrush id="Brush.sGlbHistoryLinkOver" fill="#2ba600"/>
+<!-- ########## For Add User OR BeenAdd Dialog -->
+<solidBrush id="Brush.sGlbLinkAddUserORBeenAdd" fill="#12586c" />
+<solidBrush id="Brush.sGlbLinkAddUserORBeenAddOver" fill="#00745d" />
+<solidBrush id="Brush.sGlbLinkAddUserORBeenAddPress" fill="#00416c" />
+<solidBrush id="Brush.sGlbLinkAddUserORBeenAddDis" fill="#87adb6" />
+<solidBrush id="Brush.sGlbLinkAddUserORBeenAddDialogBG" fill="#D3E9E9" />
+<!-- =============== Contact List Styles ================================================= -->	
+<solidBrush id="Brush.sGlbCLRowBg" fill="#ffffff" />
+<solidBrush id="Brush.sGlbCLRowBgOver" fill="#D5FFA9"/>
+<solidBrush id="Brush.sGlbCLRowBgDis" fill="#D5FFA9" />
+<solidBrush id="Brush.sGlbCLRowBgDisOver" fill="#b3ebca" />
+<solidBrush id="Brush.sGlbCLRowBgPress" fill="#AAED6A" />
+<solidBrush id="Brush.sGlbCLRowBgPressOver" fill="#AAED6A" />
+<!-- ########## Devil border in (Contact list/Message Window/Details Window -->
+<pen id="Brush.sGlbDevilBorder.Stroke" color="#41a3b4"/>	
+<!-- =============== Ticker Styles ======================================================= -->
+<pen id="Brush.sGlbTickerSeparator" color="#C6F2DE"/>
+<solidBrush id="Brush.sGlbTickerScrollBoxFillBg" fill="#C6F2DE" />
+<pen id="Brush.sGlbTickerScrollBoxFill.Stroke" color="#EAFFEE"/>
+<solidBrush id="Brush.sGblTickerText" fill="#287B77"/>
+<!-- =============== Suggest PopUp ======================================================= -->
+<solidBrush id="Brush.suggestBoxFillBrush" fill="#E9FFF1"/>
+<solidBrush id="Brush.suggestBoxFillSelectedBrushOver" fill="#DAF7C3"/>
+<solidBrush id="Brush.suggestBoxFillSelectedBrush" fill="#B9F18E"/>
+<!-- ########## Suggest fonts -->
+<solidBrush id="Brush.sGlbSuggestLabel" fill="#59B316" />
+<solidBrush id="Brush.sGlbSuggestLabelOver" fill="#94CE69" />
+<solidBrush id="Brush.sGlbSuggestLabelSelected" fill="#59B316" />
+<solidBrush id="Brush.sGlbSuggestHeader" fill="red" />
+<solidBrush id="Brush.sGlbSuggestLabelDisable" fill="#287B77" />
+<solidBrush id="Brush.sGlbSuggestWebLabel" fill="#287B77" />
+<solidBrush id="Brush.sGlbSuggestClearHistoryLink" fill="#000000"/>
+<solidBrush id="Brush.sGlbSuggestClearHistoryLinkOver" fill="#287B77"/>
+<!-- =============== Menu Popup ========================================================== -->	
+<solidBrush id="Brush.sGlbMenuPopup.BackGround" fill="#FFFFFF" />
+<pen id="Brush.sGlbMenuPopup.Stroke" color="#8ec5cc" />		
+<pen id="Brush.sGlbMainMenuBorderColor.Stroke" color="#8ec5cc" />
+<!-- ########## fill="url(#tooltipGradient)" sThis version styles without Gradient-->
+<!-- =============== ToolTip Popup ====================================================== -->
+<solidBrush id="Brush.sGlbToolTipPopup.BackGround" fill="#CAF6AB" />
+<pen id="Brush.sGlbToolTipPopup.Stroke" color="#8ec5cc"/>	
+<!-- ########## fill="url(#tooltipGradient)" sThis version styles without Gradient-->	
+<!-- =============== MenuGradientBgColor - for Menu Item background (Over) ============== -->	
+<!-- ########## <solidBrush id="Brush.sGlbMenuGradientBgColor" fill="url(#menuGradient)" opacity="100%"/> ## This version styles without Gradient ##--> 
+<solidBrush id="Brush.sGlbMenuGradientBgColor" fill="#B8F08D"/>
+<!-- =============== Buttons ============================================================ -->	
+<solidBrush id="Brush.sGlbButton" fill="#12586c" />		   
+<pen id="Brush.sGlbButtonFocus.Stroke" color="#81D52E"/>		
+<solidBrush id="Brush.sGlbButtonOver" fill="#00745d"/>
+<solidBrush id="Brush.sGlbButtonFocus" fill="#1D846F"/>
+<solidBrush id="Brush.sGlbButtonPress" fill="#00416c"/>	
+<solidBrush id="Brush.sGlbButtonDis" fill="#85aeba"/>
+<!-- ########## Tabs-links/Buttons Border -->
+<pen id="Brush.sGlbTabsBorder.Stroke" color="#7FC445"/>
+<pen id="Brush.sGlbInputBorder.Stroke" color="#C6FFA0"/>
+<!-- =============== Gradient for the phone Container in CL ============================ -->		
+<solidBrush id="Brush.sGlbMenuGradientClPhone._1" fill="#FFFFFF"/>	
+<solidBrush id="Brush.sGlbMenuGradientClPhone._2" fill="#D4ECC0"/>	
+<solidBrush id="Brush.sGlbMenuGradientClPhone._3" fill="#B5DE92"/>	
+<solidBrush id="Brush.sGlbMenuGradientClPhone._4" fill="#9BD36B"/>
+<!-- =============== Gradient for the MiniUserDetails window =========================== -->		
+<solidBrush id="Brush.sGblGradientMiniUserDetails._1" fill="#EAFFEC"/>	
+<solidBrush id="Brush.sGblGradientMiniUserDetails._2" fill="#ECFEF2"/>	
+<solidBrush id="Brush.sGblGradientMiniUserDetails._3" fill="#BAE3D1"/>	
+<!-- ===============  style for AV panel groups ======================================== -->	
+<solidBrush id="Brush.sGblOwnerBox" fill="#ECF8F4" />
+<pen id="Brush.sGblOwnerBox.Stroke" color="#8EC5CC"/>
+<solidBrush id="Brush.sGlbAvPanelBackgroundDivelBox" fill="#D3E8E9"/>
+
+
+<solidBrush id="Brush.AvPanelGroupStyle" fill="#d3e8e9" />		
+<solidBrush id="Brush.sGlbMenuGradientAvSession._1" fill="#ECFDF2"/>	
+<solidBrush id="Brush.sGlbMenuGradientAvSession._2" fill="#ECFDF2"/>	
+<solidBrush id="Brush.sGlbMenuGradientAvSession._3" fill="#D3E9E9"/>
+<!-- ===============  style History and Privacy Lists ================================== -->
+<solidBrush id="Brush.historyRowColor" fill="#BCF384"/>
+<solidBrush id="Brush.historyPreviewColor" fill="#D3E8E9"/>
+<!-- ########## Owner Box -->
+<solidBrush id="Brush.sGlbOwnerBox.BackGround" fill="#DBECED"/>	
+<!-- ===============  style for search Xtra ============================================ -->
+<solidBrush id="Brush.sGlbSearcXtraOptions" fill="#1169C0" />
+<solidBrush id="Brush.sGlbSearcXtraSelecedOption" fill="#0C87A9" />
+<solidBrush id="Brush.sGlbSearcXtraMainTerm" fill="#1468C0" />
+<solidBrush id="Brush.sGlbSearcXtraMainTermLbl" fill="#0E86A9" />
+<solidBrush id="Brush.sGlbSearcXtraRelatedTerms" fill="#2631C9" />
+<solidBrush id="Brush.sGlbSearcXtraRelatedTermsComa" fill="#6830C5" />
+<!-- ===============  Hyperlink colors ============================================ -->
+<solidBrush id="Brush.sHyperLinkLabelUnvisitedColor" fill="#0000CC" />
+<solidBrush id="Brush.sHyperLinkLabelVisitedColor" fill="#551A8B" />
+</library>

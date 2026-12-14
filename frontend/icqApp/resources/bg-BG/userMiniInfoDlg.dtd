@@ -1,0 +1,13 @@
+<!ENTITY userMiniInfo.text   	"Приятен ден на всички">
+<!ENTITY userMiniInfo.text1   	"В момента не съм...">
+<!ENTITY userMiniInfo.text2   	"Неизползвано влизане:">
+<!ENTITY userMiniInfo.text3   	"Последно влизане:">
+<!ENTITY userMiniInfo.lable  	"За мен: ">
+<!ENTITY userMiniInfo.lable1  	"Бележка за потребител: ">
+<!ENTITY userMiniInfo.lable2  	"Не е намерен имейл">
+<!ENTITY userMiniInfo.lable3  	"Не е добавен телефон">
+<!ENTITY userMiniInfo.link 		"Вижте пълния профил"> 
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

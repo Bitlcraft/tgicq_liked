@@ -1,0 +1,13 @@
+<!ENTITY KnockKnockController.Title "Meddelande">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (ej i din lista) har skickat ett meddelande till dig.">
+<!ENTITY KnockKnockController.Accepted "Meddelandet från &#37;s har lästs.">
+
+<!ENTITY KnockKnockController.Accept "Läs">
+<!ENTITY KnockKnockController.Reject "Ignorera">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

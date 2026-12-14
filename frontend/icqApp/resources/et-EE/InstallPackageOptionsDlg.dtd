@@ -1,0 +1,12 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "SISENE">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ paketi installimine">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Mida te soovite installida koos &#37;s-i paketiga?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Tee &#37;s minu vaikeotsinguks">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Tee &#37;s minu vaikekoduleheküljeks">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Installi &#37;s-i tööriistariba">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

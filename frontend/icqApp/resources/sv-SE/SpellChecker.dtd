@@ -1,0 +1,18 @@
+<!ENTITY SpellCheckerLang.EnglishUS		"Engelska (USA)">
+<!ENTITY SpellCheckerLang.EnglishUK		"Engelska (Storbritannien)">
+<!ENTITY SpellCheckerLang.French		"Franska">
+<!ENTITY SpellCheckerLang.German		"Tyska">
+<!ENTITY SpellCheckerLang.Spanish		"Spanska">
+<!ENTITY SpellCheckerLang.Italian		"Italienska">
+<!ENTITY SpellCheckerLang.Danish		"Danska">
+<!ENTITY SpellCheckerLang.Dutch			"Holländska">
+<!ENTITY SpellCheckerLang.Finnish		"Finska">
+<!ENTITY SpellCheckerLang.Norwegian		"Norska">
+<!ENTITY SpellCheckerLang.Portuguese	"Portugisiska">
+<!ENTITY SpellCheckerLang.PortugueseBr	"Portugisiska (Brasilien)">
+<!ENTITY SpellCheckerLang.Swedish		"Svenska">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellChecker.dtd">
+%englishFallbackDTD;

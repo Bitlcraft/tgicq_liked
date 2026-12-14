@@ -1,0 +1,94 @@
+﻿
+<!ENTITY FileXfer.IncomingSingle "&#37;s отправил вам файл">
+<!ENTITY FileXfer.IncomingMulti "&#37;s отправил вам &#37;d файлов (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "Вы отправили файл &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "Вы отправили &#37;d файлов &#37;s (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "Входящий файл">
+
+<!ENTITY FileXfer.Elapsed "Прошло">
+<!ENTITY FileXfer.Remaining "Осталось">
+<!ENTITY FileXfer.BytesText " байт">
+<!ENTITY FileXfer.KbText " КБ">
+<!ENTITY FileXfer.MbText " МБ">
+<!ENTITY FileXfer.GbText " ГБ">
+<!ENTITY FileXfer.PerSecond "/сек.">
+
+<!ENTITY FileXfer.ActionCancel "Отмена">
+<!ENTITY FileXfer.ActionAccept "Принять">
+<!ENTITY FileXfer.ActionReject "Отклонить">
+<!ENTITY FileXfer.ActionSaveAs "Сохранить как">
+<!ENTITY FileXfer.ActionResend "Отправить снова ">
+<!ENTITY FileXfer.ActionOpenFile "Открыть">
+<!ENTITY FileXfer.ActionOpenFolder "Обзор">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Обзор">
+<!ENTITY FileXfer.ActionCopyTo "Сохранить как">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Отправка файла">
+<!ENTITY FileXfer.BeforeSendTitleMulti "Идет отправка файлов &#37;d ">
+<!ENTITY FileXfer.BeforeSendTotal "Всего ">
+<!ENTITY FileXfer.BeforeSendStatus "Ожидание...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Входящий файл">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "Входящие файлы &#37;d">
+<!ENTITY FileXfer.BeforeRecvTotal "Всего">
+<!ENTITY FileXfer.BeforeRecvStatus "Ожидание...">
+
+<!ENTITY FileXfer.NewFileSend "Отправка файла &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileRecv "Получение файла &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileTotal "Всего">
+<!ENTITY FileXfer.NewFileStatusSend "Скорость ">
+<!ENTITY FileXfer.NewFileStatusRecv "Скорость ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "Файл &#37;d отправлен ">
+<!ENTITY FileXfer.DoneSendTitleMulti "Файлы &#37;d отправлены">
+<!ENTITY FileXfer.DoneSendTotal "Всего">
+<!ENTITY FileXfer.DoneSendStatus "Готово">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "Файл &#37;d получен">
+<!ENTITY FileXfer.DoneRecvTitleMulti "Файлы &#37;d получены">
+<!ENTITY FileXfer.DoneRecvTotal "Всего">
+<!ENTITY FileXfer.DoneRecvStatus "Готово">
+
+<!ENTITY FileXfer.CanceledSendTitle "Передача файлов отменена">
+<!ENTITY FileXfer.CanceledSendStatus "Отмена">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Передача файлов отменена">
+<!ENTITY FileXfer.CanceledRecvStatus "Отмена">
+
+<!ENTITY FileXfer.RejectedSendTitle "Передача файла отклонена">
+<!ENTITY FileXfer.RejectedSendStatus "Отклонено">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Передача файла отклонена">
+<!ENTITY FileXfer.RejectedRecvStatus "Отклонено">
+
+<!ENTITY FileXfer.FailedSendTitle "Сбой отправки файлов">
+<!ENTITY FileXfer.FailedSendStatus "Сбой">
+
+<!ENTITY FileXfer.FailedRecvTitle "Не удалось получить файлы">
+<!ENTITY FileXfer.FailedRecvStatus "Сбой">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Подготовка к отправке файлов">
+<!ENTITY FileXfer.ConnectingSendStatus "Ожидание...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Подготовка к приему файлов">
+<!ENTITY FileXfer.ConnectingRecvStatus "Ожидание...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Получен файл от &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "Получено &#37;d файлов от &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Вы отправили файл &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "Вы отправили &#37;d файлов &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "Входящий файл">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Маршрут не найден">
+<!ENTITY FileXfer.AcceptedFileUnknown "В вашем компьютере не установлена программа, соответствующая данному типу файлов.">
+<!ENTITY FileXfer.VirusWarning "Некоторые файлы могут быть опасны для компьютера.&lt;br&gt; Прежде, чем принять файл, следует установить личность его отправителя.&lt;br&gt; Перед открытием файлов, мы рекомендуем запустить антивирусную программу.">
+
+<!ENTITY XferCollision.Skip "Пропустить ">
+<!ENTITY XferCollision.Replace "Заменить">
+<!ENTITY XferCollision.Rename "Переименовать">
+<!ENTITY XferCollision.ApplyToAllFiles "Применить ко всем файлам">
+<!ENTITY XferCollision.Prompt "Файл '&#37;s' существует, но с другим содержанием. Что вы хотите сделать?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

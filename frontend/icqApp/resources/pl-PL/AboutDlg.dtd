@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Informacje o ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Otwórz witrynę internetową ICQ">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Zasady korzystania z usługi">
+<!ENTITY AboutDlg.icqLegal_toolTip "Zasady korzystania z usługi">
+
+<!ENTITY AboutDlg.Label "Wersja ICQ:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, logo ICQ, kwiatek oraz inne oznaczenia (zobacz zasady korzystania z ICQ na stronie http://www.icq.com/legal/) są znakami towarowymi firmy ICQ Inc.&lt;br&gt;&lt;br&gt;Nazwy innych firm, marek, produktów i usług są znakami towarowymi lub zarejestrowanymi znakami towarowymi albo nazwami handlowymi odpowiednich podmiotów.&lt;br&gt;Użycie w tym oprogramowaniu odwołania do znaków towarowych innych firm nie oznacza promowania ich produktów lub usług ani ich związku z tym oprogramowaniem bądź ICQ.">
+
+<!ENTITY AboutDlg.TextLineSecond "W niniejszej wersji ICQ wykorzystano oprogramowanie Adobe&#174; Flash&#174; Player firmy Adobe Systems Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Wszelkie prawa zastrzeżone. Adobe i Flash są znakami towarowymi firmy Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Dźwięki w tej wersji zostały udostępnione i zarejestrowane przez firmę Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Zawsze sprawdzaj, czy dostępne są aktualizacje warunków użytkowania usługi opublikowane w lub za pośrednictwem ">
+
+
+<!ENTITY AboutDlg.TextBuild "Kompilacja: ">
+<!ENTITY AboutDlg.TextLicenseVer "Wersja licencji: Sierpień 2006*">
+<!ENTITY AboutDlg.TextRights "Wszelkie prawa zastrzeżone">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Niniejsze oprogramowanie jest chronione w USA patentem o numerze: 6,449,344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

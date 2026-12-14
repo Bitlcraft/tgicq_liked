@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Vous avez demandé à &#37;s de commencer une conversation avec &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"Vous avez ajouté &#37;s à cette conversation">
+<!ENTITY Chat.IncomingMsgFormat			"Vous avez reçu une invitation à une conversation de &#37;s">
+<!ENTITY Chat.JoinChatFormat			"Vous avez été ajouté à une conversation par &#37;s">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s a rejeté votre invitation de conversation">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Vous avez rejeté une invitation à une conversation de &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s a accepté votre invitation de conversation">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Vous avez rejoint une conversation avec &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Vous avez annulé votre invitation de conversation à &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s a annulé son invitation de conversation">
+
+<!ENTITY Chat.FailToGetSessionFormat	"La connexion à la salle de conversation &lt;br&gt;&#37;s a échoué. Veuillez réessayer.">
+
+
+<!ENTITY Chat.ActionAccept				"Accepter">
+<!ENTITY Chat.ActionReject				"Rejeter">
+<!ENTITY Chat.ActionCancel				"Annuler">
+<!ENTITY Chat.ActionDontWait			"Commencer conversation maintenant">
+<!ENTITY Chat.ActionOpenChat			"Cliquez ici pour entrer dans la conversation">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Commencer conversation maintenant">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Conversation">
+<!ENTITY Chat.SessionEnded				"La session de conversation a terminé">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

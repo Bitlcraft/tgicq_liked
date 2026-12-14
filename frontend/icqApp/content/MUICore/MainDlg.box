@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ICQ6 Main Dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % popups SYSTEM "box://icqApp/resources/PopupMenus.dtd">
+  <!ENTITY % mainDlg SYSTEM "box://icqApp/resources/MainDlg.dtd">
+  %popups;
+  %mainDlg;
+]>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/content/MUICore/MainDlg.gadgets.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/Messages.style.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlg.style.box"?>
+
+<icqMainDialog
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" translucent="false" chromeless="true"
+	nativeIcon="box://icqApp/theme/IMAGES/Common/IcqIcons/WindowsIcons/icq6.ico"
+	maximizable="false" hidden="true"
+	title="&window.Title;" style="sMainDlg" icon="#image.icqMainDialog.win-default-icon">
+	
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+	<keyGroup>
+		<key key="&mainMenu.contacts.FindContacts_accessKey;" command="cmdFindContacts"/>
+		<!-- key key="&mainMenu.Main_accessKey;" alt="true" command="cmdPopUPMainMenu"/ -->
+	</keyGroup>
+
+	<!-- Menu Bar + Owner Bar -->
+	<hbox style="menuRowBox">	
+		<hbox style="menuRowLeft" />
+		<hbox style="menuRow">
+			<hbox style="menuRow_1"/>
+			<binding elementSource="window" targetProperty="mainWinActive" path="active" method="oneWay" />	
+			<!-- Menu Bar -->
+				<aolMenuBar style="menuRow_2">
+					<icqMenuBarItem label="&mainMenu.Main;" accessKey="&mainMenu.Main_accessKey;">
+						<menuPopup id="idMenuMain" style="sGlbMainMenuPopupWidth" collapsed="true" >
+							<aolMenuItem id="idMyDetails" inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.main.MyDetails;" icon="#image.mainMenu.MyDetails" command="cmdMyDetails" accessKey="&mainMenu.main.MyDetails_accessKey;"/>
+							<aolMenuItem inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.main.ChangeDevil;" icon="#image.mainMenu.ChangeMyDevil" command="cmdChangeDevil" accessKey="&mainMenu.main.ChangeDevil_accessKey;"/>
+							<icqMenu id="idItemChangeStatusPopup" inherits="#sGlbMainMenuPopupTxtWidth" label="&status.ChangeStatus;" topLevelMenu="false" icon="#image.popup.ChangeStatus" accessKey="&status.ChangeStatus_accessKey;">
+								<icqChangeStatusPopupMenu />
+							</icqMenu>
+							<aolMenuSeparator/>
+							<aolMenuItem inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.main.Options;" icon="#image.mainMenu.Options" command="cmdOptions" accessKey="&mainMenu.main.Options_accessKey;"/>
+							<aolMenuItem collapsed="true" inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.main.Customize;" icon="#image.mainMenu.Customize" command="cmdCustomize" accessKey="&mainMenu.main.Customize_accessKey;"/>
+							<icqMenu id="idItemDockPopup" inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.main.Dock;" topLevelMenu="false" icon="#image.mainMenu.Dock" accessKey="&mainMenu.main.Dock_accessKey;">
+								<menuPopup id="idDockOptionsMenu" style="sGlbMainMenuPopupWidth">
+									<aolCheckMenuItem id="idDockLeft" label="&mainMenu.main.DockLeft;" icon="#image.mainMenu.DockLeft" value="left" command="cmdDockLeft" accessKey="&mainMenu.main.DockLeft_accessKey;"/>
+                  					<aolCheckMenuItem id="idDockRight" label="&mainMenu.main.DockRight;" icon="#image.mainMenu.DockRight" value="right" command="cmdDockRight" accessKey="&mainMenu.main.DockRight_accessKey;"/>
+								</menuPopup>
+							</icqMenu>
+							<aolMenuItem inherits="#sGlbMainMenuPopupWidth" label="&mainMenu.main.IcqWelcome;" icon="#image.mainMenu.ICQWelcome" command="cmdIcqWelcome" accessKey="&mainMenu.main.IcqWelcome_accessKey;"/>
+							<aolMenuSeparator />
+							<aolMenu inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.Help;" topLevelMenu="false" accessKey="&mainMenu.Help_accessKey;" icon="#image.mainMenu.popup.Help">
+								<menuPopup style="sGlbMainMenuPopupWidth">
+									<aolMenuItem style="sGlbMainMenuPopupTxtWidth" label="&mainMenu.help.IcqHelp;" icon__="#image.mainMenu.popup.Help" command="cmdIcqHelp" accessKey="&mainMenu.help.IcqHelp_accessKey;"/>
+									<aolMenuItem style="sGlbMainMenuPopupTxtWidth" label="&mainMenu.help.AboutIcq;" icon__="#image.mainMenu.popup.IcqHelp" command="cmdAboutIcq" accessKey="&mainMenu.help.AboutIcq_accessKey;"/>
+								</menuPopup>
+							</aolMenu>
+							<icqMenu id="idItemSwitchToPopup" inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.main.SwitchUser;" topLevelMenu="false" icon="#image.mainMenu.SwitchTo" accessKey="&mainMenu.main.SwitchUser_accessKey;">
+								<menuPopup id="idSubMenuSwitchUser" style="sGlbMainMenuPopupWidth" collapsed="true" />
+							</icqMenu>
+							<icqMenuItem icon="#image.mainMenu.Logout" command="cmdLogout" />
+							<aolMenuItem label="&mainMenu.main.ShutDown;" icon="#image.mainMenu.ShutDown" command="cmdShutDown" accessKey="&mainMenu.main.ShutDown_accessKey;"/>
+						</menuPopup>
+					</icqMenuBarItem>
+					
+					<image style="menu_separetor"/>
+
+					<icqMenuBarItem label="&mainMenu.Contacts;" accessKey="&mainMenu.Contacts_accessKey;">
+						<menuPopup id="idMenuContacts" collapsed="true" style="sGlbMainMenuPopupWidth">
+							<aolMenuItem label="&mainMenu.contacts.FindContacts;" icon="#image.mainMenu.FindContacts" acceltext="&mainMenu.contacts.FindContacts_accelText;" accesskey="&mainMenu.contacts.FindContacts_accessKey;" command="cmdFindContacts"/>
+							<aolMenuItem inherits="#sGlbMainMenuPopupWidth" label="&mainMenu.contacts.History;" icon="#image.contact.History" command="cmdShowHistory" accessKey="&mainMenu.contacts.History_accessKey;"/>
+							<aolMenuItem collapsed="true" label="&mainMenu.contacts.InviteIcq;" icon="#image.mainMenu.InviteIcq" command="cmdInviteIcq" accessKey="&mainMenu.contacts.InviteIcq_accessKey;"/>
+							<aolMenu collapsed="true" id="idItemImportExport" inherits="#sGlbMainMenuPopupTxtWidth" label="&mainMenu.contacts.ImportExport;" topLevelMenu="false" icon="#image.mainMenu.ImportExport" accessKey="&mainMenu.contacts.ImportExport_accessKey;">
+								<menuPopup id="idImportExportPopup" collapsed="true"  style="sGlbMainMenuPopupWidth">
+									<aolMenuItem style="sGlbMainMenuPopupTxtWidth" label="&mainMenu.contacts.ImportContactList;" icon="#image.mainMenu.ImportContactList" command="cmdImportContactList" accessKey="&mainMenu.contacts.ImportContactList_accessKey;"/>
+									<aolMenuItem style="sGlbMainMenuPopupTxtWidth" label="&mainMenu.contacts.ExportContactList;" icon="#image.mainMenu.ExportContactList" command="cmdExportContactList" accessKey="&mainMenu.contacts.ExportContactList_accessKey;"/>
+								</menuPopup>
+							</aolMenu>
+							<aolMenuSeparator/>
+							<aolMenu id="idItemShowOrHidePopup" style="sGlbMainMenuPopupTxtWidth" label="&popup.ShowOrHide;" topLevelMenu="false" icon="#image.mainMenu.ShowHide" accessKey="&popup.ShowOrHide_accessKey;">
+								<icqShowHidePopupMenu s:maxWidth="130" />
+							</aolMenu>
+							<aolMenu id="idItemSortContactsPopup" style="sGlbMainMenuPopupTxtWidth" label="&popup.SortContacts;" topLevelMenu="false" icon="#image.popup.SortContacts" accessKey="&popup.SortContacts_accessKey;">
+								<icqSortContactsPopupMenu id="idSortContactsPopup" style="menuRow_2_1"/>
+							</aolMenu>
+							<icqMenuItem inherits="#sGlbMainMenuPopupTxtWidth" id="idItemCheckSortGroups" label="&mainMenu.contacts.SortGroups;" command="cmdCheckSortGroups" accessKey="&mainMenu.contacts.SortGroups_accessKey;"/>
+						</menuPopup>
+					</icqMenuBarItem>
+					<image src="#image.icqLoginWindow.menu-separetor" style="menu_separetor" />
+					<hbox style="sMyDetailsBtnBox">	
+						<icqImageCheckButton id="idHideOwnerBar" style="HideOwnerbarStyle" command="cmdHideOwnerBar"/>
+						<icqImageCheckButton id="idShowOwnerBar" style="ShowOwnerbarStyle" command="cmdShowOwnerBar"/>		
+					</hbox>
+					</aolMenuBar>
+				</hbox>
+				<hbox style="menuRowRight"  />		
+			</hbox>
+	
+	<vbox id="panelArea" style="panelArea_1"/>
+
+	<icqGroupPopupMenu id="idGroupPopup"/>
+	<icqUserPopupMenu id="idUserPopup" />
+	<icqContactListPopupMenu id="idContactListPopup" />
+
+</icqMainDialog>

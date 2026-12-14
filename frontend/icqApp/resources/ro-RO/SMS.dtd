@@ -1,0 +1,31 @@
+﻿<!ENTITY SMS.StatusFailed "SMS-ul nu a putut fi trimis">
+<!ENTITY SMS.StatusSending "Se trimite...">
+<!ENTITY SMS.SentByText "SMS-ul a fost trimis de către ">
+<!ENTITY SMS.ActionResend "Retrimitere">
+
+<!ENTITY SMS.BalanceText "Mai aveţi &#37;d mesaje SMS">
+<!ENTITY SMS.URLDefineNumber "Introduceţi un număr de mobil pentru &#37;s">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Introduceţi un număr de mobil">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "Mai multe informaţii">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Cumpăraţi mai mult">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Faceţi clic aici">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Clic aici pentru a vă activa contul">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Clic aici pentru a cumpăra mesaje SMS">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Înscrieţi-vă acum">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Clic aici pentru a introduce detaliile privind contul">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Faceţi clic aici">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Faceţi clic aici">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

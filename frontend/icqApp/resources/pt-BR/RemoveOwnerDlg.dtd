@@ -1,0 +1,24 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Remover uma conta">
+
+<!ENTITY removeOwnerDlg.basicRemove "Remoção simples:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Remover a conta da lista de contas de registro">
+<!ENTITY removeOwnerDlg.fullRemove "Remoção completa:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Remover qualquer lembrança da conta deste computador.">
+<!ENTITY removeOwnerDlg.passwordLabel "Senha da conta:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Digite a senha da conta">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Cancelar (Alt+C)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "C">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Verificando a senha...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Não foi possível remover a conta">
+<!ENTITY RemoveOwnerDlg.Header	  "Remover">
+<!ENTITY RemoveOwnerDlg.Header_2  "deste computador:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Digitar uma senha">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Senha inválida">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

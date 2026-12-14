@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelMessage.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+
+    <style id="icqOPrefsPanelMessage" tag="icqOPrefsPanelMessage" >
+		<part name="idShowConversationsRadioBox" paddingTop="-4"/>		
+	</style>
+	<style id="indentationSpace" paddingLeft="10" />
+	<style id="indentationRadioButSpace" width="10" />
+	<style id="showConversations" padding="3 0 0 5" />
+	<style id="showConversationsBox" paddingTop="5" />
+	
+	
+	
+	<style id="idAutoAcceptFiles" paddingLeft="2" paddingRight="10" />
+	<style id="saveFilesInHBoxStyle" paddingTop="3" vAlign="center" />
+	<style id="idSaveFilesIn" paddingRight="10" />
+	<style id="idOpenFolder" tag="idOpenFolder" width="150" maxWidth="150" overflow="hidden" crop="right" paddingLeft="5" />
+	<style id="idBrowseForFolder" tag="idBrowseForFolder" padding="0 0 0 15" flex="1" maxWidth="60" crop="right"/>
+
+  <style id="AutAcceptFilesContacts" vAlign="center"/>
+
+  <style id="sPrefLabel-6" marginBottom="33" paddingLeft="3" minWidth="105" maxWidth="179" crop="right"/>
+</library>

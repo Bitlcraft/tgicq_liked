@@ -1,0 +1,12 @@
+﻿<!ENTITY userMiniInfo.text   	"Bonne journée à tous">
+<!ENTITY userMiniInfo.text1   	"Je suis actuellement non...">
+<!ENTITY userMiniInfo.text2   	"Connexion ralentie :">
+<!ENTITY userMiniInfo.text3   	"Dernière connexion :">
+<!ENTITY userMiniInfo.lable  	"A mon propos : ">
+<!ENTITY userMiniInfo.lable1  	"Note sur l'utilisateur : ">
+<!ENTITY userMiniInfo.lable2  	"Courrier électronique introuvable">
+<!ENTITY userMiniInfo.lable3  	"Aucun téléphone ajouté">
+<!ENTITY userMiniInfo.link 		"Afficher le profil complet"> 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

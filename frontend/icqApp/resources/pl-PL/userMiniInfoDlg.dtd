@@ -1,0 +1,12 @@
+﻿<!ENTITY userMiniInfo.text   	"Miłego dnia">
+<!ENTITY userMiniInfo.text1   	"Obecnie nie jestem...">
+<!ENTITY userMiniInfo.text2   	"Brak aktywności:">
+<!ENTITY userMiniInfo.text3   	"Ostatnie logowanie:">
+<!ENTITY userMiniInfo.lable  	"O mnie: ">
+<!ENTITY userMiniInfo.lable1  	"Uwaga o użytkowniku: ">
+<!ENTITY userMiniInfo.lable2  	"Nie znaleziono wiadomości e-mail">
+<!ENTITY userMiniInfo.lable3  	"Nie dodano nr. telefonu">
+<!ENTITY userMiniInfo.link 		"Wyświetl pełny profil"> 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

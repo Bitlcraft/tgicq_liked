@@ -1,0 +1,19 @@
+<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "ICQ upgrade available">
+<!ENTITY UpgradeController.DownloadingUpgrade "Downloading ICQ upgrade...">
+<!ENTITY UpgradeController.UpgradeAvailable "A new version of ICQ is available. Would you like to install it now?">
+<!ENTITY UpgradeController.DownloadStarted "New version of ICQ is being downloaded. Click here to view download progress.">
+<!ENTITY UpgradeController.DownloadFinished "New version of ICQ was downloaded. Click here to close ICQ and install it now.">
+<!ENTITY UpgradeController.DownloadFailed "Downloading the new version of ICQ has failed.">
+<!ENTITY UpgradeController.ClosingICQ "Shutting down ICQ...">
+<!ENTITY UpgradeController.InstallationPrompt "New version of ICQ was downloaded. Would you like to close ICQ and install it now?">
+<!ENTITY UpgradeController.InstallationFailed "Installing the new version of ICQ has failed.">
+
+<!ENTITY UpdateController.MessageTitle "ICQ update">
+<!ENTITY UpdateController.DownloadingFiles "Downloading ICQ updates...">
+<!ENTITY UpdateController.DownloadFinished "ICQ updates downloaded.">
+<!ENTITY UpdateController.DownloadFailed "Failed to download ICQ updates.">
+<!ENTITY UpdateController.VersionUpdated "ICQ is up-to-date.">
+<!ENTITY UpdateController.InstallationPrompt "An update for ICQ was downloaded. Click here to close ICQ and install it now.">
+<!ENTITY UpdateController.ClosingICQ "Shutting down ICQ...">
+

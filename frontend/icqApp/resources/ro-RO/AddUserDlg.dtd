@@ -1,0 +1,33 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Adăugare contact">
+<!ENTITY AddUserDlg.Title "Adaugă &#37;s pe Lista mea de contacte">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Scrie un mesaj către &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Arată şi altora status-ul meu">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "s">
+<!ENTITY addUserDlg.groupLabel "Adaugă la grup:">
+
+<!ENTITY addUserDlg.cancelButton "Revocare">
+<!ENTITY addUserDlg.cancelButton_accessKey "R">
+<!ENTITY addUserDlg.cancelButtonTooltip "Revocare">
+<!ENTITY addUserDlg.addButton "Adaugă">
+<!ENTITY addUserDlg.addButton_accessKey "A">
+<!ENTITY addUserDlg.addButtonTooltip "Adaugă">
+
+<!ENTITY AddUserDlg.CantAddOwner "Nu vă puteţi adăuga pe dumneavoastră înşivă la propria Listă de contacte.">
+<!ENTITY AddUserDlg.FailedAddingUser "Oops, ceva n-a mers cum trebuie. &#37;s nu a fost adăugat la Lista de contacte.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Nu mai puteţi adăuga utilizatori pe Lista dumneavoastră de contacte.">
+<!ENTITY AddUserBaseDlg.GroupError "Oops, ceva n-a mers cum trebuie. &#37;s a fost adăugat la grupul General.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s se află deja în Lista dumneavoastră de contacte">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s a fost adăugat(ă) pe Lista dumneavoastră de contacte.">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

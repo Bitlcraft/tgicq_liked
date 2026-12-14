@@ -1,0 +1,12 @@
+<!ENTITY UserCommLine.tooltip.im "Trimite un mesaj direct">
+<!ENTITY UserCommLine.tooltip.sms "Trimite un mesaj SMS">
+<!ENTITY UserCommLine.tooltip.voice "Lansează un apel de voce">
+<!ENTITY UserCommLine.tooltip.video "Lansează un apel video">
+<!ENTITY UserCommLine.tooltip.phone "Lansează un apel telefonic">
+<!ENTITY UserCommLine.tooltip.filetransfer "Trimite un fişier">
+<!ENTITY UserCommLine.tooltip.moreTools "Mai mult  &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Tastaţi pentru a trimite un mesaj direct">
+<!ENTITY UserCommLine.tooltip.feed "Vizualizaţi noile feed-uri de la acest contact">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "Hoppla. ICQ hat ein Problem!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Klicke hier, um Deine Verbindungseinstellungen zu verfeinern.">
+
+<!ENTITY Error.ErrorGeneric		"Allgemeiner Fehler (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Du kannst keine weiteren Gruppen oder Benutzer zu Deiner Kontaktliste hinzufügen.">
+<!ENTITY Error.0x80040201   "Es tut uns leid, aber Deine Nachricht ist zu lang. Schreib eine kürzere Nachricht.">
+<!ENTITY Error.0x80040202   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040203   "Hoppla, da lief 'was falsch. Versuche es später erneut.">
+<!ENTITY Error.0x80040204   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040205   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040210   "Es tut uns leid. Du hast zu oft versucht, diesen Vorgang auszuführen. Versuch es später erneut.">
+<!ENTITY Error.0x80040211   "Du bist von ICQ getrennt. Deshalb konnten wir Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040213   "Falsches Kennwort oder ICQ-Konto.">
+<!ENTITY Error.0x80040214   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040215   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040218   "Chat freigeben: Der aktuelle Benutzer darf diesen Vorgang nicht ausführen.">
+<!ENTITY Error.0x80040220   "Die Datei, die Du senden möchtest, kann nicht gefunden werden.">
+<!ENTITY Error.0x80040221   "Die Datei konnte nicht gespeichert werden.">
+<!ENTITY Error.0x80040222   "Falsches Kennwort oder ICQ-Konto.">
+<!ENTITY Error.0x80040223   "Die Datei konnte nicht empfangen werden.">
+<!ENTITY Error.0x80040224   "Die Datei, die Du empfangen hast, scheint beschädigt zu sein.">
+<!ENTITY Error.0x80040225   "Es tut uns leid. Du kannst keine Nachrichten senden.">
+<!ENTITY Error.0x80040226   "Es tut uns leid. Der Anruf konnte nicht hergestellt werden.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Hoppla, da lief 'was falsch. Versuch es erneut.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "Der für den Server angegebene Hostname ist ungültig. ">
+<!ENTITY Error.0x80040231   "Verbindung zum Server konnte nicht hergestellt werden.">
+<!ENTITY Error.0x80040232   "Der für den Proxy angegebene Hostname ist ungültig.">
+<!ENTITY Error.0x80040233   "Verbindung zum Proxy konnte nicht hergestellt werden.">
+<!ENTITY Error.0x80040234   "Ungültiger Proxyserver-Benutzername oder ungültiges Kennwort.">
+<!ENTITY Error.0x80040235   "Der für den HTTP-Tunnel angegebene Hostname ist ungültig.">
+<!ENTITY Error.0x80040236   "Verbindung zum HTTP-Tunnel konnte nicht hergestellt werden."> 
+<!ENTITY Error.0x80040237   "Jemand hat sich bei Deinem Konto von einem anderen Computer aus angemeldet.">
+<!ENTITY Error.0x8004023f   "Verbindung zum ICQ-Netz wurde getrennt."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Du kannst Dich nicht anmelden, weil Dein Konto gesperrt wurde.">
+<!ENTITY Error.0x80040241   "Um Dich anzumelden, musst Du die neueste ICQ-Version herunterladen.">
+<!ENTITY Error.0x80040242   "Deine SecureId-Nummer ist ungültig."> 
+<!ENTITY Error.0x80040243   "Es tut uns leid. Wegen Altersbeschränkungen kannst Du Dich nicht anmelden.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "Chat freigeben: Die Sitzung ist voll. Es können keine weiteren Benutzer hinzugefügt werden."> 
+<!ENTITY Error.0x80040254   "Chat freigeben: Der für diese Sitzung angegebene Name war ungültig."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "Chat freigeben: Die angegebene eingeladene Person ist von Dir gesperrt.">
+<!ENTITY Error.0x80040261   "Es tut uns leid... Es scheint, Dein Kontakt hat diese Funktion nicht.">
+<!ENTITY Error.0x80040262   "Dieser Kontakt kann keine Offline-Nachrichten empfangen.">
+<!ENTITY Error.0x80040263   "Es tut uns leid, aber wir können Deine Anfrage wegen der Kinderschutzeinstellungen des Kontakts nicht ausführen.">
+<!ENTITY Error.0x80040267   "Du kannst Spammer nur melden, wenn sie Dir eine Nachricht gesendet haben.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "Der Kontakt hat Deine Einladung abgewiesen.">
+<!ENTITY Error.0x80040271   "Der Kontakt ist abwesend und kann deshalb Deine Einladung nicht annehmen.">
+<!ENTITY Error.0x80040272   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040273   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen.">
+<!ENTITY Error.0x80040274   "Der Kontakt ist beschäftigt und kann deshalb Deine Einladung nicht annehmen.">
+<!ENTITY Error.0x80040278   "Einladung abgebrochen. Bitte lade diesen Kontakt erneut ein.">
+<!ENTITY Error.0x80040279   "Zeitüberschreitung bei Einladung.">
+<!ENTITY Error.0x8004027a   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "Sprach-Chat freigeben: Die Sitzung wurde von ihrem Eigentümer geschlossen.">
+<!ENTITY Error.0x80040281   "Sprach-Chat freigeben: Die Sitzung hat die Zeitgrenze überschritten.">
+<!ENTITY Error.0x80040282   "Sprach-Chat freigeben: Die Sitzung wurde beendet, weil der Server abgeschaltet wurde.">
+<!ENTITY Error.0x80040283   "Sprach-Chat freigeben: Der Teilnehmer wurde von einem anderen Benutzer herausgeworfen.">
+<!ENTITY Error.0x8004028f   "Es tut uns leid, aber wir können Deine Anfrage nicht ausführen. Die Sitzung ist im Aufbaustadium. Versuch es später erneut.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Vergewissere Dich, dass Mikrofon bzw. Kamera ordnungsgemäß installiert sind.">
+<!ENTITY Error.0x80040324   "Das Multimedia-Gerät wird bereits von einer anderen Anwendung benutzt."> 
+<!ENTITY Error.0x80042006   "Es tut uns leid. Wir konnten Deinen Anruf nicht herstellen."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Es tut uns leid. Wir konnten den Kontakt nicht hinzufügen.">
+<!ENTITY Error.0x80040628   "Du kannst Dich nicht selbst zu Deiner Kontaktliste hinzufügen.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Es tut uns leid. Die Pforten der ICQ-Preview-Version sind geschlossen. Du musst eingeladen werden oder Dich anmelden, wenn sie verfügbar ist.">
+<!ENTITY Error.0x80040901   "Der Kontakt ist abwesend und kann deshalb Deine Einladung nicht annehmen.">
+<!ENTITY Error.0x80040902   "Es scheint, dass Deine Internetverbindung getrennt wurde.">
+<!ENTITY Error.0x80040903   "Um diese Funktion benutzen zu können, muss Flash installiert sein. Um Flash jetzt herunterzuladen, &lt;a href=http://www.macromedia.com&gt;hier klicken&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Dieses E-Mail-Adresse wird bereits von einer anderen ICQ-Nummer benutzt.">
+<!ENTITY Error.0x80040941	"Bitte gib eine gültige E-Mail-Adresse ein">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Du kannst nur noch #&#37;s SMS-Nachrichten senden.">
+<!ENTITY Error.0x80040951   "Bitte gib eine gültige Handy-Nummer ein. ">
+<!ENTITY Error.0x80040952   "Es tut uns leid. Du kannst zur Zeit keine SMS-Nachrichten in dieses Land bzw. an diesen Mobilfunkbetreiber senden.">
+<!ENTITY Error.0x80040953   "Es tut uns leid. Du kannst heute keine SMS-Nachrichten mehr senden. Komm morgen wieder.">
+<!ENTITY Error.0x80040954   "Du musst dei Konto aktivieren, um SMS-Nachrichten zu senden.">
+<!ENTITY Error.0x80040955   "Du kannst keine SMS-Nachrichten mehr senden.">
+<!ENTITY Error.0x80040956   "Du musst Dich bei dem Service anmelden, um SMS-Nachrichten zu senden.">
+<!ENTITY Error.0x80040957   "Du musst Dein Konto aktivieren, um SMS-Nachrichten zu senden.">
+<!ENTITY Error.0x80040958   "Dein Konto ist zur Zeit gesperrt.">
+<!ENTITY Error.0x80040959   "Du kannst heute keine SMS-Nachrichten mehr senden.">
+<!ENTITY Error.0x80040960   "Du musst Dein Konto aktivieren, um SMS-Nachrichten zu senden.">
+<!ENTITY Error.0x80040961   "Du kannst heute keine SMS-Nachrichten mehr senden.">
+<!ENTITY Error.0x80040962   "Du musst eine Handynummer eingeben, um SMS-Nachrichten zu senden.">
+<!ENTITY Error.0x00040951   "Keine SMS-Nachrichten übrig. HK$0,8 wurden berechnet.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Das Xtra konnte nicht geladen werden.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

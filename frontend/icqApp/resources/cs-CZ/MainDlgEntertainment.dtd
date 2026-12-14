@@ -1,0 +1,13 @@
+﻿<!-- ***** en-US\Entertainment.dtd ***** -->
+
+
+<!-- Entertainment box -->
+<!ENTITY Entertainment.banner "Inzerce">
+	
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgEntertainment.dtd">
+%englishFallbackDTD;

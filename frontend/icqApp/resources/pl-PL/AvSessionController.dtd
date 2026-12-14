@@ -1,0 +1,48 @@
+
+<!ENTITY AvSessionController.VoiceCall "Połączenie głosowe">
+<!ENTITY AvSessionController.VideoCall "Połączenie video">
+<!ENTITY AvSessionController.PhoneCall "Połączenie telefoniczne">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "Masz już połączenie głosowe z &#37;s. Czy chcesz nawiązać nowe połączenie głosowe?">
+<!ENTITY AvSessionController.EndCallWarning "Masz już połączenie głosowe z &#37;s. Czy chcesz zakończyć to połączenie?">
+<!ENTITY AvSessionController.FatalError "Nie udało się nawiązanie połączenia głosowego. Spróbować ponownie?">
+
+<!ENTITY AvSessionController.CallInitiated "Dzwonię do &#37;s...">
+<!ENTITY AvSessionController.CallReceived "Dzwoni &#37;s...">
+<!ENTITY AvSessionController.CallWaiting "Połączenie oczekujące od &#37;s...">
+<!ENTITY AvSessionController.CallConnecting "Łączenie z &#37;s...">
+<!ENTITY AvSessionController.CallConnected "Rozmawiasz z użytkownikiem &#37;s">
+<!ENTITY AvSessionController.CallDisconnected "Połączenie z &#37;s zakończone &#37;s">
+<!ENTITY AvSessionController.CallRejected "Użytkownik &#37;s odrzucił połączenie">
+<!ENTITY AvSessionController.CallDeclined "Odrzuciłeś/-aś połączenie od użytkownika &#37;s">
+<!ENTITY AvSessionController.CallCanceled "Anulowałeś/-aś połączenie z użytkownikiem &#37;s">
+<!ENTITY AvSessionController.CallTimeout "Użytkownik &#37;s nie odebrał Twojego połączenia">
+<!ENTITY AvSessionController.CallBusy "Użytkownik &#37;s jest zajęty i nie może odebrać">
+<!ENTITY AvSessionController.CallMissed "Nie odebrałeś/-aś połączenia od użytkownika &#37;s">
+<!ENTITY AvSessionController.CallFailed "Połączenie z użytkownikiem &#37;s nie powiodło się">
+
+<!ENTITY AvSessionController.Call "Oddzwoń">
+<!ENTITY AvSessionController.Retry "Wybierz ponownie">
+<!ENTITY AvSessionController.Accept "Odbierz">
+<!ENTITY AvSessionController.Reject "Odrzuć">
+<!ENTITY AvSessionController.Switch "Przełącz">
+<!ENTITY AvSessionController.Cancel "Anuluj">
+<!ENTITY AvSessionController.Hangup "Zakończ">
+
+<!ENTITY AvSessionController.Call_AccelKey "A">
+<!ENTITY AvSessionController.Accept_AccelKey "Z">
+<!ENTITY AvSessionController.Reject_AccelKey "u">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "k">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + C">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + A">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + R">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + H">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s / &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Podaj numer, z którym chcesz się połączyć">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

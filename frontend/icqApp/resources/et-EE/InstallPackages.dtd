@@ -1,0 +1,53 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "SISENE">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ paketi installimine">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Mida te soovite installida koos &#37;s-i paketiga?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Tee &#37;s minu vaikeotsinguks">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Tee &#37;s minu vaikekoduleheküljeks">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Installi &#37;s-i tööriistariba">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Uue versiooni allalaadimine">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Kas olete kindel, et soovite katkestada uue versiooni allalaadimise?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Käimas">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s-i pakett on juba installitud. Kas soovite installida uuesti?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ töötab hetkel &#37;s-i paketi abil. Kui te valite jätkamise variandi, siis ICQ desinstallib &#37;s-i. Kas soovite jätkata? ">
+<!ENTITY InstallPackage.DownloadingUpdates	"Värskenduste allalaadimine...">
+<!ENTITY InstallPackage.DownloadToolBar		"Tööriistariba allalaadimine...">
+<!ENTITY InstallPackage.Completed			"Installimine lõpuni viidud">
+<!ENTITY InstallPackage.RestartNeededMessage "Muutuste rakendamiseks tuleb ICQ taaskäivitada. Kas soovite ICQ taaskäivitada praegu? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Paketiinstalleerija avastas vea. Operatsioon tühistatakse.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Eemalda pakett">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Kas olete kindel, et soovite &#37;s-i paketi eemaldada?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Eemalda">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Taasta">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Selle tegevusega eemaldatakse pakett">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Pakett eemaldatakse, kui ICQ taaskäivitub">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Käivita uuesti">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Kas olete kindel, et soovite ICQ taaskäivitada praegu? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"See pakett sisaldab ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Olemasolevad lisandprogrammid">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Kõik teie poolt tehtud muudatused rakendatakse peale ICQ taaskäivitamist.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Kest">
+<!ENTITY PackageDescription.Sound		"Heli">
+<!ENTITY PackageDescription.Language	"Keel">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Emotikonid">
+<!ENTITY PackageDescription.Tzers		"Tzers">
+<!ENTITY PackageDescription.Dictionary	"Sõnaraamat">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

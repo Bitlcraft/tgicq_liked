@@ -1,0 +1,58 @@
+﻿<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Helista (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "g">
+<!ENTITY AvSessionPanel.Redial_tooltip "Vali uuesti (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Pane kõne ootele (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Võta kõne ootelt ära (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Katkesta (Alt+K)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "K">
+<!ENTITY AvSessionPanel.Accept_tooltip "Vasta kõnele  (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Keeldu kõnele vastamast (Alt+G)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Lülita ümber kõne oote peale (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Loobu kõnest (Alt+G)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Summuta mikrofon (Alt+U)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "u">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Summuta kõlarid (Alt+K) ">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "k">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Võta mikrofonisummutus maha (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Võta kõlaritesummutus maha (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Reguleeri helitugevust(Alt+H)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "h">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Videokaamera ei ole ühendatud või ei funktsioneeri korralikult">
+
+<!ENTITY AvSessionPanel.Record "Salvesta">
+<!ENTITY AvSessionPanel.MuteMic "Summuta">
+<!ENTITY AvSessionPanel.MuteSpeaker "Summuta">
+
+<!ENTITY AvSessionPanel.CallInitiated "Kutsub...">
+<!ENTITY AvSessionPanel.CallReceived "Sissetulev kõne">
+<!ENTITY AvSessionPanel.CallWaiting "Kõne ootel">
+<!ENTITY AvSessionPanel.CallConnecting "Ühendan...">
+<!ENTITY AvSessionPanel.CallRejected "Kõne katkestatud">
+<!ENTITY AvSessionPanel.CallCanceled "Kõne tühistatud">
+<!ENTITY AvSessionPanel.CallTimeout "Vastamata kõne ">
+<!ENTITY AvSessionPanel.CallBusy "Kasutaja on kinni">
+<!ENTITY AvSessionPanel.CallMissed "Vastamata kõne">
+<!ENTITY AvSessionPanel.CallFailed "Kõne ebaõnnestus">
+<!ENTITY AvSessionPanel.CallConnected "Ühendatud">
+<!ENTITY AvSessionPanel.CallDisconnected "Kõne lõpetatud">
+<!ENTITY AvSessionPanel.CallPaused "Kõne ootel">
+
+<!ENTITY AvSessionPanel.CallDuration "Räägin: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s on olnud ootel pikka aega. Kas soovite kõne lõpetada?">
+<!ENTITY AvSessionPanel.VideoDevices "Vali kaamera">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Vaata profiili">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "V">
+<!ENTITY AvSessionPartyMenu.Mute "Summuta">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "m">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Hõive raam">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Video seaded">
+<!ENTITY AvSessionPartyMenu.FullScreen "Täisekraan">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

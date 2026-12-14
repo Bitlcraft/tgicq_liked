@@ -1,0 +1,77 @@
+﻿<!ENTITY  0 " Brak odpowiedzi">	
+<!ENTITY  1 "arabski">
+<!ENTITY  2 "bhojpuri">
+<!ENTITY  3 "bułgarski">
+<!ENTITY  4 "birmański">
+<!ENTITY  5 "kantoński">
+<!ENTITY  6 "kataloński">
+<!ENTITY  7 "chiński">
+<!ENTITY  8 "chorwacki">
+<!ENTITY  9 "czeski">
+<!ENTITY  10 "duński">
+<!ENTITY  11 "niderlandzki">
+<!ENTITY  12 "angielski">
+<!ENTITY  13 "Esperanto">
+<!ENTITY  14 "estoński">
+<!ENTITY  15 "farsi">
+<!ENTITY  16 "fiński">
+<!ENTITY  17 "francuski">
+<!ENTITY  18 "gaelicki">
+<!ENTITY  19 "niemiecki">
+<!ENTITY  20 "grecki">
+<!ENTITY  21 "hebrajski">
+<!ENTITY  22 "hindi">
+<!ENTITY  23 "węgierski">
+<!ENTITY  24 "islandzki">
+<!ENTITY  25 "indonezyjski">
+<!ENTITY  26 "włoski">
+<!ENTITY  27 "japoński">
+<!ENTITY  28 "khmerski">
+<!ENTITY  29 "koreański">
+<!ENTITY  30 "laotański">
+<!ENTITY  31 "łotewski">
+<!ENTITY  32 "litewski">
+<!ENTITY  33 "malajski">
+<!ENTITY  34 "norweski">
+<!ENTITY  35 "polski">
+<!ENTITY  36 "portugalski">
+<!ENTITY  37 "rumuński">
+<!ENTITY  38 "rosyjski">
+<!ENTITY  39 "serbski">
+<!ENTITY  40 "słowacki">
+<!ENTITY  41 "słoweński">
+<!ENTITY  42 "somalijski">
+<!ENTITY  43 "hiszpański">
+<!ENTITY  44 "suahili">
+<!ENTITY  45 "szwedzki">
+<!ENTITY  46 "tagalski">
+<!ENTITY  47 "tatarski">
+<!ENTITY  48 "tajski">
+<!ENTITY  49 "turecki">
+<!ENTITY  50 "ukraiński">
+<!ENTITY  51 "urdu">
+<!ENTITY  52 "wietnamski">
+<!ENTITY  53 "jidysz">
+<!ENTITY  54 "joruba">
+<!ENTITY  55 "afrykanerski">
+<!ENTITY  56 "bośniacki">
+<!ENTITY  57 "perski">
+<!ENTITY  58 "albański">
+<!ENTITY  59 "ormiański">
+<!ENTITY  60 "pendżabski">
+<!ENTITY  61 "chamorro">
+<!ENTITY  62 "mongolski">
+<!ENTITY  63 "mandaryński (chiński)">
+<!ENTITY  64 "tajwański">
+<!ENTITY  65 "macedoński">
+<!ENTITY  66 "sindhi">
+<!ENTITY  67 "walijski">
+<!ENTITY  68 "azerski">
+<!ENTITY  69 "kurdyjski">
+<!ENTITY  70 "gudżarati">
+<!ENTITY  71 "tamilski">
+<!ENTITY  72 "białoruski">
+ 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Configlanguages.dtd">
+%englishFallbackDTD;

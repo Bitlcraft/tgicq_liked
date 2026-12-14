@@ -1,0 +1,14 @@
+<r>
+	<fs>
+		<f name="CountryId" type="int" alias="ID" index="true" />
+		<f name="AllowIcq" type="int" alias="icq" default="1"/>
+		<f name="IsImportAllowed" type="int" alias="import" default="1"/>
+	</fs>
+	
+	<is>
+		<i ID="0" />	
+		<i ID="972" icq="0" import="0"/>
+		<i ID="973" icq="0" import="0"/>
+		<i ID="999" icq="1" />
+	</is>
+</r>

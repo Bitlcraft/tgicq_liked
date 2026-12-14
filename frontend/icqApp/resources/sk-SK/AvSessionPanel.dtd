@@ -1,0 +1,58 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Uskutočniť volanie (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "G">
+<!ENTITY AvSessionPanel.Redial_tooltip "Opakovať volanie (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Podržať hovor (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Zrušiť podržanie hovoru (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Zavesiť (Alt+R)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "R">
+<!ENTITY AvSessionPanel.Accept_tooltip "Prijať hovor (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Odmietnuť hovor (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Prepnúť na čakajúci hovor (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Zrušiť hovor (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Vypnúť mikrofón (Alt+V)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "v">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Vypnúť reproduktory (Alt+K)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "k">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Zrušiť vypnutie mikrofónu (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Zrušiť vypnutie reproduktorov (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Upraviť hlasitosť (Alt+H)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "h">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Videokamera nie je pripojená alebo nefunguje správne">
+
+<!ENTITY AvSessionPanel.Record "Zaznamenať">
+<!ENTITY AvSessionPanel.MuteMic "Stlmiť">
+<!ENTITY AvSessionPanel.MuteSpeaker "Stlmiť">
+
+<!ENTITY AvSessionPanel.CallInitiated "Volanie...">
+<!ENTITY AvSessionPanel.CallReceived "Prichádzajúce volanie">
+<!ENTITY AvSessionPanel.CallWaiting "Čakajúce volanie">
+<!ENTITY AvSessionPanel.CallConnecting "Pripájanie...">
+<!ENTITY AvSessionPanel.CallRejected "Volanie bolo odmietnuté">
+<!ENTITY AvSessionPanel.CallCanceled "Volanie bolo zrušené">
+<!ENTITY AvSessionPanel.CallTimeout "Volanie nebolo prijaté">
+<!ENTITY AvSessionPanel.CallBusy "Používateľ je zaneprázdnený">
+<!ENTITY AvSessionPanel.CallMissed "Volanie bolo zmeškané">
+<!ENTITY AvSessionPanel.CallFailed "Volanie sa nepodarilo">
+<!ENTITY AvSessionPanel.CallConnected "Pripojené">
+<!ENTITY AvSessionPanel.CallDisconnected "Volanie bolo ukončené">
+<!ENTITY AvSessionPanel.CallPaused "Volanie bolo pozdržané">
+
+<!ENTITY AvSessionPanel.CallDuration "Hovorí: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "Volanie používateľa &#37;s je podržané veľmi dlhú dobu. Chcete toto volanie ukončiť?">
+<!ENTITY AvSessionPanel.VideoDevices "Vybrať kameru">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Zobraziť profil">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "Z">
+<!ENTITY AvSessionPartyMenu.Mute "Stlmiť">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "m">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Zachytiť snímku">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Nastavenie videa">
+<!ENTITY AvSessionPartyMenu.FullScreen "Celá obrazovka">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

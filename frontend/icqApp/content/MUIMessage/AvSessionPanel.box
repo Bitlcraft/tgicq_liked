@@ -1,0 +1,224 @@
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/AvSessionPanel.dtd">
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+<?import href="box://icqApp/content/MUICoreLib/AvServiceAccountBar.box"?>
+<?import href="box://icqApp/content/MUIMessage/MsgUserPopupMenu.box"?>
+<?import href="box://icqApp/theme/MUIMessage/AvSessionPanel.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	persists="true">
+	
+	<!-- ****************************************************************************
+		Video window gadget
+	****************************************************************************  -->
+	<gadget id="icqVideoWindow" type="object">
+		<attributes clsid="{EF9FE441-B8A8-4c87-A696-42631CD69977}" />
+	</gadget>
+	
+	
+	<!-- ****************************************************************************
+		Participant window gadget for A/V session
+	****************************************************************************  -->
+	<gadget id="icqAvSessionParty" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" customContent="false" fullScreen="false"/>
+		<parts>
+			<box:vbox id="idContainer" inherits="customContent">
+				<box:hbox id="idContent" inherits="customContent">
+					<box:vbox id="idCenter" inherits="customContent,fullScreen">						
+						<box:icqDevil id="idDevil" tooltip="&AvSessionPartyMenu.UserDetails;" on:click="gadget:OnShowUserDetails();" accessKey="&AvSessionPartyMenu.UserDetails_accessKey;">
+							<box:binding elementSource="_gadget" targetProperty="disabled" path="callConnected" sourceTransformer="toolkit:not" method="oneWay" />
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="customContent" method="oneWay" />
+						</box:icqDevil>
+						
+						<!-- video window is dynamically inserted here -->
+						<box:icqContentAnchor id="idContentAnchor" on:contextMenu="gadget:OnMenuButtonClicked();"/>
+						
+						<box:spacer style="AvSessionParty.VerticalSpacer"/>
+
+						<box:hbox id="idDropButtonBox" inherits="customContent">
+							<box:icqImageButton id="idMenuButton" inherits="customContent" on:command="gadget:OnMenuButtonClicked();" />
+							<box:icqMsgUserPopupMenu id="idMsgUserPopup">
+								<box:aolMenuSeparator>
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="videoCall" sourceTransformer="toolkit:not" method="oneWay" />
+								</box:aolMenuSeparator>
+									
+								<box:aolMenu icon="#image.AvSessionPanel.video" topLevelMenu="false" label="&AvSessionPanel.VideoDevices;">
+									<box:binding elementSource="_gadget" targetProperty="collapsed" path="videoCall" sourceTransformer="toolkit:not" method="oneWay" />
+									<box:binding elementSource="_gadget" targetProperty="disabled" path="callConnected" sourceTransformer="toolkit:not" method="oneWay" />
+									<box:menuPopup id="idVideoDeviceMenu" />
+								</box:aolMenu>
+							</box:icqMsgUserPopupMenu>
+						</box:hbox>						
+						
+						<box:hbox id="idDetails" inherits="customContent">
+							<box:hbox style="sIdStatusContainer">
+								<box:icqUserStatus id="idStatus" hideName="true"/>
+							</box:hbox>
+							<box:aolLabel id="idNicknameVoice" inherits="value=nickname,collapsed=customContent"/>
+
+							<box:hbox id="idDetailsCustomContent" multiline="true" wordwrap="true">
+								<box:aolLabel id="idNicknameCustomContent" inherits="value=nickname">
+								<box:binding elementSource="_gadget" targetProperty="collapsed" path="customContent" sourceTransformer="toolkit:not" method="oneWay" />
+								</box:aolLabel>
+							</box:hbox>
+
+							<box:aolLabel id="idStateText" inherits="value=stateText">
+								<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" sourceTransformer="toolkit:not" method="oneWay" />
+							</box:aolLabel>
+						</box:hbox>
+					</box:vbox>
+				</box:hbox>
+			</box:vbox>
+		</parts>
+	</gadget>
+	
+	
+	<!-- ****************************************************************************
+		Equalizer gadget (indicates microphone audio level)
+	****************************************************************************  -->
+	<gadget id="icqAvEqualizer" type="box">
+		<attributes level="0" numBars="5" />
+		<parts>
+			<box:image id="ideqz1" src="#image.AvSessionParty.Equalizer.One" inherits="level" />
+			<box:image id="ideqz2" src="#image.AvSessionParty.Equalizer.Two" inherits="level" />
+			<box:image id="ideqz3" src="#image.AvSessionParty.Equalizer.Three" inherits="level" />
+			<box:image id="ideqz4" src="#image.AvSessionParty.Equalizer.Four" inherits="level" />
+			<box:image id="ideqz5" src="#image.AvSessionParty.Equalizer.Five" inherits="level" />
+		</parts>
+	</gadget>
+		
+	
+	<!-- ****************************************************************************
+		A/V session panel gadget
+	****************************************************************************  -->
+	<gadget id="icqAvSessionPanel" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes 
+			blockEvents="false" 
+			enableBanner="false"
+			callActive="false"
+			callConnected="false" 
+			micMuted="false"
+			speakerVolume="-1" 
+			speakerMuted="false" 
+			hideContent="false"
+			hideParties="false"
+			hideControl="false"
+			hideStatus="false"
+			hideVolume="false"
+			hideOwner="false"
+			phoneCall="false"
+			videoCall="false"
+			videoError="false"
+			fullScreen="false"
+			hideActivity="true"
+			animateCall="false"
+		/>
+		<!--
+        <commandGroup>
+            <command id="cmdVideoDeviceSelected" action="gadget:OnVideoDeviceSelected();"/>
+        </commandGroup>
+        -->
+            
+		<parts>
+			<box:binding elementSource="_self" targetProperty="hideOwner" path="fullScreen" method="oneWay" />
+			<box:binding elementSource="_self" targetProperty="hideVolume" path="fullScreen" method="oneWay" />
+			<box:binding elementSource="_self" targetProperty="hideControl" path="fullScreen" method="oneWay" />
+			<box:binding elementSource="gadget:idHangup" targetProperty="callActive" path="disabled" sourceTransformer="toolkit:not" method="oneWay" />
+			
+			<box:vbox id="idMainContainer">		
+				<box:vbox id="idContentArea" inherits="fullScreen,collapsed=hideContent">
+				
+					<box:vbox id="idPartiesSep">
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="fullScreen" method="oneWay" />
+					</box:vbox>
+					
+					<box:vbox id="idParties" inherits="fullScreen,collapsed=hideParties">
+						<box:icqAvSessionParty id="idUser" inherits="stateText,fullScreen,callConnected,videoCall"/>
+					</box:vbox>
+					
+					<box:vbox id="idControlArea" inherits="collapsed=hideControl"> 
+																						
+						<box:vbox s:vAlign="end">
+							<box:hbox s:hAlign="center">
+								<box:icqImageButton id="idCall" inherits="animateCall,toggled=callConnected,disabled=callConnected" defaultButton="true" tooltip="&AvSessionPanel.Call_tooltip;" toggleMode="two" accessKey="&AvSessionPanel.Call_tooltip_accessKey;" on:command="gadget:OnCall();"/>
+								<box:icqImageButton id="idHangup" tooltip="&AvSessionPanel.Hangup_tooltip;" toggleMode="two" on:command="gadget:OnHangup();" accessKey="&AvSessionPanel.Hangup_tooltip_accessKey;">
+									<box:binding elementSource="_gadget" targetProperty="disabled" path="callConnected" sourceTransformer="toolkit:not" method="oneWay" />
+								</box:icqImageButton>
+							</box:hbox>
+							
+							<box:spacer style="AvSessionPanel.VerticalSpacer" />							
+							
+							<box:hbox id="idStatusContainer" inherits="collapsed=hideStatus">
+								<box:hbox>
+									<box:image src="#image.AvSessionPanel.connecting" inherits="collapsed=hideActivity"/>									
+									<box:aolLabel s:vAlign="center" s:hAlign="center" id="idStateText" inherits="value=stateText"/>
+								</box:hbox>
+							</box:hbox>
+														
+							<box:spacer style="AvSessionPanel.VerticalSpacer" inherits="collapsed=hideVolume"/>
+							
+							<box:hbox id="idVolumeControl">
+								<box:binding elementSource="_gadget" targetProperty="disabled" path="callConnected" sourceTransformer="toolkit:not" method="oneWay" />
+									
+								<box:image id="idMinVolume" src="#image.AvSession.MinVolume" />
+								<box:aolSlider id="idSpeakerVolume" tooltip="&AvSessionPanel.SpeakerVolume_tooltip;" max="100" min="0" scale="5" accessKey="&AvSessionPanel.SpeakerVolume_tooltip_accessKey;">
+									<box:binding elementSource="_gadget" targetProperty="value" path="speakerVolume" method="twoWay" />
+								</box:aolSlider>
+								<box:image id="idMaxVolume" src="#image.AvSession.MaxVolume" />
+							</box:hbox>
+						</box:vbox>
+					</box:vbox>					
+				</box:vbox>
+				
+				<box:spacer style="AvSessionPanel.VerticalSpacer" inherits="collapsed=hideOwner"/>
+				
+				<box:vbox id="idOwnerArea" inherits="collapsed=hideOwner">					
+					<box:hbox id="idOwnerBox">
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="callConnected" sourceTransformer="toolkit:not" method="oneWay" />
+						
+						<box:icqDevil id="idOwnerDevil" />
+						<box:vbox>
+							<box:image id="idVideoIndicator" inherits="tooltip=videoDevice">
+								<box:binding elementSource="_gadget" targetProperty="hidden" path="videoCall" sourceTransformer="toolkit:not" method="oneWay" />
+								
+								<box:image id="idVideoErrorIndicator" tooltip="&AvSessionPanel.VideoError_tooltip;">
+									<box:binding elementSource="_gadget" targetProperty="hidden" path="videoError" sourceTransformer="toolkit:not" method="oneWay" />
+								</box:image>
+							</box:image>
+							<box:icqAvEqualizer id="idEqualizer"/>
+						</box:vbox>
+					</box:hbox> 
+					
+					<box:hbox s:flex="1">
+						<box:binding elementSource="_gadget" targetProperty="disabled" path="callConnected" sourceTransformer="toolkit:not" method="oneWay" />
+						
+						<box:icqImageCheckButton id="idToggleMuteMic" tooltip="&AvSessionPanel.MuteMic_tooltip;" accessKey="&AvSessionPanel.MuteMic_tooltip_accessKey;">
+							<box:binding elementSource="_gadget" targetProperty="toggled" path="micMuted" method="twoWay" />
+						</box:icqImageCheckButton>
+						
+						<box:spacer style="AvSessionPanel.HorizontalSpacer" />
+						
+						<box:icqImageCheckButton id="idToggleMuteSpeaker" tooltip="&AvSessionPanel.MuteSpeaker_tooltip;" accessKey="&AvSessionPanel.MuteSpeaker_tooltip_accessKey;">
+							<box:binding elementSource="_gadget" targetProperty="toggled" path="speakerMuted" method="twoWay" />
+						</box:icqImageCheckButton>						
+					</box:hbox>
+				</box:vbox>				
+				
+				<box:icqAvServiceAccountBar id="idAccountBar">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="phoneCall" sourceTransformer="toolkit:not" method="oneWay" />
+				</box:icqAvServiceAccountBar>
+			</box:vbox>
+		</parts>
+		
+		<behavior>
+			<reaction event="attributeSet" attributeName="micMuted" action="gadget:OnSetMicMuted();" />
+			<reaction event="attributeSet" attributeName="speakerMuted" action="gadget:OnSetSpeakerMuted();" />
+			<reaction event="attributeSet" attributeName="speakerVolume" action="gadget:OnSetSpeakerVolume();" />
+			<reaction event="attributeSet" attributeName="enableBanner" action="gadget:OnSetEnableBanner();" />
+			<reaction event="command" action="gadget:OnCommand();" />
+		</behavior>
+	</gadget>
+</library>

@@ -1,0 +1,7 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Your ICQ Message History">
+<!ENTITY HistoryMigration.MessageBody					"Click here, to view your old messages history in your new ICQ version.">
+<!ENTITY HistoryMigration.FinishPrompt					"History migration completed. Would you like to delete your old history files?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"History migration completed, but some of your files could not be migrated. Would you like to delete your old history files?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Sorry, we couldn't delete your old history files.">

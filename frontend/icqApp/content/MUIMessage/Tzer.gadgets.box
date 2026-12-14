@@ -1,0 +1,50 @@
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIMessage/Tzer.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/Tzer.dtd">
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+
+<gadget id="icqTzerBtn" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+	<attributes accRole="pushButton" blockEvents="false" focusMode="ignore" s:width="66" s:height="61" iconWidth="60" iconHeight="44" />
+	<parts>
+		<box:vbox id="tzerBtn" style="tzer.btn">
+			<box:tzerImageButton inherits="icon,$width=iconWidth,$height=iconHeight,$maxWidth=iconWidth,$maxHeight=iconHeight" id="tzerBtn" on:command="gadget:OnTzerClicked();" focusMode="ignore" >
+				<box:binding elementSource="_gadget" targetProperty="tooltip" path="name" method="oneway" />
+			</box:tzerImageButton>
+			<box:hbox inherits="$width=iconWidth,$maxWidth=iconWidth" s:hAlign="center" s:padding="0" s:margin="0" >
+				<box:text id="tzerName" inherits="value=name" style="tzer.nameLabel">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="hovered" method="oneWay"/>
+				</box:text>
+				<box:aolTextButton id="previewBtn" label="Preview" style="tzer.previewBtn" on:command="gadget:OnPreviewClicked();" focusMode="ignore" >
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="hovered" method="oneWay"
+							sourceTransformer="toolkit:not" />
+					<box:binding elementSource="_gadget" targetProperty="tooltip" path="name" method="oneway" />							
+				</box:aolTextButton>
+			</box:hbox>
+		</box:vbox>
+	</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable" />
+</gadget>
+
+<gadget id="tzerImageButton" type="control">
+	<attributes accRole="pushButton" />
+	<parts>
+		<box:box id="iconbox">
+			<box:image id="icon" inherits="src=icon"/>
+		</box:box>
+	</parts>
+	<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+		<reaction event="keyPress" ctrl="false" shift="false" keyCode="RETURN" action="toolkit:Command" />
+	</behavior>
+</gadget>
+
+</library>

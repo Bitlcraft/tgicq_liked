@@ -1,0 +1,17 @@
+﻿<!ENTITY SpellCheckerLang.EnglishUS		"Englanti (Yhdysvallat)">
+<!ENTITY SpellCheckerLang.EnglishUK		"Englanti (Britannia)">
+<!ENTITY SpellCheckerLang.French		"Ranska">
+<!ENTITY SpellCheckerLang.German		"Saksa">
+<!ENTITY SpellCheckerLang.Spanish		"Espanja">
+<!ENTITY SpellCheckerLang.Italian		"Italia">
+<!ENTITY SpellCheckerLang.Danish		"Tanska">
+<!ENTITY SpellCheckerLang.Dutch			"Hollanti">
+<!ENTITY SpellCheckerLang.Finnish		"Suomi">
+<!ENTITY SpellCheckerLang.Norwegian		"Norja">
+<!ENTITY SpellCheckerLang.Portuguese	"Portugali">
+<!ENTITY SpellCheckerLang.PortugueseBr	"Portugali (Brasilia)">
+<!ENTITY SpellCheckerLang.Swedish		"Ruotsi">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellChecker.dtd">
+%englishFallbackDTD;

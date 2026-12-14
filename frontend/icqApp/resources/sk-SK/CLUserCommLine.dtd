@@ -1,0 +1,13 @@
+<!ENTITY UserCommLine.tooltip.im "Odoslať rýchlu správu">
+<!ENTITY UserCommLine.tooltip.sms "Poslať SMS správu">
+<!ENTITY UserCommLine.tooltip.voice "Začať hlasové volanie">
+<!ENTITY UserCommLine.tooltip.video "Začať audiovizuálne volanie">
+<!ENTITY UserCommLine.tooltip.phone "Začať telefonický hovor">
+<!ENTITY UserCommLine.tooltip.filetransfer "Odoslať súbor">
+<!ENTITY UserCommLine.tooltip.moreTools "Viac &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Začať písať správu QuickIM">
+<!ENTITY UserCommLine.tooltip.feed "Zobraziť nové kanály tohto kontaktu">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

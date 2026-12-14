@@ -1,0 +1,9 @@
+﻿<!-- ***** en-US\Entertainment.dtd ***** -->
+
+
+<!-- Entertainment box -->
+<!ENTITY Entertainment.banner "Reklám">
+	
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgEntertainment.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,58 @@
+﻿<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "בצע שיחה (ק+Alt)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "ש">
+<!ENTITY AvSessionPanel.Redial_tooltip "חייג שנית (ק+Alt)">
+<!ENTITY AvSessionPanel.Hold_tooltip "העבר את השיחה להמתנה (ק+Alt)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "הסר שיחה מהמתנה (ק+Alt)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "סיים שיחה (ס+Alt)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "ח">
+<!ENTITY AvSessionPanel.Accept_tooltip "ענה לשיחה (ק+Alt)">
+<!ENTITY AvSessionPanel.Reject_tooltip "דחה שיחה (ד+Alt)">
+<!ENTITY AvSessionPanel.Switch_tooltip "עבור אל שיחה ממתינה (ק+Alt)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "בטל שיחה (ב+Alt)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "השתק מיקרופון (מ+Alt)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "ת">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "השתק רמקולים (ר+Alt)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "ר">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "הסר השתקת מיקרופון (מ+Alt)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "הסר השתקת רמקולים  (ר+Alt)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "התאם עוצמת קול (ע+Alt)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "ע">
+<!ENTITY AvSessionPanel.VideoError_tooltip "מצלמת הווידאו אינה מחוברת או שאינה תקינה">
+
+<!ENTITY AvSessionPanel.Record "הקלט">
+<!ENTITY AvSessionPanel.MuteMic "השתק">
+<!ENTITY AvSessionPanel.MuteSpeaker "השתק">
+
+<!ENTITY AvSessionPanel.CallInitiated "מתקשר...">
+<!ENTITY AvSessionPanel.CallReceived "שיחה נכנסת">
+<!ENTITY AvSessionPanel.CallWaiting "שיחה ממתינה">
+<!ENTITY AvSessionPanel.CallConnecting "מתחבר...">
+<!ENTITY AvSessionPanel.CallRejected "השיחה נדחתה">
+<!ENTITY AvSessionPanel.CallCanceled "השיחה בוטלה">
+<!ENTITY AvSessionPanel.CallTimeout "השיחה לא נענתה">
+<!ENTITY AvSessionPanel.CallBusy "המשתמש לא פנוי">
+
+<!ENTITY AvSessionPanel.CallMissed "שיחה שלא נענתה">
+<!ENTITY AvSessionPanel.CallFailed "השיחה נכשלה">
+<!ENTITY AvSessionPanel.CallConnected "מקושר">
+<!ENTITY AvSessionPanel.CallDisconnected "השיחה הסתיימה">
+<!ENTITY AvSessionPanel.CallPaused "השיחה בהמתנה">
+
+<!ENTITY AvSessionPanel.CallDuration "מדבר: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "השיחה עם &#37;s נמצאת בהמתנה זמן רב. האם ברצונך לסיים שיחה זו?">
+<!ENTITY AvSessionPanel.VideoDevices "ללא וידאו">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "הצג פרופיל">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "פ">
+<!ENTITY AvSessionPartyMenu.Mute "השתק">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "ש">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "צלם מסגרת">
+<!ENTITY AvSessionPartyMenu.VideoSettings "הגדרות וידאו">
+<!ENTITY AvSessionPartyMenu.FullScreen "מסך מלא">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

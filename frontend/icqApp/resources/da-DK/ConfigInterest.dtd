@@ -1,0 +1,54 @@
+﻿<!ENTITY   137  "50'erne" >
+<!ENTITY   134  "60'erne" >
+<!ENTITY   135  "70'erne" >
+<!ENTITY   136  "80'erne" >
+<!ENTITY   100  "Kunst" >
+<!ENTITY   128  "Astronomi" >
+<!ENTITY   147  "Lyd og billede" >
+<!ENTITY   125  "Virksomhed" >
+<!ENTITY   146  "Virksomhedsydelser" >
+<!ENTITY   101  "Biler" >
+<!ENTITY   102  "Fan af" >
+<!ENTITY   130  "Beklædning" >
+<!ENTITY   103  "Samlinger" >
+<!ENTITY   104  "Computere" >
+<!ENTITY   105  "Kultur" >
+<!ENTITY   122  "Økologi" >
+<!ENTITY   139  "Underholdning" >
+<!ENTITY   138  "Finans og erhverv" >
+<!ENTITY   106  "Fitness" >
+<!ENTITY   142  "Sundhed og skønhed" >
+<!ENTITY   108  "Hobbies" >
+<!ENTITY   150  "Hjemmeautomation" >
+<!ENTITY   144  "Husholdningsprodukter" >
+<!ENTITY   107  "Spil" >
+<!ENTITY   124  "Statslig" >
+<!ENTITY   109  "ICQ-hjælp" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Livsstil" >
+<!ENTITY   145  "Mail-bestillings-katalog" >
+<!ENTITY   143  "Medier" >
+<!ENTITY   112  "Film og tv" >
+<!ENTITY   113  "Musik" >
+<!ENTITY   126  "Mystik" >
+<!ENTITY   123  "Nyheder og medier" >
+<!ENTITY   114  "Udendørs" >
+<!ENTITY   115  "Forældre" >
+<!ENTITY   131  "Fester" >
+<!ENTITY   116  "Kæledyr og dyr" >
+<!ENTITY   149  "Forlagsvirksomhed" >
+<!ENTITY   117  "Religion" >
+<!ENTITY   141  "Detailforretninger" >
+<!ENTITY   118  "Videnskab" >
+<!ENTITY   119  "Kundskaber" >
+<!ENTITY   133  "Socialvidenskab" >
+<!ENTITY   129  "Rumfart" >
+<!ENTITY   148  "Sport og atletik" >
+<!ENTITY   120  "Sport" >
+<!ENTITY   127  "Rejser" >
+<!ENTITY   121  "Webdesign" >
+<!ENTITY   132  "Kvinder" >
+<!ENTITY   0  	" Ikke angivet" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

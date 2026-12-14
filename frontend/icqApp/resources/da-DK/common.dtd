@@ -1,0 +1,62 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Annuller">
+  <!ENTITY common.dialog.cancel_accessKey "A">
+
+<!ENTITY common.dialog.yes "Ja">
+  <!ENTITY common.dialog.yes_accessKey "J">
+
+<!ENTITY common.dialog.no "Nej">
+  <!ENTITY common.dialog.no_accessKey "N">
+
+<!ENTITY common.dialog.set "Sæt">
+  <!ENTITY common.dialog.set_accessKey "S">
+
+<!ENTITY common.dialog.apply "Anvend">
+<!ENTITY common.dialog.apply_accessKey "v">
+
+<!ENTITY ConnectAs.OnLine "Online">
+<!ENTITY ConnectAs.Away "Ikke til stede">
+<!ENTITY ConnectAs.NotAvailable "Intet svar">
+<!ENTITY ConnectAs.Busy "Optaget">
+<!ENTITY ConnectAs.OffLine "Afbryd">
+<!ENTITY ConnectAs.Waiting "Venter">
+<!ENTITY ConnectAs.Standby "Standby">
+<!ENTITY ConnectAs.NoConnection "Afbryd">
+<!ENTITY ConnectAs.Connecting "Tilslutter">
+<!ENTITY ConnectAs.AutoSMS "Følg mig">
+<!ENTITY ConnectAs.AutoSmsPrompt "Alle meddelelser videresendes til dette mobiltelefonnummer:">
+
+<!ENTITY ConnectInvisibility.NotActive "Ikke aktiv">
+<!ENTITY ConnectInvisibility.Active "Aktiv">
+
+<!ENTITY ConnectMood.Standard "ICQ-standard">
+<!ENTITY ConnectMenu.MoodsMenu "Personlig status">
+<!ENTITY ConnectMenu.VisibilityMenu "Usynlig tilstand">
+<!ENTITY ConnectMenu.MoodsManager "Personlig status-håndtering">
+
+<!ENTITY Error.PhoneDisabled "Telefonopkald er ikke tilgængelige i ICQ 6 Beta.">
+
+<!ENTITY Authorization.ReRequestSent "Der blev sendt en statusforespørgsel til &#37;s">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Du kan ikke sende filer til denne kontakt. Denne kontakt er offline eller bruger en version, der ikke understøtter filoverførsel.">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Indtast et gyldigt telefonnummer:">
+
+<!ENTITY Time.OneMinute "1 minut">
+<!ENTITY Time.Minutes "Minutter">
+<!ENTITY Time.OneHour "1 time">
+<!ENTITY Time.Hours "Timer">
+<!ENTITY Time.OneDay "1 dag">
+<!ENTITY Time.Days "Dage">
+
+<!ENTITY ExternalCommand.OfflineUser "Handlingen kan ikke gennemføres. Du skal være logget på ICQ.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

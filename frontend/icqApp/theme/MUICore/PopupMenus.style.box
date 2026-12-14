@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ***** PopupMenus.style.box - Theme File ***** -->
+
+<!-- <!DOCTYPE window SYSTEM "box://icqApp/resources/MainDlg.dtd"> -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/MenuItems.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+	<style id="sPopupMenues_1" maxWidth="130" />
+	<style id="sPopupMenues_2" minWidth="100" />
+	<!--<style id="sPopupMenues_3" minWidth="100" inherits="#sGlbWindowBgColor" strokeCornerRadius="3" fillCornerRadius="3">
+		<state name="hovered" inherits="#suggestBoxFillSelected"/>
+	</style> This style isn't necessary anymore and may be removed-->
+</library>
+

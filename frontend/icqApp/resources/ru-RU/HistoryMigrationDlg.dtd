@@ -1,0 +1,18 @@
+﻿<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Перенос истории">
+<!ENTITY HistoryMigrationDlg.Header						"У вас осталась история переписки от предыдущих версий. Для ее переноса в ICQ6 нажмите &#34;Запуск&#34;">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Имя: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Контакт: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Оставшееся время: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Месяц: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Это может занять несколько минут">
+<!ENTITY HistoryMigrationDlg.Start						"Запуск">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Больше не задавать этот вопрос">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"Данные пользователей из списка контактов &#37;d перенесены">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"Данные пользователей из списка контактов &#37;d перенесены. Некоторые файлы невозможно перенести.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Вы уверены, что хотите выйти?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" После этого вы не сможете продолжить перенос данных. Вы уверены, что хотите выйти?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

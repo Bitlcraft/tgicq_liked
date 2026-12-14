@@ -1,0 +1,28 @@
+ <r>
+ <fs>
+  <f name="CarrierName" type="string" alias="n" /> 
+  <f name="BalanceGroup" type="string" alias="g" /> 
+  <f name="PhonePrefix" type="string" alias="p" index="true" /> 
+  <f name="CarrierUrl" type="string" alias="u" /> 
+  <f name="MaxAsciiLength" type="int" alias="a" default="160" /> 
+  <f name="MaxUnicodeLength" type="int" alias="l" default="70" /> 
+  <f name="HostValidation" type="int" alias="v" default="0" /> 
+  <f name="HostValidationUrl" type="string" alias="i" default="http://www.icq.com/ibs/icq6/sms_validate.php" /> 
+  <f name="Protocol" type="string" alias="t" default="DB-DATA" /> 
+  </fs>
+ <is>
+  <i n="Pelephone" g="972" p="97250" u="http://www.pelephone.co.il" v="1" /> 
+  <i n="Cellcom" g="972" p="97252" u="http://www.cellcom.co.il" v="1" /> 
+  <i n="Orange" g="972" p="97254" u="http://www.orange.co.il" v="1" /> 
+  <!--<i n="Mirs" g="972" p="97257" u="http://www.icq.com" v="1"/>-->
+  <!--<i n="PCCW" g="852" p="852" u="http://icq.netvigator.com" v="1" />--> 
+  <i n="Rambler" g="7" p="7" u="http://icq.rambler.ru" v="1"/>	
+  <i n="Prosieben" g="49" p="4915" u="http://www.prosieben.de" v="1" l="160" /> 
+  <i n="Prosieben" g="49" p="4916" u="http://www.prosieben.de" v="1" l="160" /> 
+  <i n="Prosieben" g="49" p="4917" u="http://www.prosieben.de" v="1" l="160" /> 
+  <i n="Atlas" g="420" p="420" u="http://www.atlas.cz" v="1" /> 
+  <i n="Zoznam" g="421" p="421" u="http://www.zoznam.sk" v="1" /> 
+  <i n="BigMir" g="380" p="380" u="http://www.bigmir.net" v="1" /> 
+  <i n="AOL" g="1" p="1" u="http://www.aol.com" t="IM" /> 
+  </is>
+  </r>

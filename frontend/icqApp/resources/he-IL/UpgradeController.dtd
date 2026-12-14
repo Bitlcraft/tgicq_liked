@@ -1,0 +1,22 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "שדרוג של ICQ זמין">
+<!ENTITY UpgradeController.DownloadingUpgrade "מוריד שדרוג של ICQ...">
+<!ENTITY UpgradeController.UpgradeAvailable "גירסה חדשה של ICQ זמינה. האם ברצונך להתקין אותה כעת?">
+<!ENTITY UpgradeController.DownloadStarted "מוריד כעת גירסה חדשה של ICQ. לחץ כאן כדי להציג את התקדמות ההורדה.">
+<!ENTITY UpgradeController.DownloadFinished "הסתיימה ההורדה של גירסת ICQ החדשה. לחץ כאן כדי לסגור את ICQ ולהתקין כעת.">
+<!ENTITY UpgradeController.DownloadFailed "הורדת הגירסה החדשה של ICQ נכשלה.">
+<!ENTITY UpgradeController.ClosingICQ "סוגר את ICQ...">
+<!ENTITY UpgradeController.InstallationPrompt "הסתיימה ההורדה של גירסת ICQ החדשה. האם ברצונך לסגור את ICQ ולהתקין אותה עכשיו?">
+<!ENTITY UpgradeController.InstallationFailed "התקנת הגירסה החדשה של ICQ נכשלה.">
+
+<!ENTITY UpdateController.MessageTitle "ICQ עדכון ל">
+<!ENTITY UpdateController.DownloadingFiles "ICQ מוריד עדכונים ל">
+<!ENTITY UpdateController.DownloadFinished "הורדת העדכונים ל-ICQ הסתיימה.">
+<!ENTITY UpdateController.DownloadFailed "הורדת העדכונים ל-ICQ נכשלה.">
+<!ENTITY UpdateController.VersionUpdated "ICQ מעודכן.">
+<!ENTITY UpdateController.InstallationPrompt "לחץ כאן להתקנה .ICQ בוצעה הורדה של עדכון ל">
+<!ENTITY UpdateController.ClosingICQ "סוגר את ICQ...">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

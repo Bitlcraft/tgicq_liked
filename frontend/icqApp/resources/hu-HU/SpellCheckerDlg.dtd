@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Helyesírás-ellenőrző">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Nincs a szótárban:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Módosítás erre:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Javaslatok:">
+<!ENTITY SpellCheckerDlg.Close					"Bezárás">
+<!ENTITY SpellCheckerDlg.Help					"Súgó">
+<!ENTITY SpellCheckerDlg.Ignore					"Elvetés">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Az összes elvetése">
+<!ENTITY SpellCheckerDlg.Change					"Módosítás">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Az összes módosítása">
+<!ENTITY SpellCheckerDlg.Add					"Hozzáadás">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Nincs helyesírási hiba.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

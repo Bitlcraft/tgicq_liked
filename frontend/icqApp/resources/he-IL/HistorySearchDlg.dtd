@@ -1,0 +1,70 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "היסטוריה">
+
+<!ENTITY HistorySearchDlg.title "חפש הודעות, שיחות, קבצים וכל אירוע אחר:">
+
+<!ENTITY HistorySearchDlg.btnSearch "חיפוש">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "ח">
+<!ENTITY HistorySearchDlg.advancedTxt "חיפוש מתקדם">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "מ">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "החלף מצב חיפוש (מ+Alt)">
+<!ENTITY HistorySearchDlg.basicTxt "חיפוש בסיסי">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "לא נמצאה היסטוריה. הגדר את החיפוש באופן ממוקד יותר ונסה שוב.">
+<!ENTITY HistorySearchDlg.lblFromTo "איש קשר:"> 
+<!ENTITY HistorySearchDlg.lblType "סוג:">
+<!ENTITY HistorySearchDlg.lblDirection "חפש ב:">
+<!ENTITY HistorySearchDlg.lblFrom "מתאריך:">
+<!ENTITY HistorySearchDlg.lblUntil "עד תאריך:">
+<!ENTITY HistorySearchDlg.lblFreeText "חפש את:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "כל המשתמשים">
+
+<!ENTITY HistorySearchDlg.direction.From "מאת">
+<!ENTITY HistorySearchDlg.direction.To "אל">
+<!ENTITY HistorySearchDlg.direction.Both "הכל">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "הכל">
+<!ENTITY HistorySearchDlg.msgType.IM "הודעות">
+<!ENTITY HistorySearchDlg.msgType.SMS "הודעות SMS">
+<!ENTITY HistorySearchDlg.msgType.Call "שיחות">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "הוסף הודעות">
+<!ENTITY HistorySearchDlg.msgType.AddContact "הוסף הודעות">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "קבצים">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "הזמנות Xtra">
+<!ENTITY HistorySearchDlg.msgType.Alert "התראות מידע">
+<!ENTITY HistorySearchDlg.msgType.Tzer "טיזרים">
+   
+<!ENTITY HistorySearchDlg.IM_tooltip "הודעה מיידית">
+<!ENTITY HistorySearchDlg.SMS_tooltip "הודעת SMS">
+<!ENTITY HistorySearchDlg.URL_tooltip "כתובת URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "הזמנה לצ'אט">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "תזכורת יום הולדת">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "העברת קבצים">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "שיחת טלפון">
+<!ENTITY HistorySearchDlg.Voice_tooltip "שיחה קולית">
+<!ENTITY HistorySearchDlg.Video_tooltip "שיחת וידאו">
+<!ENTITY HistorySearchDlg.Alert_tooltip "התרעה">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "איש הקשר התווסף">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "איש הקשר נשלח">
+
+<!ENTITY HistorySearchDlg.closeBtn "סגור">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "ס">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "סוג">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "נכנס/יוצא">
+<!ENTITY HistorySearchDlg.Columns.FromTo "איש קשר">
+<!ENTITY HistorySearchDlg.Columns.DateTime "תאריך ושעה">
+<!ENTITY HistorySearchDlg.Columns.Preview "תצוגה מקדימה של הודעה">
+
+<!ENTITY HistorySearchDlg.deletePrompt "האם אתה בטוח שברצונך למחוק את כל פריטי ההיסטוריה שנבחרו?">
+<!ENTITY HistorySearchDlg.resultsFormat "נמצאו &#37;d פריטי היסטוריה">
+<!ENTITY HistorySearchDlg.singleResult "נמצא 1 פריט היסטוריה">
+
+<!ENTITY HistorySearchDlg.openChatWindow "הצג את היסטוריית הצ'אט שלך ושל &#37;s">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

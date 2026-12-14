@@ -1,0 +1,16 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"ICQ sõnumi õigekirja kontroll">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Ei ole sõnaraamatus:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Muuda :">
+<!ENTITY SpellCheckerDlg.Suggestions			"Ettepanekud:">
+<!ENTITY SpellCheckerDlg.Close					"Sulge">
+<!ENTITY SpellCheckerDlg.Help					"Spikker">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignoreeri">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Ignoreeri kõiki">
+<!ENTITY SpellCheckerDlg.Change					"Muuda">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Muuda kõiki">
+<!ENTITY SpellCheckerDlg.Add					"Lisa">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Õigekirja vigasid ei leitud.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

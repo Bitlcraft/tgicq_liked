@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DOCUMENT>
+<RESSET TYPE="SMILEYSET" ID="Kolobok">
+  <NAME LANG="EN" TEXT="Kolobok" /> 
+  <PALETTE_ICON /> 
+
+	
+	<RESREC TYPE="SMILEY" FONT="3" FILE="Smile.gif">
+		<KEY TEXT=":-)" /> 
+		<KEY TEXT=":)" />
+		<KEY TEXT="=)" /> 
+		<NAME LANG="EN" TEXT="Smile" /> 
+	</RESREC>
+
+
+ 	<RESREC TYPE="SMILEY" FONT="3" FILE="unknown.gif">
+		<KEY TEXT=":-$" /> 
+		<KEY TEXT=":-|" />
+		<KEY TEXT="*DONT_KNOW*" />
+		<KEY TEXT="*UNKNOWN*" />
+		<NAME LANG="EN" TEXT="Nothing to say/Unknown" /> 
+	</RESREC>
+
+
+	<RESREC TYPE="SMILEY" FONT="3" FILE="kiss.gif">
+		<KEY TEXT=":-{}" /> 
+		<KEY TEXT=":-*" /> 
+		<NAME LANG="EN" TEXT="Kiss" />
+	</RESREC>
+
+
+ 	<RESREC TYPE="SMILEY" FONT="3" FILE="kiss3.gif">
+		<KEY TEXT="*KISSING*" /> 
+		<NAME LANG="EN" TEXT="Kissing" /> 
+	</RESREC>
+
+
+ 	<RESREC TYPE="SMILEY" FONT="3" FILE="sad.gif">
+		<KEY TEXT=":-(" /> 
+		<KEY TEXT=":(" />
+		<KEY TEXT="=(" /> 
+		<NAME LANG="EN" TEXT="Sad" /> 
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="blush.gif">
+		<KEY TEXT=":-[" /> 
+		<KEY TEXT=":-&lt;" />
+		<KEY TEXT=":[" /> 
+	<NAME LANG="EN" TEXT="Blushing" /> 
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="shok.gif">
+		<KEY TEXT="=-O" /> 
+		<KEY TEXT=":-O" />
+		<KEY TEXT="=O" /> 
+		<KEY TEXT="=0" /> 
+		<KEY TEXT="O_O" /> 
+		<KEY TEXT="O_o" />
+		<KEY TEXT="o_O" />
+		<KEY TEXT="O_0" />
+		<KEY TEXT="o_0" />
+		<KEY TEXT="0_O" />
+		<KEY TEXT="0_o" />
+		<NAME LANG="EN" TEXT="Surprised" />
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="diablo.gif">
+		<KEY TEXT="]:->" /> 
+		<KEY TEXT="}:->" /> 
+		<KEY TEXT="]:>" /> 
+		<KEY TEXT="}:>" /> 
+		<KEY TEXT=">:-]" /> 
+		<KEY TEXT=">:]" /> 
+		<KEY TEXT="*DIABLO*" /> 
+		<NAME LANG="EN" TEXT="Devil" /> 
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="wink.gif">
+		<KEY TEXT=";-)" /> 
+		<KEY TEXT=";)" />
+		<KEY TEXT="^_~" />  
+		<NAME LANG="EN" TEXT="Blinking" />
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="girl_angel.gif">
+		<KEY TEXT="O:-)" /> 
+		<KEY TEXT="O-)" />
+		<KEY TEXT="O:)" />
+		<KEY TEXT="O+)" />
+		<KEY TEXT="O=)" /> 
+		<NAME LANG="EN" TEXT="Angel" />
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="cool.gif">
+		<KEY TEXT="8-)" /> 
+		<KEY TEXT="8)" />
+		<KEY TEXT="B)" />
+		<NAME LANG="EN" TEXT="Cool" />
+	</RESREC>
+
+
+  </RESSET>
+  </DOCUMENT>

@@ -1,0 +1,54 @@
+﻿<!ENTITY   137  "Anii '50" >
+<!ENTITY   134  "Anii '60" >
+<!ENTITY   135  "Anii '70" >
+<!ENTITY   136  "Anii '80" >
+<!ENTITY   100  "Artă" >
+<!ENTITY   128  "Astronomie" >
+<!ENTITY   147  "Audio-vizual" >
+<!ENTITY   125  "Afaceri" >
+<!ENTITY   146  "Servicii de afaceri" >
+<!ENTITY   101  "Automobile" >
+<!ENTITY   102  "Fani ai celebrităţilor" >
+<!ENTITY   130  "Îmbrăcăminte" >
+<!ENTITY   103  "Colecţii" >
+<!ENTITY   104  "Calculatoare" >
+<!ENTITY   105  "Cultură" >
+<!ENTITY   122  "Ecologie" >
+<!ENTITY   139  "Divertisment" >
+<!ENTITY   138  "Finanţe şi afaceri" >
+<!ENTITY   106  "Fitness" >
+<!ENTITY   142  "Sănătate şi frumuseţe" >
+<!ENTITY   108  "Hobby-uri" >
+<!ENTITY   150  "Automatizarea locuinţei" >
+<!ENTITY   144  "Produse din gospodărie" >
+<!ENTITY   107  "Jocuri" >
+<!ENTITY   124  "Guvern" >
+<!ENTITY   109  "ICQ - Ajutor" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Mod de viaţă" >
+<!ENTITY   145  "Catalog cu comandă prin poştă" >
+<!ENTITY   143  "Mass-media" >
+<!ENTITY   112  "Cinema şi TV" >
+<!ENTITY   113  "Muzică" >
+<!ENTITY   126  "Mistică" >
+<!ENTITY   123  "Ştiri şi mass-media" >
+<!ENTITY   114  "În aer liber" >
+<!ENTITY   115  "Îngrijirea copilului" >
+<!ENTITY   131  "Petreceri" >
+<!ENTITY   116  "Animale" >
+<!ENTITY   149  "Edituri" >
+<!ENTITY   117  "Religie" >
+<!ENTITY   141  "Magazine cu amănuntul" >
+<!ENTITY   118  "Ştiinţă" >
+<!ENTITY   119  "Aptitudini" >
+<!ENTITY   133  "Sociologie" >
+<!ENTITY   129  "Spaţiu" >
+<!ENTITY   148  "Activităţi sportive şi atletice" >
+<!ENTITY   120  "Sporturi" >
+<!ENTITY   127  "Călătorii" >
+<!ENTITY   121  "Design web" >
+<!ENTITY   132  "Femei" >
+<!ENTITY   0  	" Nespecificată" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,52 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Padrão">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Todos os sons">
+  <!ENTITY SoundMode.All_accessKey						"T">
+<!ENTITY SoundMode.Standard					"Padrão">
+  <!ENTITY SoundMode.Standard_accessKey					"P">
+<!ENTITY SoundMode.Silent					"Silencioso">
+  <!ENTITY SoundMode.Silent_accessKey					"S">
+<!ENTITY SoundMode.Custom					"Personalizado">
+  <!ENTITY SoundMode.Custom_accessKey					"e">
+<!ENTITY SoundMode.None						"Nenhum">
+<!ENTITY SoundMode.None_accessKey						"N">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Notificação on-line">
+<!ENTITY SoundAlias.ContactSignOut			"Notificação off-line">
+<!ENTITY SoundAlias.ContactAdded			"Adicionando um contato">
+<!ENTITY SoundAlias.AddedByContact			"Você foi adicionado">
+<!ENTITY SoundAlias.IncomingIM				"Recebendo mensagem">
+<!ENTITY SoundAlias.IncomingSMS				"Recebendo mensagem SMS">
+<!ENTITY SoundAlias.IncomingChat			"Convite para bate-papo">
+<!ENTITY SoundAlias.IncomingTzer			"Recebendo tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Convite para Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Recebendo arquivo">
+<!ENTITY SoundAlias.IncomingMail			"Recebendo mensagem de correio">
+<!ENTITY SoundAlias.IncomingAlert			"Recebendo alertas informativos">
+<!ENTITY SoundAlias.OutgoingIM				"Enviando mensagem">
+<!ENTITY SoundAlias.TypingIM				"Digitando">
+<!ENTITY SoundAlias.OutgoingSMS				"Enviando mensagem SMS">
+<!ENTITY SoundAlias.FileTransferDone		"Transferência de arquivos completa">
+<!ENTITY SoundAlias.FileTransferFailed		"Falha na transferência de arquivos">
+<!ENTITY SoundAlias.UserSignIn				"Registro">
+<!ENTITY SoundAlias.UserSignOut				"Finalizando a seção">
+<!ENTITY SoundAlias.IncomingCall			"Chamada telefônica">
+<!ENTITY SoundAlias.DigitsPressed			"Teclado">
+<!ENTITY SoundAlias.CallRinging				"Chamando...">
+<!ENTITY SoundAlias.CallBusy				"Chamada ocupada">
+<!ENTITY SoundAlias.CallWaiting				"Chamada em espera">
+<!ENTITY SoundAlias.CallOnHold				"Chamada pausada">
+<!ENTITY SoundAlias.CallHangup				"Chamada encerrada">
+<!ENTITY SoundAlias.CallError				"Erro de chamada">
+<!ENTITY SoundAlias.System					"Erro geral">
+<!ENTITY SoundAlias.BirthdayReminder		"Lembrete de aniversário">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Botão de discagem pressionado">
+<!ENTITY SoundAlias.CallConnected			"Chamada sendo conectada ">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

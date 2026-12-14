@@ -1,0 +1,10 @@
+<!ENTITY Tzer.PreviewLabel "Náhľad">
+<!ENTITY MessageController.TzerToaster "Bola vám odoslaná animácia tZer: &#37;s">
+<!ENTITY MessageController.TzerInHistory "Bola vám odoslaná animácia tZer: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.TzerOutHistory "Odoslali ste animáciu tZer: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.FirstTzerMsg "Automatické prehrávanie animácií tZer môžete vypnúť v ponuke &lt;a href=&quot;http://tzersPrefs&quot;&gt;nastavenie správ&lt;/a&gt;">
+<!ENTITY MessageController.NoFlashInstalled "Na prehrávanie animácií tZer musíte mať prehrávač animácií Flash. Stiahnite si prehrávač Flash na stránkach spoločnosti &lt;a href=&quot;http://www.macromedia.com/&quot;&gt;Macromedia&lt;/a&gt;">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Tzer.dtd">
+%englishFallbackDTD;

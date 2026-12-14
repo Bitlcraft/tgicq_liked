@@ -1,0 +1,13 @@
+<!ENTITY UserCommLine.tooltip.im "Skicka ett direktmeddelande">
+<!ENTITY UserCommLine.tooltip.sms "Skicka ett SMS-meddelande">
+<!ENTITY UserCommLine.tooltip.voice "Starta ett röstsamtal">
+<!ENTITY UserCommLine.tooltip.video "Starta ett videosamtal">
+<!ENTITY UserCommLine.tooltip.phone "Starta ett telefonsamtal">
+<!ENTITY UserCommLine.tooltip.filetransfer "Skicka en fil">
+<!ENTITY UserCommLine.tooltip.moreTools "Mer &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Börja skriva för att skicka ett QuickIM">
+<!ENTITY UserCommLine.tooltip.feed "Visa nya strömmar från denna kontakt">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

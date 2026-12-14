@@ -1,0 +1,30 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Add Contact">
+<!ENTITY AddUserDlg.Title "Add &#37;s to my Contact List">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Write a message to &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Share my status">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "S">
+<!ENTITY addUserDlg.groupLabel "Add to group:">
+
+<!ENTITY addUserDlg.cancelButton "Cancel">
+<!ENTITY addUserDlg.cancelButton_accessKey "C">
+<!ENTITY addUserDlg.cancelButtonTooltip "Cancel">
+<!ENTITY addUserDlg.addButton "Add">
+<!ENTITY addUserDlg.addButton_accessKey "A">
+<!ENTITY addUserDlg.addButtonTooltip "Add">
+
+<!ENTITY AddUserDlg.CantAddOwner "You cannot add yourself to your own Contact List.">
+<!ENTITY AddUserDlg.FailedAddingUser "Oops, something went wrong. &#37;s was not added to your Contact List.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "You can not add anymore users to your Contact List.">
+<!ENTITY AddUserBaseDlg.GroupError "Oops, something went wrong. &#37;s was added to the General group.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s is already on your Contact List">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s was added to your Contact List">
+
+
+
+

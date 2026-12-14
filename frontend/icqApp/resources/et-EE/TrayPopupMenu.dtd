@@ -1,0 +1,41 @@
+﻿<!ENTITY trayPopupMenu.openIcq "Ava ICQ">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "A">
+<!ENTITY trayPopupMenu.minimize "Minimeeri">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Logi sisse">
+  <!ENTITY trayPopupMenu.signIn_accessKey "s">
+<!ENTITY trayPopupMenu.signOut "Logi välja">
+  <!ENTITY trayPopupMenu.signOut_accessKey "L">
+<!ENTITY trayPopupMenu.exit "Välju">
+<!ENTITY trayPopupMenu.open "Ava">
+<!ENTITY trayPopupMenu.accept "Aktsepteeri">
+<!ENTITY trayPopupMenu.decline "Keeldu">
+<!ENTITY trayPopupMenu.openAll "Ava kõik">
+<!ENTITY trayPopupMenu.discard "Loobu">
+<!ENTITY trayPopupMenu.discardAll "Loobu kõigist">
+<!ENTITY TrayIcon.OpenMessage "Ava sõnum">
+<!ENTITY TrayIcon.DiscardMessage "Loobu sõnumist">
+<!ENTITY trayPopupMenu.statusMenu "Muuda minu olekut">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "u">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Lugemata sõnum">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d lugemata sõnumit">
+
+<!ENTITY TrayIcon.LoginTooltip "Logi ICQ-sse sisse">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - Onlainis">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Eemal">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Hõivatud">
+<!ENTITY TrayIcon.NaTooltip "ICQ - Ei ole kättesaadav">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Offlainis">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Järgne mulle">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s saatis mulle midagi">
+<!ENTITY TrayIcon.ConnectingTooltip "Login sisse...">
+<!ENTITY TrayIcon.StandbyTooltip "Ooterežiimil......">
+<!ENTITY TrayIcon.WaitingTooltip "Ühendan uuesti...">
+<!ENTITY TrayIcon.BirthdayTooltip "&#37;s-l on sünnipäev">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Nähtamatu">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

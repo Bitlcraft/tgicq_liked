@@ -1,0 +1,22 @@
+<r>
+	<fs>
+		<f name="Code" type="int" alias="c" index="true" />
+		<f name="IconIndex" type="string" alias="x" />
+		<f name="Description" type="string" alias="n" />
+	</fs>
+	<is>
+		<i c="1" x="ZodiacAries" n="Aries" />
+		<i c="2" x="ZodiacTaurus" n="Taurus" />
+		<i c="3" x="ZodiacGemini" n="Gemini" />
+		<i c="4" x="ZodiacCancer" n="Cancer" />
+		<i c="5" x="ZodiacLeo" n="Leo" />
+		<i c="6" x="ZodiacVirgo" n="Virgo" />
+		<i c="7" x="ZodiacLibra" n="Libra" />
+		<i c="8" x="ZodiacScorpio" n="Scorpio" />
+		<i c="9" x="ZodiacSagittarius" n="Sagittarius" />
+		<i c="10" x="ZodiacCapricorn" n="Capricorn" />
+		<i c="11" x="ZodiacAquarius" n="Aquarius" />
+		<i c="12" x="ZodiacPisces" n="Pisces" />		
+		<i c="0" x="ZodiacNA" n=" Not specified" />
+	</is>
+</r>

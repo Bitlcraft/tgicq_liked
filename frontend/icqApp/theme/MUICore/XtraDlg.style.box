@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">	       
+
+     <!-- style for icq Xtraz Window -->		
+    <style id="icqXtrazWindow" tag="icqXtrazWindow" position="fixed" layer="stack" orient="vertical" 
+            fill="#9CAECE" overflow="none" translucent="false" chromeless="true">
+
+        <attribute name="active" value="false" stroke="#D5DBE3"/>
+        <attribute name="active" value="false" bevelRadius="0"/>
+        <attribute name="active" value="false" />
+        <attribute name="splitWindow" value="true" minWidth="670"/>
+        <attribute name="eventBlinkIcon" animate="url(#msgBlinkingIcon)"/>
+
+        <part name="titleBar" padding="1 0 1 0"  fill_="url(#windowTitleBarGradient)"
+                vAlign="center" orient="horizontal" overflow="hidden">
+            <attribute name="active" value="false"  fill_="url(#windowTitleBarGradientFlip)"/>
+       </part>	   
+       
+		<part name="titleBarIconBox" position="fixed" top="10" left="15" zIndex="5" />	   
+        <part name="titleBarIconBefore" padding="0" margin="-2 0 0 0">
+            <attribute name="active" value="false" opacity="50%" />
+        </part>
+        <part name="titleBarIcon" padding="0 5 0 5">
+			<attribute name="active" value="false" opacity="50%" />
+            <attribute name="iconBeforeHidden" value="false" margin="-5 0 0 0"/>
+        </part>
+        <part name="titleBarIconAfter" padding="0">
+            <attribute name="active" value="false" opacity="50%" />
+        </part>
+		
+        <part name="windowBarBeforeSeparator" fill="url(#image.IcqXtraWindow.tm)" fillrepeat="x" >		
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.tm-dis)" />
+		</part>	
+        <part name="separatorLeft" zIndex="1" vAlign="center" width="10" height="44" fill="url(#image.IcqXtraWindow.Separator.tl)">
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.Separator.tl-dis)" />
+		</part>
+        <part name="separatorRight"  vAlign="center" width="9" height="44" fill="url(#image.IcqXtraWindow.Separator.tr)" >
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.Separator.tr-dis)" />					
+		</part>
+        
+        <part name="windowBar" fill="url(#image.IcqXtraWindow.tm)" fillrepeat="x" flex="1">		
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.tm-dis)" />
+		</part>	
+        <part name="titleGroup" fill_="url(#windowTitleBarGradient)">
+            <attribute name="active" value="false"  fill_="url(#windowTitleBarGradientFlip)"/>
+        </part>
+		<part name="titleBarBox" position="fixed" left="75" top="13" zIndex="2" />
+
+        <part name="titleBarLabel"  fontFamily="Tahoma" fontSize="14px" fontBold="true" textColor="#ffffff" crop="right" flex="1" width="50" maxWidth="auto"/>
+
+		<part name="titleLeftCorner" zIndex="1" vAlign="center" width="98" height="44" fill="url(#image.IcqXtraWindow.tlc)">
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.tlc-dis)" />					
+		</part>
+		<part name="titleRightCorner"  vAlign="center" width="7" height="44" fill="url(#image.IcqXtraWindow.trc)" >		
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.trc-dis)" />					
+		</part>		
+        <part name="windowControls" vAlign="center" hSpace="1" padding="12 0 0 0" />
+        <part name="titleBarMin"  top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+
+        <part name="titleBarMax"  top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+
+        <part name="titleBarRestore" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="titleBarClose" top="center" padding="0" >
+            <attribute name="active" value="false" opacity="30%"/>
+        </part>
+        <part name="spLine"	flex="1" zIndex="3" height="10" vAlign="center" position="fixed" left="60" top="45" />
+        <part name="spLineLeft" height="1" width="57" fill="url(#image.IcqXtraWindow.sp-line-left)" />
+        <part name="spLineCenter" height="1" flex="1" fill="url(#image.IcqXtraWindow.sp-line)" fillrepeat="x" />		
+        <part name="spLineRight" height="1" width="57" fill="url(#image.IcqXtraWindow.sp-line-right)" />		
+			
+        <part name="aolTitleBarSpacer" fill="#DCDCDC" height="1" left="0" right="0" />
+        <part name="aolWindowContent" inherits__="#windowPane" flex="1" fill="#E9FCED" margin="0 0 0 0" zIndex="2" maxHeight="auto" maxWidth="auto" overflow="hidden"/>
+
+        <part name="aolWindowStatusBar" height="80" minHeight="80"/>
+        <part name="windowGripLeft" width="7" margin="0" top="0" bottom="0" fill="url(#image.IcqXtraWindow.lc)" fillrepeat="y" />
+        <part name="windowGripRight" width="7" margin="0" top="0" bottom="0" fill="url(#image.IcqXtraWindow.rc)" fillrepeat="y" />
+        <part name="windowGripBottom" height="13" left="0" right="0" fill_="url(#image.IcqXtraWindow.bm)" fillrepeat="x"/>
+        <part name="windowGripBottomMiddleBeforeSeparator" fill="url(#image.IcqXtraWindow.bm)" fillrepeat="x" >		
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.bm)" />
+		</part>
+        <part name="separatorBottomRight"  vAlign="center" width="10" height="13" fill="url(#image.IcqXtraWindow.Separator.br)" >
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.Separator.br)" />
+		</part>
+        <part name="separatorBottomLeft" zIndex="1" vAlign="center" width="10" height="13" fill="url(#image.IcqXtraWindow.Separator.bl)">
+			<attribute name="active" value="false" fill="url(#image.IcqXtraWindow.Separator.bl)" />
+		</part>
+        <part name="windowGripBottomMiddle" flex="1" height="13" left="0" right="0" fill="url(#image.IcqXtraWindow.bm)" fillrepeat="x"/>
+		<part name="windowGripBottomLeft" />
+		<part name="windowGripBottomRight" />
+		
+        <attribute name="translucent" value="true" />
+    </style>
+
+</library>

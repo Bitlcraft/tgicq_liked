@@ -1,0 +1,27 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Ecrivez votre note&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Votre texte de note est trop long.">
+<!ENTITY MoodEditDlg.UnknownError "Erreur interne.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Cliquez sur &#34;&#37;s&#34; pour poursuivre la modification &#10;ou sur &#34;&#37;s&#34; pour rejeter vos changements.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Etes-vous sûr de vouloir supprimer ce statut personnel ?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Créer un statut personnel que tout le monde peut voir !&lt;br&gt; Choisir l'icône qui représente le mieux votre humeur&lt;br&gt;et/ou saisissez une note que vous souhaitez que tout le monde puisse voir">
+<!ENTITY MoodEditDlg.title "Gestionnaire de statut personnel">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Sélectionner une icône de statut">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "Icône standard ICQ">
+
+<!ENTITY Moods.StandardMoodTitle "Standard ICQ">
+<!ENTITY Moods.EmptyMoodMenuItem "Pas de note">
+<!ENTITY Moods.EmptyMoodButtonTitle "Ecrire une note...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Télécharger des icônes supplémentaires ...">
+<!ENTITY MoodsGallery.LSPTitle "&#37;sd'humeurs">
+<!ENTITY MoodsGallery.SponsoredTitle "Parrainé par &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

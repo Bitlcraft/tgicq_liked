@@ -1,0 +1,13 @@
+<!ENTITY CLSuggest.SearchICQFor "Найти &#37;s в ICQ">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Позвонить &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Отправить SMS &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Найти &#37;s в интернете">
+<!ENTITY CLSuggest.SuggestHistoryHeader "История">
+<!ENTITY CLSuggest.ClearHistory "Очистить историю">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz — это игры, мобильные развлечения и многое другое.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

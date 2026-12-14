@@ -1,0 +1,34 @@
+﻿ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Aggiungi contatto">
+<!ENTITY AddUserDlg.Title "Aggiungi &#37;s al mio elenco contatti">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Scrivi un messaggio a &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "N. ICQ:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Condividi il mio stato">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "s">
+<!ENTITY addUserDlg.groupLabel "Aggiungi al gruppo:">
+
+<!ENTITY addUserDlg.cancelButton "Annulla">
+<!ENTITY addUserDlg.cancelButton_accessKey "A">
+<!ENTITY addUserDlg.cancelButtonTooltip "Annulla">
+<!ENTITY addUserDlg.addButton "Aggiungi">
+<!ENTITY addUserDlg.addButton_accessKey "g">
+<!ENTITY addUserDlg.addButtonTooltip "Aggiungi">
+
+<!ENTITY AddUserDlg.CantAddOwner "Non puoi aggiungere te stesso/a al tuo elenco contatti.">
+<!ENTITY AddUserDlg.FailedAddingUser "Qualcosa non ha funzionato. &#37;s non è stato aggiunto al tuo elenco contatti.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Non puoi aggiungere nessun altro utente al tuo elenco contatti.">
+<!ENTITY AddUserBaseDlg.GroupError "Qualcosa non ha funzionato. &#37;s è stato aggiunto al gruppo Generale.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s è già presente nel tuo elenco contatti">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s è stato aggiunto al tuo elenco contatti">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

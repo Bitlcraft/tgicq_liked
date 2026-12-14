@@ -1,0 +1,23 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Redigera e-post">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Ändra &#37;s till:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Ange en e-postadress:">
+<!ENTITY UpdateEmailDlg.EmailLabel "E-postadress:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Du kan inte ange samma e-postadress två gånger">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Bearbetar...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Avbryt">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Avbryt">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "A">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

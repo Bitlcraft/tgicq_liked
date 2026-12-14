@@ -1,0 +1,19 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Kontrola pravopisu zpráv ICQ">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Není ve slovníku:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Změnit na:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Návrhy:">
+<!ENTITY SpellCheckerDlg.Close					"Zavřít">
+<!ENTITY SpellCheckerDlg.Help					"Podpora">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignorovat">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Přeskakovat">
+<!ENTITY SpellCheckerDlg.Change					"Měnit">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Zaměňovat">
+<!ENTITY SpellCheckerDlg.Add					"Přidat">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Nebyly nalezeny žádné chyby.">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

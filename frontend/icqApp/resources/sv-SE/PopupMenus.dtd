@@ -1,0 +1,104 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Visa/dölj">
+  <!ENTITY popup.ShowOrHide_accessKey "V">
+
+<!ENTITY contacts.showHide.ShowGroups "Grupper">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "G">
+<!ENTITY contacts.showHide.ShowOffline "Offline-kontakter">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "O">
+
+<!ENTITY contacts.showHide.ShowContactLine "Snabbåtkomst">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "S">
+<!ENTITY contacts.showHide.ShowContactDevil "Devils">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Sortera enligt">
+    <!ENTITY popup.SortContacts_accessKey   "e">
+
+<!ENTITY contacts.sortContacts.ByName   "Namn">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "N">
+<!ENTITY contacts.sortContacts.ByStatus   "Status">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "t">
+<!ENTITY contacts.sortContacts.ByPopularity   "Popularitet">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Senaste kontakt">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Senaste kontakt">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Sekretesslistor">
+  <!ENTITY popup.PrivacyLists_accessKey   "r">
+<!ENTITY contacts.privacyLists.AddToVisible				"Lägg till i min lista med synliga">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"i">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Ta bort ur min lista med synliga">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"m">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Lägg till i min lista med osynliga">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"L">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Ta bort ur min lista med osynliga">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"o">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Lägg till i min blockeringslista">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"b">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Ta bort ur min blockeringslista">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"T">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Lägg till i min kontaktlista">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Lägg till i min blockeringslista">
+<!ENTITY contacts.notInList.ReportAsSpam				"Anmäl som spam">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Ändra min status">
+  <!ENTITY status.ChangeStatus_accessKey   "s">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Starta...">
+  <!ENTITY popup.CommTools_accessKey  "S">
+<!ENTITY user.commTools.IM "Meddelande">
+  <!ENTITY user.commTools.IM_accessKey "M">
+<!ENTITY user.commTools.SMS "SMS-meddelande">
+  <!ENTITY user.commTools.SMS_accessKey "d">
+<!ENTITY user.commTools.VoiceCall "Röstsamtal">
+  <!ENTITY user.commTools.VoiceCall_accessKey "R">
+<!ENTITY user.commTools.VideoCall "Videosamtal">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Telefonsamtal">
+  <!ENTITY user.commTools.PhoneCall_accessKey "T">
+<!ENTITY user.commTools.FileTransfter "Filöverföring">
+  <!ENTITY user.commTools.FileTransfter_accessKey "F">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Ta bort">
+  <!ENTITY user.contact.Delete_accessKey "T">
+<!ENTITY user.contact.Rename "Byt namn">
+  <!ENTITY user.contact.Rename_accessKey "B">
+<!ENTITY user.contact.MoveToGroup "Flytta">
+  <!ENTITY user.contact.MoveToGroup_accessKey "F">
+<!ENTITY user.contact.RequestAuthorization "Hämta status">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "H">
+<!ENTITY user.contact.AddNotInListUser "Lägg till i min kontaktlista">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "L">
+<!ENTITY user.contact.ReportAsSpam "Anmäl som spam">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "A">
+
+<!ENTITY user.receivePendingEvent "Öppna meddelanden">
+<!ENTITY user.ignorePendingEvent "Ignorera meddelanden">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Grupper">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Skapa ny grupp">
+  <!ENTITY groups.NewGroup_accessKey "S">
+<!ENTITY groups.CloseAll "Dölj alla grupper">
+  <!ENTITY groups.CloseAll_accessKey "D">
+<!ENTITY groups.OpenAll "Visa alla grupper">
+  <!ENTITY groups.OpenAll_accessKey "V">
+<!ENTITY groups.Rename "Byt namn">
+  <!ENTITY groups.Rename_accessKey "B">
+<!ENTITY groups.Delete "Ta bort">
+  <!ENTITY groups.Delete_accessKey "T">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

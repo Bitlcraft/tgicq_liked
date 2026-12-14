@@ -1,0 +1,71 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d Gespräche - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopieren">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Ausschneiden">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Löschen">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Einfügen">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Alles markieren">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Web nach #PHRASE# durchsuchen">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Gruppierung des Nachrichten-Fensters aufheben">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Nachrichten-Fenster schließen">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Zurück">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Weiter">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Weitere Gespräche" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Dateien auswählen">
+<!ENTITY MsgSessionDlg.FileXferFilter "Alle Dateien (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Dieser Kontakt benutzt eine Version, die keine Dateiübertragung unterstützt">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Erneut senden">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Nachricht konnte nicht gesendet werden.">
+<!ENTITY MsgSessionDlg.SendErrorColor "rot" >
+
+<!ENTITY Error.EmptyMessage "Du kannst keine Nachricht ohne Inhalt senden.">
+<!ENTITY Error.MessageIsTooLong "Es tut uns leid, aber Deine Nachricht ist zu lang. Schreib eine kürzere Nachricht.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Durch Schließen dieses Fensters werden alle laufenden Gespräche beendet">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Möchtest Du die Dateiübertragung fortsetzen, auch wenn das Nachrichtenfenster geschlossen ist?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Möchtest Du diesen Kontakt wirklich sperren? Denk daran, dass Du von gesperrten Kontakten keine Ereignisse mehr empfangen kannst.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Möchtest Du diesen Benutzer wirklich melden?">
+
+<!-- "Kontakt senden/empfangen" (AKA "Buddys teilen") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Du kannst an diesen Buddy keine Kontakte senden. Dieser Buddy ist offline oder benutzt eine Version, die keine Kontaktteilung unterstützt.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Du kannst den Kontakt eines Benutzers nicht an ihn selbst senden.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Du kannst diesen Kontakt nicht an den Benutzer senden.">
+<!ENTITY SendContact.MsgSucceeded "Du hast &#37;s &#37;s vorgestellt">
+<!ENTITY SendContact.MsgFailed "&#37;ss Vorstellung bei &#37;s schlug fehl">
+<!ENTITY SendContact.MsgFailedError "Fehlgeschlagen">
+<!ENTITY ReceiveContact.Msg "&#37;s wird Dir von &#37;s vorgestellt">
+<!ENTITY ReceiveContact.InContactList "&#37;ss Kontakt ist bereits in Deiner Kontaktliste">
+<!ENTITY ReceiveContact.InBlockList "&#37;ss Kontakt ist in Deiner Sperrliste!">
+<!ENTITY ReceiveContact.ToasterTitle "Vorstellung eines Kontakts">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s hat Dir einen Kontakt gesendet">
+
+<!ENTITY SendContactLinks.Resend "Kontakt neu senden">
+
+<!ENTITY ReceiveContactLinks.AddUser "Benutzer hinzufügen">
+<!ENTITY ReceiveContactLinks.ViewProfile "Profil anzeigen">
+<!ENTITY ReceiveContactLinks.SendMsg "Nachricht senden">
+<!ENTITY ReceiveContactLinks.OpenMsg "Lesen">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Geburtstagsfeier">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Es ist &#37;ss Geburtstag!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

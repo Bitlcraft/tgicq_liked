@@ -1,0 +1,16 @@
+<!-- Toaster -->
+<!ENTITY  ToasterDialog.UserOnlineEvent "&#37;s is online">
+<!ENTITY  ToasterDialog.UserOfflineEvent "&#37;s is offline">
+<!ENTITY  ToasterDialog.OnlineNotification "Contact Online">
+<!ENTITY  ToasterDialog.OfflineNotification "Contact Offline">
+
+<!ENTITY ToasterDlg.ReplyToText "Reply to &#37;s now">
+<!ENTITY ToasterDlg.ReplyToChatRoom "Reply to chat room now">
+<!ENTITY ToasterDlg.Next_toolTip "Next message">
+<!ENTITY ToasterDlg.Prev_toolTip "Previous message">
+<!ENTITY ToasterDlg.Send_toolTip "Send">
+	
+
+
+
+

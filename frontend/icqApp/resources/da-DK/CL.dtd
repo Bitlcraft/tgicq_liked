@@ -1,0 +1,34 @@
+﻿<!ENTITY CLItemGroup.OpenGroup "Udvid gruppe">
+<!ENTITY CLItemGroup.CloseGroup "Klap gruppe sammen">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Det gruppenavn, du skrev, er forkert.">
+<!ENTITY GroupNameError.TooLong "Det gruppenavn, du skrev, er for langt.">
+<!ENTITY GroupNameError.Exists "Der findes allerede en gruppe med dette navn.">
+<!ENTITY Group.InitialNewName "Ny gruppe">
+<!ENTITY Group.InitialNewNameNextTemplate "Ny gruppe &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Det displaynavn, du skrev, er forkert.">
+<!ENTITY UserDisplayNameError.TooLong "Det displaynavn, du skrev, er for langt.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Klik her for at søge efter og tilføje kontakter">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Du har offline kontakter, klik er her for at vise dem">
+<!ENTITY EmptyCLBox.GoOnline				"Du er ikke tilsluttet ICQ, klik her for at logge på">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s blev tilføjet til din blok-liste">
+<!ENTITY IgnoreList.AddUserFailed "Det mislykkedes at tilføje &#37;s til din blok-liste">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s blev fjernet fra din blok-liste">
+<!ENTITY IgnoreList.RemoveUserFailed "Det mislykkedes at fjerne &#37;s fra din blok-liste">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s blev tilføjet til din usynlig-liste">
+<!ENTITY InvisibleList.AddUserFailed "Det mislykkedes at tilføje &#37;s til din usynlig-liste">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s blev fjernet fra din usynlig-liste">
+<!ENTITY InvisibleList.RemoveUserFailed "Det mislykkedes at fjerne &#37;s fra din usynlig-liste">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s blev tilføjet til din synlig-liste">
+<!ENTITY VisibleList.AddUserFailed "Det mislykkedes at tilføje &#37;s til din synlig-liste">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s blev fjernet fra din synlig-liste">
+<!ENTITY VisibleList.RemoveUserFailed "Det mislykkedes at fjerne &#37;s fra din synlig-liste">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

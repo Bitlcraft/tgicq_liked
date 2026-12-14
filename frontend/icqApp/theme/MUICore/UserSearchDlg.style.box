@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: UserSearchDlg.style.box -->
+<!-- This file contains resources and styles which are used solely within the Login Dialog screen -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+        
+     <radialGradientBrush id="sbtn">
+         <scaleTransform x="400%" y="100%"/>
+         <translateTransform x="20%" y="30%"/>
+         <gradientStops>
+             <gradientStop color="#FFFFFF" offset="0%"/>		 
+             <gradientStop color="#D9F3B6" offset="5%"/>
+             <gradientStop color="#A7DC80" offset="50%"/>
+             <gradientStop color="#9FD98F" offset="80%"/>
+             <gradientStop color="#B8E1B7" offset="100%"/>
+         </gradientStops>
+     </radialGradientBrush>
+
+     <radialGradientBrush id="drpCombo">
+         <scaleTransform x="400%" y="100%"/>
+         <translateTransform x="20%" y="30%"/>
+         <gradientStops>
+             <gradientStop color="#FFFFFF" offset="0%"/>		 
+             <gradientStop color="#D9F3B6" offset="5%"/>
+             <gradientStop color="#A7DC80" offset="50%"/>
+             <gradientStop color="#9FD98F" offset="80%"/>
+             <gradientStop color="#B8E1B7" offset="100%"/>
+         </gradientStops>
+     </radialGradientBrush> 
+	 
+     <radialGradientBrush id="sheader">
+         <scaleTransform x="400%" y="100%"/>
+         <translateTransform x="20%" y="30%"/>
+         <gradientStops>
+             <gradientStop color="#B0DE9E" offset="0%"/>		 
+             <gradientStop color="#98D061" offset="10%"/>
+             <gradientStop color="#7EBF41" offset="11%"/>
+             <gradientStop color="#B4E095" offset="80%"/>
+             <gradientStop color="#D7F4D5" offset="100%"/>			 
+         </gradientStops>
+     </radialGradientBrush>
+	 
+     <radialGradientBrush id="sframe">
+         <scaleTransform x="400%" y="100%"/>
+         <translateTransform x="20%" y="30%"/>
+         <gradientStops>
+             <gradientStop color="#FFFFFF" offset="0%"/>		 
+             <gradientStop color="#D9F3B6" offset="5%"/>
+             <gradientStop color="#A7DC80" offset="50%"/>
+             <gradientStop color="#9FD98F" offset="80%"/>
+             <gradientStop color="#B8E1B7" offset="100%"/>
+         </gradientStops>
+     </radialGradientBrush>
+		 		
+	<!-- Add Chico -->
+     <radialGradientBrush id="sp_line">
+         <scaleTransform x="80%" y="80%"/>           
+         <translateTransform x="20%" y="30%"/>
+         <gradientStops>
+             <gradientStop color="#E2F4E8" offset="0%"/>		 
+             <gradientStop color="#C1D3C7" offset="30%"/>		 
+             <gradientStop color="#C1D3C7" offset="70%"/>		 			 
+             <gradientStop color="#E2F4E8" offset="0%"/>		 			 
+         </gradientStops>
+     </radialGradientBrush>
+			
+	<bitmap id="image.UserSearchDlg.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-search-user.png"/>			 
+    <bitmap id="image.SearchUsers.icon" src="../images/UserSearchDlg/searchIcon.png"/>
+    <bitmap id="image.SearchUsers.advanced" src="../images/UserSearchDlg/advancedIcon.gif"/>
+    <bitmap id="image.SearchUsers.basic" src="../images/UserSearchDlg/basicIcon.gif"/>
+    <bitmap id="image.SearchUsers.sendMsg" src="../images/UserSearchDlg/msgIcon.gif"/>
+    <bitmap id="image.SearchUsers.userInfo" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/userInfo.png"/>
+    <bitmap id="image.UserSearch.addUser" src="../images/UserSearchDlg/addUser.gif"/>
+    <bitmap id="image.UserSearch.userDetails" src="../images/UserSearchDlg/userInfo.gif"/>
+    <bitmap id="image.UserSearchDlg.msg" src="../images/UserSearchDlg/msgIcon.gif"/>
+	<bitmap id="image.UserSearchDlg.search-anim1" src="../images/UserSearchDlg/search-anim1.gif"/>
+	<bitmap id="image.UserSearchDlg.search-anim2" src="../images/UserSearchDlg/search-anim2.gif"/>
+	<bitmap id="image.UserSearchDlg.search-anim3" src="../images/UserSearchDlg/search-anim3.gif"/>		
+   	<bitmap id="image.UserSearchDlg.win-icon-search" src="../images/UserSearchDlg/win-icon-search.png"/>				
+	<bitmap id="image.UserSearchDlg.mobile-ic" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/mobile-ic.png"/>
+	<bitmap id="image.UserSearchDlg.offline-ic" src="../images/UserSearchDlg/offline-ic.png"/>
+	<bitmap id="image.UserSearchDlg.online-ic" src="../images/UserSearchDlg/online-ic.png"/>
+	<bitmap id="image.UserSearchDlg.info-ic" src="../images/UserSearchDlg/info-ic.png"/>
+
+	<!-- searchButtonWithImage -->
+	<bitmap id="image.UserSearchDlg.add-user-ic" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/add-user-ic.png"/>
+	<bitmap id="image.UserSearchDlg.add-user-ic-ov" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/add-user-ic-over.png"/>
+	<bitmap id="image.UserSearchDlg.add-user-ic-pr" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/add-user-ic-press.png"/>		
+	<bitmap id="image.UserSearchDlg.add-user-ic-dis" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/add-user-ic-dis.png"/>
+	<bitmap id="image.UserSearchDlg.send-message-ic" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/send-message-ic.png"/>
+	<bitmap id="image.UserSearchDlg.send-message-ic-ov" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/send-message-ic-over.png"/>
+	<bitmap id="image.UserSearchDlg.send-message-ic-pr" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/send-message-ic-press.png"/>	
+	<bitmap id="image.UserSearchDlg.send-message-ic-dis" src="../images/Common/IcqIcons/SpecificIcons/UserSearch/send-message-ic-dis.png"/>
+	<bitmap id="image.UserSearchDlg.search-top-all" src="../images/UserSearchDlg/sl_t_all.png"/>	
+	<bitmap id="image.UserSearchDlg.search-top-left" src="../images/UserSearchDlg/sl_t_l.png"/>
+	<bitmap id="image.UserSearchDlg.search-top-middle" src="../images/UserSearchDlg/sl_t_m.png"/>
+	<bitmap id="image.UserSearchDlg.search-top-right" src="../images/UserSearchDlg/sl_t_r.png"/>
+	
+	<imageBrush id="image.UserSearchDlg.search-bg-all" fill="../images/UserSearchDlg/sl-all-bg.png" fillSlice="19 19 0 19" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="images.search-bottom" 	fill="../images/UserSearchDlg/search-bottom.png" fillSlice="20"/>
+			
+	<!-- datagrid -->		
+	<bitmap id="image.UserSearchDlg.grid-header" src="../images/UserSearchDlg/grid-header.png"/>	
+	<bitmap id="image.UserSearchDlg.grid-header-selected" src="../images/UserSearchDlg/grid-header-selected.png"/>				
+
+	<style id="sUserSearchDlg" height="auto" width="452" top="center" separator_width="351" left="center"/>
+	<style id="idAdvancedSearch-1" height="7" />
+    <style id="topHeaderStyle" fontSize="20" textColor="#ffffff" fontFamily="Tahoma" fontWeight="bold"/>	
+    <style id="headerStyle" fontSize="15" textColor="#27818A" fontFamily="Tahoma" fontWeight="bold"/>
+    <style id="searchBtnStyle1" width="80"  />
+    <style id="closeBtnStyle" width="80" />
+	<style id="sTitle" fontSize="12" fontBold="true" textColor="#0c86a9" fontFamily="Tahoma" />
+    <style id="sLbl11" fontSize="11" textColor="#000000" fontFamily="Tahoma" fontWeight="normal" />
+    <style id="keywordExStyle" width="140" fontSize="8" fill="yellow" />
+    <style id="resultsStyle" height="200" width="auto" hAlign="center" />
+    <style id="pagingStyle" width="auto" hAlign="center" />
+	<style id="sUserSearchDlg.title" inherits="#sGlbTitleBlue" maxWidth="370" height="auto" crop="right"/>
+	<style id="idBasicSearchSpacer" width="15"/>
+	<style id="sMobileLastRowSeparator" marginTop="10"/>
+
+	<style id="dropdownStyle" fill="url(#sbtn)" >
+    </style>	
+    <style id="advCol1" 
+		width="70"
+		padding="3 0 0 30"
+		hAlign="start">
+	</style>
+	<!-- style for global search box -->		
+	<style id="sSearchTitleLabel" width="320" paddingBottom="5" paddingLeft="6" />	
+	<style id="sSearchExtBox" padding="10 10 0 10" ></style>
+	
+	<style id="sSearchExtBox_1" padding="3 5 0 6"></style>
+	<style id="sAolAreaTitleRow_1" padding="3 5 0 0"></style>
+
+	<!-- style for basic search -->	
+	<style id="sBasicImg" margin="0 5 0 0" />
+	<style id="sBasicLabel" margin="2 0 0 0" wordwrap="true" />
+	<style id="sBasicBtn" vAlign="center" hAlign="start" flex="1" paddingLeft="10"/>
+	<style id="sSearchSpLine" marginTop="10" width="300"/>	
+	<style id="sSearchLblOptions" hAlign="end" height="20" paddingLeft="7"/>	
+	<style id="sSearchBaseOrAdv" />		
+	<style id="sBasicInput" width="300" marginLeft="3" height="5" fill="url(#brush.icq_input_normal)">
+		<state name="focused" fill="url(#brush.icq_input_normal.focused)" />
+	</style>
+		
+	<!-- style for advance search -->
+	<style id="sAdvSpacer" width="25"/>
+	<style id="sAdvSpacerShow" width="92"  />
+	<style id="sAdvRow" height="25"  />
+	<style id="sAdvRowLast" height="30"  />	
+	<style id="sAdvFirstColShow" paddingTop="10"  />	
+	
+	<style id="sAdvFirstCol" width="70" paddingTop="2" />
+	<style id="sAdvSecondCol" width="130"/>	
+	<style id="sAdvThirdCol" width="85" paddingTop="2"  />	
+	<style id="sAdvFourthCol" hAlign="end"  />	
+
+				
+	<style id="sAdvSearchBtn" flex="1" hAlign="end" paddingTop="7" />	
+	<style id="sAdvCombo" minWidth="95" maxWidth="98" width="98" />
+	
+	<!-- style for mobile area -->
+	<style id="sMobileTitleRow" paddingBottom="7" />	
+	<style id="sMobileTitleRow1" paddingTop="5"  />		
+	<style id="sMobileLeft1" width="10" />
+	<style id="sMobileLeft2" width="1" marginTop="5" fill="url(#image.icqWindow.sp-line)" fillrepeat="y" />	
+	<style id="sMobileSpacer" width="15"/>	
+	<style id="sMobileRight" flex="1" />
+	<style id="sMobileFirstRow" height="22" paddingTop="15" />
+	<style id="sMobileOtherRow" height="22" />
+	<style id="sMobileLastRow" height="1" />
+	<style id="sMobileAddCol" flex="1" hAlign="end" />
+	<style id="sMobileFirstCol" width="90" maxWidth="90"/>	
+	<style id="sMobileFirstCol1" padding="0 0 0 1"/>	
+	<style id="sMobileNameTxt" width="182"/>
+	<style id="sMobileGroupCombo" width="190" padding="0 0 0 1"/>
+
+	<!-- style for aol area -->			
+	<style id="sAolAreaTitleRow" marginTop="15" />	
+	<style id="sAolAreaTitleRow1" paddingTop="3" />		
+	<style id="sAolAreaFirstRow" paddingTop="7" />								
+	<style id="sAolAreaOtherRow" height="22" paddingBottom="10" />	
+	<style id="sAolAreaSpacer" width="15" paddingTop="3" />							
+	<style id="sAolAreaFirstCol" width="110" maxWidth="110" paddingTop="3" />
+	<style id="sAolAreaFirstCol_1" maxWidth="105" crop="right"  />
+	<style id="sAolAreaSecondCol" width="110" paddingTop="3" />	
+	<style id="sAolAreaInput" width="138" paddingTop="3" maxlength="15" margin="0 -2 0 0"/>							
+	<style id="sAolGroupCombo" width="147"/>		
+	<style id="sAolAreaBtn" flex="1" hAlign="end" padding="10 15 0 0"/>
+	<style id="sAolAreaLeft1" width="10" />
+	<style id="sAolAreaLeft2" width="1" marginTop="5" fill="url(#image.icqWindow.sp-line-h)" fillrepeat="y" />	
+	<style id="sAolAreaRight" flex="1" />
+	<style id="sAolAreaLastRow" height="1" />	
+	<style id="sAolAreaAddCol" flex="1" hAlign="end" padding="3 0 0 0"/>	
+	<style id="sAolAreaLastRow" height="1" marginTop="2" />			
+	<style id="sBottomSpLineClose" margin="15 0 0 10" flex="1" />
+	<style id="sBottomSpLineClose_1" width="370"/>
+	<style id="sBottomSpLineOpen" margin="-15 0 0 3" flex="1" />
+	<style id="sBottomBtn" flex="1" hAlign="end"  paddingTop="10" />
+	<style id="sBottomSpacer" width="10" />
+	<style id="sIdAddUsersArea" paddingLeft="3"/>
+	<style id="sUserSearchDlg.btnAddUser" width="7"/>
+
+	<style id="sAdvInp" height="17" width="88" margin="0">
+	</style>
+	
+	<!-- datagrid style-->
+	<style id="sResultGridBox" height="200" overflow="hidden"  maxHeight="205" margin="0" padding="0" flex="1" paddingRight="2"/>
+	<style id="sResultGrid" flex="1" 
+			 margin="0"
+			 height="170"
+			 maxHeight="170"			 
+	         padding="0 0 0 0"
+	         stroke="#949494" strokeWidth="0"
+	         strokeCornerRadius="2" fillCornerRadius="3">
+	</style>	
+	<style tag="icqSearchResultsGrid" id="icqSearchResultsGrid" fill="white">
+		<part name="idColumns" />
+	</style>
+	<style id="oneRow" vAlign="start" padding="2 1" ></style>
+	<style id="nameCol" minWidth="380" height="19" vAlign="end" />
+	<style id="sListBox" flex="1" fill="url(#image.UserSearchDlg.search-bg-all)" padding="0 1 0 2"></style>
+
+	<style name="rowContainer" fill="#ffffff" stroke="none none #e6f3f3 none" strokeWidth="1" >			
+	       <state name="hovered" inherits="#sGlbCLRowBgOver"/>
+	       <state name="pressed" inherits="#sGlbCLRowBgPress"/>
+	       <state name="selected" inherits="#sGlbCLRowBgPress" >
+	           <state name="hovered" fill=""/>
+	       </state>
+	</style>		
+	<style id="sSearchNextPrevLine" height="40" strokeCornerRadius="4" fillCornerRadius="4"></style>	
+	<style id="sSearchNextPrevLineMiddle" flex="1" fill="url(#images.search-bottom)" fillrepeat="x"></style>
+	<style id="sSearchNextPrev" padding="0 5"></style>
+  <style id="sSearchCurPage" inherits="#sGlbLabel11BoldBlue"/>
+	<style id="sSearchSp" height="1" fill="#A8D6D9" />	
+	<style id="sSearchNextPrev"	cursor="pointer"  />
+	<style id="sSearchBtnCol" flex="1" vAlign="center" hAlign="end" padding="0 7" />	
+	<style id="sSearchNavCol" paddingLeft="5" vAlign="center" />		
+	<style id="sSearchNavCol-1" minWidth="20" width="20" mexWidth="20"/>	
+	<style id="sSearchMainBox" height="210" inherits="#sGlbBorderColor"/>
+	
+    <style id="sortCombo" padding="0 0 1 0" height="14" width="110" maxWidth="134" vAlign="stretch" hAlign="start" fill="none">
+        <part name="icon" padding="0" marginLeft="5"/>
+        <part name="label" flex="1" stroke="none" fill="none" padding="0 3" maxWidth="134" crop="right" minWidth="auto" width="auto" minHeight="auto" fontSize="11" textColor="#000000" fontFamily="Tahoma"/>
+        <part name="separator" minWidth="1" />
+        <part name="dropdown" width="7" height="6" fill="url(#image.dropDownArrow)" />
+        <part name="menuArea" vAlign="center" hAlign="center" width="10" >
+            <state name="pressed" fill="none"/>
+            <state name="popped" fill="none"/>
+            <state name="hovered" fill="none">
+                <state name="pressed" fill="none"/>
+                <state name="popped" fill="none"/>
+            </state>
+        </part>
+        <state name="pressed" fill="none"/>
+        <state name="popped" fill="none"/>
+        <state name="hovered" fill="none">
+            <state name="pressed" fill="none"/>
+            <state name="popped" fill="none"/>
+        </state>
+    </style>
+	<style id="sCom" paddingRight="5"></style>
+			
+	<style id="sSearchResultBtn">		
+		<state name="hovered"
+            colorAdd="none"
+            animate="url(#controlHover)"
+            animateExit="url(#controlDehover)"/>
+        <state name="pressed">
+            <state name="hovered"/>
+        </state>
+        <state name="focused"
+            colorAdd="none"
+            animate="url(#controlHover)"
+            animateExit="url(#controlDehover)"/>
+	</style>
+
+	<style tag="searchButtonWithImage" >
+		<part name="middleBox" fill="none" padding="1 5" minHeight="18" maxHeight="22" height="22">
+	        <state name="hovered" fill="url(#brush.common.rollover-menu-ov)"/>
+          <state name="focused" fill="url(#brush.common.rollover-menu-foc)"/>
+	        <state name="pressed" fill="url(#brush.common.rollover-menu-pr)"/>
+	        <state name="popped" fill="url(#brush.common.rollover-menu-pr)"/>
+		</part>	
+		<part name="iconBox" height="22"  vAlign="center" paddingTop="-1"/>
+        <part name="icon" height="22" margin="0" vAlign="center"/>
+		
+		<part name="labelBox" height="22" margin="0" vAlign="center" padding="0 3 0 3" inherits="#sGlbLinkAddUserORBeenAdd">
+	        <state name="hovered" inherits="#sGlbLinkAddUserORBeenAddOver" />
+	        <state name="pressed" inherits="#sGlbLinkAddUserORBeenAddPress" />
+	        <state name="disabled" fill=""  inherits="#sGlbLinkAddUserORBeenAddDis" />
+        </part>
+        <part name="label" height="22" margin="0" vAlign="center" padding="-1 3 0 3" inherits="#sGlbLinkAddUserORBeenAdd" crop="right" maxWidth="120" minWidth="80">
+	        <state name="hovered" inherits="#sGlbLinkAddUserORBeenAddOver" />
+	        <state name="pressed" inherits="#sGlbLinkAddUserORBeenAddPress" />
+	        <state name="disabled" fill="none"  inherits="#sGlbLinkAddUserORBeenAddDis" />
+        </part>
+    </style>	
+
+	<style id="sAddUserIcon" hAlign="end">
+		<part name="icon" icon="url(#image.UserSearchDlg.add-user-ic)" marginTop="3">
+	        <state name="hovered" icon="url(#image.UserSearchDlg.add-user-ic-ov)" marginTop="3"/>
+	        <state name="pressed" icon="url(#image.UserSearchDlg.add-user-ic-pr)" marginTop="3"/>
+	        <state name="disabled" icon="url(#image.UserSearchDlg.add-user-ic-dis)" marginTop="3"/>
+		</part>
+	</style>
+
+	<style id="sSendMsgIcon">
+		<part name="icon" icon="url(#image.UserSearchDlg.send-message-ic)" marginTop="3">
+	        <state name="hovered" icon="url(#image.UserSearchDlg.send-message-ic-ov)" marginTop="3"/>
+	        <state name="pressed" icon="url(#image.UserSearchDlg.send-message-ic-pr)" marginTop="3"/>
+	        <state name="disabled" icon="url(#image.UserSearchDlg.send-message-ic-dis)" marginTop="3"/>
+		</part>	
+	</style>	
+	
+    <style tag="scrollbar" id="scrollbarStyle" cursor="arrow">
+        <part name="buttonUp" width="17" zIndex="1" marginTop="2">
+            <attribute name="axis" value="x" fill="url(#scrollbar.but-left)">
+                <state name="disabled" fill="url(#scrollbar.but-left)"/>
+                <state name="hovered" fill="url(#scrollbar.but-left-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-left-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-left-presss)"/>
+            </attribute>
+
+            <attribute name="axis" value="y" fill="url(#scrollbar.but-up)">
+                <state name="disabled" fill="url(#scrollbar.but-up-dis)"/>
+                <state name="hovered" fill="url(#scrollbar.but-up-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+            </attribute>
+        </part>
+	</style>
+			
+    <style id="searchBtns"
+		width="80"
+        padding="5"
+        margin="2"
+        fillCornerRadius="7"
+        strokeCornerRadius="7"
+        fill="url(#sbtn)"
+	    stroke="#70000080"
+	    strokeWidth="1">
+           <state name="hovered"
+            fill="url(#sbtn)"
+            animate="none"
+            animateExit="none"/>
+           <state name="pressed"
+            fill="url(#sbtn)"/>
+		<part name="label" fontFace="Verdana" fontSize="13" fontBold="false" textColor="#ff000000">
+			<state name="pressed" textColor="blue"/>
+			<state name="hovered" />
+		</part>
+    </style>	
+    			
+	<style id="icqVerticalTwistyStyle" inherits="#aolTwistyBoxStyle" fill="url(#image.common.arrow-up)" margin="5 3 0 3" cursor="pointer">
+        <state name="toggled" fill="url(#image.common.arrow-down)"/>
+	</style>
+  	<style id="searchTypeStyle" textColor="#035ebb" textFamily="Verdana" textSize="10"/>
+  	
+	<style id="showOnlineOnlyLabelStyle" cursor="pointer">
+        <part name="text" padding="0" margin="0" inherits="#sGlbLabel11Black" fontUnderline="false">
+            <state name="hovered" inherits="#sGlbLabel11Black" fontUnderline="false"/>
+            <state name="pressed" fontUnderline="false">
+                <state name="hovered" inherits="#sGlbLabel11Black" fontUnderline="false"/>
+            </state>
+            <state name="focused" fontUnderline="false"/>
+            <state name="disabled" fontUnderline="false"/>
+        </part>
+    </style>
+  	
+
+	<style tag="icqTwisty" id="searchTwistyStyle" marginRight="4" width="10" fill="url(box://icqApp/theme/images/Common/arrow-down.png)">
+		<state name="toggled" fill="url(box://icqApp/theme/images/Common/arrow-up.png)"/>
+	</style>
+  
+  <style id="advSearchStyle" orient="vertical" vAlign="center" margin="0" cursor="pointer" maxWidth="100" crop="right">
+    <part name="lbl1" padding="0" margin="0" inherits="#sGlbLink" cursor="pointer" maxWidth="100" crop="right">
+      <state name="hovered" inherits="#sGlbLinkOver"/>
+      <state name="pressed">
+        <state name="hovered" inherits="#sGlbLinkPress"/>
+      </state>
+      <state name="focused" inherits="#sGlbTabsBorder" width="auto"/>
+      <state name="disabled" />
+    </part>
+    <part name="lbl2" padding="0" margin="0" inherits="#sGlbLink" cursor="pointer" maxWidth="86" crop="right">
+      <state name="hovered" inherits="#sGlbLinkOver"/>
+      <state name="pressed">
+        <state name="hovered" inherits="#sGlbLinkPress"/>
+      </state>
+      <state name="focused" inherits="#sGlbTabsBorder" width="auto"/>
+      <state name="disabled" />
+    </part>
+    <part name="img1" margin="5 3 0 3" padding="0" />
+    <part name="img2" margin="5 3 0 3" padding="0" />
+  </style>
+
+  
+  
+  
+  <style id="userSearchNoICQ" orient="vertical" vAlign="center" margin="0" cursor="pointer" maxWidth="300" crop="right">
+    <part name="lbl1" padding="0" margin="0" inherits="#sGlbLink" cursor="pointer" maxWidth="300" crop="right">
+      <state name="hovered" inherits="#sGlbLinkOver"/>
+      <state name="pressed">
+        <state name="hovered" inherits="#sGlbLinkPress"/>
+      </state>
+      <state name="focused" inherits="#sGlbTabsBorder" width="auto"/>
+      <state name="disabled" />
+    </part>
+    <part name="lbl2" padding="0" margin="0" inherits="#sGlbLink" cursor="pointer" maxWidth="300" crop="right">
+      <state name="hovered" inherits="#sGlbLinkOver"/>
+      <state name="pressed" maxWidth="300" crop="right">
+        <state name="hovered" inherits="#sGlbLinkPress"/>
+      </state>
+      <state name="focused" inherits="#sGlbTabsBorder" width="auto"/>
+      <state name="disabled" />
+    </part>
+    <part name="img1" margin="5 3 0 3" padding="0" />
+    <part name="img2" margin="5 3 0 3" padding="0" />
+  </style>
+
+  <style tag="userSearchPrevBut" vAlign="center" inherits__="#aolcontrol" padding="0" margin="0" >
+    <part name="iconbox" />
+    <part name="icon" left="center" top="center" icon="url(#summary.but_pre)">
+      <state name="hovered" icon="url(#summary.but_pre_hovered)"/>
+      <state name="pressed" icon="url(#summary.but_pre_pressed)"/>
+      <state name="focused" colorAdd="#00004455" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+    </part>
+  </style>
+
+  <style tag="userSearchNextBut" vAlign="center" inherits__="#aolcontrol" padding="0" margin="0" >
+    <part name="iconbox" />
+    <part name="icon" left="center" top="center" icon="url(#summary.but_next)">
+      <state name="hovered" icon="url(#summary.but_next_hovered)"/>
+      <state name="pressed" icon="url(#summary.but_next_pressed)"/>
+      <state name="focused" colorAdd="#00004455" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+    </part>
+  </style>
+  
+</library>

@@ -1,0 +1,22 @@
+﻿<!ENTITY  2 "Landbrug">
+<!ENTITY  3 "Kunst">
+<!ENTITY  4 "Konstruktion">
+<!ENTITY  5 "Forbrugsvarer">
+<!ENTITY  6 "Tjenesteydelser">
+<!ENTITY  7 "Undervisning">
+<!ENTITY  8 "Finans">
+<!ENTITY  9 "Statslig">
+<!ENTITY  10 "Højteknologisk">
+<!ENTITY  11 "Juridisk">
+<!ENTITY  12 "Fabrikation">
+<!ENTITY  13 "Medier">
+<!ENTITY  14 "Medicinsk &amp; Sundhed">
+<!ENTITY  15 "Non-Profit organisation">
+<!ENTITY  16 "Rekreation, Rejse & Underholdning">
+<!ENTITY  17 "Serviceindustri">
+<!ENTITY  18 "Transport">
+<!ENTITY  19 "Andet">				
+<!ENTITY  0 " Ikke angivet">					
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

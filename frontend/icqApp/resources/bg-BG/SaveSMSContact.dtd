@@ -1,0 +1,13 @@
+<!ENTITY SaveSMSContactDlg.windowTitle "Запиши SMS контакт">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Желаете ли да запишете този потребител в списъка ви с контакти?">
+<!ENTITY SaveSMSContact.Nickname "Име:">
+<!ENTITY SaveSMSContact.Group "Група:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Никога не ме питай за записване на SMS контакти">
+<!ENTITY SaveSMSContact.Yes "Да">
+<!ENTITY SaveSMSContact.No "Не">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

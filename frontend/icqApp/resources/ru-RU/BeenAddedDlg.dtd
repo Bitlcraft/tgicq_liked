@@ -1,0 +1,43 @@
+﻿<!ENTITY BeenAddedMsgDlg.windowTitle "Вы добавлены">
+<!ENTITY BeenAddedDlg.Header "&#37;s добавил вас в свой список контактов.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Данные">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "Ф">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Отправить сообщение">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "С">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Что делать?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Добавить в список контактов">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Добавить в список контактов">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Показывать мой статус">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Заблокировать">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Заблокировать и удалить из списка контактов">
+
+<!ENTITY BeenAddedDlg.Discard "Проигнорировать">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Сообщить о спаме">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s добавлен  в список  контактов.">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s добавлен  в список  &#34;Я игнорирую&#34;">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Вы добавлены">
+<!ENTITY AuthorizationController.SelfAddedTitle "Вы добавлены">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) добавил вас">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) добавил вас">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Вы добавили &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Вы заблокировали &#37;s">
+<!ENTITY AuthorizationController.DiscardToaster "Вы отклонили &#37;s">
+
+<!ENTITY AuthorizationController.Add "Добавить">
+<!ENTITY AuthorizationController.Share "Показывать">
+<!ENTITY AuthorizationController.Accept "Добавить">
+<!ENTITY AuthorizationController.Ignore "Заблокировать ">
+<!ENTITY AuthorizationController.Discard "Проигнорировать">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

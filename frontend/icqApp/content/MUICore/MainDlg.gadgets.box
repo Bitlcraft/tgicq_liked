@@ -1,0 +1,120 @@
+<?import href="box://icqApp/theme/MUICore/MainDlg.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://boxelyToolkit/resources/localization.dtd">
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+	<!-- ****************************************************************************
+		Icq Window for login & contact gadget
+		Author:
+			Chico Habardelass		
+		attributes:
+			window: create icq window according to icq 6 design
+			
+	****************************************************************************  -->
+
+    <gadget id="icqMainDialog"  type="window" language="jscript" code="box://boxelyToolkit/content/windowingPack/aolWindow.js">
+        <attributes focusMode="defer" resizable="true" accRole="window" icon="#image.icqLoginWindow.win-defaut-icon"
+                    minimizable="true" maximizable="true" closable="true"/>
+        <parts>
+            <box:hbox s:vAlign="center" id="titleBarIconBox">
+               <box:image id="titleBarIcon" dragMode="window" inherits="src=icon,active" s:padding="0 0 0 0" />
+               <box:image id="titleBarIconTxt" dragMode="window" inherits="src=icon_txt,active" s:padding="0 0 0 0" />	
+            </box:hbox>	
+			<box:hbox id="titleGroup" inherits="active"  on:mouseDown="gadget:onClickTitleBar();" on:doubleClick="gadget:onDoubleClickTitlebar();" >
+                <box:hbox id="titleBarBox">
+                </box:hbox>
+				
+				<!--<box:hbox id__="titleLeftCorner" dragMode="window" inherits="active" s:stroke="green" s:strokeWidth="1">				
+					<box:hbox id="titleBarLeftResizer" />
+                </box:hbox>-->
+
+                <box:vbox s:flex="1"  id="windowBar" inherits="active"> 
+                    <box:aolTitleBar id="titleBar"  s:flex="0" inherits="active" >					
+		                <box:hbox s:flex="1">													
+		                </box:hbox>												
+                        <box:hbox id="windowControls">
+                            <box:icqTitleBarMinButton id="titleBarMin" message="minimize" inherits="active,flash,isFlashing">
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="minimizable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                            </box:icqTitleBarMinButton>
+                            <box:box> 
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximizable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                <box:icqTitleBarMaxButton id="titleBarMax" message="maximize" inherits="active,flash,isFlashing">
+                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized" method="twoWay"/>
+                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized" method="twoWay"/>
+                                </box:icqTitleBarMaxButton>
+                                <box:icqTitleBarRestoreButton id="titleBarRestore" message="restore" inherits="active,flash,isFlashing">
+                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized"
+                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized"
+                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                </box:icqTitleBarRestoreButton>
+                            </box:box>
+                            <box:icqTitleBarCloseButton id="titleBarClose" inherits="active,flash,isFlashing">
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="closable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                            </box:icqTitleBarCloseButton>
+                        </box:hbox>
+                    </box:aolTitleBar>
+                </box:vbox>
+                
+				<!-- <box:vbox id___="titleRightCorner" inherits="active"/>-->
+       
+            </box:hbox>
+			
+            <!--<box:box id="windowGripTop" inherits="active"/>-->
+			
+            <box:vbox s:flex="1" s:zIndex="3">
+               	<!--<box:hbox id="windowGripLeft" inherits="active" s:stroke="red" s:strokeWidth="1" /> -->
+                <box:vbox id="aolWindowContent" inherits="$overflow=overflow,$padding=internalPadding">
+                    <box:content />
+					<box:vbox id="mainWinAndScrollSeparator" style="sMainWinAndScrollSeparator"/><!--Line Separator between the main window and the HBOX with the scrolling text-->
+                </box:vbox>
+                <!--<box:hbox id="windowGripRight" inherits="active"/>-->
+				<box:icqTicker id="idIcqTicker" style="sScrollGadget"/>
+
+              
+            </box:vbox>
+            <!--<box:hbox id="windowGripBottom" s:zIndex="1" inherits="active" />-->
+			
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#dialog">
+            <reaction event="doubleclick" action="gadget:onDoubleClickWindow();"/>
+            <reaction event="attributeSet" attributeName="accTheme" action="gadget:onAccThemeChange();"/>
+		    <!-- <reaction event="keyPress" keyCode="ESCAPE" action="toolkit:Close"/> -->
+        </behavior>
+    </gadget>
+	
+    <gadget id="mainDlgBox" type="box">
+        <attributes loginBottom_collapsed="true" />
+        <parts>				
+			<box:vbox id="main_box">
+				<box:hbox id="space_between" inherits="collapsed=top_collpased" collapsed="true"/>
+					<box:content />			
+			</box:vbox>	
+        </parts>			
+    </gadget>	
+
+	<gadget id="icqTicker" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<attributes stateBusy="false" />	
+		<parts>
+			<box:vbox s:flex="1" id="tickerPopup" style="sScrollLabelOutterBox" >
+				<box:hbox style="sScrollOnePixelBorderTop" />
+				<box:hbox id="marqueeContainer" style="sMarqueeContainer">
+					<box:image id="footerScrollingIcon" style="sFooterScrollingIcon" inherits="level"/>
+					<box:aolLabel id="footerScrollingText" style="sFooterScrollingText" value="" />
+				</box:hbox>
+			</box:vbox>		
+		</parts>
+		<behavior>
+			<reaction event="mouseOver" action="gadget:onMouseOver();"/>
+			<reaction event="mouseOut" action="gadget:onMouseOut();"/>
+		</behavior>	
+	</gadget>
+
+</library>

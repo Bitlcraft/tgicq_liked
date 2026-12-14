@@ -1,0 +1,18 @@
+<!ENTITY perContactPrefDlg.title									"קבע לכל איש קשר">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"הפעל">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"השבת">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"שמור היסטוריה">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"אל תשמור היסטוריה">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"קבל אוטומטית">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"אל תקבל אוטומטית">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"הצג דיווח">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"אל תציג דיווח">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"הצג דיווח">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"אל תציג דיווח">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

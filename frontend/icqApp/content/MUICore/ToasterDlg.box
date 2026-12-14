@@ -1,0 +1,48 @@
+<!-- ICQ6 toaster Dialog content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/ToasterDlg.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUICore/ToasterDlg.gadgets.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUICore/ToasterDlg.style.box"?>
+
+<icqToasterWindow style="icqToasterWindow"
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" style="sToasterDlg"
+	translucent="true" chromeless="true"
+	title=""
+	minimizable="false" maximizable="false" resizable="false"
+	hidden="true"
+	name="dialog"	
+	alwaysOnTop="true"
+	icon="" floating="true">
+
+<code id="nobj" language="nativeObject" src="ee://aol/icqApp/MNativeObject" name="code link" />
+
+<!-- Input data box -->
+
+	<vbox style="toaster">
+		<hbox style="toaster-1" >			
+			<icqDevil id="UserDevil" style="toaster-1-1"/>
+			<dhtml id="DhtmlMessage" readonly="false" wordwrap="1" hScrollable="0" vScrollable="0"
+				 mshtmlExtensions="true" style="toaster-1-2"/>									
+		</hbox>
+		<hbox style="toaster-2">
+			<toasterInput id="MessageText" />
+			<toasterButton id="Send" label="&ToasterDlg.Send;" tooltip="&ToasterDlg.Send_toolTip;" 
+					accessKey="&detailsDlg.Send_accessKey;" >
+					<binding elementSource="MessageText" targetProperty="inputFocused" path="focused" method="oneWay" />
+			</toasterButton>
+
+		</hbox>												
+																									
+	</vbox>	
+
+</icqToasterWindow>

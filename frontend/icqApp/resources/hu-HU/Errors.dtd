@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "Az ICQ problémával került szembe.">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Kattints ide a kapcsolatbeállítások megadásához.">
+
+<!ENTITY Error.ErrorGeneric		"Általános hiba (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Nem vehetsz fel több csoportot vagy felhasználót a partnerlistába.">
+<!ENTITY Error.0x80040201   "Az üzeneted túl hosszú. Rövidítsd le.">
+<!ENTITY Error.0x80040202   "Sajnos nem tudjuk teljesíteni a kérésed.">
+<!ENTITY Error.0x80040203   "Valamibe hiba csúszott. Próbáld újra késobb.">
+<!ENTITY Error.0x80040204   "Sajnos nem tudjuk teljesíteni a kérésed.">
+<!ENTITY Error.0x80040205   "Sajnos nem tudjuk teljesíteni a kérésed.">
+<!ENTITY Error.0x80040210   "Sajnáljuk, de túl sokszor próbáltad elvégezni a muveletet. Próbáld újra késobb.">
+<!ENTITY Error.0x80040211   "Nem kapcsolódsz az ICQ-hoz, ezért nem tudjuk teljesíteni a kérést.">
+<!ENTITY Error.0x80040213   "Helytelen jelszó vagy ICQ-fiók.">
+<!ENTITY Error.0x80040214   "Sajnos nem tudjuk teljesíteni a kérésed.">
+<!ENTITY Error.0x80040215   "Sajnos nem tudjuk teljesíteni a kérésed.">
+<!ENTITY Error.0x80040218   "Beszélgetés befejezése: Az aktuális felhasználó nem végezheti el ezt a muveletet.">
+<!ENTITY Error.0x80040220   "Nem található a fájl, amelyet küldeni próbálsz.">
+<!ENTITY Error.0x80040221   "A fájl nem mentheto.">
+<!ENTITY Error.0x80040222   "Helytelen jelszó vagy ICQ-fiók.">
+<!ENTITY Error.0x80040223   "A fájl nem fogadható.">
+<!ENTITY Error.0x80040224   "A beérkezett fájl hibásnak tunik.">
+<!ENTITY Error.0x80040225   "Sajnos nem küldhetsz üzenetet.">
+<!ENTITY Error.0x80040226   "Sajnos a hívást nem sikerült kapcsolni.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Hiba történt. Próbálja meg újra.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "A kiszolgáló megadott állomásneve érvénytelen. ">
+<!ENTITY Error.0x80040231   "Nem lehet csatlakozni a kiszolgálóhoz.">
+<!ENTITY Error.0x80040232   "A proxyhoz megadott állomásnév érvénytelen.">
+<!ENTITY Error.0x80040233   "Nem lehet csatlakozni a proxyhoz.">
+<!ENTITY Error.0x80040234   "Érvénytelen felhasználónév vagy jelszó a proxykiszolgálóhoz.">
+<!ENTITY Error.0x80040235   "A HTTP-alagúthoz megadott állomásnév érvénytelen.">
+<!ENTITY Error.0x80040236   "Nem lehet csatlakozni a HTTP-alagúthoz."> 
+<!ENTITY Error.0x80040237   "Valaki bejelentkezett a fiókodba egy másik számítógépen.">
+<!ENTITY Error.0x8004023f   "Megszakadt a kapcsolat az ICQ hálózatával."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Nem jelentkezhetsz be, mert fiókod felfüggesztették.">
+<!ENTITY Error.0x80040241   "A bejelentkezéshez le kell töltened az ICQ legújabb verzióját.">
+<!ENTITY Error.0x80040242   "A SecureID száma érvénytelen."> 
+<!ENTITY Error.0x80040243   "Sajnáljuk, az életkorra vonatkozó korlátozások miatt nem jelentkezhetsz be.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "Beszélgetés befejezése: A munkamenet megtelt, több felhasználót nem adhatsz hozzá."> 
+<!ENTITY Error.0x80040254   "Beszélgetés befejezése: A munkamenet számára adott név érvénytelen."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "Beszélgetés befejezése: A megadott meghívottat letiltottad.">
+<!ENTITY Error.0x80040261   "Sajnos úgy tunik, partnered nem támogatja ezt a szolgáltatást.">
+<!ENTITY Error.0x80040262   "Ez a partner nem tud offline üzeneteket fogadni.">
+<!ENTITY Error.0x80040263   "Sajnos nem tudjuk teljesíteni a kérésed a partner szülei által beállított korlátozások miatt.">
+<!ENTITY Error.0x80040267   "A spammereket csak akkor tudod jelenteni, ha üzenetet küldtek.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "A partner elutasította a meghívást.">
+<!ENTITY Error.0x80040271   "A partner nincs a gépnél, ezért nem tudja fogadni a meghívást.">
+<!ENTITY Error.0x80040272   "Sajnos nem tudjuk teljesíteni a kérésed.">
+<!ENTITY Error.0x80040273   "Sajnos nem tudjuk teljesíteni a kérésed.">
+<!ENTITY Error.0x80040274   "A partner nem ér rá, ezért nem tudja fogadni a meghívást.">
+<!ENTITY Error.0x80040278   "A meghívás visszavonva. Hívd meg a partnert újra.">
+<!ENTITY Error.0x80040279   "A meghívás lejárt.">
+<!ENTITY Error.0x8004027a   "Sajnos nem tudjuk teljesíteni a kérésed."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "Hangos hívás befejezése: A munkamenetet a tulajdonos lezárta.">
+<!ENTITY Error.0x80040281   "Hangos hívás befejezése: A munkamenet túllépte az idokorlátot.">
+<!ENTITY Error.0x80040282   "Hangos hívás befejezése: A munkamenet befejezodött, mert a kiszolgálót leállítják.">
+<!ENTITY Error.0x80040283   "Hangos hívás befejezése: A résztvevot kidobta egy másik felhasználó.">
+<!ENTITY Error.0x8004028f   "A kérésed jelenleg nem teljesítheto, a munkamenet csatlakoztatása folyamatban van. Próbáld újra késobb.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Ellenorizd a mikrofon és a kamera helyes telepítését.">
+<!ENTITY Error.0x80040324   "A multimédiás eszközt másik alkalmazás használja."> 
+<!ENTITY Error.0x80042006   "Sajnos a hívást nem sikerült kapcsolni."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Sajnos nem sikerült felvenni a partnert.">
+<!ENTITY Error.0x80040628   "Saját magad nem veheted fel a partnerlistára.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Sajnos az ICQ próbaverziójának kapui be vannak zárva. Meghívóval kell rendelkezned, vagy a nyitott idopontokban kell regisztrálnod.">
+<!ENTITY Error.0x80040901   "A partner nincs a gépnél, ezért nem tudja fogadni a meghívást.">
+<!ENTITY Error.0x80040902   "Úgy tunik, megszakadt az internetkapcsolatod.">
+<!ENTITY Error.0x80040903   "Ez a funkció csak akkor használható, ha telepítve van a Flash program. A Flash letöltéséhez &lt;a href=http://www.macromedia.com&gt;kattints ide&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Ezt az e-mailt már használja egy másik ICQ-szám.">
+<!ENTITY Error.0x80040941	"Adj meg érvényes e-mail címet.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Már csak #&#37;s SMS-t küldhetsz.">
+<!ENTITY Error.0x80040951   "Érvényes mobilszámot adj meg.">
+<!ENTITY Error.0x80040952   "Ebbe az országba vagy mobilhálózatba nem küldhetsz SMS-t.">
+<!ENTITY Error.0x80040953   "Ma már nem küldhetsz több SMS-t. Gyere vissza holnap.">
+<!ENTITY Error.0x80040954   "SMS küldéséhez aktiválnod kell a fiókod.">
+<!ENTITY Error.0x80040955   "Nem küldhetsz több SMS-t.">
+<!ENTITY Error.0x80040956   "SMS küldéséhez elo kell fizetned a szolgáltatásra.">
+<!ENTITY Error.0x80040957   "SMS küldéséhez meg kell adnod a fiókadatokat.">
+<!ENTITY Error.0x80040958   "A fiókod jelenleg fel van függesztve.">
+<!ENTITY Error.0x80040959   "Nem küldhetsz több SMS-t.">
+<!ENTITY Error.0x80040960   "SMS küldéséhez meg kell adnod a fiókadatokat.">
+<!ENTITY Error.0x80040961   "Nem küldhetsz több SMS-t.">
+<!ENTITY Error.0x80040962   "SMS küldéséhez meg kell adnod a mobilszámod.">
+<!ENTITY Error.0x00040951   "Nincs több SMS. HK$0,8 lett felszámítva.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Az Xtra betöltése nem sikerült.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

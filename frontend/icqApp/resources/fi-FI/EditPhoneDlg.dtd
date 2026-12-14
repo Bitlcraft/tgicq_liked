@@ -1,0 +1,14 @@
+<!ENTITY EditPhoneDlg.Title "Muokkaa puhelinnumeroa">
+<!ENTITY EditPhoneDlg.InvalidNumber "Annettu puhelinnumero ei kelpaa">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+	<!ENTITY detailsDlg.OK_toolTip "OK">
+	<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Peruuta">
+	<!ENTITY detailsDlg.cancel_toolTip "Peruuta">
+	<!ENTITY detailsDlg.cancel_accessKey "P">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

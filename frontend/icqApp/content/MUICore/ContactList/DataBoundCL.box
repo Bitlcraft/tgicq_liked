@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/ContactList/DataBoundCL.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+		xmlns:box="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd">
+
+	<gadget id="icqCLUserTag" type="control">
+		<attributes blockEvents="false" focusMode="defer" dragMode="data"/>
+		<parts>
+			<box:hbox s:flex="1">
+				<box:image id="image" inherits="statusCode"/>
+				<box:text id="label" inherits="value=label">
+					<box:binding elementSource="gadget:input" targetProperty="collapsed" path="collapsed" sourceTransformer="toolkit:not" method="oneWay"/>
+				</box:text>
+				<box:aolInput id="input" inherits="value=label" focusMode="normal" collapsed="true">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="editable" sourceTransformer="toolkit:not" method="oneWay"/>
+				</box:aolInput>
+			</box:hbox>								
+		</parts>
+	</gadget>
+	
+	<gadget id="icqDataBoundCLUserCommLine">
+		<parts>
+			<box:hbox>
+				<box:aolImageButton id="im" focusMode="ignore" command="cmdIm"/>
+				<box:aolImageButton id="sms" focusMode="ignore" command="cmdSms"/>
+				<box:aolImageButton id="voice" focusMode="ignore" command="cmdVoice"/>
+				<box:aolImageButton id="video" focusMode="ignore" command="cmdVideo"/>
+				<box:aolImageButton id="phone" focusMode="ignore" command="cmdPhone"/>
+				<box:aolImageButton id="xfer" focusMode="ignore" command="cmdXfer"/>
+			</box:hbox>				
+		</parts>
+	</gadget>
+	
+	<gadget id="icqDataBoundCLUserItem" type="control">
+		<attributes selectableMode="item" blockEvents="false" toggled="false" dragMode="data"/>
+		<parts>				
+			<box:vbox s:flex="1">
+				<box:hbox s:flex="1">
+					<box:vbox  s:flex="1">
+						<box:icqCLUserTag id="tag" inherits="label,status,editable=toggled,selected,hovered"/>
+						<box:icqDataBoundCLUserCommLine id="toolbar" inherits="selected,hovered"/>
+						<box:aolLabel id="message" inherits="value=statusText,selected,hovered"/>
+	        
+						<!--<box:content/>-->
+						
+					</box:vbox>
+					
+					<box:aolImageButton id="quickIm" focusMode="ignore" command="cmdQuickIm" inherits="hovered,selected"/>
+					
+					<box:image id="devil" inherits="src=devilImage" focusMode="ignore">
+						<box:binding elementSource="_gadget" targetProperty="collapsed" path="devilImage" sourceTransformer="toolkit:empty" method="oneWay"/>
+					</box:image>
+				</box:hbox>
+				<box:spacer s:height="3"/>
+			</box:vbox>
+		</parts>
+	</gadget>
+	
+			
+	<gadget id="icqDataBoundCL" type="select" language="nativeObject" code="MNObjFactory.createInstance" >    
+		<attributes selectMode="single" rightMouseMode="select" treeIndent="8" view="datagrid"/>
+		<parts>
+			<box:columns header="false">
+				<box:aolColumn id="mainColumn" name="main" s:flex="1" />
+			</box:columns>
+	        
+			<box:rows id="CLRows" >
+				<box:binding id="CLData" collectionSource="_DataSource" method="oneWay" replication="lazy" key="id">
+					<box:template id="group" >
+						<box:match hasProperty="users"/>
+						<box:aolGroupRow label="{name}" selectableMode="item" style="icqDataBoundCLGroupStyle">
+							<box:rows>
+								<box:recurse property="users" key="id"/>
+							</box:rows>
+						</box:aolGroupRow>
+					</box:template>
+
+					<box:template id="user" >
+						<box:icqDataBoundCLUserItem 
+									label="{name}" 
+									statusCode="{status}" 
+									statusText="{message}" 
+									devilImage="{devil}" 
+						/>
+					</box:template>
+				</box:binding>				
+			</box:rows>
+		</parts>
+		
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#listBox">
+			<reaction event="select" action="gadget:onSelected();" />
+			<reaction event="command" action="gadget:onCommand();" />
+			<reaction event="keyPress" keyCode="F2" action="gadget:onRename();" />		
+			<reaction event="keyPress" keyCode="DELETE" action="gadget:onDelete();" />
+			<reaction event="keyPress" keyCode="ENTER" action="gadget:onActivate();" />
+			<reaction event="click" action="gadget:onClick();"/>
+			<reaction event="doubleClick" action="gadget:onActivate();"/>
+			<reaction event="contextMenu" action="gadget:onContextMenu();"/>
+		</behavior>
+	</gadget>
+			    
+</library>

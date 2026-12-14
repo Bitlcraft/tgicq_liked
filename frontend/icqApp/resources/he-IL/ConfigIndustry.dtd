@@ -1,0 +1,22 @@
+<!ENTITY  2 "חקלאות">
+<!ENTITY  3 "אמנויות">
+<!ENTITY  4 "בנייה">
+<!ENTITY  5 "מוצרי צריכה">
+<!ENTITY  6 "שירותים תאגידיים">
+<!ENTITY  7 "חינוך">
+<!ENTITY  8 "כספים">
+<!ENTITY  9 "ממשל">
+<!ENTITY  10 "היי-טק">
+<!ENTITY  11 "משפטי">
+<!ENTITY  12 "ייצור">
+<!ENTITY  13 "מדיה">
+<!ENTITY  14 "רפואה ובריאות טיפול רפואי בראות">
+<!ENTITY  15 "ניהול מלכ&quot;רים">
+<!ENTITY  16 "פנאי, נסיעות ובידור">
+<!ENTITY  17 "תעשיית השירותים">
+<!ENTITY  18 "תחבורה">
+<!ENTITY  19 "אחר">				
+<!ENTITY  0 " לא צוין">					
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

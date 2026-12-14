@@ -1,0 +1,71 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "História">
+
+<!ENTITY HistorySearchDlg.title "Vyhľadávanie správ, hovorov, súborov a ďalších udalostí:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Hľadať">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "H">
+<!ENTITY HistorySearchDlg.advancedTxt "Pokročilé hľadanie">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "Z">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Zapnúť/vypnúť vyhľadávanie (Alt+Z)">
+<!ENTITY HistorySearchDlg.basicTxt "Základné hľadanie">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Nebola nájdená žiadna história. Zúžte hľadanie a akciu opakujte.">
+<!ENTITY HistorySearchDlg.lblFromTo "Kontakt:"> 
+<!ENTITY HistorySearchDlg.lblType "Typ:">
+<!ENTITY HistorySearchDlg.lblDirection "Kde hľadať:">
+<!ENTITY HistorySearchDlg.lblFrom "Od dátumu:">
+<!ENTITY HistorySearchDlg.lblUntil "Do dátumu:">
+<!ENTITY HistorySearchDlg.lblFreeText "Vyhľadať:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Všetci používatelia">
+
+<!ENTITY HistorySearchDlg.direction.From "od">
+<!ENTITY HistorySearchDlg.direction.To "Do">
+<!ENTITY HistorySearchDlg.direction.Both "Všetko">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Všetko">
+<!ENTITY HistorySearchDlg.msgType.IM "Správy">
+<!ENTITY HistorySearchDlg.msgType.SMS "Správy SMS">
+<!ENTITY HistorySearchDlg.msgType.Call "Hovory">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Pridať správy">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Pridať správy">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Súbory">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Pozvanie Xtra">
+<!ENTITY HistorySearchDlg.msgType.Alert "Informačné upozornenie">
+<!ENTITY HistorySearchDlg.msgType.Tzer "Animácia tZer">
+   
+<!ENTITY HistorySearchDlg.IM_tooltip "Rýchla správa">
+<!ENTITY HistorySearchDlg.SMS_tooltip "Správa SMS">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Pozvanie ku konverzácii">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Pripomenutie narodenín">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Prenos súboru">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Telefonický hovor">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Hlasové volanie">
+<!ENTITY HistorySearchDlg.Video_tooltip "Audiovizuálne volanie">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Výstraha">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Kontakt bol pridaný">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Kontakt bol odoslaný">
+
+<!ENTITY HistorySearchDlg.closeBtn "Zatvoriť">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "t">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Typ">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Prijaté/Odoslané">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Kontakt">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Dátum a čas">
+<!ENTITY HistorySearchDlg.Columns.Preview "Náhľad správy">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Naozaj chcete odstrániť všetky vybrané položky histórie?">
+<!ENTITY HistorySearchDlg.resultsFormat "Našlo sa &#37;d položiek histórie">
+<!ENTITY HistorySearchDlg.singleResult "Našla sa 1 položka histórie">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Zobraziť históriu konverzácie vás a používateľa &#37;s">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

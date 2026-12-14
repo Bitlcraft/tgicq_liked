@@ -1,0 +1,205 @@
+<!ENTITY CLSuggest.SearchIcqForStyle "searchIcqLabel">
+
+<!ENTITY CLSuggest.SearchIcqForIcon "box://icqApp/theme/IMAGES/Common/IcqIcons/PopUpMenusIcons/Suggest-SearchICQ.png">
+<!ENTITY CLSuggest.SmsIcon 			"box://icqApp/theme/IMAGES/Common/IcqIcons/PopUpMenusIcons/Suggest-SendSMS.png">
+<!ENTITY CLSuggest.PhoneIcon 		"box://icqApp/theme/IMAGES/Common/IcqIcons/PopUpMenusIcons/Suggest-Callto.png">
+<!ENTITY Suggest.SearchWebForIcon 	"box://icqApp/theme/IMAGES/Common/IcqIcons/PopUpMenusIcons/Suggest-SearchWeb.png">
+
+<!ENTITY Suggest.SearchWebForStyle "searchWebLabel">
+<!ENTITY Search.SearchLink "http://www.icq.com/search/results.php?q=&#37;s&amp;ch_id=icqcl">
+
+<!-- Details Dialogs Icons -->
+<!ENTITY detailsDlg.GeneralTabIcon "box://icqApp/theme/images/UserDetails/general-ic.png">
+<!ENTITY detailsDlg.ContactTabIcon "box://icqApp/theme/images/UserDetails/contact-ic.png">
+<!ENTITY detailsDlg.PersonalTabIcon "box://icqApp/theme/images/UserDetails/presonal-ic.png">
+<!ENTITY detailsDlg.IcqHomePageLink "http://www.icq.com/">
+
+<!-- History Record strings -->
+<!ENTITY HistoryRecord.ActionHTMLTemplate "&lt;a class=&quot;LNK&quot; href=&quot;&#37;s&quot;&gt;&#37;s&#37;s&lt;/a&gt;&nbsp;&nbsp;&nbsp;&nbsp;">
+<!ENTITY HistoryRecord.ActionWithErrorHTMLTemplate "&lt;DIV style=&quot;height:15px;&quot;&gt;&lt;DIV style=&quot;float:left;&quot;&gt;&lt;A HREF=&quot;&#37;s&quot; style=&quot;color:&#37;s;&quot;&gt;&#37;s&lt;/A&gt;&lt;/DIV&gt;&lt;DIV style=&quot;float:right&quot; title=&quot;&#37;s&quot;&gt;&#37;s&lt;DIV style=&quot;float:left;margin-left:3px;font-weight:bold; color:&#37;s;&quot;&gt;&#37;s&lt;/DIV&gt;&lt;/DIV&gt;&lt;/DIV&gt;&lt;DIV style=&quot;clear:both;&quot;&quot;&gt;&lt;/DIV&gt;">
+<!ENTITY HistoryRecord.ActionImageTemplate "&lt;IMG SRC=&quot;&#37;s&quot; style=&quot;float:left;&quot;&gt;">
+<!ENTITY HistoryRecord.ActionShortcutFormat "&nbsp;(&#37;s)">
+<!ENTITY HistoryRecord.TimestampTemplate "(&#37;s&#37;s)">
+
+<!ENTITY HistoryRecord.OwnerTemplate "&lt;DIV style=&quot;font-family:Tahoma;font-size:11px;&quot; style=&quot;margin=0px -3px 0px -3px; padding=2px 5px; &quot;&gt;&lt;DIV style=&quot;margin-top:5px;font-weight:bold;color:#3B7EC2;&quot;&gt;&#37;s&lt;/DIV&gt;">
+<!ENTITY HistoryRecord.UserTemplate  "&lt;DIV style=&quot;font-family:Tahoma;font-size:11px;&quot; style=&quot;margin=0px -3px 0px -3px; padding=2px 5px; &quot;&gt;&lt;DIV style=&quot;margin-top:5px;font-weight:bold;color:#DD5404;&quot;&gt;&#37;s&lt;/DIV&gt;">
+
+<!ENTITY HistoryRecord.BuddySharingMsgTemplate "&lt;div id=&quot;mainDiv0&quot; class=&quot;mainDiv&quot; style=&quot;height:50;&quot;&gt;&#37;s&lt;/div&gt;">
+	<!--
+	<div id="mainDiv0" class="mainDiv" style="height:50;">
+		%HistoryRecord.BuddySharingSuccessCaptionTemplate%
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingMsgWithLinksTemplate "&lt;div id=&quot;mainDiv0&quot; class=&quot;mainDiv&quot; style=&quot;height:50;&quot;&gt;&#37;s&#37;s&lt;/div&gt;">
+	<!--
+	<div id="mainDiv0" class="mainDiv" style="height:50;">
+		%HistoryRecord.BuddySharingMsgWithWarningInnerTemplate%
+		%myLinks_div%
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingMsgWithWarningAndLinksTemplate "&lt;div id=&quot;mainDiv1&quot; class=&quot;mainDiv&quot; style=&quot;height:87;&quot;&gt;&#37;s&#37;s&lt;/div&gt;">
+	<!--
+	<div id="mainDiv1" class="mainDiv" style="height:87;">
+		%HistoryRecord.BuddySharingMsgWithWarningInnerTemplate%
+		%myLinks_div%
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingMsgWithErrorTemplate "&lt;div id=&quot;mainDiv0&quot; class=&quot;mainDiv&quot; style=&quot;height:50;&quot;&gt;&#37;s&#37;s&lt;/div&gt;">
+	<!--
+	<div id="mainDiv0" class="mainDiv" style="height:50;">
+		%HistoryRecord.BuddySharingSuccessCaptionTemplate%
+		%HistoryRecord.BuddySharingFailureErrorTemplate%
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingCaptionWithWarningInnerTemplate "&lt;div id=&quot;innerDiv&quot;&gt; &lt;img src=&quot;&#37;s&quot; id=&quot;stsIcon&quot;/&gt; &lt;span class=&quot;boldText&quot;&gt;&#37;s &#37;s&lt;/span&gt;&#37;s&lt;/div&gt;">
+	<!--
+	<div id="innerDiv">
+		<img src="C:\buddySharing.gif" id="stsIcon"/>
+		<span class="boldText">Alef is introduced to you by Bet (20:15)</span>
+		%HistoryRecord.BuddySharingWarningTemplate%
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingSuccessCaptionTemplate "&lt;div id=&quot;innerDiv&quot; style=&quot;margin-top:10;&quot;&gt;&lt;img src=&quot;&#37;s&quot; id=&quot;stsIcon&quot;/&gt;&lt;span class=&quot;boldText&quot;&gt;&#37;s &#37;s&lt;/span&gt;&lt;/div&gt;">
+	<!--
+	<div id="innerDiv" style="margin-top:10;">
+		<img src="C:\buddySharing.gif" id="stsIcon"/>
+		<span class="boldText">Alef is introduced to you by Bet (20:15)</span>
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingFailureCaptionTemplate "&lt;div id=&quot;innerDiv&quot; style=&quot;margin-top:10;&quot;&gt;&lt;img src=&quot;&#37;s&quot; id=&quot;stsIcon&quot;/&gt;&lt;span class=&quot;boldText&quot;&gt;&#37;s&lt;/span&gt;&lt;/div&gt;">
+	<!--
+	<div id="innerDiv" style="margin-top:10;">
+		<img src="C:\buddySharing.gif" id="stsIcon"/>
+		<span class="boldText">Bet - the introduction to Gimel failed</span>
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingFailureErrorTemplate "&lt;span class=&quot;failedStyle&quot;&gt;&lt;img src=&quot;&#37;s&quot; class=&quot;failedImage&quot;/&gt; &lt;span class=&quot;boldText&quot; id=&quot;failedText&quot;&gt;&#37;s&lt;/span&gt;&lt;/span&gt;">
+	<!--
+	<span class="failedStyle">
+		<img src="C:\failed.gif" class="failedImage"/>
+		<span class="boldText" id="failedText">Failed</span>
+	</span>
+	-->
+<!ENTITY HistoryRecord.BuddySharingWarningTemplate "&lt;div style=&quot;margin-top:11;&quot;&gt; &lt;img src=&quot;&#37;s&quot; id=&quot;stsIcon&quot; style=&quot;margin&quot;/&gt;&lt;span&gt;&#37;s&lt;/span&gt;&lt;/div&gt;">
+	<!--
+	<div style="margin-top:11;">
+		<img src="C:\buddy-inIgnoreList.gif" id="stsIcon" style="margin"/>
+		<span>Alef is in your block list!</span>
+	</div>
+	-->
+<!ENTITY HistoryRecord.BuddySharingLinksOpeningTag "&lt;div id=&quot;myLinks&quot; class=&quot;linkPos&quot;&gt;">
+	<!--
+	<div id="myLinks" class="linkPos">
+	-->
+<!ENTITY HistoryRecord.BuddySharingLinkTemplate "&lt;a href=&quot;&#37;s&quot; class=&quot;LNK&quot;&gt;&#37;s&#37;s&lt;/a&gt;">
+	<!--
+	<a href="http://www.yahoo.com" class="LNK">View Profile</a>
+	-->
+<!ENTITY HistoryRecord.BuddySharingDisabledLinkTemplate "&lt;span style=&quot;color:gray; text-decoration:underline; margin-right:11; cursor:default;&quot; class=&quot;LNK&quot;&gt;&#37;s&lt;/span&gt;">
+	<!--
+	<span style="color:gray; text-decoration:underline; cursor:default;" class="LNK">View Profile</span>
+	-->
+<!-- myLinks_div 
+	%HistoryRecord.BuddySharingLinksOpeningTag%
+		%HistoryRecord.BuddySharingLinkTemplate%
+		...
+	</div>
+-->
+
+<!ENTITY HistoryRecord.MsgSameMinuteTemplate "&lt;DIV&gt;&#37;s&lt;/DIV&gt;">
+<!ENTITY HistoryRecord.OpenningTag "&lt;DIV&gt;">
+<!ENTITY HistoryRecord.OpeningRTLTag "&lt;DIV style=&quot;direction:RTL;&quot;&gt;">
+<!ENTITY HistoryRecord.OpeningLTRTag "&lt;DIV style=&quot;direction:LTR;&quot;&gt;">
+<!ENTITY HistoryRecord.ClosingTag "&lt;/DIV&gt;">
+
+<!ENTITY Zlango.ImageFormat "&lt;TABLE zlgid=&quot;&#37;s&quot;class=&quot;cZlangoTable&quot;&gt;&lt;TBODY unselectable=&quot;on&quot; &gt;&lt;TR unselectable=&quot;on&quot; &gt;&lt;TD unselectable=&quot;on&quot; align=&quot;center&quot;&gt;&lt;IMG unselectable=&quot;on&quot; src=&quot;&#37;s&quot;&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;TR unselectable=&quot;on&quot; &gt;&lt;TD class=&quot;cZlangoTd&quot; unselectable=&quot;on&quot; align=&quot;center&quot;&gt;&#37;s&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;">
+
+<!--
+<DIV style="height:15px;">
+	<DIV style="float:left;">
+		<A HREF="%s" style="color:red;">%s</A>
+	</DIV>
+	<DIV style="float:right" title="%s">
+		<IMG SRC="%s" style="float:left;">
+		<DIV style="float:left;margin-left:3px;font-weight:bold; color:red;">%s</DIV>
+	</DIV>
+</DIV>
+<DIV style="clear:both;""></DIV>
+-->
+<!ENTITY HistoryRecord.SendMsgError "&lt;DIV style=&quot;height:15px;&quot;&gt;&lt;DIV style=&quot;float:left;&quot;&gt;&lt;A HREF=&quot;&#37;s&quot; style=&quot;color:red;&quot;&gt;&#37;s&lt;/A&gt;&lt;/DIV&gt;&lt;DIV style=&quot;float:right&quot; title=&quot;&#37;s&quot;&gt;&lt;IMG SRC=&quot;&#37;s&quot; style=&quot;float:left;&quot;&gt;&lt;DIV style=&quot;float:left;margin-left:3px;font-weight:bold; color:red;&quot;&gt;&#37;s&lt;/DIV&gt;&lt;/DIV&gt;&lt;/DIV&gt;&lt;DIV style=&quot;clear:both;&quot;&quot;&gt;&lt;/DIV&gt;">
+
+<!-- Tray Icon Tooltip -->
+<!ENTITY TrayIcon.GhostTooltip "Ghost">
+<!ENTITY TrayIcon.UnknownTooltip "Unknown">
+<!ENTITY TrayIcon.DndTooltip "DND">
+
+<!-- Tray Icon icons -->
+<!ENTITY TrayIcon.ConnectingIcon "connecting.ico">
+<!ENTITY TrayIcon.WaitingIcon "waiting.ico">
+<!ENTITY TrayIcon.StandbyIcon "standby.ico">
+<!ENTITY TrayIcon.GhostIcon "ghost.ico">
+<!ENTITY TrayIcon.LoginIcon "login.ico">
+<!ENTITY TrayIcon.OnlineIcon "online.ico">
+<!ENTITY TrayIcon.AwayIcon "Away.ico">
+<!ENTITY TrayIcon.OfflineIcon "offline.ico">
+<!ENTITY TrayIcon.BusyIcon "busy.ico">
+<!ENTITY TrayIcon.DndIcon "dnd.ico">
+<!ENTITY TrayIcon.NaIcon "na.ico">
+<!ENTITY TrayIcon.UnknownIcon "unknown.ico">
+<!ENTITY TrayIcon.MsgIcon "msg.ico">
+<!ENTITY TrayIcon.BirthdayIcon "birthday.ico">
+<!ENTITY TrayIcon.AutoSmsIcon "auto-sms.ico">
+
+<!ENTITY TrayIcon.ConnectingIcon.1 "connecting_1.ico">
+<!ENTITY TrayIcon.ConnectingIcon.2 "connecting_2.ico">
+<!ENTITY TrayIcon.ConnectingIcon.3 "connecting_3.ico">
+<!ENTITY TrayIcon.ConnectingIcon.4 "connecting_4.ico">
+<!ENTITY TrayIcon.ConnectingIcon.5 "connecting_5.ico">
+<!ENTITY TrayIcon.ConnectingIcon.6 "connecting_6.ico">
+<!ENTITY TrayIcon.ConnectingIcon.7 "connecting_7.ico">
+<!ENTITY TrayIcon.ConnectingIcon.8 "connecting_8.ico">
+
+<!ENTITY TrayIcon.WaitingIcon.1 "waiting_1.ico">
+<!ENTITY TrayIcon.WaitingIcon.2 "waiting_2.ico">
+
+<!ENTITY QIM.Limit "15">
+
+<!-- Password link -->
+<!ENTITY Password.ForgotPassword "http://www.icq.com/password">
+
+<!-- Banner -->
+<!ENTITY MsgSessionPanel.MsgBanner "box://icqApp/theme/images/Banner/msgBanner.swf">
+<!ENTITY EntertainmentBar.ICQFlashPath	"box://icqApp/theme/images/ContactList/icq6-120.swf">
+
+<!-- OPrefsPanelSkin -->
+<!ENTITY OPrefsPanelSkin.MoreSkinsLink "http://www.icq.com/download/plugins/skins/">
+<!ENTITY OPrefsPanelSkin.MoreLangsLink "http://www.icq.com/download/plugins/languages/">
+
+<!-- Devil snapshot size -->
+<!ENTITY DevilSize.Height "109">
+<!ENTITY DevilSize.Width "87">
+
+<!-- Buddy feeds -->
+<!ENTITY BuddyFeedParams.Xml "&lt;event&gt;&lt;uin&gt;&#37;s&lt;/uin&gt;&lt;type&gt;&#37;s&lt;/type&gt;&lt;uin_mf&gt;&#37;s&lt;/uin_mf&gt;&lt;uin_lf&gt;&#37;s&lt;/uin_lf&gt;&lt;l_it&gt;&#37;ld&lt;/l_it&gt;&lt;/event&gt;">
+<!--
+	<event>
+		<uin>%s</uin>
+		<type>%s</type>
+		<uin_mf>%s</uin_mf>
+		<uin_lf>%s</uin_lf>
+		<l_it>%ld</l_it>
+	</event>
+-->
+
+<!-- Buddy feed indicator blinking rate -->
+<!Entity BuddyFeedParams.BlinkingRate "10">
+<!Entity BuddyFeedParams.BlinkingRestartTime "3600000"> <!-- 1 hour - 3600000 -->
+
+<!-- MsgSessionDlg -->
+<!ENTITY MsgSessionDlg.MoreLexiconsLink "http://www.icq.com/download/plugins/dictionaries/">
+
+<!-- ICQ help link -->
+<!ENTITY MainDlg.HelpLink "http://www.icq.com/help/">
+
+<!-- Moods download link -->
+<!ENTITY MoodsGallery.MoreMoodsLink "http://download.icq.com/download/plugins/moods">

@@ -1,0 +1,48 @@
+
+<!ENTITY AvSessionController.VoiceCall "Hangos hívás">
+<!ENTITY AvSessionController.VideoCall "Videohívás">
+<!ENTITY AvSessionController.PhoneCall "Telefonálás">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "&#37;s partnered már vonalban van. Új hívást szeretnél kezdeményezni?">
+<!ENTITY AvSessionController.EndCallWarning "Ön már hívásban van a következo felhasználóval: &#37;s. Szeretné befejezni a hívást?">
+<!ENTITY AvSessionController.FatalError "A hívás nem sikerült. Újra megpróbálod?">
+
+<!ENTITY AvSessionController.CallInitiated "&#37;s hívása...">
+<!ENTITY AvSessionController.CallReceived "&#37;s hív...">
+<!ENTITY AvSessionController.CallWaiting "&#37;s hívása vár...">
+<!ENTITY AvSessionController.CallConnecting "&#37;s kapcsolása...">
+<!ENTITY AvSessionController.CallConnected "&#37;s partnereddel beszélgetsz">
+<!ENTITY AvSessionController.CallDisconnected "&#37;s nevu partnereddel folytatott beszélgetésnek vége &#37;s">
+<!ENTITY AvSessionController.CallRejected "&#37;s nem fogadta a hívást">
+<!ENTITY AvSessionController.CallDeclined "Nem fogadtad &#37;s hívását">
+<!ENTITY AvSessionController.CallCanceled "&#37;s hívását megszakítottad">
+<!ENTITY AvSessionController.CallTimeout "&#37;s nem fogadta a hívásodat">
+<!ENTITY AvSessionController.CallBusy "&#37;s nem ér rá, ezért nem tudja fogadni a hívásodat">
+<!ENTITY AvSessionController.CallMissed "Elszalasztottad &#37;s hívását">
+<!ENTITY AvSessionController.CallFailed "&#37;s hívása megszakadt">
+
+<!ENTITY AvSessionController.Call "Visszahívás">
+<!ENTITY AvSessionController.Retry "Újratárcsázás">
+<!ENTITY AvSessionController.Accept "Válasz">
+<!ENTITY AvSessionController.Reject "Elutasítás">
+<!ENTITY AvSessionController.Switch "Váltás">
+<!ENTITY AvSessionController.Cancel "Mégse">
+<!ENTITY AvSessionController.Hangup "Vonal bontása">
+
+<!ENTITY AvSessionController.Call_AccelKey "V">
+<!ENTITY AvSessionController.Accept_AccelKey "a">
+<!ENTITY AvSessionController.Reject_AccelKey "E">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "b">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + V">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + A">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + E">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + B">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s / &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Add meg a hívni kívánt telefonszámot">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

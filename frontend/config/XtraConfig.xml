@@ -1,0 +1,13 @@
+<r>
+   <fs>
+      <f name="Key" type="string" index="true"/>
+      <f name="Value" type="string"/>
+   </fs>
+   <is>
+      <i Key="XtrazListUrl" Value="http://df.icq.com/xtraz2/global/10/6/3003/xtrazlist.xml"/>
+      <i Key="XtrazStringsUrl" Value="http://df.icq.com/xtraz2/global/10/6/txt"/>
+      <i Key="ReloadTimeout" Value="21600"/>
+      <i Key="SupportedLangs" Value="en-us,ru-ru,cs-cz,de-de,bg-bg,tr-tr,he-il,es-es,it-it,ru-ua,fr-fr,pt-br,sv-se,ua-ua,sk-sk"/>
+      <i Key="WhiteDomainList" Value="www.icq.com xtraz.icq.com df.icq.com c.icq.com"/> 
+   </is>
+</r>

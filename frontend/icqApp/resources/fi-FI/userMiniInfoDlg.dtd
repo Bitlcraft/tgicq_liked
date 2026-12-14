@@ -1,0 +1,12 @@
+﻿<!ENTITY userMiniInfo.text   	"Hauskaa päivää kaikille">
+<!ENTITY userMiniInfo.text1   	"En ole juuri nyt...">
+<!ENTITY userMiniInfo.text2   	"Odottaa sisäänkirjautumista:">
+<!ENTITY userMiniInfo.text3   	"Edellinen kirjautuminen:">
+<!ENTITY userMiniInfo.lable  	"Minä: ">
+<!ENTITY userMiniInfo.lable1  	"Huomautus käyttäjästä: ">
+<!ENTITY userMiniInfo.lable2  	"Sähköpostia ei löydetty">
+<!ENTITY userMiniInfo.lable3  	"Puhelinta ei lisätty">
+<!ENTITY userMiniInfo.link 		"Katso täysi profiili"> 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

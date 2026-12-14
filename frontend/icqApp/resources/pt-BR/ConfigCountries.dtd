@@ -1,0 +1,245 @@
+﻿<!ENTITY 0 " Não especificado">
+<!ENTITY 1 "EUA">
+<!ENTITY 101 "Anguila">
+<!ENTITY 1021 "Antígua e Barbuda">
+<!ENTITY 103 "Bahamas">
+<!ENTITY 104 "Barbados">
+<!ENTITY 105 "Bermudas">
+<!ENTITY 106 "Ilhas Virgens Britânicas">
+<!ENTITY 107 "Canadá">
+<!ENTITY 108 "Ilhas Caimán">
+<!ENTITY 109 "Dominica">
+<!ENTITY 110 "República Dominicana">
+<!ENTITY 111 "Granada">
+<!ENTITY 112 "Jamaica">
+<!ENTITY 113 "Montserrat">
+<!ENTITY 114 "Névis">
+<!ENTITY 115 "São Cristóvão">
+<!ENTITY 1141 "São Cristóvão e Névis">
+<!ENTITY 116 "São Vicente e Granadinas">
+<!ENTITY 117 "Trinidad e Tobago">
+<!ENTITY 118 "Ilhas Turks e Caicos">
+<!ENTITY 120 "Barbuda">
+<!ENTITY 121 "Porto Rico, Estado Livre Associado de">
+<!ENTITY 122 "Santa Lúcia">
+<!ENTITY 123 "Ilhas Virgens Norte-americanas">
+<!ENTITY 178 "Ilhas Canárias">
+<!ENTITY 20 "Egito">
+<!ENTITY 212 "Marrocos">
+<!ENTITY 213 "Argélia">
+<!ENTITY 216 "Tunísia">
+<!ENTITY 218 "Líbia">
+<!ENTITY 220 "Gâmbia">
+<!ENTITY 221 "Senegal">
+<!ENTITY 222 "Mauritânia">
+<!ENTITY 223 "Mali">
+<!ENTITY 224 "Guiné-Conacri">
+<!ENTITY 226 "Burkina Faso">
+<!ENTITY 227 "Níger">
+<!ENTITY 228 "Togo">
+<!ENTITY 229 "Benim">
+<!ENTITY 230 "Maurício">
+<!ENTITY 231 "Libéria">
+<!ENTITY 232 "Serra Leoa">
+<!ENTITY 233 "Gana">
+<!ENTITY 234 "Nigéria">
+<!ENTITY 235 "Chade">
+<!ENTITY 236 "República Centro-africana">
+<!ENTITY 237 "Camarões">
+<!ENTITY 238 "Cabo Verde">
+<!ENTITY 240 "Guiné Equatorial">
+<!ENTITY 241 "Gabão">
+<!ENTITY 242 "Congo, República do">
+<!ENTITY 243 "Congo, República Democrática do (antigo Zaire)">
+<!ENTITY 244 "Angola">
+<!ENTITY 246 "Diego Garcia">
+<!ENTITY 247 "Ilha Ascenção">
+<!ENTITY 248 "Seicheles">
+<!ENTITY 249 "Sudão">
+<!ENTITY 250 "Ruanda">
+<!ENTITY 251 "Etiópia">
+<!ENTITY 252 "Somália">
+<!ENTITY 253 "Djibuti">
+<!ENTITY 254 "Quênia">
+<!ENTITY 255 "Tanzânia, República Unida da">
+<!ENTITY 256 "Uganda">
+<!ENTITY 257 "Burundi">
+<!ENTITY 258 "Moçambique">
+<!ENTITY 260 "Zâmbia">
+<!ENTITY 261 "Madagascar">
+<!ENTITY 262 "Ilha Reunião">
+<!ENTITY 263 "Zimbábue">
+<!ENTITY 264 "Namíbia">
+<!ENTITY 265 "Malaui">
+<!ENTITY 266 "Lesoto">
+<!ENTITY 267 "Botsuana">
+<!ENTITY 268 "Suazilândia">
+<!ENTITY 269 "Ilha Mayotte">
+<!ENTITY 2691 "Comoros">
+<!ENTITY 27 "África do Sul">
+<!ENTITY 291 "Eritréia">
+<!ENTITY 297 "Aruba">
+<!ENTITY 298 "Ilhas Faeroe">
+<!ENTITY 299 "Groenlândia">
+<!ENTITY 30 "Grécia">
+<!ENTITY 31 "Holanda">
+<!ENTITY 32 "Bélgica">
+<!ENTITY 33 "França">
+<!ENTITY 34 "Espanha">
+<!ENTITY 350 "Gibraltar">
+<!ENTITY 351 "Portugal">
+<!ENTITY 352 "Luxemburgo">
+<!ENTITY 353 "Irlanda">
+<!ENTITY 354 "Islândia">
+<!ENTITY 355 "Albânia">
+<!ENTITY 356 "Malta">
+<!ENTITY 357 "Chipre">
+<!ENTITY 358 "Finlândia">
+<!ENTITY 359 "Bulgária">
+<!ENTITY 36 "Hungria">
+<!ENTITY 370 "Lituânia">
+<!ENTITY 371 "Letônia">
+<!ENTITY 372 "Estônia">
+<!ENTITY 373 "Moldávia, República da">
+<!ENTITY 374 "Armênia">
+<!ENTITY 375 "Bielorrússia">
+<!ENTITY 376 "Andorra">
+<!ENTITY 377 "Mônaco">
+<!ENTITY 378 "São Marino">
+<!ENTITY 379 "Cidade do Vaticano">
+<!ENTITY 380 "Ucrânia">
+<!ENTITY 381 "Iugoslávia">
+<!ENTITY 385 "Croácia">
+<!ENTITY 386 "Eslovênia">
+<!ENTITY 387 "Bósnia-Herzegóvina">
+<!ENTITY 39 "Itália">
+<!ENTITY 40 "Romênia">
+<!ENTITY 41 "Suíça">
+<!ENTITY 4101 "Liechtenstein">
+<!ENTITY 42 "República Checa">
+<!ENTITY 4201 "Eslováquia">
+<!ENTITY 43 "Áustria">
+<!ENTITY 44 "Reino Unido">
+<!ENTITY 441 "País de Gales">
+<!ENTITY 442 "Escócia">
+<!ENTITY 45 "Dinamarca">
+<!ENTITY 46 "Suécia">
+<!ENTITY 47 "Noruega">
+<!ENTITY 48 "Polônia">
+<!ENTITY 49 "Alemanha">
+<!ENTITY 500 "Ilhas Falkland (Malvinas)">
+<!ENTITY 501 "Belize">
+<!ENTITY 502 "Guatemala">
+<!ENTITY 503 "El Salvador">
+<!ENTITY 504 "Honduras">
+<!ENTITY 505 "Nicarágua">
+<!ENTITY 506 "Costa Rica">
+<!ENTITY 507 "Panamá">
+<!ENTITY 509 "Haiti">
+<!ENTITY 51 "Peru">
+<!ENTITY 52 "México">
+<!ENTITY 53 "Cuba">
+<!ENTITY 54 "Argentina">
+<!ENTITY 55 "Brasil">
+<!ENTITY 56 "Chile, República do">
+<!ENTITY 57 "Colômbia">
+<!ENTITY 58 "Venezuela">
+<!ENTITY 590 "Guadalupe">
+<!ENTITY 5901 "Antilhas Francesas">
+<!ENTITY 5902 "Antilhas">
+<!ENTITY 591 "Bolívia">
+<!ENTITY 592 "Guiana">
+<!ENTITY 593 "Equador">
+<!ENTITY 594 "Guiana Francesa">
+<!ENTITY 595 "Paraguai">
+<!ENTITY 596 "Martinica">
+<!ENTITY 597 "Suriname">
+<!ENTITY 598 "Uruguai">
+<!ENTITY 599 "Antilhas Holandesas">
+<!ENTITY 60 "Malásia">
+<!ENTITY 61 "Austrália">
+<!ENTITY 6102 "Ilhas Cocos">
+<!ENTITY 62 "Indonésia">
+<!ENTITY 63 "Filipinas">
+<!ENTITY 64 "Nova Zelândia">
+<!ENTITY 65 "Cingapura">
+<!ENTITY 66 "Tailândia">
+<!ENTITY 670 "Ilhas Saipan">
+<!ENTITY 6701 "Ilha Rota">
+<!ENTITY 6702 "Ilha Tinian">
+<!ENTITY 671 "Guam, Território Norte-americano de">
+<!ENTITY 672 "Ilha Christmas">
+<!ENTITY 6722 "Ilha Norfolk">
+<!ENTITY 673 "Brunei">
+<!ENTITY 674 "Nauru">
+<!ENTITY 675 "Papua Nova Guiné">
+<!ENTITY 676 "Tonga">
+<!ENTITY 677 "Ilhas Salomão">
+<!ENTITY 678 "Vanuatu">
+<!ENTITY 679 "Fiji">
+<!ENTITY 680 "Palau">
+<!ENTITY 681 "Ilhas Wallis e Futuna">
+<!ENTITY 682 "Ilhas Cook">
+<!ENTITY 683 "Niue">
+<!ENTITY 684 "Samoa">
+<!ENTITY 685 "Samoa Ocidental">
+<!ENTITY 686 "Kiribati">
+<!ENTITY 687 "Nova Caledônia">
+<!ENTITY 688 "Tuvalu">
+<!ENTITY 689 "Polinésia Francesa">
+<!ENTITY 690 "Toquelau">
+<!ENTITY 691 "Micronésia, Estados Federados da">
+<!ENTITY 692 "Ilhas Marshall">
+<!ENTITY 7 "Rússia">
+<!ENTITY 705 "Cazaquistão">
+<!ENTITY 706 "Quirguízia">
+<!ENTITY 708 "Tadjiquistão">
+<!ENTITY 709 "Turcomenistão">
+<!ENTITY 711 "Uzbequistão">
+<!ENTITY 81 "Japão">
+<!ENTITY 82 "Coréia (Coréia do Sul), República da">
+<!ENTITY 84 "Vietnã">
+<!ENTITY 852 "Hong Kong">
+<!ENTITY 853 "Macau">
+<!ENTITY 855 "Camboja">
+<!ENTITY 86 "China">
+<!ENTITY 880 "Bangladesh">
+<!ENTITY 886 "Taiwan (Formosa)">
+<!ENTITY 90 "Turquia">
+<!ENTITY 91 "Índia">
+<!ENTITY 92 "Paquistão">
+<!ENTITY 93 "Afeganistão">
+<!ENTITY 94 "Sri Lanka">
+<!ENTITY 95 "Mianmar">
+<!ENTITY 960 "Maldivas">
+<!ENTITY 961 "Líbano">
+<!ENTITY 962 "Jordânia">
+<!ENTITY 963 "Síria">
+<!ENTITY 964 "Iraque">
+<!ENTITY 965 "Kuwait">
+<!ENTITY 966 "Arábia Saudita">
+<!ENTITY 967 "Iêmen">
+<!ENTITY 968 "Omã">
+<!ENTITY 971 "Emirados Árabes Unidos">
+<!ENTITY 972 "Israel">
+<!ENTITY 973 "Barein">
+<!ENTITY 974 "Catar">
+<!ENTITY 975 "Butão">
+<!ENTITY 976 "Mongólia">
+<!ENTITY 977 "Nepal">
+<!ENTITY 98 "Irã">
+<!ENTITY 994 "Azerbaijão">
+<!ENTITY 995 "Geórgia">
+<!ENTITY 225 "Costa do Marfim">
+<!ENTITY 239 "São Tomé e Príncipe">
+<!ENTITY 245 "Guiné-Bissau">
+<!ENTITY 290 "Santa Helena">
+<!ENTITY 3811 "Iugoslávia - Sérvia">
+<!ENTITY 382 "Iugoslávia - Montenegro">
+<!ENTITY 389 "Macedônia">
+<!ENTITY 508 "São Pedro e Miquelon">
+<!ENTITY 850 "Coréia (Coréia do Norte), República Popular Democrática da">
+<!ENTITY 856 "República Democrática Popular do Laos">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigCountries.dtd">
+%englishFallbackDTD;

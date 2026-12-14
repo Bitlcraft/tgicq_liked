@@ -1,0 +1,12 @@
+﻿<!ENTITY KnockKnockController.Title "Bericht">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (niet op uw lijst) heeft u een bericht gestuurd">
+<!ENTITY KnockKnockController.Accepted "Het bericht van &#37;s is gelezen.">
+
+<!ENTITY KnockKnockController.Accept "Lezen">
+<!ENTITY KnockKnockController.Reject "Verwijderen">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: HistorySearchDlg.style.box -->
+<!-- This file contains resources and styles which are used solely within the Login Dialog screen -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+	
+ 	<bitmap id="image.HistorySearch.Main.Icon" src="../images/Common/IcqIcons/WindowsIcons/win-icon-history.png"/>
+	<bitmap id="image.HistorySearchDlg.calender" src="../images/History/calender.png"/>
+	<bitmap id="image.HistorySearchDlg.calender-ov" src="../images/History/calender-over.png"/>
+	<bitmap id="image.HistorySearchDlg.calender-fo" src="../images/History/calender-focus.png"/>
+	<bitmap id="image.HistorySearchDlg.emptyCombos" src="../images/History/empty-combos.png"/>
+	<bitmap id="image.HistorySearchDlg.outgoing" src="../images/Common/IcqIcons/SpecificIcons/History/outgoing.png"/>
+	<bitmap id="image.HistorySearchDlg.incoming" src="../images/Common/IcqIcons/SpecificIcons/History/incoming.png"/>
+	<imageBrush id="image.HistorySearchDlg.preview" fill="../images/History/preview.png" fillSlice="3" fillRepeatOriginX="0" fillRepeatOriginY="0"/>	
+	<imageBrush id="image.HistorySearchDlg.grid-bg" fill="../images/History/grid-bg.png" fillSlice="19 19 0 19" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="image.HistorySearchDlg.his-search-bottom" fill="../images/History/his-search-bottom.png" fillSlice="10 10" fillRepeatOriginX="0" fillRepeatOriginY="0" />
+		
+	<!-- datagrid -->		
+	<bitmap id="image.HistorySearchDlg.sort-up-ic" src="../images/Common/IcqOverWriteElem/sort-up-ic.png"/>	
+	<bitmap id="image.HistorySearchDlg.sort-down-ic" src="../images/Common/IcqOverWriteElem/sort-down-ic.png"/>				
+	<bitmap id="image.HistorySearchDlg.column_header_sep" src="../images/History/column_header_sep.png"/>			
+	<imageBrush id="image.HistorySearchDlg.sort-header" fill="../images/Common/menu-press.png" fillSlice="3" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+	<imageBrush id="image.HistorySearchDlg.sort-header-ov" fill="../images/Common/menu-over.png" fillSlice="3" fillRepeatOriginX="0" fillRepeatOriginY="0"/>		
+
+	<style id="sHistoryChatDlg" minHeight="350" maxHeight="auto" width="450" minWidth="450" top="center" left="center">
+		<part name="titleBarIcon">
+			<attribute name="searchMode" value="IM" icon="url(#image.HistorySearchDlg.win-icon-search)" strokeWidth="1" stroke="red" />
+			<attribute name="searchMode" value="Chat" icon="url(#image.HistorySearchDlg.calender)" strokeWidth="1" stroke="red"/>
+		</part>
+	</style>
+	<style id="sMainBox" padding="8" flex="1" maxWidth="auto" maxHeight="auto"/>
+	<style id="sMsgPreviewBoxIn" fill="url(#Brush.historyPreviewColor)" flex="1" margin="0" padding="0" minHeight="200" height="200" />
+	<style id="sDhtmlHistoryChatPreviewBorder" maxWidth="auto" flex="1"  fill="url(#image.HistorySearchDlg.preview)"/>
+	<style id="sShowMore" hAlign="end" padding="8 0 5 0"/>
+	<style id="sDhtmlHistoryChatPreview" overflow="scroll" flex="1" margin="2" />
+	<style id="sFreeTextFilter2" flex="1"/>		
+    <style tag="scrollbar" id="scrollbarStyle" cursor="arrow">
+        <part name="buttonUp" width="17" zIndex="1" marginTop="2">
+            <attribute name="axis" value="x" fill="url(#scrollbar.but-left)">
+                <state name="disabled" fill="url(#scrollbar.but-left)"/>
+                <state name="hovered" fill="url(#scrollbar.but-left-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-left-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-left-presss)"/>
+            </attribute>
+
+            <attribute name="axis" value="y" fill="url(#scrollbar.but-up)">
+                <state name="disabled" fill="url(#scrollbar.but-up-dis)"/>
+                <state name="hovered" fill="url(#scrollbar.but-up-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+            </attribute>
+        </part>
+	</style>
+	<style id="icqSeparator" padding="0 15"/>
+	<style id="sCloseButton" padding="5 0 0 0" hAlign="end"/>
+</library>

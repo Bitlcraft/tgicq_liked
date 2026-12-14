@@ -1,0 +1,102 @@
+﻿<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Lisa kontaktid">
+<!ENTITY UserSearchDlg.title "Otsi:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "E-post">
+<!ENTITY UserSearchDlg.basicNick "Hüüdnimi">
+<!ENTITY UserSearchDlg.basic1stName "Eesnimi">
+<!ENTITY UserSearchDlg.basicLastName "Perekonnanimi">
+<!ENTITY UserSearchDlg.basicHintFormat "Sisesta &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Otsi:">
+<!ENTITY UserSearchDlg.btnSearch "Otsi">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "s">
+<!ENTITY UserSearchDlg.advancedTxt "Täiustatud otsing">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Tumbleriga otsing (Alt+E) ">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "e">
+<!ENTITY UserSearchDlg.basicTxt "Põhiotsing ">
+<!ENTITY UserSearchDlg.lblNickname "Hüüdnimi: ">
+<!ENTITY UserSearchDlg.lblFname "Eesnimi:">
+<!ENTITY UserSearchDlg.lblLname "Perekonnanimi:">
+<!ENTITY UserSearchDlg.lblAge "Vanus:">
+<!ENTITY UserSearchDlg.lblCountry "Riik:">
+<!ENTITY UserSearchDlg.lblGender "Sugu:">
+<!ENTITY UserSearchDlg.lblLanguage "Keel:">
+<!ENTITY UserSearchDlg.maleBtn "Mees">
+<!ENTITY UserSearchDlg.femaleBtn "Naine">
+<!ENTITY UserSearchDlg.lblShowOnline "Näita ainult sisselogitud kasutajaid">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "j">
+
+<!ENTITY UserSearchDlg.addNonIcq "Kui teie sõber ei kasuta ICQ, võite:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Ta lisada telefonikontaktide hulka">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Ta lisada telefonikontaktide hulka (Alt+T)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "t">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Nimi:">
+<!ENTITY UserSearchDlg.lblPhone "Telefoninumber:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Grupp:">
+<!ENTITY UserSearchDlg.btnAdd "Lisa">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "a">
+<!ENTITY UserSearchDlg.addAolTooltip "Lisa AOL-i kuvanimi">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Lisa telefonikontakt">
+
+<!ENTITY UserSearchDlg.addAolTitle "Lisa tema AOL-i kuvanimi">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Lisa tema AOL-i kuvanimi (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Kuvanimi:">
+<!ENTITY UserSearchDlg.btnAolAdd "Lisa">
+    
+<!ENTITY UserSearchDlg.prevBtn "Eelmine">    
+<!ENTITY UserSearchDlg.nextBtn "Järgmine">    
+<!ENTITY UserSearchDlg.closeBtn "Sulge">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "S">
+<!ENTITY UserSearchDlg.addAnotherBtn "Tagasi">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "T">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ number">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Hüüdnimi">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Eesnimi">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Perekonnanimi">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "E-post">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Sugu">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Vaata &#37;s-i profiili">
+
+<!ENTITY UserSearchDlg.btnAddUser "Lisa kasutaja">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "u">
+<!ENTITY UserSearchDlg.btnSendMessage "Saada sõnum">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "m">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Palun sisestage nimi.">
+<!ENTITY UserSearchDlg.MobileNumberError "Vigane telefoninumber.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Telefonikontakt on edukalt lisatud.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Telefonikontakti lisamine ebaõnnestus.">
+<!ENTITY UserSearchDlg.EmptySearch "Palun sisestage vähemalt üks otsingukriteerium.">
+<!ENTITY UserSearchDlg.NotConnected "Vabandust, te olete ICQ-st lahutatud.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s on juba teie kontaktide nimekirjas">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Käesolev telefoninumber on juba registreeritud &#37;s-i nimele. Kas soovite selle telefonikontakti lisada sellest hoolimata?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Palun sisestage kehtiv AOL-i kuvanimi.">
+<!ENTITY UserSearchDlg.AimUserAdded "AOL-i kuvanimi on edukalt lisatud.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "AOL kontakti lisamine ebaõnnestus.">
+<!ENTITY UserSearchDlg.InsertError "Oih, midagi läks valesti. &#37;sei lisandunud teie kontaktide nimekirja.">
+<!ENTITY UserSearchDlg.GroupError "Oih, midagi läks valesti. #USER# lisati üldgruppi.">
+<!ENTITY UserSearchDlg.SearchError "Oih, teie otsingut ei teostatud. Proovige hiljem uuesti.">
+<!ENTITY UserSearchDlg.Male "Mees">
+<!ENTITY UserSearchDlg.Female "Naine">
+<!ENTITY UserSearchDlg.EmptyResults "Vabandust, me ei leidnud teie otsingule vastavaid kasutajaid. Palun täpsustage oma otsingut ja proovige uuesti.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Teie uus otsing tühistab jooksva otsingu tulemused. Kas soovite jätkata?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Sordi oleku järgi">
+<!ENTITY UserSearchDlg.SortByScreenName "Sordi kasutaja identifitseerimisnumbri järgi">
+<!ENTITY UserSearchDlg.SortByNickname "Sordi hüüdnime järgi">
+<!ENTITY UserSearchDlg.SortByFirstName "Sordi eesnime järgi">
+<!ENTITY UserSearchDlg.SortByLastName "Sordi perekonnanime järgi">
+<!ENTITY UserSearchDlg.SortByEmail "Sordi e-posti järgi">
+<!ENTITY UserSearchDlg.SortByGender "Sordi soo järgi">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

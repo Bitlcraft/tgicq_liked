@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<package version="1.0.0" service="icqApp">
+    <app file="MNativeObjectService.dll" name="MNativeObjectService"/>
+
+    <modules>
+        <module context="inProc" file="MNativeObjectService.dll">
+            <class clsName="MNativeObject"/>
+        </module>
+    </modules>
+</package>

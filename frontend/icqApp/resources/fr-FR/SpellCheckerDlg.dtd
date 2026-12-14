@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"Correcteur orthographique de message d'ICQ">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Pas dans dictionnaire :">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Changer par :">
+<!ENTITY SpellCheckerDlg.Suggestions			"Suggestions :">
+<!ENTITY SpellCheckerDlg.Close					"Fermer">
+<!ENTITY SpellCheckerDlg.Help					"Aide">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignorer">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Tout ignorer">
+<!ENTITY SpellCheckerDlg.Change					"Modifier">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Tout changer">
+<!ENTITY SpellCheckerDlg.Add					"Ajouter">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Pas d'erreur orthographique trouvée.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

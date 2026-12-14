@@ -1,0 +1,13 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "שירות ICQ-Phone אינו זמין כעת עבור המדינה שלך">
+<!ENTITY AvServiceController.ProviderLabelFormat "מופעל על-ידי &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "היתרה שלך: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "נכשלה השאילתה לבירור יתרה">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "קנה יתרה נוספת">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "פרטי חשבון">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "היסטוריית שיחות">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "העדפות">
+<!ENTITY AvServiceAccountBar.menuItem.About "אודות ICQ-Phone">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,57 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Foretag et opkald (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "g">
+<!ENTITY AvSessionPanel.Redial_tooltip "Genopkald (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Sæt opkald i venteposition (Alt+v)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Tilkobl opkald fra venteposition (Alt+T)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Læg på (Alt+L)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "L">
+<!ENTITY AvSessionPanel.Accept_tooltip "Besvar opkald (Alt+B)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Afvis opkald (Alt+A)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Skift til ventende opkald (Alt+V)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Annuller opkald (Alt+A)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Sæt mikrofon på lydløs (Alt+I)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "i">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Sæt højttalere på lydløs (Alt+Y)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "y">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Slå lyd på mikrofon (Alt+l)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Sæt lyd på højttalere (Alt+l)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Juster lyd (Alt+J)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "J">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Videokameraet er ikke tilkoblet, eller også fungerer det ikke korrekt">
+
+<!ENTITY AvSessionPanel.Record "Optag">
+<!ENTITY AvSessionPanel.MuteMic "Slå lyd fra">
+<!ENTITY AvSessionPanel.MuteSpeaker "Slå lyd fra">
+
+<!ENTITY AvSessionPanel.CallInitiated "Ringer op...">
+<!ENTITY AvSessionPanel.CallReceived "Indkommende opkald">
+<!ENTITY AvSessionPanel.CallWaiting "Ventende opkald">
+<!ENTITY AvSessionPanel.CallConnecting "Tilslutter...">
+<!ENTITY AvSessionPanel.CallRejected "Opkald afvist">
+<!ENTITY AvSessionPanel.CallCanceled "Opkald annulleret">
+<!ENTITY AvSessionPanel.CallTimeout "Opkald ikke besvaret">
+<!ENTITY AvSessionPanel.CallBusy "Bruger er optaget">
+<!ENTITY AvSessionPanel.CallMissed "Opkald tabt">
+<!ENTITY AvSessionPanel.CallFailed "Opkald mislykket">
+<!ENTITY AvSessionPanel.CallConnected "Tilsluttet">
+<!ENTITY AvSessionPanel.CallDisconnected "Opkald afsluttet">
+<!ENTITY AvSessionPanel.CallPaused "Opkald i venteposition">
+
+<!ENTITY AvSessionPanel.CallDuration "Taler: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s har været i venteposition i lang tid. Ønsker du at afbryde dette opkald?">
+<!ENTITY AvSessionPanel.VideoDevices "Vælg kamera">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Vis profil">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "V">
+<!ENTITY AvSessionPartyMenu.Mute "Slå lyd fra">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "f">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Optageramme">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Video-indstillinger">
+<!ENTITY AvSessionPartyMenu.FullScreen "Fuld skærm">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,122 @@
+﻿<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Telefon: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Palun sisestage õige sünnikuupäev.">
+<!ENTITY DetailsDialog.WWWInputError "Palun sisestage õige veebiaadress.">
+<!ENTITY DetailsDialog.NoteInputError "Teie kontakti märkus on liiga pikk.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "See telefoninumber on juba olemas.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "See telefoninumber on juba olemas.">
+<!ENTITY DetailsDialog.DialogIsDirty "Kas soovite muutused salvestada?">
+<!ENTITY DetailsDialog.InvalidNickName "Palun sisestage hüüdnimi.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Näpunäide! Teie kasutuses on erinevad privaatsustasemed, mis lubavad teil oma detaile jagada (e-post, telefoninumbrid jne.) ainult teie enda kontaktidega. Klõpsa Peamenüü &gt; Suvandid &gt; Privaatsus, et muuta oma privaatsustaset.&lt;BR&gt;Võtke teadmiseks, et teie poolt antud detailid avalikustatakse ICQ kataloogis ning teistel kasutajatel on võimalik neid näha, väljaarvatud juhul, kui programm on erinevalt seadistatud. Kasutajad võivad teid otsida, kasutades neid detaile.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Kas olete kindel, et soovite oma isiklikud andmed ICQ-st kustutada?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Üldine">
+<!ENTITY DetailsDialog.ContactPanel "Kontakt">
+<!ENTITY DetailsDialog.PersonalPanel "Isiklik">
+<!ENTITY DetailsDialog.UgcPanel "Minu näitamine">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Minu profiil #&#37;s">
+<!ENTITY detailsDlg.UserDetails "&#37;s'-i profiil #&#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "&#37;s-i profiil ">
+<!ENTITY detailsDlg.changeOwnerDevil "Muuda minu Devil">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Üldinformatsioon">
+<!ENTITY DetailsDlg.EmailLabel "E-post:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Uus e-post:">
+<!ENTITY DetailsDlg.UpdateEmail "Muuda">
+<!ENTITY DetailsDlg.AddEmail "Lisa">
+<!ENTITY DetailsDlg.EmptyEmail "Andmed puuduvad">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Redigeeri või muuda oma e-posti aadressi (Alt+E) ">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "e">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "Saada e-post uuesti">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Klõpsa siia, et saata verifitseerimismeil uuesti sellele aadressile (Alt+V) ">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "v">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Saadan...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "&#37;s-le saadeti verifitseerimismeil. Oma aadressi verifitseerimiseks järgi meilis kirjeldatud instruktsioone.">
+
+<!ENTITY detailsDlg.NameLabel "Nimi: ">
+<!ENTITY detailsDlg.FirstNameLabel "Eesnimi:">
+<!ENTITY detailsDlg.LastNameLabel "Perekonnanimi:">
+<!ENTITY detailsDlg.NickNameLabel "Hüüdnimi:">
+<!ENTITY detailsDlg.ScreenNameLabel "ICQ#:">
+<!ENTITY detailsDlg.DisplayNameLabel "Kuvatav nimi:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Telefon: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Veel">
+<!ENTITY detailsDlg.AddPhoneEntry "Lisa telefoninumber">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Kustuta telefoninumber">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "r">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Lisa telefoninumber (Alt+T) ">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "t">
+
+<!ENTITY detailsDlg.GenderLabel "Sugu:">
+<!ENTITY detailsDlg.BirhdayLabel "Sünnikuupäev:">
+<!ENTITY detailsDlg.DayLabel "Päev">
+<!ENTITY detailsDlg.MonthLabel "Kuu">
+<!ENTITY detailsDlg.YearLabel "Aasta">
+<!ENTITY detailsDlg.AgeLabel "Vanus: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "aastat vana)">
+
+<!ENTITY detailsDlg.AboutMeLabel "Lühikirjeldus: ">
+<!ENTITY detailsDlg.NoteLabel "Kontakti märkus:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Koduaadress:">
+<!ENTITY detailsDlg.StreetAddressLabel "Tänav:">
+<!ENTITY detailsDlg.CityLabel "Linn:">
+<!ENTITY detailsDlg.StateLabel "Osariik:">
+<!ENTITY detailsDlg.CountryLabel "Riik:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Ma olen pärit:">
+
+<!ENTITY detailsDlg.WorkHealine "Töö:">
+<!ENTITY detailsDlg.CompanyLabel "Ettevõte:">
+<!ENTITY detailsDlg.OcupationLabel "Amet:">
+<!ENTITY detailsDlg.PositionLabel "Ametikoht:">
+<!ENTITY detailsDlg.WebSiteLabel "Veebisait:">
+
+<!ENTITY detailsDlg.IcqPage "Minu lehekülg:">
+<!ENTITY detailsDlg.MyIcqPage "Minu lehekülg ICQ veebisaidil (Alt+V) ">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "v">
+<!ENTITY detailsDlg.MoreWebContent "Lisaks veel veebisisu >> ">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Vaata lisaks veel veebisisu >> ">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Kõnekeeled: ">
+<!ENTITY detailsDlg.InterestsLabel "Huvid: ">
+<!ENTITY detailsDlg.HomePageLabel "Kodulehekülg: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Kodu">
+<!ENTITY detailsDlg.Work "Töö">
+<!ENTITY detailsDlg.Mobile "Mobiil">
+<!ENTITY detailsDlg.Other "Muu">
+<!ENTITY detailsDlg.Default "Vaikevalik">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Tühista">
+<!ENTITY detailsDlg.cancel_toolTip "Tühista">
+<!ENTITY detailsDlg.cancel_accessKey "T">
+
+<!ENTITY detailsDlg.Delete "Kustuta minu detailid">
+<!ENTITY detailsDlg.Delete_toolTip "Kustuta minu detailid">
+<!ENTITY detailsDlg.Delete_accessKey "d">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

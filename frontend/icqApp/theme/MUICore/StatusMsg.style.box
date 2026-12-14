@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: StatusMsg.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+  <bitmap id="image.icqError" src="../images/Common/IcqIcons/SpecificIcons/PromptDlg/Information.png"/>
+  <bitmap id="MsgSessionPanel.FeaturedTabs.smiley2" src="../images/Common/IcqIcons/SpecificIcons/MessageDlg/icon-smiley.png"/>
+  <imageBrush id="image.stsMsgGrid.grid-bg" fill="../images/History/grid-bg.png" fillSlice="5 150 10 150" fillRepeatOriginX="0" fillRepeatOriginY="0"/>
+  <imageBrush id="image.stsMsg.his-search-bottom" fill="../images/History/his-search-bottom.png" fillSlice="8 207 8 207" minHeight="45" fillRepeatOriginX="0" fillRepeatOriginY="0" />
+
+  <!--Dany Temp ImageBrushes-->
+  <imageBrush id="stsMsgImage.main-button-normal"  	fill="../images/Common/icqOverwriteElem/main-button.png" fillSlice="13 13"/>
+  <imageBrush id="stsMsgImage.main-button-over"  	fill="../images/Common/icqOverwriteElem/main-button-over.png" fillSlice="13 13"/>
+  <imageBrush id="stsMsgImage.main-button-press"  	fill="../images/Common/icqOverwriteElem/main-button-press.png" fillSlice="13 13"/>
+  <imageBrush id="stsMsgImage.main-button-dis"  	fill="../images/Common/icqOverwriteElem/main-button-dis.png" fillSlice="13 13"/>
+  <imageBrush id="stsMsgImage.main-button-focus"  	fill="../images/Common/icqOverwriteElem/main-button-focus.png" fillSlice="13 13"/>
+  <!--End of Temp ImageBrushes-->-->
+
+
+  <style id="msgEditMainVbox" layer="stack" hAlign="center"></style>
+
+  <style id="msgEditOutterStroke" stroke="#A3D2D7" strokeWidth="1" width="540" height="245" fillCornerRadius="3" strokeCornerRadius="3"></style>
+
+  <style id="msgEditListBoxStroke" fill="url(#image.stsMsg.his-search-bottom)" width="190" minWidth="190" stroke="#A3D2D7" strokeWidth="1" fillCornerRadius="3" strokeCornerRadius="3"></style>
+
+  <style id="msgEditAddRemoveSetBox" vAlign="center" hAlign="center"/>
+
+  <style id="sStatusMsgEditDlg" width="590" height="360"/>
+
+  <style id="icqOwnerStatusEditListItemStyle" tag="icqOwnerStatusEditListItem">
+    <part name="idItem" src="url(#image.statusMsg.chosen)"/>
+  </style>
+
+  <style id="icqOwnerStatusEditHeadingListItemStyle" tag="icqOwnerStatusEditHeadingListItem"
+			inherits="icqOwnerStatusEditListItemStyle"
+			height="24"
+			stroke="none none #C0C0C0 none" strokeWidth="1" strokePattern="dotted">
+  </style>
+
+
+  <style tag="aolListItem" inherits="box://icqApp/theme/MUITOOLKIT/listGadgetStyles.box#aolListItem" maxWidth="auto">
+    <attribute name="hoverRowStroke" value="true" stroke="#9CC7E9"/>
+    <state name="hovered" fill="#CFFF9D" stroke="#BCF384" strokeWidth="1" strokePattern="dotted" strokeLayer="above"/>
+    <state name="selected" fill="#BCF384" stroke="#BCF384" strokeWidth="1" strokePattern="dotted" strokeLayer="above"/>
+    <state name="focused" stroke="#82D42F" fill="#BCF384" strokeWidth="1" strokeLayer="above" strokePattern="dotted"/>
+    <state name="disabled" opacity="50%"/>
+  </style>
+
+  <style id="msgEditListBoxStyle" tag="PerContactListStyle" inherits="#basicBox"
+		maxWidth="190" width="190" minWidth="190" overflow="scroll"  margin="0"
+		padding="1" fill="#FFFFFF" stroke="#93C8CE" strokeWidth="1" strokeCornerRadius="2" 
+		fillCornerRadius="3">
+  </style>
+
+  <style id="msgChoiceHeader" maxWidth="220" crop="right" paddingLeft="5" marginTop="10" marginBottom="10" height="28" maxHeight="28"></style>
+  <style id="msgChoiceMsgBar" marginBottom="5" marginLeft="5" marginTop="0" maxWidth="190"></style>
+  <style id="msgChoiceCheckButton" maxWidth="210" crop="right" margin="0 0 0 2" ></style>
+  <style id="msgChoiceSeparator" width="280" hAlign="center" margin="18 0 10 0"></style>
+  <style id="msgChoiceButtonBox" hAlign="center" width="280" maxWidth="280" minWidth="280"></style>
+  <style id="msgChoiceButtonSpace" marginRight="10"></style>
+
+  <style id="msgEditListBoxOverflow" overflow="none"></style>
+
+  <style id="msgEditAddRemoveSet" hAlign="center" margin="10 0 10 0"></style>
+
+  <style id="msgChoiceQuestionBorder" width="40"></style>
+
+  <style id="msgEditFontTextAreaVbox" margin="10 0 0 15"></style>
+
+  <style id="msgChoiceQuestionMarkPic" fill="url(#image.icqError)" width="30" height="45" margin="13 0 0 10"></style>
+
+  <style id="msgChoiceInnerBorder" paddingLeft="5" width="230" maxWidth="230" minWidth="230"></style>
+
+  <style id="msgEditLabelMargin" margin="0 0 5 0" maxWidth="300" crop="right"></style>
+
+  <style id="msgEditInputStyle" width="290" margin="0 0 0 -1"></style>
+
+  <style id="msgWinCheckBoxAndButtons" hAlign="end" width="535" margin="10 0 10 0"/>
+
+  <style id="msgWinCheckBoxOutterBox" width="370" maxWidth="370"/>
+
+  <style id="msgWinCheckBox" maxWidth="340"/>
+
+  <style id="msgEditEntMessageVbox" margin="10 0 0 0" maxWidth="370" crop="right"></style>
+
+  <style id="msgEditFontChangeButtons" stroke="#A3D2D7" strokeWidth="1" fillCornerRadius="3" fill="url(#image.stsMsgGrid.grid-bg)" strokeCornerRadius="3" maxWidth="315" height="155" maxHeight="155"></style>
+
+  <style id="msgEditDhtmlBorder" stroke="#A3D2D7" strokeWidth="1" padding="0 1 1 1"></style>
+
+  <style id="msgWinButtonHbox" paddingLeft="-1"/>
+
+  <style id="msgEditOKButton" minWidth="50" hAlign="right" fontBold="false" marginRight="8"></style>
+
+  <style id="msgEditCancelButton" hAlign="right" minWidth="50"></style>
+
+  <style id="icqSeparator" padding="10 0 0 0"/>
+
+</library>

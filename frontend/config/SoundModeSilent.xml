@@ -1,0 +1,40 @@
+<r>
+	<fs>	
+		<f name="Index"	type="int" alias="in" index="true" />
+		<f name="alias"	type="string" alias="a" />
+		<f name="enabled" type="int" alias="e" />
+	</fs>
+	<is>
+		<i in="0" 	a="ContactSignIn"	e="0"/>
+		<i in="1" 	a="ContactSignOut"	e="0"/>
+		<i in="2" 	a="ContactAdded"	e="0"/>
+		<i in="3" 	a="AddedByContact"	e="0"/>
+		<i in="4"	a="IncomingXtra"	e="1"/>
+		<i in="5" 	a="IncomingTzer"	e="1"/>				
+		<i in="6"	a="IncomingSMS"		e="1"/>					
+		<i in="7"	a="IncomingIM"		e="1"/>
+		<i in="8" 	a="IncomingFile"	e="1"/>
+		<i in="9"	a="IncomingChat"	e="1"/>
+		<i in="10"	a="IncomingMail"	e="1"/>
+		<i in="11"	a="IncomingAlert"	e="1"/>
+		<i in="12"	a="OutgoingIM"		e="0"/>
+		<i in="13"	a="TypingIM"		e="0"/>				
+		<i in="14"	a="OutgoingSMS"		e="0"/>					
+		<i in="15"	a="FileTransferDone"	e="1"/>
+		<i in="16"	a="FileTransferFailed"	e="0"/>
+		<i in="17"	a="UserSignIn"		e="0"/>
+		<i in="18"	a="UserSignOut"		e="0"/>
+		<i in="19"	a="IncomingCall"	e="1"/>
+		<i in="20"	a="DigitsPressed"	e="0"/>				
+		<i in="21"	a="DialButtonPressed"	e="0"/>
+		<i in="22"	a="CallConnected"	e="0"/>
+		<i in="23"	a="CallRinging"		e="1"/>
+		<i in="24"	a="CallBusy"		e="1"/>
+		<i in="25"	a="CallWaiting"		e="1"/>				
+		<i in="26"	a="CallOnHold"		e="1"/>
+		<i in="27"	a="CallHangup"		e="0"/>
+		<i in="28"	a="CallError"		e="1"/>
+		<i in="29"	a="SystemSound"		e="1"/>
+		<i in="30"	a="BirthdayReminder"	e="0"/>
+	</is>
+</r>

@@ -1,0 +1,10 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"История сообщений в ICQ">
+<!ENTITY HistoryMigration.MessageBody					"Для просмотра старых сообщений в новой версии ICQ щелкните здесь.">
+<!ENTITY HistoryMigration.FinishPrompt					"Перенос истории переписки завершен. Хотите удалить старые файлы?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Перенос истории переписки завершен, но некоторые файлы не могут быть перенесены в новую версию программы. Хотите удалить старые файлы?">
+<!ENTITY HistoryMigration.DeleteFilesError				"К сожалению, удалить старые файлы невозможно.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,27 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;כתוב את ההערה שלך&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "טקסט ההערה ארוך מדי.">
+<!ENTITY MoodEditDlg.UnknownError "שגיאה פנימית.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;לחץ על &#34;&#37;s&#34; כדי להמשיך לערוך את &#10;או על &#34;&#37;s&#34; כדי לבטל את השינויים שביצעת.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "האם אתה בטוח שברצונך להסיר את הסטטוס האישי הנוכחי?">
+
+<!ENTITY MoodEditDlg.buttonSave "אישור">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "א">
+<!ENTITY MoodEditDlg.headerEnterMessage "צור מצב אישי שכולם יוכלו לראות!&lt;br&gt; בחר סמל שמתאר בצורה הטובה ביותר את מצב הרוח שלך&lt;br&gt;ו/או הזן הערה שכולם יוכלו לראות">
+<!ENTITY MoodEditDlg.title "מנהל הסטטוסים האישיים">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "בחר סמל סטטוס">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "סמל רגיל של ICQ">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ Standard">
+<!ENTITY Moods.EmptyMoodMenuItem "בלי הערה">
+<!ENTITY Moods.EmptyMoodButtonTitle "כתוב הערה...">
+
+<!ENTITY MoodsGallery.DownloadIcons "הוסף סמלים נוספים...">
+<!ENTITY MoodsGallery.LSPTitle "&#37;s">
+<!ENTITY MoodsGallery.SponsoredTitle "בחסות &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

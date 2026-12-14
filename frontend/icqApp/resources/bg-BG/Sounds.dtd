@@ -1,0 +1,53 @@
+﻿<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"По подразбиране">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Всички звуци">
+  <!ENTITY SoundMode.All_accessKey						"В">
+<!ENTITY SoundMode.Standard					"Стандартни">
+  <!ENTITY SoundMode.Standard_accessKey					"С">
+<!ENTITY SoundMode.Silent					"Тихи">
+  <!ENTITY SoundMode.Silent_accessKey					"Т">
+<!ENTITY SoundMode.Custom					"По избор">
+  <!ENTITY SoundMode.Custom_accessKey					"П">
+<!ENTITY SoundMode.None						"Няма">
+<!ENTITY SoundMode.None_accessKey						"Н">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Онлайн известяване">
+<!ENTITY SoundAlias.ContactSignOut			"Офлайн известяване">
+<!ENTITY SoundAlias.ContactAdded			"Добавяне на контакт">
+<!ENTITY SoundAlias.AddedByContact			"Ти си добавен">
+<!ENTITY SoundAlias.IncomingIM				"Получаване на съобщение">
+<!ENTITY SoundAlias.IncomingSMS				"Получаване на SMS съобщение">
+<!ENTITY SoundAlias.IncomingChat			"Покана за чат">
+<!ENTITY SoundAlias.IncomingTzer			"Получаване на tZer">
+<!ENTITY SoundAlias.IncomingXtra			"Покана за Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Получаване на файл">
+<!ENTITY SoundAlias.IncomingMail			"Получаване на имейл съобщение">
+<!ENTITY SoundAlias.IncomingAlert			"Получаване на информационни известявания">
+<!ENTITY SoundAlias.OutgoingIM				"Изпращане на съобщение">
+<!ENTITY SoundAlias.TypingIM				"Въвеждане">
+<!ENTITY SoundAlias.OutgoingSMS				"Изпращане на SMS съобщение">
+<!ENTITY SoundAlias.FileTransferDone		"Прехвърлянето на файловете завърши">
+<!ENTITY SoundAlias.FileTransferFailed		"Прехвърлянето на файловете е неуспешно">
+<!ENTITY SoundAlias.UserSignIn				"Влизане">
+<!ENTITY SoundAlias.UserSignOut				"Излизане">
+<!ENTITY SoundAlias.IncomingCall			"Телефонен разговор">
+<!ENTITY SoundAlias.DigitsPressed			"Клавиатура за набиране">
+<!ENTITY SoundAlias.CallRinging				"Обаждане на ...">
+<!ENTITY SoundAlias.CallBusy				"Линията е заета">
+<!ENTITY SoundAlias.CallWaiting				"Чакащо обаждане">
+<!ENTITY SoundAlias.CallOnHold				"Временно прекъснато обаждане">
+<!ENTITY SoundAlias.CallHangup				"Приключен разговор">
+<!ENTITY SoundAlias.CallError				"Грешка при обаждане">
+<!ENTITY SoundAlias.System					"Обща грешка">
+<!ENTITY SoundAlias.BirthdayReminder		"Напомняне за рожден ден">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Натиснат бутон за набиране">
+<!ENTITY SoundAlias.CallConnected			"Осъществява се свързване">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

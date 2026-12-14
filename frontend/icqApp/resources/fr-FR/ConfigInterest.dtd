@@ -1,0 +1,54 @@
+﻿<!ENTITY   137  "Les années 50" >
+<!ENTITY   134  "Les années 60" >
+<!ENTITY   135  "Les années 70" >
+<!ENTITY   136  "Les années 80" >
+<!ENTITY   100  "Art" >
+<!ENTITY   128  "Astronomie" >
+<!ENTITY   147  "Audiovisuel" >
+<!ENTITY   125  "Commerce" >
+<!ENTITY   146  "Services commerciaux" >
+<!ENTITY   101  "Voitures" >
+<!ENTITY   102  "Fans de célébrités" >
+<!ENTITY   130  "Vêtements" >
+<!ENTITY   103  "Collections" >
+<!ENTITY   104  "Informatique" >
+<!ENTITY   105  "Culture" >
+<!ENTITY   122  "Ecologie" >
+<!ENTITY   139  "Divertissements" >
+<!ENTITY   138  "Finances et entreprises" >
+<!ENTITY   106  "Fitness" >
+<!ENTITY   142  "Santé et beauté" >
+<!ENTITY   108  "Passe-temps" >
+<!ENTITY   150  "Domotique" >
+<!ENTITY   144  "Produits domestiques" >
+<!ENTITY   107  "Jeux" >
+<!ENTITY   124  "Gouvernement" >
+<!ENTITY   109  "Aide ICQ" >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Style de vie" >
+<!ENTITY   145  "Vente par catalogue" >
+<!ENTITY   143  "Média" >
+<!ENTITY   112  "Cinéma et TV" >
+<!ENTITY   113  "Musique" >
+<!ENTITY   126  "Mysticisme" >
+<!ENTITY   123  "Actualités et médias" >
+<!ENTITY   114  "Nature" >
+<!ENTITY   115  "Education parentale" >
+<!ENTITY   131  "Fêtes" >
+<!ENTITY   116  "Animaux" >
+<!ENTITY   149  "Edition" >
+<!ENTITY   117  "Religion" >
+<!ENTITY   141  "Grands magasins" >
+<!ENTITY   118  "Science" >
+<!ENTITY   119  "Talents" >
+<!ENTITY   133  "Sciences sociales" >
+<!ENTITY   129  "Espace" >
+<!ENTITY   148  "Produits sportifs" >
+<!ENTITY   120  "Sports" >
+<!ENTITY   127  "Voyages" >
+<!ENTITY   121  "Conception Web" >
+<!ENTITY   132  "Femmes" >
+<!ENTITY   0  	" Pas spécifié" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

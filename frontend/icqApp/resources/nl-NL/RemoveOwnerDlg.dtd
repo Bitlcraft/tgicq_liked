@@ -1,0 +1,24 @@
+﻿<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Een account verwijderen">
+
+<!ENTITY removeOwnerDlg.basicRemove "Gewoon verwijderen:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "De account uit de lijst van aanmeldaccounts verwijderen.">
+<!ENTITY removeOwnerDlg.fullRemove "Volledig verwijderen:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Alle sporen van de account van deze computer verwijderen.">
+<!ENTITY removeOwnerDlg.passwordLabel "Wachtwoord van de account:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Typ het wachtwoord van de account">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Annuleren (Alt+A)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "A">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Wachtwoord wordt gecontroleerd...">
+<!ENTITY RemoveOwnerDlg.Failed	  "De account kon niet verwijderd worden.">
+<!ENTITY RemoveOwnerDlg.Header	  "Verwijderen">
+<!ENTITY RemoveOwnerDlg.Header_2  "van deze computer:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Typ een wachtwoord ">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Ongeldig wachtwoord">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

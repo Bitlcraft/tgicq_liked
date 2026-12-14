@@ -1,0 +1,43 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "הפרטים שלך התווספו">
+<!ENTITY BeenAddedDlg.Header "&#37;s הוסיף אותך לרשימת אנשי הקשר שלו.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "פרופיל">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "פ">
+<!ENTITY BeendAddedMsgDlg.SendMsg "שלח הודעה">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "ש">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "מה צריך לעשות?">
+
+<!ENTITY BeenAddedDlg.AddOnly "הוסף לרשימת אנשי הקשר שלי">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "הוסף לרשימת אנשי הקשר שלי">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "שתף בסטטוס שלי">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "חסום">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "חסום והסר מרשימת אנשי הקשר שלי">
+
+<!ENTITY BeenAddedDlg.Discard "השלך">
+
+<!ENTITY BeenAddedDlg.ReportSpam "דווח על Spam">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s התווסף לרשימת אנשי הקשר שלך">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s התווסף לרשימת ההתעלמות שלך">
+
+<!ENTITY AuthorizationController.ReceivedTitle "התווספת לרשימה">
+<!ENTITY AuthorizationController.SelfAddedTitle "התווספת לרשימה">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) הוסיף אותך">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) הוסיף אותך">
+
+<!ENTITY AuthorizationController.AcceptedToaster "הוספת את &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "חסמת את &#37;s">
+<!ENTITY AuthorizationController.DiscardToaster "השלכת את &#37;s">
+
+<!ENTITY AuthorizationController.Add "הוסף">
+<!ENTITY AuthorizationController.Share "שתף">
+<!ENTITY AuthorizationController.Accept "הוסף">
+<!ENTITY AuthorizationController.Ignore "חסום">
+<!ENTITY AuthorizationController.Discard "השלך">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

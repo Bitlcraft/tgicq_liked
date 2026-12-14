@@ -1,0 +1,13 @@
+﻿<!ENTITY AvServiceController.Pc2PhoneUnavailable "Az ICQ-Phone telefonos szolgáltatás az Ön lakhelyén nem érhető el">
+<!ENTITY AvServiceController.ProviderLabelFormat "Powered by &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Egyenleg: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "A fiók lekérése nem sikerült">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Egyenleg feltöltése">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Fiók adatai">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Hívás előzményei">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Beállítások">
+<!ENTITY AvServiceAccountBar.menuItem.About "Az ICQ-Phone szolgáltatás bemutatása">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

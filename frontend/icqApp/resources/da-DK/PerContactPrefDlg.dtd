@@ -1,0 +1,18 @@
+﻿<!ENTITY perContactPrefDlg.title									"Sæt pr. kontakt">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Aktiver">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Deaktiver">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Gem historik">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Gem ikke oversigt">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Auto-accept">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Accepter ikke automatisk">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Vis meddelelse">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Vis ikke meddelelse">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Vis meddelelse">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Vis ikke meddelelse">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

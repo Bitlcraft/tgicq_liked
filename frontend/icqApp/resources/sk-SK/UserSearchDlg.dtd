@@ -1,0 +1,102 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Pridať kontakty">
+<!ENTITY UserSearchDlg.title "Vyhľadať:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ#">
+<!ENTITY UserSearchDlg.basicEmail "E-mail">
+<!ENTITY UserSearchDlg.basicNick "Prezývka">
+<!ENTITY UserSearchDlg.basic1stName "Krstné meno">
+<!ENTITY UserSearchDlg.basicLastName "Priezvisko">
+<!ENTITY UserSearchDlg.basicHintFormat "Zadajte &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Vyhľadať:">
+<!ENTITY UserSearchDlg.btnSearch "Hľadať">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "H">
+<!ENTITY UserSearchDlg.advancedTxt "Pokročilé hľadanie">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Zapnúť/vypnúť vyhľadávanie (Alt+E)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "e">
+<!ENTITY UserSearchDlg.basicTxt "Základné hľadanie">
+<!ENTITY UserSearchDlg.lblNickname "Prezývka: ">
+<!ENTITY UserSearchDlg.lblFname "Krstné meno:">
+<!ENTITY UserSearchDlg.lblLname "Priezvisko:">
+<!ENTITY UserSearchDlg.lblAge "Vek:">
+<!ENTITY UserSearchDlg.lblCountry "Krajina:">
+<!ENTITY UserSearchDlg.lblGender "Pohlavie:">
+<!ENTITY UserSearchDlg.lblLanguage "Jazyk:">
+<!ENTITY UserSearchDlg.maleBtn "Muž">
+<!ENTITY UserSearchDlg.femaleBtn "Žena">
+<!ENTITY UserSearchDlg.lblShowOnline "Zobraziť len používateľov online">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "i">
+
+<!ENTITY UserSearchDlg.addNonIcq "Ak vaši priatelia nepoužívajú aplikáciu ICQ, môžete:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Pridať osobu ako telefonický kontakt">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Pridať osobu ako telefonický kontakt (Alt+P)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "P">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Meno:">
+<!ENTITY UserSearchDlg.lblPhone "Telefónne číslo:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Skupina:">
+<!ENTITY UserSearchDlg.btnAdd "Pridať">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "d">
+<!ENTITY UserSearchDlg.addAolTooltip "Pridať zobrazované meno pre službu AOL">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Pridať telefonický kontakt">
+
+<!ENTITY UserSearchDlg.addAolTitle "Pridať zobrazované meno osoby v službe AOL">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Pridať zobrazované meno osoby v službe AOL (Alt+L)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblAol "Zobrazované meno:">
+<!ENTITY UserSearchDlg.btnAolAdd "Pridať">
+    
+<!ENTITY UserSearchDlg.prevBtn "Predchádzajúci">    
+<!ENTITY UserSearchDlg.nextBtn "Ďalší">    
+<!ENTITY UserSearchDlg.closeBtn "Zatvoriť">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "Z">
+<!ENTITY UserSearchDlg.addAnotherBtn "Späť">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "S">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "Číslo ICQ">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Prezývka">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Krstné meno">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Priezvisko">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "E-mail">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Pohlavie">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Zobraziť profil používateľa &#37;s">
+
+<!ENTITY UserSearchDlg.btnAddUser "Pridať používateľa">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "u">
+<!ENTITY UserSearchDlg.btnSendMessage "Odoslať správu">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "M">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Zadajte meno.">
+<!ENTITY UserSearchDlg.MobileNumberError "Neplatné telefónne číslo.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Telefonický kontakt bol úspešne pridaný.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Pridanie telefonického kontaktu sa nepodarilo.">
+<!ENTITY UserSearchDlg.EmptySearch "Zadajte aspoň jedno kritérium hľadania.">
+<!ENTITY UserSearchDlg.NotConnected "Boli ste odpojení od služby ICQ.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "Používateľ &#37;s už je v zozname kontaktov">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Toto telefónne číslo už bolo zadané pre užívateľa &#37;s. Chcete tento telefonický kontakt aj napriek tomu pridať?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Zadajte platné zobrazované meno pre službu AOL.">
+<!ENTITY UserSearchDlg.AimUserAdded "Zobrazované meno pre službu AOL bolo úspešne pridané.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Pridanie kontaktu AOL sa nepodarilo.">
+<!ENTITY UserSearchDlg.InsertError "Vyskytla sa chyba. Používateľ &#37;s nebol pridaný do zoznamu kontaktov.">
+<!ENTITY UserSearchDlg.GroupError "Vyskytla sa chyba. Používateľ #USER# bol pridaný do skupiny Všeobecné.">
+<!ENTITY UserSearchDlg.SearchError "Hľadanie neprebehlo. Opakujte akciu neskôr.">
+<!ENTITY UserSearchDlg.Male "Muž">
+<!ENTITY UserSearchDlg.Female "Žena">
+<!ENTITY UserSearchDlg.EmptyResults "Nedokázali sme nájsť používateľa, ktorý by vyhovoval vášmu zadaniu. Zúžte hľadanie a akciu opakujte.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Nové hľadanie potlačí aktuálne výsledky hľadania. Chcete pokračovať?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Usporiadať podľa stavu">
+<!ENTITY UserSearchDlg.SortByScreenName "Usporiadať podľa čísla UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Usporiadať podľa prezývky">
+<!ENTITY UserSearchDlg.SortByFirstName "Usporiadať podľa krstného mena">
+<!ENTITY UserSearchDlg.SortByLastName "Usporiadať podľa priezviska">
+<!ENTITY UserSearchDlg.SortByEmail "Usporiadať podľa e-mailu">
+<!ENTITY UserSearchDlg.SortByGender "Usporiadať podľa pohlavia">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

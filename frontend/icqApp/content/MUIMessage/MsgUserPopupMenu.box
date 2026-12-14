@@ -1,0 +1,27 @@
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/menuItems.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/menuItems.style.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	persists="true">
+	
+	<!-- ****************************************************************************
+		Message window user menu gadget
+	****************************************************************************  -->
+	<gadget id="icqMsgUserPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" offline="false" />
+		<parts>
+			<box:menuPopup id="idPopup" popupAlign="cursor_left_top" showNoActivate="true" collapsed="true" on:shutting="gadget:OnShutting()" on:popping="gadget:OnPopping()" style="sGlbMainMenuPopupWidth">
+				<box:icqViewProfileMenuItem id="idViewProfile" />
+				<box:icqContactHistoryMenuItem id="idContactHistory" />
+				<box:icqContactFilesMenuItem id="idContactFiles" />
+				<box:content />
+			</box:menuPopup>
+		</parts>
+	</gadget>
+	
+</library>

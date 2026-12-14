@@ -1,0 +1,71 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d gesprekken - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopiëren">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Knippen">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Wissen">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Plakken">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Alles selecteren">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Op het web zoeken naar #PHRASE#">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Groep berichtpanel opheffen">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Berichtpanel sluiten">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Terug">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Volgende">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Meer gesprekken" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Bestanden selecteren">
+<!ENTITY MsgSessionDlg.FileXferFilter "Alle bestanden (*.*)|*.*||">
+<!ENTITY MsgSessionDlg.NoFileXfer "Dit contact gebruikt een versie die geen bestandsoverdracht ondersteunt">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Opnieuw verzenden">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Verzending bericht mislukt">
+<!ENTITY MsgSessionDlg.SendErrorColor "rood" >
+
+<!ENTITY Error.EmptyMessage "U kunt geen leeg bericht verzenden.">
+<!ENTITY Error.MessageIsTooLong "Sorry, de tekst van uw bericht is te lang. Schrijf een korter bericht">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Alle huidige gesprekken zullen beëindigd worden wanneer u dit tabblad sluit.">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Wilt u de bestandsoverdracht verder zetten terwijl het berichtvenster gesloten is?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Weet u zeker dat u deze contactpersoon wilt blokkeren? U zult geblokkeerde contacten geen events kunnen ontvangen.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Weet u zeker dat u deze gebruiker wilt melden?">
+
+<!-- "Contact verzenden/ontvangen" (AKA "Buddy-delen") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "U kunt geen contacten naar deze buddy verzenden. De buddy is offline of gebruikt een versie die het delen van contacten niet ondersteunt.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "U kunt de contactgegevens van een gebruiker niet naar hem/haarzelf verzenden.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "U kunt dit contact niet naar de gebruiker verzenden.">
+<!ENTITY SendContact.MsgSucceeded "u hebt &#37;s voorgesteld aan &#37;s">
+<!ENTITY SendContact.MsgFailed "De introductie van &#37;s bij &#37;s is mislukt">
+<!ENTITY SendContact.MsgFailedError "Mislukt">
+<!ENTITY ReceiveContact.Msg "&#37;s stelt u &#37;s voor">
+<!ENTITY ReceiveContact.InContactList "&#37;s staat al op uw lijst van contactpersonen.">
+<!ENTITY ReceiveContact.InBlockList "&#37;s staat al op uw zwarte lijst!">
+<!ENTITY ReceiveContact.ToasterTitle "Introductie contact">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s heeft u een contact gestuurd">
+
+<!ENTITY SendContactLinks.Resend "Contactpersoon opnieuw verzenden">
+
+<!ENTITY ReceiveContactLinks.AddUser "Gebruiker toevoegen">
+<!ENTITY ReceiveContactLinks.ViewProfile "Profiel bekijken">
+<!ENTITY ReceiveContactLinks.SendMsg "Bericht verzenden">
+<!ENTITY ReceiveContactLinks.OpenMsg "Lezen">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Viering verjaardag">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "&#37;s verjaart!">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

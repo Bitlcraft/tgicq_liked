@@ -1,0 +1,9 @@
+<!ENTITY KnockKnockController.Title "Message">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (not in your list) sent you a message.">
+<!ENTITY KnockKnockController.Accepted "The message from &#37;s was read.">
+
+<!ENTITY KnockKnockController.Accept "Read">
+<!ENTITY KnockKnockController.Reject "Discard">
+
+

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+	<bitmap id="image.devil.no_avatar" src="../images/ContactList/Avatars/no_avatar.png" />
+	<bitmap id="image.devil.male" src="../images/ContactList/Avatars/male.png" />
+	<bitmap id="image.devil.female" src="../images/ContactList/Avatars/female.png" />
+	<bitmap id="image.devil.mobile" src="../images/ContactList/Avatars/mobile.png" />
+	<bitmap id="image.devil.flash.placeHolder" src="../images/ContactList/Avatars/cl_flash_placeHolder.gif" />
+
+   <style id="icqDevilStyle" tag="icqDevil">
+        <part name="idMainVBox" inherits="#sGlbDevilBorder">
+   			<state name="disabled" opacity="100%" colorSaturation="0%" />
+			<state name="enabled"  opacity="100%" colorSaturation="100%" />
+        </part>		
+        <part name="idImg" />
+    </style>
+</library>

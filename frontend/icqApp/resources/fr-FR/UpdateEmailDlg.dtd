@@ -1,0 +1,22 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Modifier un courrier électronique">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Modifier &#37;s en :">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Saisir une adresse électronique :">
+<!ENTITY UpdateEmailDlg.EmailLabel "Courrier électronique :">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Vous ne pouvez pas saisir la même adresse e-mail deux fois">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Traitement en cours...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Annuler">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Annuler">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "A">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

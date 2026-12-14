@@ -1,0 +1,11 @@
+<!ENTITY EditPhoneDlg.Title "Edit Phone">
+<!ENTITY EditPhoneDlg.InvalidNumber "The specifed phone number is invalid">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+	<!ENTITY detailsDlg.OK_toolTip "OK">
+	<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Cancel">
+	<!ENTITY detailsDlg.cancel_toolTip "Cancel">
+	<!ENTITY detailsDlg.cancel_accessKey "C">

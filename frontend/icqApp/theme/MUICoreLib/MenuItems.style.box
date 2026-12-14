@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ***** MenuItems.style.box - Theme File ***** -->
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+	<!-- #################### Menus & popup Icons ################################ -->
+	<!-- The first menu -->
+	<bitmap id="image.mainMenu.MyDetails" 		src="../images/Common/IcqIcons/PopUpMenusIcons/MyProfile.png" />
+	<bitmap id="image.mainMenu.ChangeMyDevil" 		src="../images/Common/IcqIcons/PopUpMenusIcons/Change-my-devil.png" />
+	<bitmap id="image.mainMenu.popup.Help" 		src="../images/Common/IcqIcons/PopUpMenusIcons/help.png" />
+	<bitmap id="image.mainMenu.popup.IcqHelp" 	src="../images/Common/IcqIcons/PopUpMenusIcons/help-icq.png" />
+	<bitmap id="image.mainMenu.Options" 	src="../images/Common/IcqIcons/PopUpMenusIcons/Options.png" />
+	<bitmap id="image.mainMenu.Customize" 	src="../images/Common/IcqIcons/PopUpMenusIcons/tweak-my-icq.png" />
+	<bitmap id="image.mainMenu.ICQWelcome" 	src="../images/Common/IcqIcons/PopUpMenusIcons/Welcome.png" />
+	<bitmap id="image.mainMenu.ShutDown" 	src="../images/Common/IcqIcons/PopUpMenusIcons/shutdown.png" />
+	
+	
+	<!-- The Second menu -->
+	<bitmap id="image.mainMenu.FindContacts" src="../images/Common/IcqIcons/PopUpMenusIcons/findcontacts.png" />
+	<bitmap id="image.mainMenu.ShowHide" src="../images/Common/IcqIcons/PopUpMenusIcons/HideShow.png" />
+	<bitmap id="image.popup.SortContacts" src="../images/Common/IcqIcons/PopUpMenusIcons/Sort.png" />
+	
+	
+	<!-- The Right Click On user in ContactList -->
+	<bitmap id="image.contact.History" src="../images/Common/IcqIcons/PopUpMenusIcons/viewhistory.png" />
+	<bitmap id="image.contact.Delete" src="../images/Common/IcqIcons/PopUpMenusIcons/delete.png" />
+	<bitmap id="image.contact.OpenFiles" src="../images/Common/IcqIcons/PopUpMenusIcons/ViewFiles.png" />
+	<!-- -->
+	<bitmap id="image.contact.OpenFiles" src="../images/Common/IcqIcons/PopUpMenusIcons/ViewFiles.png" />
+	
+	
+	<!-- start popup (right click on user in CL) -->
+	<bitmap id="image.commTools.IM" src="../images/Common/IcqIcons/PopUpMenusIcons/Start-IM.png" />
+	<bitmap id="image.commTools.SMS" src="../images/Common/IcqIcons/PopUpMenusIcons/sendSMS.png" />
+	<bitmap id="image.commTools.VoiceCall" src="../images/Common/IcqIcons/PopUpMenusIcons/Start-VoiceCall.png" />
+	<bitmap id="image.commTools.VideoCall" src="../images/Common/IcqIcons/PopUpMenusIcons/Start-VideoCall.png" /> 
+	<bitmap id="image.commTools.PhoneCall" src="../images/Common/IcqIcons/PopUpMenusIcons/Start-PhoneCall.png" />
+	<bitmap id="image.commTools.FileTransfer" src="../images/Common/IcqIcons/PopUpMenusIcons/Start-File.png" />
+	<!-- Xtra list-->
+	<bitmap id="image.contact.XtraIcon" src="../images/Common/IcqIcons/IncomingIcons/xtraIcon.png" />
+	<!-- Privacy lists-->
+	<bitmap id="image.contact.AddToVisible" src="../images/Common/IcqIcons/PopUpMenusIcons/Add-to-visible.png" />
+	<bitmap id="image.contact.AddToIgnore" src="../images/Common/IcqIcons/PopUpMenusIcons/Add-to-ignore.png" />
+	<bitmap id="image.contact.AddToInvisible" src="../images/Common/IcqIcons/PopUpMenusIcons/Add-to-invisible.png" />
+	
+	
+</library>
+

@@ -1,0 +1,31 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Manage emoticons...">
+	<!ENTITY emoticons.OpenManager_accessKey "M">
+<!ENTITY emoticons.Download "Download emoticons...">
+	<!ENTITY emoticons.Download_accessKey "D">
+<!ENTITY emoticons.ShowCustomEmoticons "Display custom emoticons">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "C">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Manage My Emoticons">
+<!ENTITY emoticonsManager.mainTitle "Manage your emoticons">
+<!ENTITY emoticonsManager.download "Get more emoticons...">
+	<!ENTITY emoticonsManager.download_accessKey "D">
+<!ENTITY emoticonsManager.browse "Search for emoticons...">
+	<!ENTITY emoticonsManager.browse_accessKey "B">
+<!ENTITY emoticonsManager.emoticonTitle "Emoticon title:">
+<!ENTITY emoticonsManager.emoticonShortcut "Shortcut:">
+<!ENTITY emoticonsManager.addEmoticon "Add Emoticon">
+<!ENTITY emoticonsManager.deleteEmoticon "Delete this emoticon">
+<!ENTITY EmoticonsManager.browseDialogTitle "Select image">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|All files (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Please enter an Emoticon shortcut">
+<!ENTITY EmoticonsManager.emptyTitle "Please enter an Emoticon name">
+<!ENTITY emoticonsManager.emptyGalleryTitle "You currently don't have any emoticons">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "To Download/Search/Add emoticons, right click on your message pannel" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "This emoticon gallery is a part of a package and cannot be deleted!">
+
+

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/resources/en-US/Strings.xml
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   Strings.xml
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+
+
+<strings>
+    <string name="input.contextMenu.undo">Undo</string>
+    <string name="input.contextMenu.cut">Cut</string>
+    <string name="input.contextMenu.copy">Copy</string>
+    <string name="input.contextMenu.paste">Paste</string>
+    <string name="input.contextMenu.delete">Delete</string>
+    <string name="input.contextMenu.selectAll">Select All</string>
+    <string name="input.contextMenu.accel.undo">Ctrl + Z</string>
+    <string name="input.contextMenu.accel.cut">Ctrl + X</string>
+    <string name="input.contextMenu.accel.copy">Ctrl + C</string>
+    <string name="input.contextMenu.accel.paste">Ctrl + V</string>
+    <string name="input.contextMenu.accel.delete">Del</string>
+    <string name="input.contextMenu.accel.selectAll">Ctrl + A</string>
+    <string name="menu.favorites.insertHyperlink">Insert a Hyperlink</string>
+    <string name="menu.favorites.editHyperlink">Edit Hyperlink</string>
+
+    <string name="dialog.yes">Yes</string>
+    <string name="dialog.no">No</string>
+    <string name="editURL.dialog.title">Edit Hyperlink</string>
+
+</strings>

@@ -1,0 +1,33 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Lisää kontakti">
+<!ENTITY AddUserDlg.Title "Lisää &#37;s kontaktiluettelooni">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Kirjoita viesti vastaanottajalle &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Jaa Oma status">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "s">
+<!ENTITY addUserDlg.groupLabel "Lisää ryhmään:">
+
+<!ENTITY addUserDlg.cancelButton "Peruuta">
+<!ENTITY addUserDlg.cancelButton_accessKey "P">
+<!ENTITY addUserDlg.cancelButtonTooltip "Peruuta">
+<!ENTITY addUserDlg.addButton "Lisää">
+<!ENTITY addUserDlg.addButton_accessKey "L">
+<!ENTITY addUserDlg.addButtonTooltip "Lisää">
+
+<!ENTITY AddUserDlg.CantAddOwner "Et voi lisätä itseäsi omaan kontaktiluetteloosi.">
+<!ENTITY AddUserDlg.FailedAddingUser "Oho, jokin meni pieleen. Henkilöä &#37;s ei lisätty kontaktiluetteloosi.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Et voi lisätä enää käyttäjiä kontaktiluetteloosi.">
+<!ENTITY AddUserBaseDlg.GroupError "Oho, jokin meni pieleen. &#37;s lisättiin yleiseen ryhmään.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s on jo kontaktiluettelossasi">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s lisättiin kontaktiluetteloosi">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

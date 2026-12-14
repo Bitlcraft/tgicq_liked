@@ -1,0 +1,52 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Implicit">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Toate sunetele">
+  <!ENTITY SoundMode.All_accessKey						"T">
+<!ENTITY SoundMode.Standard					"Standard">
+  <!ENTITY SoundMode.Standard_accessKey					"S">
+<!ENTITY SoundMode.Silent					"Silenţios">
+  <!ENTITY SoundMode.Silent_accessKey					"i">
+<!ENTITY SoundMode.Custom					"Personalizat">
+  <!ENTITY SoundMode.Custom_accessKey					"z">
+<!ENTITY SoundMode.None						"Niciunul">
+<!ENTITY SoundMode.None_accessKey						"N">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Anunţ privind starea online">
+<!ENTITY SoundAlias.ContactSignOut			"Anunţ privind starea offline">
+<!ENTITY SoundAlias.ContactAdded			"Adăugarea unui contact">
+<!ENTITY SoundAlias.AddedByContact			"Aţi fost adăugat">
+<!ENTITY SoundAlias.IncomingIM				"Mesaj în curs de primire">
+<!ENTITY SoundAlias.IncomingSMS				"Mesaj SMS în curs de primire">
+<!ENTITY SoundAlias.IncomingChat			"Invitaţie la chat">
+<!ENTITY SoundAlias.IncomingTzer			"tZer în curs de primire">
+<!ENTITY SoundAlias.IncomingXtra			"Invitaţie la Xtra">
+<!ENTITY SoundAlias.IncomingFile			"Fişier în curs de primire">
+<!ENTITY SoundAlias.IncomingMail			"Mesaj de e-mail în curs de primire">
+<!ENTITY SoundAlias.IncomingAlert			"Alerte info în curs de primire">
+<!ENTITY SoundAlias.OutgoingIM				"Mesaj în curs de trimitere">
+<!ENTITY SoundAlias.TypingIM				"Scrie">
+<!ENTITY SoundAlias.OutgoingSMS				"Mesaj SMS în curs de trimitere">
+<!ENTITY SoundAlias.FileTransferDone		"Transferul de fişier a reuşit">
+<!ENTITY SoundAlias.FileTransferFailed		"Transferul de fişier a eşuat">
+<!ENTITY SoundAlias.UserSignIn				"În curs de autentificare">
+<!ENTITY SoundAlias.UserSignOut				"În curs de deconectare">
+<!ENTITY SoundAlias.IncomingCall			"Apel telefonic">
+<!ENTITY SoundAlias.DigitsPressed			"Tastatură telefon">
+<!ENTITY SoundAlias.CallRinging				"În curs de apelare...">
+<!ENTITY SoundAlias.CallBusy				"Ocupat">
+<!ENTITY SoundAlias.CallWaiting				"Apel în aşteptare">
+<!ENTITY SoundAlias.CallOnHold				"Apel în pauză">
+<!ENTITY SoundAlias.CallHangup				"Apel încheiat">
+<!ENTITY SoundAlias.CallError				"Eroare apel">
+<!ENTITY SoundAlias.System					"Eroare generală">
+<!ENTITY SoundAlias.BirthdayReminder		"Reamintire pentru ziua de naştere">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"A fost apăsat butonul de formare">
+<!ENTITY SoundAlias.CallConnected			"Se face legătura pentru apel">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

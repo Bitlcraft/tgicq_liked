@@ -1,0 +1,22 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Uusi ICQ-päivitys on saatavilla">
+<!ENTITY UpgradeController.DownloadingUpgrade "ICQ-päivitystä ladataan...">
+<!ENTITY UpgradeController.UpgradeAvailable "ICQ:n uusi versio on saatavissa. Haluatko asentaa sen nyt?">
+<!ENTITY UpgradeController.DownloadStarted "ICQ:n uutta versiota ladataan. Napsauta tästä katsoaksesi latauksen edistymistä.">
+<!ENTITY UpgradeController.DownloadFinished "ICQ:n uusi versio ladattiin. Napsauta tästä sulkeaksesi ICQ:n ja asentaaksesi sen nyt.">
+<!ENTITY UpgradeController.DownloadFailed "ICQ:n uuden version lataaminen epäonnistui.">
+<!ENTITY UpgradeController.ClosingICQ "ICQ suljetaan...">
+<!ENTITY UpgradeController.InstallationPrompt "ICQ:n uusi versio ladattiin. Haluatko sulkea ICQ:n ja asentaa sen nyt?">
+<!ENTITY UpgradeController.InstallationFailed "ICQ:n uuden version asennus epäonnistui.">
+
+<!ENTITY UpdateController.MessageTitle "ICQ-päivitys">
+<!ENTITY UpdateController.DownloadingFiles "ICQ-päivitystä ladataan...">
+<!ENTITY UpdateController.DownloadFinished "ICQ-päivitykset ladattu.">
+<!ENTITY UpdateController.DownloadFailed "ICQ-päivitysten lataus epäonnistui.">
+<!ENTITY UpdateController.VersionUpdated "ICQ on ajan tasalla.">
+<!ENTITY UpdateController.InstallationPrompt "ICQ:n päivitys ladattiin. Napsauta tästä sulkeaksesi ICQ:n ja asentaaksesi sen nyt.">
+<!ENTITY UpdateController.ClosingICQ "ICQ suljetaan...">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

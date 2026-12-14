@@ -1,0 +1,165 @@
+<!-- ***** en-US\MsgPanel.dtd ***** -->
+
+<!-- Communication toolbar definitions -->
+<!ENTITY CommToolbar.AddUser_tooltip "Lägg till en kontakt i detta samtal (Alt+A)">
+  <!ENTITY CommToolbar.AddUser_tooltip_accessKey "a">
+<!ENTITY CommToolbar.IM_tooltip "Skicka ett direktmeddelande (Alt+M)">
+  <!ENTITY CommToolbar.IM_tooltip_accessKey "m">
+<!ENTITY CommToolbar.SMS_tooltip "Skicka ett SMS-meddelande (Alt+D)">
+  <!ENTITY CommToolbar.SMS_tooltip_accessKey "d">
+<!ENTITY CommToolbar.Voice_tooltip "Starta ett röstsamtal (Alt+R)">
+  <!ENTITY CommToolbar.Voice_tooltip_accessKey "r">
+<!ENTITY CommToolbar.Video_tooltip "Starta ett videosamtal (Alt+V)">
+  <!ENTITY CommToolbar.Video_tooltip_accessKey "v">
+<!ENTITY CommToolbar.Phone_tooltip "Starta ett telefonsamtal (Alt+T)">
+  <!ENTITY CommToolbar.Phone_tooltip_accessKey "t">
+<!ENTITY CommToolbar.FileTransfer_tooltip "Skicka en fil (Alt+F)">
+  <!ENTITY CommToolbar.FileTransfer_tooltip_accessKey "f">
+
+<!-- Message Panel definitions -->
+<!ENTITY MsgSessionPanel.Toolbar.AddUser_tooltip "Lägg till en kontakt i denna konversation">
+<!ENTITY MsgSessionPanel.Toolbar.AttachPanel_tooltip "Flytta tillbaka denna konversation till huvudpanelen">
+<!ENTITY MsgSessionPanel.Toolbar.DetachPanel_tooltip "Separera denna konversation (Alt+X)">
+<!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip "Separera samtal (Alt+S)">
+  <!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip_accessKey "S">
+
+<!ENTITY MsgSessionPanel.InviteToICQ "Det är synd att du inte använder den senaste ICQ-versionen. Jag ville nämligen skicka något till dig. Gå till http://www.icq.com/download och hämta den senaste versionen nu.">
+
+<!-- Indicator's texts -->
+<!ENTITY MsgSessionPanel.TypingIndicator "&#37;s skriver...">
+<!ENTITY MsgSessionPanel.OfflineIndicator "&#37;s är offline">
+<!ENTITY MsgSessionPanel.OccupiedIndicator "&#37;s är upptagen">
+<!ENTITY MsgSessionPanel.SessionClosedIndicator "&#37;s har lämnat konversationen">
+<!ENTITY MsgSessionPanel.IdleIndicator "&#37;s är inte där">
+
+<!-- Spell Checker button -->
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip "Stavningskontroll (F7)">
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip_accessKey "F7">
+
+<!-- Spell Checker menu items -->
+<!ENTITY MsgSessionPanel.SpellChecker.Languages_Menu "Välj ett språk">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCheckOnSend "Kontrollera automatiskt innan meddelandet skickas">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCorrectMisspeledWord "Korrigera felstavade ord automatiskt">
+<!ENTITY MsgSessionPanel.SpellChecker.EditCustomLexicon "Anpassa ordlistor">
+<!ENTITY MsgSessionPanel.SpellChecker.Options "Fler stavningsalternativ">
+<!ENTITY MsgSessionPanel.SpellChecker.MoreLexicons "Ytterligare ordlistor">
+
+
+<!-- Featured Tabs -->
+<!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp "Byt teckensnitt (Alt+T)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp_accessKey "t">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp "Lägg till smiley (Alt+Y)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp_accessKey "y">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp "Skicka en tZer (Alt+Z)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp_accessKey "Z">
+<!ENTITY MsgSessionPanel.FeaturedTabs.close_tab "Stäng fliken">
+
+<!-- FontEffects Bar -->
+<!ENTITY MsgSessionPanel.barFontEffects.Bold "Fetstil (Ctrl+B)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Bold_accessKey "B">
+<!ENTITY MsgSessionPanel.barFontEffects.Italic "Kursiv (Ctrl+I)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Italic_accessKey "i">
+<!ENTITY MsgSessionPanel.barFontEffects.Underline "Understruken (Ctrl+U)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Underline_accessKey "U">
+<!ENTITY MsgSessionPanel.barFontEffects.TextColor_tooltip "Teckenfärg">
+
+<!ENTITY MsgSessionPanel.AddContact "Lägg till">
+<!ENTITY MsgSessionPanel.AddContact_tlp "Lägg till denna kontakt i min kontaktlista">
+<!ENTITY MsgSessionPanel.Ignore "Blockera">
+<!ENTITY MsgSessionPanel.Ignore_tlp "Lägg till denna kontakt i min blockeringslista">
+<!ENTITY MsgSessionPanel.Spam "Anmäl spam">
+<!ENTITY MsgSessionPanel.Spam_tlp "Detta är spam. Anmäl detta kontakt till ICQ">
+
+<!ENTITY MsgSessionPanel.Request "Hämta status">
+  <!ENTITY MsgSessionPanel.Request_accessKey "a">
+<!ENTITY MsgSessionPanel.Request_tlp "Klicka här för att be denna kontakt dela sin status (Alt+A)">
+
+<!ENTITY MsgSessionPanel.Send "Skicka">
+  <!ENTITY MsgSessionPanel.Send_accessKey "S">
+<!ENTITY MsgSessionPanel.Send_tlp "Skicka meddelandet">
+
+<!ENTITY MsgSessionPanel.HTMLErrorTemplate "&lt;DIV style=&quot;font-family:Tahoma;font-size:13px;margin-top:5px;font-weight:bold;color:red;&quot;&gt;Fel (&#37;X) &#37;s&lt;/DIV&gt;">
+
+<!-- <html><head><link rel="stylesheet" href="%s\images\icqMessageDlg\Combined.css" type="text/css" /></head> -->
+<!-- <div id="head"><div id="divCurtain" class="D-Cur"></div></div><div id="content"></div></html> -->
+<!ENTITY MsgSessionPanel.HistoryHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Combined.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;div id=&quot;head&quot;&gt;&lt;div id=&quot;divCurtain&quot; class=&quot;D-Cur&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;content&quot;&gt;&lt;/div&gt;&lt;/html&gt;">
+
+<!ENTITY MsgSessionPanel.ChatRolloverSeparator "&lt;HR&gt;">
+<!-- <div><div class="d-note-user"><b>&#37;s</b> has joined chat</div></div> -->
+<!ENTITY MsgSessionPanel.UserJoinedHtml "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; har gått med i chattet&lt;/div&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.UserLeftChat "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; har lämnat chattet&lt;/div&gt;&lt;/div&gt;">
+
+<!-- <html><head><link rel="stylesheet" href="%s\images\icqMessageDlg\Edit.css" type="text/css" /></head><body><font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font></body></html> -->
+<!ENTITY MsgSessionPanel.InputHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Edit.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;body dir=&#37;s&gt;&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;&lt;/body&gt;&lt;/html&gt;">
+<!-- <font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font> -->
+<!ENTITY MsgSessionPanel.NewMessageHTML "&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;">
+
+<!-- "User: Text" <div><div class="d-note-user">%s, note:</div><div class="d-note-message">%s</div></div>-->
+<!ENTITY MsgSessionPanel.UserStatusHTML "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&#37;s, anteckning:&lt;/div&gt;&lt;div class=&quot;d-note-message&quot;&gt;&#37;s&lt;/div&gt;&lt;/div&gt;">
+
+<!-- Area name, Local number -->
+<!ENTITY MsgSessionPanel.SMSNumberDisplayBrackets " (&#37;s-&#37;s)">
+<!ENTITY MsgSessionPanel.SMSNumberDisplay "&#37;s-&#37;s">
+
+<!-- Devil Toggler -->
+<!ENTITY MsgSessionPanel.ShowUserDevil "Visa Devil (Alt+V)">
+  <!ENTITY MsgSessionPanel.ShowUserDevil_accessKey "v">
+<!ENTITY MsgSessionPanel.HideUserDevil "Dölj Devil (Alt+V)">
+<!ENTITY MsgSessionPanel.ShowOwnerDevil "Visa min Devil (Alt+M)">
+  <!ENTITY MsgSessionPanel.ShowOwnerDevil_accessKey "m">
+<!ENTITY MsgSessionPanel.HideOwnerDevil "Dölj min Devil (Alt+M)">
+
+<!-- Shown if this was 1st incoming file(s) from user and Auto-Accept is OFF -->
+
+<!-- Show Devil -->
+<!ENTITY MsgSessionPanel.userDetails "Visa profil">
+
+<!-- <div class="d-legal-bkg"><a class="d-2-link" href="http://filesPrefs">Click</a> to auto-accept files from &#37;s.</div> -->
+<!ENTITY MsgSessionPanel.YouCanAutoAccept "&lt;div class=&quot;d-legal-bkg&quot;&gt;&lt;a class=&quot;d-2-link&quot; href=&quot;http://filesPrefs&quot;&gt;Klicka&lt;/a&quot; för att ta emot filer från &#37;s automatiskt.&quot;/div&quot;">
+<!-- <div class="d-legal-bkg">This contact is offline.<br>The message will be delivered when the contact goes Online.</div> -->
+<!ENTITY MsgSessionPanel.MessageSentOffline "&lt;div class=&quot;d-legal-bkg&quot;&gt;Denna kontakt är offline.&lt;br&gt;Meddelandet kommer att levereras när kontakten blir online.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">Your conversations with &#37;s are currently being saved.<BR>To change this setting, <a class="d-2-link" href="http://historyprefs/">click here</a>.</div> -->
+<!ENTITY MsgSessionPanel.YouCanDisableHistory "&lt;div class=&quot;d-legal-bkg&quot;&gt;Dina konversationer håller på att sparas.&lt;br&gt;Du kan ändra denna inställning genom att &lt;a class=&quot;d-2-link&quot; href=&quot;http://historyprefs/&quot;&gt;klicka här&lt;/a&gt;.&lt;/div&gt;">
+
+<!-- Prompts -->
+<!ENTITY MsgSessionPanel.CloseAvSession "Du har för närvarande ett samtal med &#37;s. Vill du lägga på detta samtal?">
+<!ENTITY MsgSessionPanel.SaveExternalUser "Vill du spara detta nummer som en telefonkontakt?">
+<!ENTITY MsgSessionPanel.CantSendMsgToOwner "Du kan inte skicka ett meddelande till dig själv.">
+<!ENTITY MsgSessionPanel.SwitchToChatCloseAvSession "Du har för närvarande ett samtal med &#37;s. Samtalet avslutas om du växlar till chatt med flera. Vill du fortsätta?">
+<!ENTITY MsgSessionPanel.CloseChatSession "Din chattsession avslutas om du stänger denna flik. Vill du fortsätta?">
+<!ENTITY MsgSessionPanel.DontSaveHistoryWarrning "Du har konfigurerat inställningarna så att historiken för denna konversation inte kommer att sparas när du stänger fönstret.">
+
+<!-- Nickname - Status text -->
+<!ENTITY MsgSessionPanel.PanelTitle "&#37;s - &#37;s">
+<!ENTITY MsgSessionPanel.EmptyChatRoomTitle "Du är ensam i detta chattrum">
+<!ENTITY MsgSessionPanel.ConnectingToChatRoomTitle "Ansluter till chattrummet...">
+<!ENTITY MsgSessionPanel.DisconnectedChatRoomTitle "Du har kopplats från chattrummet">
+
+<!-- Birthday -->
+<!-- <div class=\"d-note-user\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayUserHTML "&lt;div class=&quot;d-note-user&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayUser "&#37;s har födelsedag idag">
+<!-- <div class=\"d-note-title\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayTitleHTML "&lt;div class=&quot;d-note-title&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayTitle "Det är &#37;ss födelsedag idag!">
+<!-- <div class=\"d-note-message\">%s <a href=\"http:\\greetings.icq.com\">%s</a></div> -->
+<!ENTITY MsgSessionPanel.BirthdayMessageHTML "&lt;div class=&quot;d-note-message&quot;&gt;&#37;s &lt;a href=&quot;http://greetings.icq.com&quot;&gt;&#37;s&lt;/a&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayMessage "Skicka &#37;s">
+<!ENTITY MsgSessionPanel.GreetingCard "ett hälsningskort">
+
+<!ENTITY MsgSessionPanel.WhiteLineColor "#FFFFFF">
+<!ENTITY MsgSessionPanel.GrayLineColor  "#F3F9F9">
+
+<!ENTITY MsgSessionPanel.zlango.alwaysAutoConvert	"Konvertera alltid text till Zlango">
+<!ENTITY MsgSessionPanel.zlango.convertOn			"Automatisk konvertering på">
+<!ENTITY MsgSessionPanel.zlango.convertOff			"Automatisk konvertering av">
+
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusChanged "&#37;s har lagts upp en ny matning.">
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusURLText "Läs den">
+
+<!ENTITY HistoryRecord.NickAndTime "&#37;s&nbsp;&lrm;&#37;s:">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionPanel.dtd">
+%englishFallbackDTD;

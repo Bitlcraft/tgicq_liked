@@ -1,0 +1,95 @@
+
+<!ENTITY FileXfer.IncomingSingle "&#37;s har skickat en fil till dig">
+<!ENTITY FileXfer.IncomingMulti "&#37;s har skickat &#37;d filer till dig (&#37;d kb)">
+<!ENTITY FileXfer.OutgoingSingle "Du har skickat en fil till &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "Du har skickat &#37;d filer till &#37;s (&#37;d kb)">
+<!ENTITY FileXfer.ToasterTitle "Inkommande fil">
+
+<!ENTITY FileXfer.Elapsed "Förflutet">
+<!ENTITY FileXfer.Remaining "Återstår">
+<!ENTITY FileXfer.BytesText " byte">
+<!ENTITY FileXfer.KbText " kb">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Avbryt">
+<!ENTITY FileXfer.ActionAccept "Acceptera">
+<!ENTITY FileXfer.ActionReject "Avvisa">
+<!ENTITY FileXfer.ActionSaveAs "Spara som">
+<!ENTITY FileXfer.ActionResend "Skicka igen">
+<!ENTITY FileXfer.ActionOpenFile "Öppna">
+<!ENTITY FileXfer.ActionOpenFolder "Bläddra till">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Bläddra till">
+<!ENTITY FileXfer.ActionCopyTo "Spara som">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Skickar fil">
+<!ENTITY FileXfer.BeforeSendTitleMulti "Skickar &#37;d filer">
+<!ENTITY FileXfer.BeforeSendTotal "Totalt">
+<!ENTITY FileXfer.BeforeSendStatus "Väntar...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Inkommande fil">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "Inkommande &#37;d filer">
+<!ENTITY FileXfer.BeforeRecvTotal "Totalt">
+<!ENTITY FileXfer.BeforeRecvStatus "Väntar...">
+
+<!ENTITY FileXfer.NewFileSend "Skickar fil &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileRecv "Tar emot fil &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileTotal "Totalt">
+<!ENTITY FileXfer.NewFileStatusSend "Hastighet ">
+<!ENTITY FileXfer.NewFileStatusRecv "Hastighet ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d fil skickad">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d filer skickade">
+<!ENTITY FileXfer.DoneSendTotal "Totalt">
+<!ENTITY FileXfer.DoneSendStatus "Klar">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d fil mottagen">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d filer mottagna">
+<!ENTITY FileXfer.DoneRecvTotal "Totalt">
+<!ENTITY FileXfer.DoneRecvStatus "Klar">
+
+<!ENTITY FileXfer.CanceledSendTitle "Filöverföringen avbröts">
+<!ENTITY FileXfer.CanceledSendStatus "Avbruten">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Filöverföringen avbröts">
+<!ENTITY FileXfer.CanceledRecvStatus "Avbruten">
+
+<!ENTITY FileXfer.RejectedSendTitle "Filöverföring avvisad">
+<!ENTITY FileXfer.RejectedSendStatus "Avvisad">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Filöverföring avvisad">
+<!ENTITY FileXfer.RejectedRecvStatus "Avvisad">
+
+<!ENTITY FileXfer.FailedSendTitle "Det gick inte att skicka filer">
+<!ENTITY FileXfer.FailedSendStatus "Misslyckades">
+
+<!ENTITY FileXfer.FailedRecvTitle "Det gick inte att ta emot filer">
+<!ENTITY FileXfer.FailedRecvStatus "Misslyckades">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Förbereder utskick av filer">
+<!ENTITY FileXfer.ConnectingSendStatus "Väntar...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Förbereder mottagning av filer">
+<!ENTITY FileXfer.ConnectingRecvStatus "Väntar...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Du har tagit emot en fil från &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "Du har tagit emot &#37;d filer från &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Du har skickat en fil till &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "Du har skickat &#37;d filer till &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "Inkommande fil">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Det gick inte att hitta sökvägen">
+<!ENTITY FileXfer.AcceptedFileUnknown "Det finns inget program i din dator som är associerat med denna filtyp">
+<!ENTITY FileXfer.VirusWarning "Vissa filer kan som du vet vara skadliga för din dator.&lt;br&gt;Innan du tar emot filen bör du se till att avsändaren verkligen är den person du tror att det är.&lt;br&gt;Vi rekommenderar också att du använder ett virusbekämpningsprogram innan du öppnar filer">
+
+<!ENTITY XferCollision.Skip "Hoppa över">
+<!ENTITY XferCollision.Replace "Ersätt">
+<!ENTITY XferCollision.Rename "Byt namn">
+<!ENTITY XferCollision.ApplyToAllFiles "Använd på alla filer">
+<!ENTITY XferCollision.Prompt "Filen &quot;&#37;s&quot; finns, men den har annat innehåll. Vad vill du göra?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

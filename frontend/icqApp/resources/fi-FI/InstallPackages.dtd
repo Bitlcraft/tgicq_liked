@@ -1,0 +1,52 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ-paketin asennus">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Mitä haluat asentaa paketin &#37;s kanssa?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Aseta &#37;s oletushakukoneeksi">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Aseta &#37;s oletuskotisivukseni">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Asenna &#37;s -työkalurivi">
+
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title			"Ladataan uutta versiota">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat	"&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload	"Oletko varma, että haluat keskeyttää uuden version latauksen?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"Käynnissä">
+<!ENTITY InstallPackage.AlreadyExistWarning	"&#37;s -paketti on jo asennettu. Haluatko asentaa sen uudestaan?">
+<!ENTITY InstallPackage.LspExistWarning		"ICQ on toimii nyt &#37;s -paketin kanssa. Jos jatkat, ICQ poistaa &#37;s -asennuksen. Haluatko jatkaa?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Päivityksiä ladataan...">
+<!ENTITY InstallPackage.DownloadToolBar		"Ladataan työkalurivi...">
+<!ENTITY InstallPackage.Completed			"Asennus on valmis">
+<!ENTITY InstallPackage.RestartNeededMessage "Jotta muutokset tulevat voimaan, ICQ täytyy käynnistää uudelleen. Haluatko käynnistää ICQ:n uudelleen nyt? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Paketin asennusohjelma havaitsi virheen. Toiminto peruutetaan.">
+
+
+<!-- UnInstall Package Dialog strings -->
+<!ENTITY UnInstallPackageDlg.title					"Poista paketti">
+<!ENTITY UnInstallPackageDlg.AreYouSure				"Haluatko varmasti poistaa paketin &#37;s?">
+<!ENTITY UnInstallPackageDlg.UninstallText			"Poista">
+<!ENTITY UnInstallPackageDlg.RestoreText			"Palauta">
+<!ENTITY UnInstallPackageDlg.UninstallDescription	"Tämä toimenpide poistaa paketin.">
+<!ENTITY UnInstallPackageDlg.RestoreDescription		"Paketti poistetaan, kun ICQ käynnistetään uudelleen.">
+<!ENTITY UnInstallPackageDlg.RestartBtnText			"Käynnistä uudelleen">
+<!ENTITY UnInstallPackageDlg.RestartWarining		"Oletko varma, että haluat nyt käynnistää ICQ:n uudelleen? ">
+<!ENTITY UnInstallPackageDlg.PackageDescriptionPrefix	"Pakettiin kuuluu: ">
+
+<!ENTITY UnInstallPackageDlg.Wintitle				"Olemassa olevat lisäohjelmat:">
+<!ENTITY UnInstallPackageDlg.changeDoneWhenRestart	"Tekemäsi muutokset tulevat voimaan, kun ICQ käynnistetään uudelleen.">
+
+<!-- Packages type description -->
+<!ENTITY PackageDescription.Skin		"Tausta">
+<!ENTITY PackageDescription.Sound		"Ääni">
+<!ENTITY PackageDescription.Language	"Kieli">
+<!ENTITY PackageDescription.Xtraz		"Xtraz">
+<!ENTITY PackageDescription.Emoticons	"Hymiöt">
+<!ENTITY PackageDescription.Tzers		"TZerit">
+<!ENTITY PackageDescription.Dictionary	"Sanakirja">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackages.dtd">
+%englishFallbackDTD;

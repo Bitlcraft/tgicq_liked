@@ -1,0 +1,11 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Изтрий контакта">
+<!ENTITY DeleteUserDlg.Message "Наистина ли искате да изтриете &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Преместете &#37;s във вашия списък с нежелани">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "м">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Преместете във вашия списък с нежелани (Alt+M)">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,13 @@
+<!-- Color picker strings -->
+<!ENTITY pickers.Color.MenuItemText "Set custom color...">
+<!ENTITY pickers.Color.tooltip "Change font color">
+<!ENTITY pickers.Color.defaultColor "#000000">
+
+<!-- Font Face picker strings -->
+<!ENTITY pickers.FontFace.tooltip "Change your font">
+<!ENTITY pickers.FontFace.BaseFonts "Arial,Arial Black,Comic Sans MS,Courier New,Lucida Console,Tahoma,Times New Roman,Verdana">
+<!ENTITY pickers.FontFace.DefaultFont "Arial">
+<!ENTITY pickers.FontFace.MoreFonts "More fonts">
+
+<!-- Font Size picker strings -->
+<!ENTITY pickers.FontSize.tooltip "Change font size">

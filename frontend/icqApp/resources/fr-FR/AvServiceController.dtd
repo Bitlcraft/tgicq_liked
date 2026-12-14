@@ -1,0 +1,13 @@
+﻿<!ENTITY AvServiceController.Pc2PhoneUnavailable "Le service ICQ-Phone n'est pas encore disponible dans votre pays">
+<!ENTITY AvServiceController.ProviderLabelFormat "Catalysé par &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Votre solde : &#37;0,2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Echec de consultation de compte">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Acheter crédit">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Détails de compte">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Historique d'appels">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Préférences">
+<!ENTITY AvServiceAccountBar.menuItem.About "A propos d'ICQ-Phone">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

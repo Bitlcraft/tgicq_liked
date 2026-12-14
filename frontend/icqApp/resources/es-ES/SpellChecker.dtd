@@ -1,0 +1,17 @@
+<!ENTITY SpellCheckerLang.EnglishUS		"Inglés (U.S.A.)">
+<!ENTITY SpellCheckerLang.EnglishUK		"Inglés (GB)">
+<!ENTITY SpellCheckerLang.French		"Francés">
+<!ENTITY SpellCheckerLang.German		"Alemán">
+<!ENTITY SpellCheckerLang.Spanish		"Español">
+<!ENTITY SpellCheckerLang.Italian		"Italiano">
+<!ENTITY SpellCheckerLang.Danish		"Danés">
+<!ENTITY SpellCheckerLang.Dutch			"Holandés">
+<!ENTITY SpellCheckerLang.Finnish		"Finlandés">
+<!ENTITY SpellCheckerLang.Norwegian		"Noruego">
+<!ENTITY SpellCheckerLang.Portuguese	"Portugués">
+<!ENTITY SpellCheckerLang.PortugueseBr	"Portugués (Brasil)">
+<!ENTITY SpellCheckerLang.Swedish		"Sueco">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellChecker.dtd">
+%englishFallbackDTD;

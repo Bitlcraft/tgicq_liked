@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+
+<!-- =================================== IMAGES ======================================== -->
+    
+    <!-- common images -->
+	 <!-- Sam Cancel-Clean
+    <bitmap id="image.OverflowBar.chevron" src="../images/icqOverflowBar/chevron_right.png"/>
+	-->
+    <bitmap id="MsgSessionTab.MoreXtraz" src="../images/ContactList/Xtra/extra-button-more.png"/>
+    <bitmap id="MsgSessionTab.MoreXtraz-focus" src="../images/ContactList/Xtra/extra-button-more-focus.png"/>
+    <bitmap id="MsgSessionTab.MoreXtraz-over" src="../images/ContactList/Xtra/extra-button-more-over.png"/>
+    <bitmap id="MsgSessionTab.MoreXtraz-down" src="../images/ContactList/Xtra/extra-button-more-press.png"/>
+	<bitmap id="image.contact.Xtraz-btn-bg" src="../images/ContactList/Xtra/extra-btn-bg.png" />
+	<bitmap id="image.contact.Xtraz-btn-press" src="../images/ContactList/Xtra/extra-btn-bg-press.png" />
+	<bitmap id="image.contact.Xtraz-btn-focus" src="../images/ContactList/Xtra/extra-btn-bg-focus.png" />
+	<bitmap id="image.contact.Xtraz-btn-over" src="../images/ContactList/Xtra/extra-btn-bg-over.png" />
+
+<!-- ================================================================================= -->
+	    
+    	<!-- styles for overflow bar gadgets -->
+
+	<style id="icqOverflowBar" tag="icqOverflowBar" layer="stack" flex="1">
+		<part name="idMainContainer" flex="1" marginRight="10" />
+		<part name="idContentArea" overflow="hidden" maxWidth="auto" flex="1" />
+		<part name="idContentBox" paddingTop="1" />
+		<part name="idSpilloverButton" position="fixed" top="center" left="end" marginRight="6" marginTop="1">
+            <part name="icon" fill="url(#MsgSessionTab.MoreXtraz)">
+                <state name="pressed" fill="url(#MsgSessionTab.MoreXtraz-down)" colorSubstract="#00000000"/>
+                <state name="hovered" fill="url(#MsgSessionTab.MoreXtraz-over)" colorAdd="#00000000">
+                    <state name="pressed" fill="url(#MsgSessionTab.MoreXtraz-down)"/>
+                </state>
+                <state name="focused" fill="url(#MsgSessionTab.MoreXtraz-focus)">
+                    <state name="pressed" fill="url(#MsgSessionTab.MoreXtraz-down)"/>
+                </state>
+            </part>        
+        </part>
+	</style>
+	
+	<style id="icqOverflowBitmapButton" tag="icqOverflowBitmapButton">
+		<part name="idContainer" layer="above" paddingLeft="2"/>
+		<part name="idBackground" fill="url(#image.contact.Xtraz-btn-bg)" hAlign="center" vAlign="center">
+			  <state name="hovered" fill="url(#image.contact.Xtraz-btn-over)"/>
+			  <state name="focused"  fill="url(#image.contact.Xtraz-btn-focus)"/>
+			  <state name="pressed"  fill="url(#image.contact.Xtraz-btn-press)"/>
+		</part>
+		<part name="idIcon" paddingTop="3"  paddingLeft="2"  />
+	</style>
+
+	<style id="xtrazOverflowItem" paddingTop="2" paddingBottom="2"/>
+
+</library>
+

@@ -1,0 +1,70 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Historique">
+
+<!ENTITY HistorySearchDlg.title "Rechercher des messages, des appels, des fichiers et tout autre événement :">
+
+<!ENTITY HistorySearchDlg.btnSearch "Recherche">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "R">
+<!ENTITY HistorySearchDlg.advancedTxt "Recherche avancée">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "a">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Basculer recherche (Alt+A)">
+<!ENTITY HistorySearchDlg.basicTxt "Recherche basique">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Historique introuvable. Veuillez affiner votre recherche et réessayer.">
+<!ENTITY HistorySearchDlg.lblFromTo "Contact :"> 
+<!ENTITY HistorySearchDlg.lblType "Type :">
+<!ENTITY HistorySearchDlg.lblDirection "Examiner :">
+<!ENTITY HistorySearchDlg.lblFrom "De :">
+<!ENTITY HistorySearchDlg.lblUntil "A :">
+<!ENTITY HistorySearchDlg.lblFreeText "Rechercher :">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Tous les utilisateurs">
+
+<!ENTITY HistorySearchDlg.direction.From "De">
+<!ENTITY HistorySearchDlg.direction.To "A">
+<!ENTITY HistorySearchDlg.direction.Both "Tous">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Tous">
+<!ENTITY HistorySearchDlg.msgType.IM "Messages">
+<!ENTITY HistorySearchDlg.msgType.SMS "Messages SMS">
+<!ENTITY HistorySearchDlg.msgType.Call "Appels">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Ajouter des messages">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Ajouter des messages">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Fichiers">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Invitations Xtra">
+<!ENTITY HistorySearchDlg.msgType.Alert "Alertes info">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+
+<!ENTITY HistorySearchDlg.IM_tooltip "Message instantané.">
+<!ENTITY HistorySearchDlg.SMS_tooltip "Message SMS">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Invitation à une conversation">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Rappel d'anniversaire">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Transfert de fichier">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Appel téléphonique">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Appel vocal">
+<!ENTITY HistorySearchDlg.Video_tooltip "Appel vidéo">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Alerte">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Contact ajouté">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Contact envoyé">
+
+<!ENTITY HistorySearchDlg.closeBtn "Fermer">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "F">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Type">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Entrant/Sortant">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Contact">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Date &amp; Heure">
+<!ENTITY HistorySearchDlg.Columns.Preview "Prévisualisation du message">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Etes-vous sûr de vouloir supprimer tous les éléments sélectionnés de l'historique ?">
+<!ENTITY HistorySearchDlg.resultsFormat "&#37;d éléments de l'historique introuvables">
+<!ENTITY HistorySearchDlg.singleResult "1 élément de l'historique identifié">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Afficher l'historique des conversations entre vous et &#37;s">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

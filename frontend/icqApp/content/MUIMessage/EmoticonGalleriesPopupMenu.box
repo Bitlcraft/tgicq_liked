@@ -1,0 +1,90 @@
+<!DOCTYPE window SYSTEM "box://icqApp/resources/EmoticonGalleriesPopupMenu.dtd">
+
+<?import href="box://icqApp/theme/MUIMessage/EmoticonGalleriesPopupMenu.style.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/menuItems.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/menuItems.style.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	persists="true">
+	
+	<!-- ****************************************************************************
+		Gadget used for showing a gallery row in the popup menu
+	****************************************************************************  -->  
+
+	<gadget id="icqGalleryMenuItem" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true" wantEnter="true"
+					accRole="menuItem" accNameAt="menuLabel" accAcceleratorAt="acceleratorText"/>
+		<parts>
+			<box:box id="leftGutter">
+				<box:box id="radio" ornament="true"/>
+			</box:box>
+			
+			<box:hbox id="mainIcon">
+				<box:image id="rightIcon" inherits="src=icon"/>
+			</box:hbox>
+			
+			<box:text id="menuLabel" s:flex="1" inherits="plaintext,value=label,$fontFamily=fontFamily,accelChar=accessKey"/>
+			<box:text id="acceleratorText" inherits="value=acceltext,$fontFamily=fontFamily"/>
+			
+			<box:aolImageButton id="idRemoveGallery" icon="#image.emoticons.removeGallery" on:command="gadget:OnRemoveGallery();">
+				<box:binding elementSource="_gadget" targetProperty="value" path="value" method="bothWay" />
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="hideRemove" method="oneWay" />
+				<behavior>
+					<reaction event="keyPress" keyCode="DELETE" action="gadget:OnRemoveGallery();" />
+				</behavior>				
+            </box:aolImageButton>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" >
+			<reaction event="keyPress" keyCode="DELETE" action="gadget:OnRemoveGallery();" />
+			<reaction event="keyPress" keyCode="ENTER" action="gadget:OnSelectGallery();" />		
+		</behavior>
+	</gadget>
+
+
+	<!-- ****************************************************************************
+		Gadget used for showing the an aolCheckMenuItem with an added Icon
+	**************************************************************************** -->
+
+	<gadget id="icqCheckMenuIconItem" type="control">
+		<attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true"
+                    accRole="menuItem" accNameAt="menuLabel" accAcceleratorAt="acceleratorText"/>
+		<parts>
+			<box:box id="leftGutter">
+				<box:box id="checkmark" ornament="true"/>
+			</box:box>
+			<box:hbox id="mainIcon">
+<!--				<box:image id="rightIcon" inherits="src=icon"/> Hagit, please re-enable this line and erase the one below once there's a proper SRC icon-->
+				<box:image id="rightIcon" src="#image.emoticons.customGallery"/>
+			</box:hbox>
+			<box:text id="menuLabel" s:flex="1" inherits="plaintext,value=label,$fontFamily=fontFamily,accelChar=accessKey"/>
+			<box:text id="acceleratorText" inherits="value=acceltext,$fontFamily=fontFamily"/>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+	</gadget>
+
+
+	<!-- ****************************************************************************
+		Gadget used for showing the emoticon popup menu
+	****************************************************************************  -->
+	
+	<gadget id="icqEmoticonGalleriesPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" offline="false" opened="false" />
+		<parts>
+			<box:menuPopup id="idPopup" popupAlign="cursor_left_bottom" showNoActivate="true" collapsed="true" on:popping="gadget:OnPopping()" style="sGlbMainMenuPopupWidth" s:width__="180">
+				<box:binding elementSource="_gadget" targetProperty="opened" path="opened" method="twoWay" />
+				<box:aolMenuSeparator/>
+				<box:icqCheckMenuIconItem id="idShowCustomEmoticons" collapsed="true" on:command="gadget:OnCommandCheckShowCustomEmoticons()" label="&emoticons.ShowCustomEmoticons;" accessKey="&emoticons.ShowCustomEmoticons_accessKey;"/>
+				<box:aolMenuSeparator collapsed="true" />                             
+				<box:icqGalleryMenuItem id="idOpenEmoticonsManager" collapsed="true" on:command="gadget:OnCommandOpenEmoticonsManager()" label="&emoticons.OpenManager;" icon="#image.mainMenu.Options" accessKey="&emoticons.OpenManager_accessKey;" hideRemove="true"/>
+				<box:icqGalleryMenuItem id="idDownloadEmoticons" on:command="gadget:OnCommandDownloadEmoticons()" label="&emoticons.Download;" icon="#image.emoticons.downloadGallery" accessKey="&emoticons.Download_accessKey;" hideRemove="true"/>
+				<!--<box:content />-->
+			</box:menuPopup>
+		</parts>
+	</gadget>
+
+</library>

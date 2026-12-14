@@ -1,0 +1,9 @@
+<!ENTITY Tzer.PreviewLabel "תצוגה מקדימה">
+<!ENTITY MessageController.TzerToaster "קיבלת tZer: &#37;s">
+<!ENTITY MessageController.TzerInHistory "קיבלת tZer: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.TzerOutHistory "שלחת tZer אל: &lt;A HREF=&quot;tzer://&#37;s&quot;&gt;&#37;s&lt;/A&gt;">
+<!ENTITY MessageController.FirstTzerMsg "אינך יכול להפעיל tZers באופן אוטומטי מ&lt;a href=&quot;http://tzersPrefs&quot;&gt;העדפות ההודעה&lt;/a&gt; שלך">
+<!ENTITY MessageController.NoFlashInstalled "עליך להתקין flash כדי להפעיל tZers. הורד flash באתר האינטרנט של &lt;a href=&quot;http://www.macromedia.com/&quot;&gt;Macromedia&lt;/a&gt; אתר אינטרנט">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Tzer.dtd">
+%englishFallbackDTD;

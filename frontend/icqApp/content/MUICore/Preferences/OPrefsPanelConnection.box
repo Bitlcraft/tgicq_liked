@@ -1,0 +1,102 @@
+<!-- ICQ6 Owner Details General Panel content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelConnection.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqOPrefsPanelConnection" type="box" language="nativeObject" code="MNObjFactory.createInstance">	
+		<parts>
+			<box:vbox s:flex="1">
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">								
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.connection.headers.settings;">
+						<box:radioBox id="idConnectionTypeRadioBox">
+							<box:vbox>
+								<box:aolRadioButton id="idAutomaticConnection" label="&ownerPrefsDlg.connection.automaticConnection;" style="connectionRadioButton" accessKey="&ownerPrefsDlg.connection.automaticConnection_accessKey;"/>
+								<box:aolRadioButton id="idManualConnection" label="&ownerPrefsDlg.connection.manualConnection;" style="connectionRadioButton" accessKey="&ownerPrefsDlg.connection.manualConnection_accessKey;"/>
+							</box:vbox>
+						</box:radioBox>				
+					<box:vbox id="idManualConnectionVBox">
+						<box:aolLabel id="idIcqServer" value="&ownerPrefsDlg.connection.icqServer;" style="connectionObjectWidth"/>
+						<box:hbox id="idIcqServerInfoHBox">
+							<box:hbox id="labelBox-1">
+								<box:aolLabel value="&ownerPrefsDlg.connection.host;" on:modified="gadget:OnInputModified();" style="textFieldHeaders"/>
+							</box:hbox>
+							<box:hbox id="inputBox" >
+								<box:aolInput id="idIcqServerHost" />
+							</box:hbox>
+							<box:hbox id="labelBox-2">
+								<box:aolLabel value="&ownerPrefsDlg.connection.port;" on:modified="gadget:OnInputModified();" style="textFieldHeadersRight"/>
+							</box:hbox>
+							<box:hbox id="inputBox">
+								<box:aolInput id="idIcqServerPort" filter="toolkit:numeric" />
+							</box:hbox>
+						</box:hbox>
+						<box:hbox>
+							<box:hbox id="idProxyDefinitionBox">
+								<box:aolLabel id="idProxyDefinition" value="&ownerPrefsDlg.connection.proxyDefinition;" style="sGlbMaxWidth_260"/>
+              </box:hbox>
+							<box:hbox id="comboBox">
+								<box:aolCombobox id="idProxyConnectionType" style="sDefineProxy">
+                  <box:aolMenuItem label="&ownerPrefsDlg.connection.proxyServer.none;"/>
+									<box:aolMenuItem label="HTTP"/>
+									<box:aolMenuItem label="HTTPS"/>
+									<box:aolMenuItem label="SOCKS5"/>
+									<box:aolMenuItem label="SOCKS4"/>
+								</box:aolCombobox>
+							</box:hbox>
+						</box:hbox>
+						<box:vbox id="idProxyServerVBox">
+							<box:hbox id="idProxyServerInfoHBox">
+								<box:hbox id="labelBox-1">
+									<box:aolLabel value="&ownerPrefsDlg.connection.host;" on:modified="gadget:OnInputModified();" style="textFieldHeaders"/>
+								</box:hbox>
+								<box:hbox id="inputBox">
+									<box:aolInput id="idProxyServerHost" />
+								</box:hbox>
+								<box:hbox id="labelBox-2">
+									<box:aolLabel value="&ownerPrefsDlg.connection.port;" on:modified="gadget:OnInputModified();" style="textFieldHeadersRight"/>
+								</box:hbox>
+								<box:hbox id="inputBox">
+									<box:aolInput id="idProxyServerPort" filter="toolkit:numeric" />
+								</box:hbox>
+							</box:hbox>				
+							<box:aolCheckButton id="idAuthenticationRequired" label="&ownerPrefsDlg.connection.authenticationRequired;" style="sGlbaolCheckButtonPref-12" accessKey="&ownerPrefsDlg.connection.authenticationRequired_accessKey;"/>
+							<box:hbox id="idAuthDataHBox" disabled="true">
+								<box:binding elementSource="gadget:idAuthenticationRequired" targetProperty="disabled" path="toggled" sourceTransformer="toolkit:not" method="oneWay"/>
+								<box:hbox id="labelBox-1">
+									<box:aolLabel value="&ownerPrefsDlg.connection.userName;" on:modified="gadget:OnInputModified();" style="textFieldHeaders"/>
+								</box:hbox>
+								<box:hbox id="inputBox">
+									<box:aolInput id="idUserName" />
+								</box:hbox>
+								<box:hbox id="labelBox-2">
+									<box:aolLabel value="&ownerPrefsDlg.connection.password;" on:modified="gadget:OnInputModified();" style="textFieldHeadersRight"/>
+								</box:hbox>
+								<box:hbox id="inputBox">
+									<box:aolPasswordInput id="idPassword" />
+								</box:hbox>
+							</box:hbox>						
+						</box:vbox>
+					</box:vbox>	
+					<box:aolTextButton id="idRestoreDefault" style="connectionObjectWidth" s:flex="1" label="&ownerPrefsDlg.connection.restoreDefault;" accessKey="&ownerPrefsDlg.connection.restoreDefault_accessKey;"/>
+					</box:icqPrefsGroupBox>
+				</box:vbox>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>
+			</box:vbox>									
+		</parts>      
+    </gadget>
+
+</library>

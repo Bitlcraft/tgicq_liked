@@ -1,0 +1,54 @@
+<!ENTITY   137  "los 50" >
+<!ENTITY   134  "los 60" >
+<!ENTITY   135  "los 70" >
+<!ENTITY   136  "los 80" >
+<!ENTITY   100  "Arte" >
+<!ENTITY   128  "Astronomía" >
+<!ENTITY   147  "Audio y Visual" >
+<!ENTITY   125  "Negocios" >
+<!ENTITY   146  "Servicios empresariales" >
+<!ENTITY   101  "Automóviles" >
+<!ENTITY   102  "Admiradores" >
+<!ENTITY   130  "Moda" >
+<!ENTITY   103  "Colecciones" >
+<!ENTITY   104  "Informática" >
+<!ENTITY   105  "Cultura" >
+<!ENTITY   122  "Ecología" >
+<!ENTITY   139  "Entretenimientos" >
+<!ENTITY   138  "Finanzas y corporaciones" >
+<!ENTITY   106  "Estado físico" >
+<!ENTITY   142  "Salud y belleza" >
+<!ENTITY   108  "Pasatiempos" >
+<!ENTITY   150  "Automatización del hogar" >
+<!ENTITY   144  "Productos para el hogar" >
+<!ENTITY   107  "Juegos" >
+<!ENTITY   124  "Gobierno" >
+<!ENTITY   109  "Ayuda de ICQ " >
+<!ENTITY   110  "Internet" >
+<!ENTITY   111  "Estilo de vida" >
+<!ENTITY   145  "Catálogos de compra por correo" >
+<!ENTITY   143  "Medios de comunicación" >
+<!ENTITY   112  "Cine y TV" >
+<!ENTITY   113  "Música" >
+<!ENTITY   126  "Misticismo" >
+<!ENTITY   123  "Noticias y medios de comunicación" >
+<!ENTITY   114  "Al aire libre" >
+<!ENTITY   115  "Padres e hijos" >
+<!ENTITY   131  "Fiestas" >
+<!ENTITY   116  "Mascotas y animales" >
+<!ENTITY   149  "Editoriales" >
+<!ENTITY   117  "Religión" >
+<!ENTITY   141  "Minoristas" >
+<!ENTITY   118  "Ciencia" >
+<!ENTITY   119  "Aptitudes" >
+<!ENTITY   133  "Ciencias sociales" >
+<!ENTITY   129  "Espacio" >
+<!ENTITY   148  "Deportes y atletismo" >
+<!ENTITY   120  "Deportes" >
+<!ENTITY   127  "Viajes" >
+<!ENTITY   121  "Diseño de la web" >
+<!ENTITY   132  "Mujeres" >
+<!ENTITY   0  	" No especificado" >
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigInterest.dtd">
+%englishFallbackDTD;

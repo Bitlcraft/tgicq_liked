@@ -1,0 +1,52 @@
+<!-- default sound scheme -->
+<!ENTITY SoundScheme.Default				"Oletus">
+
+<!-- sound modes -->
+<!ENTITY SoundMode.All						"Kaikki äänet">
+  <!ENTITY SoundMode.All_accessKey						"K">
+<!ENTITY SoundMode.Standard					"Vakio">
+  <!ENTITY SoundMode.Standard_accessKey					"V">
+<!ENTITY SoundMode.Silent					"Äänetön">
+  <!ENTITY SoundMode.Silent_accessKey					"e">
+<!ENTITY SoundMode.Custom					"Muokkaa">
+  <!ENTITY SoundMode.Custom_accessKey					"M">
+<!ENTITY SoundMode.None						"Ei mitään">
+<!ENTITY SoundMode.None_accessKey						"i">
+
+<!-- sound aliases -->
+<!ENTITY SoundAlias.ContactSignIn			"Online-ilmoitus">
+<!ENTITY SoundAlias.ContactSignOut			"Offline-ilmoitus">
+<!ENTITY SoundAlias.ContactAdded			"Kontaktin lisääminen:">
+<!ENTITY SoundAlias.AddedByContact			"Sinut on lisätty">
+<!ENTITY SoundAlias.IncomingIM				"Vastaanotetaan viestiä">
+<!ENTITY SoundAlias.IncomingSMS				"Tekstiviestin vastaanotto">
+<!ENTITY SoundAlias.IncomingChat			"Kutsu chattiin">
+<!ENTITY SoundAlias.IncomingTzer			"Vastaanotetaan tZeriä">
+<!ENTITY SoundAlias.IncomingXtra			"Kutsu Xtraan">
+<!ENTITY SoundAlias.IncomingFile			"Vastaanotetaan tiedostoa">
+<!ENTITY SoundAlias.IncomingMail			"Vastaanotetaan sähköpostiviestiä">
+<!ENTITY SoundAlias.IncomingAlert			"Vastaanotetaan info-hälytyksiä">
+<!ENTITY SoundAlias.OutgoingIM				"Lähetetään viestiä">
+<!ENTITY SoundAlias.TypingIM				"Kirjoitetaan">
+<!ENTITY SoundAlias.OutgoingSMS				"Lähetetään tekstiviestiä">
+<!ENTITY SoundAlias.FileTransferDone		"Tiedoston siirto valmis">
+<!ENTITY SoundAlias.FileTransferFailed		"Tiedoston siirto epäonnistui">
+<!ENTITY SoundAlias.UserSignIn				"Kirjautuminen sisään">
+<!ENTITY SoundAlias.UserSignOut				"Kirjautuminen ulos">
+<!ENTITY SoundAlias.IncomingCall			"Puhelu">
+<!ENTITY SoundAlias.DigitsPressed			"Numerovalinta">
+<!ENTITY SoundAlias.CallRinging				"Soittaa...">
+<!ENTITY SoundAlias.CallBusy				"Linja varattu">
+<!ENTITY SoundAlias.CallWaiting				"Puhelu odottamassa">
+<!ENTITY SoundAlias.CallOnHold				"Puhelu keskeytetty">
+<!ENTITY SoundAlias.CallHangup				"Puhelu loppu">
+<!ENTITY SoundAlias.CallError				"Puheluvirhe">
+<!ENTITY SoundAlias.System					"Yleinen virhe">
+<!ENTITY SoundAlias.BirthdayReminder		"Syntymäpäivämuistutus">
+
+<!--REMOVE-->
+<!ENTITY SoundAlias.DialButtonPressed		"Valintapainiketta painettu">
+<!ENTITY SoundAlias.CallConnected			"Puhelua yhdistetään">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Sounds.dtd">
+%englishFallbackDTD;

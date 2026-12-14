@@ -1,0 +1,28 @@
+<!-- ICQ6 Popup Menus related gadgets content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/MenuItems.dtd">
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/menuPack/menuGadgets.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+
+<!-- ICQ Libraries -->
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd" >
+  
+  <gadget id="icqXtrazMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance" s:flex="1" s:maxWidth="auto" s:width="auto">
+    <parts>
+		<box:vbox s:flex="1" s:maxWidth="auto" s:width="auto">
+			<box:content />
+			<box:aolMenu id="idMoreXtraz" label="&user.contact.moreXtraz;" topLevelMenu="false" icon="#image.contact.XtraIcon" accessKey="&user.contact.moreXtraz_accessKey;">
+				<box:menuPopup id="idMoreXtrazSubMenu" style="sGlbMainMenuPopupWidth" collapsed="true"/>
+       			<attributes blockEvents="true" focusMode="defer" selectableMode="item" selectablePopupChild="true" />
+			</box:aolMenu>					
+		</box:vbox>
+    </parts>
+  </gadget>
+
+</library>

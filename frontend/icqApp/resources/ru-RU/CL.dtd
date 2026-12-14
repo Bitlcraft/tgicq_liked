@@ -1,0 +1,34 @@
+<!ENTITY CLItemGroup.OpenGroup "Раскрыть группу">
+<!ENTITY CLItemGroup.CloseGroup "Свернуть группу">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Введено неправильное имя группы.">
+<!ENTITY GroupNameError.TooLong "Введено слишком длинное имя группы.">
+<!ENTITY GroupNameError.Exists "Группа с таким именем уже существует.">
+<!ENTITY Group.InitialNewName "Новая группа">
+<!ENTITY Group.InitialNewNameNextTemplate "Новая группа &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Введено неправильное имя для показа на экране.">
+<!ENTITY UserDisplayNameError.TooLong "Введено слишком длинное имя для показа на экране.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Для поиска и добавления пользователей в список контактов нажмите здесь">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Некоторые пользователи из списка контактов находятся вне сети. Чтобы показать их на экране, нажмите здесь ">
+<!ENTITY EmptyCLBox.GoOnline				"Вы не подключены к ICQ. Нажмите здесь, чтобы зарегистрироваться">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "&#37;s добавлен  в список  &#34;Я игнорирую&#34;">
+<!ENTITY IgnoreList.AddUserFailed "Сбой добавления &#37;s в список  &#34;Я игнорирую&#34;">
+<!ENTITY IgnoreList.RemoveUserSucceeded "&#37;s удален из списка &#34;Я игнорирую&#34;">
+<!ENTITY IgnoreList.RemoveUserFailed "Сбой удаления &#37;s из списка  &#34;Я игнорирую&#34;">
+
+<!ENTITY InvisibleList.AddUserSucceeded "&#37;s добавлен  в список &#34;Я невиден&#34;">
+<!ENTITY InvisibleList.AddUserFailed "Сбой добавления &#37;s в список &#34;Я невиден&#34;">
+<!ENTITY InvisibleList.RemoveUserSucceeded "&#37;s удален из списка &#34;Я невиден&#34;">
+<!ENTITY InvisibleList.RemoveUserFailed "Сбой удаления &#37;s из списка &#34;Я невиден&#34;">
+
+<!ENTITY VisibleList.AddUserSucceeded "&#37;s добавлен в список &#34;Я виден&#34;">
+<!ENTITY VisibleList.AddUserFailed "Сбой добавления &#37;s в список &#34;Я виден&#34;">
+<!ENTITY VisibleList.RemoveUserSucceeded "&#37;s удален из списка &#34;Я виден&#34;">
+<!ENTITY VisibleList.RemoveUserFailed "Сбой удаления &#37;s из списка &#34;Я виден&#34;">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

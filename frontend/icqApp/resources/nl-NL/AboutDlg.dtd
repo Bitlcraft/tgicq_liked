@@ -1,0 +1,35 @@
+<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Over ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Naar de website van ICQ gaan">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Gebruiksvoorwaarden">
+<!ENTITY AboutDlg.icqLegal_toolTip "Gebruiksvoorwaarden">
+
+<!ENTITY AboutDlg.Label "ICQ-versie:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, het logo van ICQ, de bloem en andere symbolen (zie de gebruiksvoorwaarden van ICQ op http://www.icq.com/legal/) zijn handelsmerken van ICQ Inc.&lt;br&gt;&lt;br&gt;Andere bedrijfs-, merk-, product- en servicenamen zijn handelsmerken of gedeponeerde handelsmerken of handelsnamen van hun respectieve eigenaren.&lt;br&gt;Verwijzingen in deze software naar handelsmerken van andere bedrijven impliceren geen goedkeuring van of banden met deze software of ICQ.">
+
+<!ENTITY AboutDlg.TextLineSecond "Deze versie van ICQ version bevat Adobe&#174; Flash&#174; Player-software van Adobe Systems Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Alle rechten voorbehouden. Adobe en Flash zijn handelsmerken van Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "De geluiden in deze versie zijn geleverd en aangemaakt door Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Controleer altijd op updates van de gebruiksvoorwaarden, op of via ">
+
+
+<!ENTITY AboutDlg.TextBuild "Build: ">
+<!ENTITY AboutDlg.TextLicenseVer "Licentieversie: April, 2006*">
+<!ENTITY AboutDlg.TextRights "Alle rechten voorbehouden">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Deze software wordt beschermd door U.S. Patent 6,449,344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK   ">
+<!ENTITY AboutDlg.OK_toolTip "OK   ">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

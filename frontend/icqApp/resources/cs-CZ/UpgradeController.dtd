@@ -1,0 +1,26 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Je k dispozici aktualizace ICQ">
+<!ENTITY UpgradeController.DownloadingUpgrade "Stahování aktualizace ICQ…">
+<!ENTITY UpgradeController.UpgradeAvailable "Je k dispozici nová verze aplikace ICQ. Chcete ji nyní nainstalovat?">
+<!ENTITY UpgradeController.DownloadStarted "Stahuje se nová verze aplikace ICQ. Klepnutím sem zobrazíte průběh stahování.">
+<!ENTITY UpgradeController.DownloadFinished "Nová verze aplikace ICQ byla stažena. Klepnutím sem zavřete aplikaci ICQ a spustíte její instalaci.">
+<!ENTITY UpgradeController.DownloadFailed "Stažení nové verze aplikace ICQ se nezdařilo.">
+<!ENTITY UpgradeController.ClosingICQ "Ukončování aplikace ICQ…">
+<!ENTITY UpgradeController.InstallationPrompt "Nová verze aplikace ICQ byla stažena. Přejete si ukončit aplikaci ICQ a spustit její instalaci?">
+<!ENTITY UpgradeController.InstallationFailed "Instalace nové verze aplikace ICQ se nezdařila.">
+
+<!ENTITY UpdateController.MessageTitle "Aktualizace aplikace ICQ">
+<!ENTITY UpdateController.DownloadingFiles "Stahování aktualizací aplikace ICQ…">
+<!ENTITY UpdateController.DownloadFinished "Aktualizace aplikace ICQ byly staženy.">
+<!ENTITY UpdateController.DownloadFailed "Stažení aktualizací aplikace ICQ se nezdařilo.">
+<!ENTITY UpdateController.VersionUpdated "Aplikace ICQ je aktualizovaná.">
+<!ENTITY UpdateController.InstallationPrompt "Aktualizace aplikace ICQ byla stažena. Klepnutím sem zavřete aplikaci ICQ a spustíte její instalaci.">
+<!ENTITY UpdateController.ClosingICQ "Ukončování aplikace ICQ…">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

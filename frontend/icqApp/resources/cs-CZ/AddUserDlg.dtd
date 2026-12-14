@@ -1,0 +1,29 @@
+﻿ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Přidat kontakt">
+<!ENTITY AddUserDlg.Title "Přidat uživatele &#37;s do seznamu kontaktů">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Napsat zprávu uživateli &#37;s">
+<!ENTITY AddUserDlg.icqUinHeader "Číslo ICQ">
+
+<!ENTITY addUserDlg.shareStatusCheck "Sdílet můj stav">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "S">
+<!ENTITY addUserDlg.groupLabel "Přidat do skupiny:">
+
+<!ENTITY addUserDlg.cancelButton "Storno">
+<!ENTITY addUserDlg.cancelButton_accessKey "t">
+<!ENTITY addUserDlg.cancelButtonTooltip "Storno">
+<!ENTITY addUserDlg.addButton "Přidat">
+<!ENTITY addUserDlg.addButton_accessKey "P">
+<!ENTITY addUserDlg.addButtonTooltip "Přidat">
+
+<!ENTITY AddUserDlg.CantAddOwner "Do vlastního seznamu kontaktů nemůžete přidat sami sebe.">
+<!ENTITY AddUserDlg.FailedAddingUser "Uživatel &#37;s nebyl přidán do seznamu kontaktů.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Do seznamu kontaktů již nelze přidat žádné další uživatele.">
+<!ENTITY AddUserBaseDlg.GroupError "Uživatel &#37;s byl přidán do skupiny Obecné.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "Uživatel &#37;s již je v seznamu kontaktů. Došlo k chybě.">
+<!ENTITY AddUserBaseDlg.UserAdded "Uživatel &#37;s byl přidán do seznamu kontaktů.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

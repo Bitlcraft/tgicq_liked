@@ -1,0 +1,9 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "סגירת החלון תגרום לסיום השיחה הנוכחית. האם אתה בטוח שברצונך להמשיך?">
+<!ENTITY AvSessionDlg.Attach_tooltip "קבוצה (ק+Alt)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "ק">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

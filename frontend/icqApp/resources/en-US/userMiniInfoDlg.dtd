@@ -1,0 +1,9 @@
+<!ENTITY userMiniInfo.text   	"Have a good day All">
+<!ENTITY userMiniInfo.text1   	"I'm currently not...">
+<!ENTITY userMiniInfo.text2   	"Idle login:">
+<!ENTITY userMiniInfo.text3   	"Last login:">
+<!ENTITY userMiniInfo.lable  	"About Me: ">
+<!ENTITY userMiniInfo.lable1  	"Note on User: ">
+<!ENTITY userMiniInfo.lable2  	"No Email Found">
+<!ENTITY userMiniInfo.lable3  	"No Phone Added">
+<!ENTITY userMiniInfo.link 		"See full profile"> 

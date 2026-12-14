@@ -1,0 +1,95 @@
+﻿
+<!ENTITY FileXfer.IncomingSingle "&#37;s saatis teile faili">
+<!ENTITY FileXfer.IncomingMulti "&#37;s saatis teile &#37;d faili (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "Te saatsite &#37;s-le faili">
+<!ENTITY FileXfer.OutgoingMulti "Te saatsite &#37;d faili &#37;s-le (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "Sissetulev fail">
+
+<!ENTITY FileXfer.Elapsed "Möödunud">
+<!ENTITY FileXfer.Remaining "Järelejäänud">
+<!ENTITY FileXfer.BytesText " Baidid">
+<!ENTITY FileXfer.KbText " KB ">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Tühista">
+<!ENTITY FileXfer.ActionAccept "Võta vastu">
+<!ENTITY FileXfer.ActionReject "Keeldu">
+<!ENTITY FileXfer.ActionSaveAs "Salvesta nimega">
+<!ENTITY FileXfer.ActionResend "Saada uuesti ">
+<!ENTITY FileXfer.ActionOpenFile "Ava">
+<!ENTITY FileXfer.ActionOpenFolder "Sirvi ">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Sirvi ">
+<!ENTITY FileXfer.ActionCopyTo "Salvesta nimega">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Faili saatmine">
+<!ENTITY FileXfer.BeforeSendTitleMulti "Saadan &#37;d faili ">
+<!ENTITY FileXfer.BeforeSendTotal "Kokku">
+<!ENTITY FileXfer.BeforeSendStatus "Ootel...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Sissetulev fail">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "Sisse tuleb &#37;d faili">
+<!ENTITY FileXfer.BeforeRecvTotal "Kokku">
+<!ENTITY FileXfer.BeforeRecvStatus "Ootel...">
+
+<!ENTITY FileXfer.NewFileSend "Saadan faili &#37;d/&#37;d">
+<!ENTITY FileXfer.NewFileRecv "Võtan vastu faili &#37;d/&#37;d">
+<!ENTITY FileXfer.NewFileTotal "Kokku">
+<!ENTITY FileXfer.NewFileStatusSend "Kiirus ">
+<!ENTITY FileXfer.NewFileStatusRecv "Kiirus ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d fail on saadetud">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d failid on saadetud">
+<!ENTITY FileXfer.DoneSendTotal "Kokku">
+<!ENTITY FileXfer.DoneSendStatus "Tehtud">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d fail on vastu võetud">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d failid on vastu võetud">
+<!ENTITY FileXfer.DoneRecvTotal "Kokku">
+<!ENTITY FileXfer.DoneRecvStatus "Tehtud">
+
+<!ENTITY FileXfer.CanceledSendTitle "Faili edastamine tühistati">
+<!ENTITY FileXfer.CanceledSendStatus "Tühistati">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Faili edastamine tühistati">
+<!ENTITY FileXfer.CanceledRecvStatus "Tühistati">
+
+<!ENTITY FileXfer.RejectedSendTitle "Faili edastamisest keelduti">
+<!ENTITY FileXfer.RejectedSendStatus "Keeldutud">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Faili edastamisest keelduti">
+<!ENTITY FileXfer.RejectedRecvStatus "Keeldutud">
+
+<!ENTITY FileXfer.FailedSendTitle "Failide saatmine ebaõnnestus">
+<!ENTITY FileXfer.FailedSendStatus "Ebaõnnestus">
+
+<!ENTITY FileXfer.FailedRecvTitle "Failide vastuvõtmine ebaõnnestus">
+<!ENTITY FileXfer.FailedRecvStatus "Ebaõnnestus">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Failide saatmise ettevalmistamine">
+<!ENTITY FileXfer.ConnectingSendStatus "Ootel...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Failide vastuvõtmise ettevalmistamine">
+<!ENTITY FileXfer.ConnectingRecvStatus "Ootel...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Te olete vastu võtnud faili &#37;s-lt">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "Te olete vastu võtnud &#37;d failid &#37;s-lt">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Te olete &#37;s-le faili saatnud">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "Te olete &#37;d faili saatnud &#37;s-le">
+<!ENTITY FileXfer.XferCompleteTitle "Sissetulev fail">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Teed ei ole võimalik leida">
+<!ENTITY FileXfer.AcceptedFileUnknown "Käesolevat failitüüpi toetavat programmi teie arvutis ei ole">
+<!ENTITY FileXfer.VirusWarning "Nagu te teate, mõned failid võivad teie arvutile kahjulikud olla.&lt;br&gt;Enne faili aktseptimist peate kindlaks tegema, et saatja on tõepoolest isik, keda te silmas peate.&lt;br&gt;Enne failide avamist soovitame ka kasutada anti-viiruse tarkvaraprogramme.">
+
+<!ENTITY XferCollision.Skip "Jäta vahele">
+<!ENTITY XferCollision.Replace "Asenda">
+<!ENTITY XferCollision.Rename "Anna uus nimi">
+<!ENTITY XferCollision.ApplyToAllFiles "Rakenda kõikide failide puhul">
+<!ENTITY XferCollision.Prompt "Fail '&#37;s' eksisteerib, aga sellel on erinev sisu. Mida te soovite teha?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

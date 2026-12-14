@@ -1,0 +1,14 @@
+<!ENTITY EditPhoneDlg.Title "עריכת מספר טלפון">
+<!ENTITY EditPhoneDlg.InvalidNumber "מספר הטלפון שצוין אינו חוקי">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "אישור">
+	<!ENTITY detailsDlg.OK_toolTip "אישור">
+	<!ENTITY detailsDlg.OK_accessKey "א">
+
+<!ENTITY detailsDlg.cancel "ביטול">
+	<!ENTITY detailsDlg.cancel_toolTip "ביטול">
+	<!ENTITY detailsDlg.cancel_accessKey "ב">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

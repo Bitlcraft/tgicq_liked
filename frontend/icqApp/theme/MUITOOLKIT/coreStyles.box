@@ -1,0 +1,1384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/theme/MUIToolkit/mainBaseStyles.box"?>
+<?boxely version="1.0"?>
+
+<!--
+******************************************************************************
+*
+*     File Name:    coreStyles.box
+*
+******************************************************************************
+*   C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+**********************************************************************
+*
+*      Copyright (c) 2004-2005 America Online, Inc.  All rights reserved.
+*      This software contains valuable confidential and proprietary
+*      information of America Online, Inc. and is subject to applicable
+*      licensing agreements.  Unauthorized reproduction, transmission or
+*      distribution of this file and its contents is a violation of
+*      applicable laws.
+*
+*            A M E R I C A   O N L I N E   C O N F I D E N T I A L
+*
+**********************************************************************
+-->
+
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+ accStyles="box://icqApp/theme/MUIToolkit/accCoreStyles.box">
+
+    <!-- ========================== IMAGE RESOURCES ========================= -->
+    <imageBrush id="brush.searchHilight" fill="box://boxelyToolkit/theme/images/searchHighlight.png" fillSize="both"/>
+    <imageBrush id="brush.button_halo.blue" fill="box://boxelyToolkit/theme/images/aolButton_blue_focushalo.png" fillSize="both" fillSlice="8 14 14 8"/>
+    <imageBrush id="brush.button_halo.green" fill="box://boxelyToolkit/theme/images/aolButton_green_focushalo.png" fillSize="both" fillSlice="8 14 14 8"/>
+    <imageBrush id="brush.input_normal" fill="box://boxelyToolkit/theme/images/InputFields/inputField_normal.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.input_search" fill="box://boxelyToolkit/theme/images/InputFields/inputField_search.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.input_normal.disabled" fill="box://boxelyToolkit/theme/images/InputFields/inputField_normal_disabled.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.input_search.disabled" fill="box://boxelyToolkit/theme/images/InputFields/inputField_search_disabled.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.input_normal.focused" fill="box://boxelyToolkit/theme/images/InputFields/inputField_normal_focused.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.input_invalid.focused" fill="box://boxelyToolkit/theme/images/InputFields/inputField_invalid_focused.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.input_search.focused" fill="box://boxelyToolkit/theme/images/InputFields/inputField_search_focused.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.groupFill" fill="box://boxelyToolkit/theme/images/groupFill.png" fillSize="both" fillSlice="8 8 8 8"/>
+    <imageBrush id="brush.groupFill.pre" fill="box://boxelyToolkit/theme/images/groupfill_pre.png" fillSize="both" fillSlice="8 8 8 8"/>
+
+    <!-- ========================== UNIVERSAL COLORS ========================= -->
+
+
+    <bitmap id="bmp.activityIndicator" src="box://boxelyToolkit/theme/images/activityIndicator.gif"/>
+    <bitmap id="bmp.activityIndicatorLarge" src="box://boxelyToolkit/theme/images/activityIndicatorLarge.gif"/>
+    <bitmap id="bmp.icon.default" src="../images/Common/win-icon-default.png"/>
+    <bitmap id="bmp.aol.logo" src="box://boxelyToolkit/resources/aol_logo.png"/>
+    <bitmap id="bmp.aol.logo.big" src="box://boxelyToolkit/resources/aol_logo_big.png"/>
+    <bitmap id="bmp.aolresizer" src="box://boxelyToolkit/theme/images/aolresizer.png"/>
+    <bitmap id="bmp.aolresizer.drag" src="box://boxelyToolkit/theme/images/aolresizer-drag.png"/>
+    <bitmap id="bmp.popupmenu" src="box://boxelyToolkit/theme/images/popupmenu.png"/>
+    <bitmap id="bmp.aolmenucheckmark.on" src="box://boxelyToolkit/theme/images/aolmenucheckmark-on.png"/>
+    <bitmap id="bmp.aolmenucheckmark.hovered" src="box://boxelyToolkit/theme/images/aolmenucheckmark-hovered.png"/>
+    <bitmap id="bmp.aolMenuBarLogo" src="box://boxelyToolkit/resources/aolMenubarLogo.png"/>
+
+    <bitmap id="bmp.checkbox"         src="../images/Common/IcqOverWriteElem/checkbox.png"/>
+    <bitmap id="bmp.checkbox.hovered" src="../images/Common/IcqOverWriteElem/checkbox-over.png"/>
+    <bitmap id="bmp.checkbox.disabled" src="../images/Common/IcqOverWriteElem/checkbox-dis.png"/>
+    <bitmap id="bmp.checkbox.selected"          src="../images/Common/IcqOverWriteElem/checkbox-selected.png"/>
+    <bitmap id="bmp.checkbox.selected.hovered"  src="../images/Common/IcqOverWriteElem/checkbox-selected-over.png"/>
+    <bitmap id="bmp.checkbox.selected.disabled" src="../images/Common/IcqOverWriteElem/checkbox-selected-dis.png"/>
+
+    <bitmap id="bmp.radiobutton" src="../images/Common/IcqOverWriteElem/radiobutton.png"/>
+    <bitmap id="bmp.radiobutton.hov" src="../images/Common/IcqOverWriteElem/radiobutton.png"/>
+    <bitmap id="bmp.radiobutton.on" src="../images/Common/IcqOverWriteElem/radiobutton-sel.png"/>
+    <bitmap id="bmp.radiobutton.on.hov" src="../images/Common/IcqOverWriteElem/radiobutton_sel.png"/>
+    <bitmap id="bmp.aoldropmark" src="box://boxelyToolkit/theme/images/aoldropmark.png"/>
+    <bitmap id="bmp.whitedropmark" src="box://boxelyToolkit/theme/images/whitedropmark.png"/>
+    <bitmap id="bmp.smallDropmark" src="box://boxelyToolkit/theme/images/FontToolbar/smallDropmark.png"/>
+    <bitmap id="bmp.aoltab" src="box://boxelyToolkit/theme/images/aoltab.png"/>
+    <bitmap id="bmp.aoltab.sel" src="box://boxelyToolkit/theme/images/aoltab_sel_2.png"/>
+    <bitmap id="bmp.aoltab.hover" src="box://boxelyToolkit/theme/images/aoltab_hovered.png"/>
+    <bitmap id="bmp.aoltab.click" src="box://boxelyToolkit/theme/images/aoltab_clicked.png"/>
+    <bitmap id="bmp.aoltabcontainer" src="box://boxelyToolkit/theme/images/aoltabcontainer.png"/>
+    <bitmap id="png.verticaltab.click" src="box://boxelyToolkit/theme/images/lftab_off_click.png"/>
+    <bitmap id="png.verticaltab.hover" src="box://boxelyToolkit/theme/images/lftab_off_hover.png"/>
+    <bitmap id="png.verticaltab.normal" src="box://boxelyToolkit/theme/images/lftab_off_norm.png"/>
+    <bitmap id="png.verticaltab.selected" src="box://boxelyToolkit/theme/images/lftab_selected.png"/>
+    <bitmap id="png.verticaltab.well" src="box://boxelyToolkit/theme/images/lttab_well.png"/>
+    <bitmap id="bmp.insetGreenContainer" src="box://boxelyToolkit/theme/images/insetGreenBox.png"/>
+    <bitmap id="bmp.splitter.gripper.vert" src="box://boxelyToolkit/theme/images/splitter_gripper_vert.png"/>
+    <bitmap id="bmp.splitter.gripper.horiz" src="box://boxelyToolkit/theme/images/splitter_gripper_horiz.png"/>
+    <bitmap id="bmp.slider.thumb" src="box://boxelyToolkit/theme/images/sliderThumb.png"/>
+    <bitmap id="bmp.text.toolbarbutton.colorpicker.click" src="box://boxelyToolkit/theme/images/textToolbarButton_colorPicker_click.png"/>
+    <bitmap id="bmp.text.toolbarbutton.colorpicker.disable" src="box://boxelyToolkit/theme/images/textToolbarButton_colorPicker_disable.png"/>
+    <bitmap id="bmp.text.toolbarbutton.colorpicker.normal" src="box://boxelyToolkit/theme/images/textToolbarButton_colorPicker_normal.png"/>
+    <bitmap id="bmp.text.toolbarbutton.colorpicker.roll" src="box://boxelyToolkit/theme/images/textToolbarButton_colorPicker_roll.png"/>
+    <bitmap id="bmp.text.toolbarbutton.JustifyCenter.normal" src="box://boxelyToolkit/theme/images/textToolbarButton_JustifyCenter_normal.png"/>
+    <bitmap id="bmp.text.toolbarbutton.JustifyLeft.normal" src="box://boxelyToolkit/theme/images/textToolbarButton_JustifyLeft_normal.png"/>
+    <bitmap id="bmp.text.toolbarbutton.JustifyRight.normal" src="box://boxelyToolkit/theme/images/textToolbarButton_JustifyRight_normal.png"/>
+    <bitmap id="bmp.text.toolbarbutton.bullets" src="box://boxelyToolkit/theme/images/FontToolbar/bullets.png"/>
+    <bitmap id="bmp.text.toolbarbutton.numbering" src="box://boxelyToolkit/theme/images/FontToolbar/numbering.png"/>
+    <bitmap id="bmp.text.toolbarbutton.decreaseIndent" src="box://boxelyToolkit/theme/images/FontToolbar/decreaseIndent.png"/>
+    <bitmap id="bmp.text.toolbarbutton.increaseIndent" src="box://boxelyToolkit/theme/images/FontToolbar/increaseIndent.png"/>
+    <bitmap id="bmp.text.toolbarbutton.horizontalRule" src="box://boxelyToolkit/theme/images/FontToolbar/horizontalRule.png"/>
+    <bitmap id="bmp.text.toolbarbutton.textSample" src="box://boxelyToolkit/resources/textSample.png"/>
+    <bitmap id="bmp.text.toolbarbutton.highliteSample" src="box://boxelyToolkit/theme/images/FontToolbar/highliteSample.png"/>
+    <bitmap id="bmp.text.toolbarbutton.windowSample" src="box://boxelyToolkit/theme/images/FontToolbar/windowSample.png"/>
+    <bitmap id="bmp.text.toolbarbutton.bold" src="box://boxelyToolkit/resources/bold.png"/>
+    <bitmap id="bmp.text.toolbarbutton.italic" src="box://boxelyToolkit/resources/italic.png"/>
+    <bitmap id="bmp.text.toolbarbutton.underline" src="box://boxelyToolkit/resources/underline.png"/>
+    <bitmap id="bmp.text.toolbarbutton.smiley" src="box://boxelyToolkit/resources/FontToolbar/smiley.png"/>
+    <bitmap id="bmp.text.toolbarbutton.hyperlink" src="box://boxelyToolkit/resources/hyperlink16.png"/>
+    <bitmap id="bmp.text.toolbarbutton.separator" src="box://boxelyToolkit/theme/images/FontToolbar/separator.png"/>
+    <bitmap id="bmp.text.toolbarbutton.dropSeparatorHovered" src="box://boxelyToolkit/theme/images/FontToolbar/dropSeparatorHovered.png"/>
+
+    <!-- Progress Bar -->
+    <bitmap id="bmp.progress.numerator" src="box://boxelyToolkit/theme/images/progressNumerator.png"/>
+    <animation id="ani.progress.animation" repeatCount="indefinite">
+        <animate name="fillRepeatOriginX" type="style" from="0" to="-5" begin="0ms" end="150ms"/>
+    </animation>
+
+    <bitmap id="bmp.editTools.close" src="box://boxelyToolkit/theme/images/Richtext_Collapse_Icon.png"/>
+    <bitmap id="bmp.text.close" src="box://boxelyToolkit/theme/images/Richtext_Expand_Icon.png"/>
+    <bitmap id="bmp.smartBoxPopup" src="box://boxelyToolkit/theme/images/smartboxPopup.png"/>
+
+    <!-- Comboboxes & Menus -->
+    <imageBrush id="mask.comboDropArrow" fill="box://boxelyToolkit/theme/images/comboBoxdropArrow_normal.png"/>
+    <imageBrush id="mask.menuPopupDropmark" fill="../images/Common/IcqOverWriteElem/menu-popup-mark.png"/>
+    <imageBrush id="mask.smallDropmark" fill="box://boxelyToolkit/theme/images/FontToolbar/smallDropmark.png"/>
+    
+	<imageBrush id="mask.aolmenucheckmark.on" fill="../images/Common/Icq-menu-check-mark-on.png"/>
+
+    <!-- TAB OVERFLOW CHEVRONS -->
+
+    <bitmap id="chevron.down"   src="../images/Common/IcqOverWriteElem/sort-down-ic.png"/>
+    <bitmap id="chevron.up"     src="../images/Common/IcqOverWriteElem/sort-up-ic.png"/>
+    <bitmap id="chevron.left"   src="box://boxelyToolkit/theme/images/TabScroll/icon_taboverflow_left_1.png"/>
+    <bitmap id="chevron.right"  src="box://boxelyToolkit/theme/images/TabScroll/icon_taboverflow_right_1.png"/>
+
+	<!-- Scrollbar -->
+    <bitmap id="scrollbar.but-up"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-up.png"/>
+    <bitmap id="scrollbar.but-up-over"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-up-over.png"/>
+    <bitmap id="scrollbar.but-up-press"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-up-press.png"/>
+    <bitmap id="scrollbar.but-up-dis"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-up-dis.png"/>
+	
+    <bitmap id="scrollbar.but-down"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-down.png"/>
+    <bitmap id="scrollbar.but-down-over"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-down-over.png"/>
+    <bitmap id="scrollbar.but-down-press"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-down-press.png"/>
+    <bitmap id="scrollbar.but-down-dis"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-down-dis.png"/>
+
+    <bitmap id="scrollbar.but-left"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-left.png"/>
+    <bitmap id="scrollbar.but-left-over"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-left-over.png"/>
+    <bitmap id="scrollbar.but-left-press"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-left-press.png"/>
+    <bitmap id="scrollbar.but-left-dis"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-left-dis.png"/>
+
+    <bitmap id="scrollbar.but-right"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-right.png"/>
+    <bitmap id="scrollbar.but-right-over"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-right-over.png"/>
+    <bitmap id="scrollbar.but-right-press"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-right-press.png"/>
+    <bitmap id="scrollbar.but-right-dis"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-but-right-dis.png"/>
+
+    <imageBrush id="scrollbar.bar-ver"   fill="../images/Common/IcqOverWriteElem/scrollbar/scroll-bar.png" fillSlice="4 10 4 8"/>
+    <imageBrush id="scrollbar.bar-ver-over"   fill="../images/Common/IcqOverWriteElem/scrollbar/scroll-bar-over.png" fillSlice="4 10 4 8"/>
+    <imageBrush id="scrollbar.bar-ver-press"   fill="../images/Common/IcqOverWriteElem/scrollbar/scroll-bar-press.png" fillSlice="4 10 4 8"/>
+		
+    <imageBrush id="scrollbar.bar-hor"   fill="../images/Common/IcqOverWriteElem/scrollbar/scroll-bar-hor.png" fillSlice="10 4 8 4"/>
+    <imageBrush id="scrollbar.bar-hor-over"   fill="../images/Common/IcqOverWriteElem/scrollbar/scroll-bar-hor-over.png" fillSlice="10 4 8 4"/>
+    <imageBrush id="scrollbar.bar-hor-press"   fill="../images/Common/IcqOverWriteElem/scrollbar/scroll-bar-hor-press.png" fillSlice="10 4 8 4"/>
+
+    <bitmap id="scrollbar.scroll-middle"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-middle.png"/>
+    <bitmap id="scrollbar.scroll-middle-hor"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-middle-hor.png"/>
+
+    <bitmap id="scrollbar.scroll-track"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-track.png"/>
+    <bitmap id="scrollbar.scroll-track-hor"   src="../images/Common/IcqOverWriteElem/scrollbar/scroll-track-hor.png"/>	
+	
+    <!-- PLOPUP ICONS -->
+    <bitmap id="bmp.plopup_norm"  src="box://boxelyToolkit/theme/images/plopup_norm.png"/>
+
+	<!-- check, button, input & combo -->	
+    <bitmap id="image.icq_checkbox" src="../images/Common/icqOverwriteElem/checkbox.png" />	
+    <bitmap id="image.icq_checkbox.press" src="../images/Common/icqOverwriteElem/checkbox-press.png" />		
+	
+	<imageBrush id="brush.icq_input_normal" fill="../images/Common/icqOverwriteElem/inputField.png" fillSize="both" fillSlice="8 8 8 8"/>		
+    <imageBrush id="brush.icq_input_normal.focused" fill="../images/Common/icqOverwriteElem/inputField-focus.png" fillSize="both" fillSlice="8 8 8 8"/>		
+    <imageBrush id="brush.icq_input_normal.disabled" fill="../images/Common/icqOverwriteElem/inputField-dis.png" fillSize="both" fillSlice="8 8 8 8"/>			
+	<imageBrush id="brush.icq_input_normal" fill="../images/Common/icqOverwriteElem/inputField.png" fillSize="both" fillSlice="8 8 8 8"/>			
+	
+    <imageBrush id="brush.icq_combo_btn" fill="../images/Common/icqOverwriteElem/combo-btn.png" />
+    <imageBrush id="brush.icq_combo_btn.over" fill="../images/Common/icqOverwriteElem/combo-btn-over.png" />	
+    <imageBrush id="brush.icq_combo_btn.press" fill="../images/Common/icqOverwriteElem/combo-btn-press.png" />		
+    <imageBrush id="brush.icq_combo_arrow" fill="../images/Common/icqOverwriteElem/icq-combo-arrow.png" />
+
+    <imageBrush id="brash.icq_input_trans"  fill="../images/Common/IcqOverWriteElem/icq-input-trans.png" fillSlice="8 4 8 4"/>			
+    <!-- borders for menu & popup -->	
+    <imageBrush id="brush.common.rollover-menu-pr" fill="../images/Common/rollover-menu-press.png" fillSlice="24 4 1 4"/>
+    <imageBrush id="brush.common.rollover-menu-ov" fill="../images/Common/rollover-menu-over.png" fillSlice="24 4 1 4"/>
+    <imageBrush id="brush.common.rollover-menu-foc" fill="../images/Common/rollover-menu-focus.png" fillSlice="24 4 1 4"/>
+  
+  	
+  <!-- =========================== OTHER BRUSHES =========================== -->
+
+    <linearGradientBrush id="brush.text.highlight">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFF80"/>
+            <gradientStop offset="28%" color="#FFFF00"/>
+            <gradientStop offset="29%" color="#FFFFFF"/>
+            <gradientStop offset="30%" color="#FFFF00"/>
+            <gradientStop offset="100%" color="#A0A000"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <!-- ========================== ANIMATION STYLES ========================= -->
+    <animation id="controlDisable">
+        <animate name="colorSubtract" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+        <animate name="colorSaturation" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+        <animate name="opacity" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+    </animation>
+    <animation id="controlEnable">
+        <animate name="colorSubtract" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+        <animate name="colorSaturation" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+        <animate name="opacity" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+    </animation>
+    <animation id="controlHover">
+        <animate name="colorAdd" type="style" from="before" to="after" dur="1ms" fill="remove"/>
+    </animation>
+    <animation id="controlDehover">
+        <animate name="colorAdd" type="style" from="before" to="after" dur="300ms" fill="remove"/>
+    </animation>
+    <animation id="buttonHover">
+        <animate name="fill" type="style" from="before" to="after" dur="1ms" fill="remove"/>
+    </animation>
+    <animation id="buttonDehover">
+        <animate name="fill" type="style" from="before" to="after" dur="500ms" fill="remove"/>
+    </animation>
+    <animation id="fillAnimate">
+        <animate name="fill" type="style" from="before" to="after" dur="300ms" fill="remove"/>
+    </animation>
+    <animation id="opacityAnimate">
+        <animate name="opacity" type="style" from="before" to="after" dur="300ms" fill="remove"/>
+    </animation>
+
+    <animation id="tabDehover">
+        <animate name="textColor" type="style" from="before" to="after" dur="300ms" fill="remove"/>
+    </animation>
+
+    <animation id="controlTextDisable">
+        <animate name="textColor" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+    </animation>
+    <animation id="controlTextEnable">
+        <animate name="textColor" type="style" from="before" to="after" dur="200ms" fill="remove"/>
+    </animation>
+
+    <animation id="inputFocusFadeIn">
+        <animate name="fill" type="style" dur="150" from="before" to="after" fill="remove"/>
+    </animation>
+
+    <animation id="inputFocusFadeOut">
+        <animate name="fill" type="style" dur="250" from="before" to="after" fill="remove"/>
+    </animation>
+
+    <animation id="inputInvalid">
+        <animate name="fill" type="style" begin="0ms" end="2000ms" from="url(#brush.input_invalid.focused)" to="url(#brush.input_normal.focused)" dynamics="ease" fill="remove"/>
+    </animation>
+
+    <animation id="buttonFocusFadeIn">
+        <animate name="opacity" type="style" dur="150" from="0" to="100"/>
+    </animation>
+
+    <animation id="buttonFocusFadeOut">
+        <animate name="opacity" type="style" dur="250ms" from="100" to="0"/>
+    </animation>
+
+    <animation id="strokeFadeIn">
+        <animate name="stroke" type="style" dur="1ms" from="#00446D92" to="#FF446D92"/>
+        <animate name="strokeWidth" type="style" dur="1ms" from="1" to="1"/>
+    </animation>
+
+    <animation id="strokeFadeOut">
+        <animate name="stroke" type="style" dur="200ms" from="#FF446D92" to="#00446D92"/>
+        <animate name="strokeWidth" type="style" dur="200ms" from="1" to="1"/>
+    </animation>
+
+    <animation id="checkRadioStrokeFadeIn">
+        <animate name="stroke" type="style" dur="1ms" from="#006a6a6a" to="#666a6a6a"/>
+        <animate name="strokeWidth" type="style" dur="1ms" from="1" to="1"/>
+    </animation>
+
+    <animation id="checkRadioStrokeFadeOut">
+        <animate name="stroke" type="style" dur="200ms" from="#666a6a6a" to="#006a6a6a"/>
+        <animate name="strokeWidth" type="style" dur="200ms" from="1" to="1"/>
+    </animation>
+
+    <animation id="ani.showPopup">
+        <animate name="opacity" type="style" dur="250ms" from="0" to="100%"/>
+    </animation>
+
+    <animation id="ani.hidePopup">
+        <set name="closed" to="true"/>
+    </animation>
+
+    <animation id="ani.commandMenuItemText">
+        <set name="color" type="style" to="#000000" begin="100ms"/>
+        <set name="color" type="style" to="#FFFFFF" begin="200ms" fill="remove"/>
+    </animation>
+
+    <animation id="ani.throb" repeatCount="indefinite">
+        <animate name="colorAdd" type="style" from="before" to="after" begin="0" end="500ms" fill="remove"/>
+        <animate name="colorAdd" type="style" from="after" to="before" begin="500ms" end="1000ms" fill="remove"/>
+    </animation>
+
+    <animation id="ani.throbOut">
+        <animate name="colorAdd" type="style" dur="500ms" from="before" to="#00000000" fill="remove"/>
+    </animation>
+
+    <animation id="ani.timerLoop" repeatCount="indefinite" dur="500ms">
+    </animation>
+
+    <animation id="ani.shortTimerLoop" repeatCount="indefinite" dur="50ms">
+    </animation>
+
+    <animation id="ani.autoscroll" repeatCount="indefinite" dur="1ms">
+    </animation>
+
+    <!-- tab scroller ease to animations -->
+    <animation id="ani.tabScroll.easeToY">
+        <set name="scrolling" type="attribute" to="true"  begin="0ms"/>
+        <animate name="scrollOffsetY" type="attribute" from="before" to="newOffset" dur="300ms" dynamics="smoothSpline"/>
+        <set name="scrolling" type="attribute" to="false"  begin="300ms"/>
+    </animation>
+
+    <animation id="ani.tabScroll.easeToX">
+        <set name="scrolling" type="attribute" to="true"  begin="0ms"/>
+        <animate name="scrollOffsetX" type="attribute" from="before" to="newOffset" dur="300ms" dynamics="smoothSpline"/>
+        <set name="scrolling" type="attribute" to="false"  begin="300ms"/>
+    </animation>
+
+    <!-- appWindow Flash style -->
+    <animation id="ani.flashWindow" repeatCount="indefinite">
+        <set name="flash" type="attribute" to="true"  begin="0ms" end="500ms"/>
+        <set name="flash" type="attribute" to="false" begin="500ms" end="1000ms"/>
+    </animation>
+
+    <animation id="ani.flashWindowExit">
+        <set name="flash" type="attribute" to="false"/>
+    </animation>
+
+
+
+    <!-- ========================== GRADIENTS ========================= -->
+    <linearGradientBrush id="gradientAOL">
+       <rotateTransform angle="270"/>
+       <gradientStops>
+            <gradientStop color="#B0D1ED" offset="0%"/>
+            <gradientStop color="#64A1D0" offset="85%"/>
+            <gradientStop color="#ff6CB0E2" offset="100%"/>
+       </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="graywhiteGradient">
+            <gradientStops>
+           	<gradientStop color="#ffffffff" offset="0%"/>
+            <gradientStop color="#ffd7dddf" offset="100%"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="menuGradient">
+            <gradientStops>
+            	<gradientStop color="url(#Brush.sGlbMenuGradientBgColor)" offset="100%"/> 
+        	</gradientStops>
+    </linearGradientBrush>
+
+	<linearGradientBrush id="ownerGradient">
+        <rotateTransform angle="270"/>
+            <gradientStops>
+            <gradientStop color="#BCEB8C" offset="0%"/>
+            <gradientStop color="#9DE355" offset="23%"/>
+            <gradientStop color="#9EE257" offset="34%"/>
+            <gradientStop color="#C0EC95" offset="100%"/>
+        </gradientStops>
+    </linearGradientBrush>
+	
+	
+    <linearGradientBrush id="whiteGrayGradient">
+        <rotateTransform angle="270"/>
+            <gradientStops>
+            <gradientStop color="#ffd7dddf" offset="0%"/>
+            <gradientStop color="#ffffffff" offset="100%"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="sortSelectGradient">
+        <rotateTransform angle="270"/>
+        <gradientStops>
+            <gradientStop color="#ffffffff" offset="0%"/>
+            <gradientStop color="#ffD7D7D7" offset="100%"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="sortSelectGradientPressed">
+        <rotateTransform angle="270"/>
+        <gradientStops>
+            <gradientStop color="#ffD7D7D7" offset="0%"/>
+            <gradientStop color="#ffffffff" offset="100%"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="sortSelectGradientHovered">
+        <rotateTransform angle="270"/>
+        <gradientStops>
+            <gradientStop color="#fff3f3f3" offset="0%"/>
+            <gradientStop color="#ffC2C2C2" offset="100%"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="tooltipGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+
+    <linearGradientBrush id="grad.button">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="95%" color="#CCE2F1"/>
+            <gradientStop offset="96%" color="#DEF8FF"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="grad.buttonMouseOver">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="95%" color="#CBE7CF"/>
+            <gradientStop offset="96%" color="#DEF8FF"/>
+            <gradientStop offset="100%" color="#bbbbbb"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="grad.buttonPushed">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0" color="#bbbbbb"/>
+            <gradientStop offset="4%" color="#DEF8FF"/>
+            <gradientStop offset="5%" color="#CBE7CF"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="inputGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#C3DAFF"/>
+            <gradientStop offset="40%" color="#FFFFFF"/>
+            <gradientStop offset="97%" color="#FFFFFF"/>
+            <gradientStop offset="100%" color="#C3DAFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="inputExpandedGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#CCCCCC"/>
+            <gradientStop offset="5%" color="#FFFFFF"/>
+            <gradientStop offset="95%" color="#FFFFFF"/>
+            <gradientStop offset="100%" color="#CCCCCC"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="inputSearchGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#BEF9AB"/>
+            <gradientStop offset="40%" color="#FFFFFF"/>
+            <gradientStop offset="97%" color="#FFFFFF"/>
+            <gradientStop offset="100%" color="#BEF9AB"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="inputExpandedSearchGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#BDDEAD"/>
+            <gradientStop offset="5%" color="#FFFFFF"/>
+            <gradientStop offset="95%" color="#FFFFFF"/>
+            <gradientStop offset="100%" color="#BDDEAD"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="columnOutlineGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#7EA4C2"/>
+            <gradientStop offset="100%" color="#C4E3FC"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="buttonGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#CBE0FB"/>
+            <gradientStop offset="34%" color="#B1D3ED"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="buttonHoverGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#CBE0FB"/>
+            <gradientStop offset="34%" color="#B1D3ED"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="buttonPressedGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#B9D8FF"/>
+            <gradientStop offset="34%" color="#D0E9FC"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="aolDefaultButtonGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#C2FCA8"/>
+            <gradientStop offset="34%" color="#AEEF69"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="aolDefaultButtonStyleGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#D5FCA8"/>
+            <gradientStop offset="34%" color="#A5F880"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="aolDefaultButtonHoverGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#C2FCA8"/>
+            <gradientStop offset="34%" color="#AEEF69"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="aolDefaultButtonPressedGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#A2F77D"/>
+            <gradientStop offset="34%" color="#BDFFA0"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+
+    <linearGradientBrush id="headerButtonGradient" cornerRadius="3">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#F4F4F4"/>
+            <gradientStop offset="100%" color="#D4D4D4"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="headerButtonGradientPressed" cornerRadius="3">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#D4D4D4"/>
+            <gradientStop offset="100%" color="#F4F4F4"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="splitterGradientVert">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#00FFFFFF"/>
+            <gradientStop offset="50%" color="#FFE3E3E3"/>
+            <gradientStop offset="100%" color="#00FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="splitterGradientHoriz">
+        <rotateTransform center="50% 50%" angle="0"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#00E3E3E3"/>
+            <gradientStop offset="50%" color="#FFE3E3E3"/>
+            <gradientStop offset="100%" color="#00E3E3E3"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="sliderGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#7C7B7B"/>
+            <gradientStop offset="100%" color="#00FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="comboBoxGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="100%" color="#D0D4DB"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="comboBoxGradientPressed">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="24%" color="#B9D8FF"/>
+            <gradientStop offset="34%" color="#D0E9FC"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="comboBoxGradientHovered">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FFFFFF"/>
+            <gradientStop offset="20%" color="#CBE0FB"/>
+            <gradientStop offset="50%" color="#B1D3ED"/>
+            <gradientStop offset="100%" color="#FFFFFF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="comboBoxGradientSearch">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#FEFEFE"/>
+            <gradientStop offset="100%" color="#ADDE9D"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="comboBoxGradientSearchPressed">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#DFDFDF"/>
+            <gradientStop offset="100%" color="#ADDE9D"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="tabButtonGradient">
+        <gradientStops>
+            <gradientStop offset="0%" color="#D0E8FB"/>
+            <gradientStop offset="10%" color="#D8E9F8"/>
+            <gradientStop offset="80%" color="#D8E9F8"/>
+            <gradientStop offset="100%" color="#C2D1DF"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="tabButtonGradientHovered">
+        <gradientStops>
+            <gradientStop offset="0%" color="#B8D0E4"/>
+            <gradientStop offset="10%" color="#BDD6EB"/>
+            <gradientStop offset="80%" color="#BDD6EB"/>
+            <gradientStop offset="100%" color="#97AFC5"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="rowSelectGradient">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#F7DF8D"/>
+            <gradientStop offset="23%" color="#FFB700"/>
+            <gradientStop offset="34%" color="#FF9900"/>
+            <gradientStop offset="100%" color="#F5C23F"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="progressGradientBack">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#C0C0C0"/>
+            <gradientStop offset="50%" color="#E0E0E0"/>
+            <gradientStop offset="100%" color="#F0F0F0"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <linearGradientBrush id="progressGradientNumeratorStroke">
+        <rotateTransform center="50% 50%" angle="-90"/>
+        <gradientStops>
+            <gradientStop offset="0%" color="#A9FF92"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    
+			
+	<!-- ========================================================================================================= -->	
+	
+	
+	
+	
+	
+	
+    <style id="control"
+        margin="2"
+        opacity="100%">
+        <state name="disabled"
+            opacity="50%"/>
+    </style>
+
+    <style id="throbber">
+        <state name="hovered"
+            colorAdd="#00002233"
+            animate="url(#ani.throb)"
+            animateExit="url(#ani.throbOut)"/>
+        <state name="pressed"
+            animate="none"/>
+    </style>
+
+    <style tag="imageButton" id="imageButtonStyle" inherits="#control">
+        <part name="icon">
+            <state name="hovered"
+                colorAdd="#001C2010"/>
+
+            <state name="pressed"
+                colorSubtract="#000C0C0A"/>
+
+        </part>
+    </style>
+
+    <!-- ======================= SPECIALTIES ========================= -->
+
+    <style id="scrollButton"
+            margin="0"
+            width="25"
+            height="25"
+            padding="0"
+            fill="url(#bmp.button)"
+            fillSlice="10 10 11 8"
+            fillSize="both">
+
+    <state name="pressed"
+            fill="url(#bmp.button.act)"
+            fillSlice="13 11 10 11"/>
+    </style>
+
+    <style tag="scrollbar" id="scrollbarStyle" cursor="arrow">
+        <attribute name="autoscroll" animate="url(#ani.autoscroll)"/>
+        <attribute name="axis" value="y" right="0" width="16"  height="100%" orient="vertical" />
+        <attribute name="axis" value="x" bottom="0" width="100%" height="16" orient="horizontal"/>
+        <part name="track">
+			<attribute name="axis" value="y" orient="vertical" vAlign="cetner" fill="url(#scrollbar.scroll-track)" fillrepeat="y" margin="4 0 1 0" />
+			<attribute name="axis" value="x" hAlign="cetner" fill="url(#scrollbar.scroll-track-hor)" fillrepeat="x" marginRight="1"/>
+        </part>
+
+        <part name="thumb" hAlign="center" vAlign="center" zIndex="0">
+            <attribute name="axis" value="x" fill="url(#scrollbar.bar-hor)" >
+                <state name="disabled" fill="url(#scrollbar.bar-hor-dis)"/>
+                <state name="hovered" fill="url(#scrollbar.bar-hor-over)">
+                    <state name="pressed" fill="url(#scrollbar.bar-hor-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.bar-hor-press)"/>
+            </attribute>
+
+            <attribute name="axis" value="y" fill="url(#scrollbar.bar-ver)" minHeight="13">
+                <state name="disabled" fill="url(#scrollbar.bar-ver-dis)"/>
+                <state name="hovered" fill="url(#scrollbar.bar-ver-over)">
+                    <state name="pressed" fill="url(#scrollbar.bar-ver-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.bar-ver-press)"/>
+            </attribute>
+					
+            <part name="gripper">
+                <attribute name="axis" value="x" fill="url(#scrollbar.scroll-middle-hor)" width="5" height="10"/>
+                <attribute name="axis" value="y" fill="url(#scrollbar.scroll-middle)" width="10" height="5"/>
+            </part>
+        </part>
+
+        <part name="buttonUp" width="16" zIndex="1">
+            <attribute name="axis" value="x" fill="url(#scrollbar.but-left)">
+                <state name="disabled" fill="url(#scrollbar.but-left)"/>
+                <state name="hovered" fill="url(#scrollbar.but-left-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-left-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-left-press)"/>
+            </attribute>
+
+            <attribute name="axis" value="y" fill="url(#scrollbar.but-up)" marginTop="1">
+                <state name="disabled" fill="url(#scrollbar.but-up-dis)"/>
+                <state name="hovered" fill="url(#scrollbar.but-up-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-up-press)"/>
+            </attribute>
+        </part>
+
+        <part name="buttonDown" width="16" zIndex="1"> 
+            <attribute name="axis" value="x" fill="url(#scrollbar.but-right)">
+                <state name="disabled" fill="url(#scrollbar.but-right-over)"/>
+                <state name="hovered" fill="url(#scrollbar.but-right-press)">
+                    <state name="pressed" fill="url(#scrollbar.but-right-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-right-press)"/>
+            </attribute>
+
+            <attribute name="axis" value="y" fill="url(#scrollbar.but-down)" marginBottom="4">
+                <state name="disabled" fill="url(#scrollbar.but-down-dis)"/>
+                <state name="hovered" fill="url(#scrollbar.but-down-over)">
+                    <state name="pressed" fill="url(#scrollbar.but-down-press)"/>
+                </state>
+                <state name="pressed" fill="url(#scrollbar.but-down-press)"/>
+            </attribute>
+        </part>
+    </style>
+
+    <style id="aolThemeBasicStroke"
+        stroke="#88446D92"
+        strokeWidth="1"
+        strokeLayer="above"
+    >
+    </style>
+
+    <style id="aoThemeBasicStrokeHeavy" inherits="#aolThemeBasicStroke"
+        strokeWidth="2"
+    >
+    </style>
+
+    <style id="aolThemeBasicLine"
+        fill="#88555555"
+        strokeWidth="1"
+    >
+    </style>
+
+    <style id="aolThemeSeparatorFill"
+        fill="#88555555">
+    </style>
+
+    <style id="aolThemeVerticalSeparator"
+        fill="#88555555"
+        margin="0 2"
+        top="0"
+        bottom="0"
+        width="1">
+    </style>
+
+    <style id="aolThemeHorizontalSeparator"
+        fill="#88555555"
+        margin="2 0"
+        left="0"
+        right="0"
+        height="1">
+    </style>
+
+    <style id="aolThemeBasicStrokeWithRadius" inherits="#aolThemeBasicStroke"
+        strokeCornerRadius="2"
+        fillCornerRadius="3"
+    >
+    </style>
+
+    <style id="aolThemeWindowStroke"
+        stroke="#88555555"
+        strokeWidth="2"
+    >
+    </style>
+
+    <style id="aolThemeWindowStrokeWithRadius" inherits="#aolThemeWindowStroke"
+        strokeCornerRadius="0"
+        fillCornerRadius="0"
+    >
+    </style>
+
+    <style id="aolThemeUnSelectedLook" inherits="#aolThemeBasicStrokeWithRadius"
+        fill="url(#aolDefaultButtonGradient)"
+        margin="4"
+        padding="5 10 5 10"
+    >
+    </style>
+
+    <style id="aolThemeHoveredItem" inherits="#aolThemeBasicStrokeWithRadius"
+        fill="url(#grad.buttonMouseOver)"
+        >
+    </style>
+
+    <style id="aolThemeSelectedItem" inherits="#aolThemeBasicStrokeWithRadius"
+        padding="3 9 1 11"
+        fill="url(#aolDefaultButtonPressedGradient)">
+    </style>
+
+    <style id="aolThemeToolbarHoveredItem" inherits="#aolThemeBasicStrokeWithRadius">
+    </style>
+
+    <style id="aolThemeToolbarSelectedItem" inherits="#aolThemeBasicStrokeWithRadius"
+        padding="6 9 0 11"
+        fill="url(#aolDefaultButtonPressedGradient)">
+    </style>
+
+    <style id="aolThemeDisabled"
+        colorSaturation="0%"
+        colorSubtract="#00151515"
+        animate="url(#controlDisable)"
+        animateExit="url(#controlEnable)"
+        >
+    </style>
+
+    <style id="aolThemeHighlite" inherits="#aolThemeUnSelectedLook">
+        <state name="hovered" inherits="#aolThemeHoveredItem"/>
+        <state name="pressed" inherits="#aolThemeSelectedItem"/>
+        <state name="disabled" inherits="#aolThemeDisabled"/>
+    </style>
+
+    <!-- ===================== BASE WINDOW STYLES ======================= -->
+
+    <style tag="window"
+            id="windowStyle"
+            top="center"
+            left="center"
+            width="600"
+            height="380"
+            translucent="false"
+            chromeless="true">
+    </style>
+
+
+    <style id="basicBox"
+         margin="5"
+         padding="10"/>
+
+    <style id="insetGreen" inherits="#basicBox"
+        margin="2"
+        padding="5"
+        fill="url(#bmp.insetGreenContainer)"
+        fillSlice="3 3 3 3"
+        fillSize="both"/>
+
+    <style id="bordered" inherits="#basicBox"
+         margin="0"
+         padding="5"
+         fill="#FFFFFF"
+         stroke="#949494" strokeWidth="1"
+         strokeCornerRadius="2" fillCornerRadius="3"/>
+
+    <style id="windowPane"
+         margin="0"
+         padding="1"
+         fill="#FFFFFF"
+         stroke="#FFFFFF" strokeWidth="1"
+         shadowColor="#5F6672" shadowRadius="2" shadowLeft="0" shadowRight="0" shadowBottom="-23" shadowTop="5" shadowOpacity="100%"
+         strokeCornerRadius="2" fillCornerRadius="2"/>
+
+    <!-- ========================== BASE STYLES ========================= -->
+    <style id="aolcontrol" margin="0 2" opacity="100%">
+        <state name="disabled" margin="0 2"/>
+    </style>
+    <style id="controlText" margin="2" fontFamily="Tahoma" fontSize="11" hAlign="center" vAlign="center" crop="right">
+        <state name="focused" textColor="#000000"/>
+    </style>
+    <style id="controlNoFocus" margin="2" opacity="100%">
+        <state name="disabled" opacity="50%"/>
+    </style>
+    <style id="aolcontrolNoFocus" margin="2" opacity="100%">
+        <state name="disabled" margin="2" colorSubtract="#00151515" animate="url(#controlDisable)" animateExit="url(#controlEnable)"/>
+    </style>
+    <style id="controlTextNoFocus" hAlign="center" vAlign="center" crop="right"/>
+
+    <!-- ========================== CONTROLS ========================= -->
+
+    <style id="baseText" margin__="2" tag="text" fontFamily="Tahoma" fontSize="11px" textColor="#FF000000"/>
+	
+    <style id="icqBaseText" tag="text" inherits="#sGblBaseText"/>		
+    <style tag="aolLabel" inherits="#sGblInputBaseText" margin="0" padding="0">
+        <attribute name="autoHighlight" value="on" textHighlight="url(#brush.searchHilight)"/>
+        <attribute name="autoHighlight" value="off" textHighlight="none"/>
+        <state name="disabled" opacity="50%"/>
+    </style>	
+	
+    <style tag="aolNativeLabel" id="aolNativeLabelStyle" inherits="#baseText" margin="2 4" />
+
+    <style id="aolButtonLook" tag="aolButton" vAlign="center" hAlign="center" margin="2" padding="4 6 4 6" hSpace="5" vSpace="5"
+        stroke="#8DA3D4" strokeWidth="1" strokeCornerRadius="2" fillCornerRadius="3"
+        bevelRadius="0" bevelOpacity="100%" bevelColor="#FFFFFF" fill="url(#buttonGradient)" minWidth="30">
+
+        <part name="icon" />
+        <part name="label" inherits="#controlText" textColor="#042E4F" margin="0" padding="-1 0 0 0" flex="1">
+            <attribute name="defaultButton" value="true" textColor="#112B01"/>
+            <attribute name="defaultStyle" value="true" textColor="#112B01" fontBold="true"/>
+            <state name="hovered" textColor="#042E4F">
+                <attribute name="defaultButton" value="true" textColor="#112B01"/>
+                <attribute name="defaultStyle" value="true" textColor="#112B01"/>
+            </state>
+            <state name="disabled" textColor="#90A7BB">
+                <attribute name="defaultButton" value="true" textColor="#8CBF5A"/>
+                <attribute name="defaultStyle" value="true" textColor="#8CBF5A"/>
+            </state>
+        </part>
+        <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.blue)">
+            <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)">
+                <attribute name="defaultButton" value="true" fill="url(#brush.button_halo.green)"/>
+                <attribute name="defaultStyle" value="true" fill="url(#brush.button_halo.green)"/>
+            </state>
+        </part>
+
+        <attribute name="hovered" value="true" animate="url(#buttonHover)">
+            <attribute name="boxCaptured" value="true">
+                <attribute name="pressed" value="true" fill="url(#buttonPressedGradient)"  padding="5 5 3 7"/>
+                <!-- should not see this happens <attribute name="pressed" value="false"/> -->
+            </attribute>
+            <attribute name="boxCaptured" value="false">
+                <attribute name="pressed" value="true" fill="url(#buttonPressedGradient)"  padding="5 5 3 7"/>
+                <attribute name="pressed" value="false" fill="url(#buttonHoverGradient)"  padding="4 6 4 6"/>
+            </attribute>
+        </attribute>
+
+        <attribute name="hovered" value="false" animate="url(#buttonDehover)">
+            <attribute name="boxCaptured" value="true">
+                <attribute name="pressed" value="true" fill="url(#buttonHoverGradient)"  padding="4 6 4 6"/>
+                <!-- should not see this happens <attribute name="pressed" value="false"/> -->
+            </attribute>
+            <attribute name="boxCaptured" value="false">
+                <attribute name="pressed" value="true" fill="url(#buttonPressedGradient)"  padding="5 5 3 7"/>
+                <attribute name="pressed" value="false" fill="url(#buttonGradient)"  padding="4 6 4 6"/>
+            </attribute>
+        </attribute>
+		
+        <!-- when no label is set, button should size to the icon -->
+        <attribute name="label" value="" minWidth="0"/>
+
+        <attribute name="defaultButton" value="true" stroke="#68AD17" fill="url(#aolDefaultButtonGradient)" bevelColor="#55A801">
+            <state name="hovered" fill="url(#aolDefaultButtonHoverGradient)" animate="url(#buttonHover)" animateExit="url(#buttonDehover)"/>
+            <state name="pressed">
+                <state name="hovered" padding="5 5 3 7" fill="url(#aolDefaultButtonPressedGradient)"/>
+            </state>
+        </attribute>
+
+        <attribute name="defaultStyle" value="true" fill="url(#aolDefaultButtonStyleGradient)" stroke="#68AD17" bevelColor="#55A801">
+            <state name="hovered" fill="url(#aolDefaultButtonHoverGradient)" animate="url(#buttonHover)" animateExit="url(#buttonDehover)"/>
+            <state name="pressed">
+                <state name="hovered" padding="5 5 3 7" fill="url(#aolDefaultButtonPressedGradient)"/>
+            </state>
+        </attribute>
+    </style>		
+		
+    <style tag="aolImageButton" id="aolImageButtonStyle" vAlign="center" inherits="#aolcontrol" cursor="pointer" padding__="0 3 0 3">
+        <part name="iconbox" />
+        <part name="icon" left="center" top="center"/>
+        <state name="disabled" opacity="50%" colorSaturation="50%" animate="url(#controlDisable)" animateExit="url(#controlEnable)"/>
+        <state name="enabled"  opacity="100%" colorSaturation="100%" animate="url(#controlEnable)"/>
+        <state name="hovered"
+            colorAdd="#00002233"
+            animate="url(#controlHover)"
+            animateExit="url(#controlDehover)"/>
+        <state name="pressed">
+            <state name="hovered"/>
+        </state>
+        <state name="focused"
+            colorAdd="#00004455"
+            animate="url(#controlHover)"
+            animateExit="url(#controlDehover)"/>
+    </style>
+	
+    <style tag="aolPushButton" id="aolPushButtonStyle" inherits="#aolButtonLook">
+        <part name="icon" />
+        <part name="label" inherits="#controlText" textColor="#042E4F" margin="0" flex="1">
+            <attribute name="defaultButton" value="true" textColor="#112B01"/>
+            <attribute name="defaultStyle" value="true" textColor="#112B01"/>
+            <state name="hovered" textColor="#042E4F">
+                <attribute name="defaultButton" value="true" textColor="#112B01"/>
+                <attribute name="defaultStyle" value="true" textColor="#112B01"/>
+            </state>
+            <state name="disabled" textColor="#90A7BB" animate="url(#controlTextDisable)" animateExit="url(#controlTextEnable)">
+                <attribute name="defaultButton" value="true" textColor="#8CBF64"/>
+                <attribute name="defaultStyle" value="true" textColor="#8CBF64"/>
+            </state>
+        </part>
+        <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.blue)">
+            <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)">
+                <attribute name="defaultButton" value="true" fill="url(#brush.button_halo.green)"/>
+            </state>
+        </part>
+
+        <state name="pressed">
+                <state name="hovered" padding="5 5 3 7" fill="url(#buttonPressedGradient)"/>
+        </state>
+        <state name="toggled" padding="5 5 3 7" fill="url(#buttonPressedGradient)"/>
+
+        <attribute name="defaultButton" value="true" fill="url(#aolDefaultButtonGradient)" bevelColor="#F1FFE4">
+            <part name="label" textColor="#04330C"/>
+            <state name="hovered" fill="url(#aolDefaultButtonHoverGradient)" animate="url(#controlHover)" animateExit="url(#controlDehover)"/>
+            <state name="pressed">
+                <state name="hovered" padding="5 5 3 7" fill="url(#aolDefaultButtonPressedGradient)"/>
+            </state>
+            <state name="toggled" padding="5 5 3 7" fill="url(#aolDefaultButtonPressedGradient)"/>
+        </attribute>
+        <attribute name="defaultStyle" value="true" fill="url(#aolDefaultButtonStyleGradient)" bevelColor="#F1FFE4"/>
+    </style>
+		
+    <style tag="aolCheckButton" id="aolCheckButtonStyle" inherits="#control" padding="2" hSpace="2" vSpace="2">
+        <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+        <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+        <state name="focused" inherits="#sGlbTabsBorder" width="10"/>
+        <part name="checkmark" fill="url(#bmp.checkbox)" margin="0">
+            <state name="hovered"
+                    fill="url(#bmp.checkbox.hovered)"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+            <state name="disabled"
+                    fill="url(#bmp.checkbox.disabled)"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+
+            <state name="toggled" icon="url(#bmp.checkbox.selected)">
+                <state name="hovered"
+                        fill="url(#bmp.checkbox.selected.hovered)"
+                            animate="url(#controlHover)"
+                            animateExit="url(#controlDehover)"/>
+                <state name="hovered"
+                            fill="url(#bmp.checkbox.selected.disabled)"
+                                animate="url(#controlHover)"
+                                animateExit="url(#controlDehover)"/>
+            </state>
+        </part>
+        <part name="label" inherits="#controlText" hAlign="left">
+            <attribute name="autoHighlight" value="on" textHighlight="url(#brush.searchHilight)"/>
+            <attribute name="autoHighlight" value="off" textHighlight="none"/>
+        </part>
+    </style>
+
+
+  <style tag="icqCheckButton" inherits="#control" padding="2" hSpace="2" vSpace="2" >
+        <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+        <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+        <state name="focused" inherits="#sGlbTabsBorder"/>
+        <part name="checkmark" fill="url(#bmp.checkbox)" margin="0">
+            <state name="hovered"
+                    fill="url(#bmp.checkbox.hovered)"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+            <state name="disabled"
+                    fill="url(#bmp.checkbox.disabled)"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+
+            <state name="toggled" icon="url(#bmp.checkbox.selected)">
+                <state name="hovered"
+                        fill="url(#bmp.checkbox.selected.hovered)"
+                            animate="url(#controlHover)"
+                            animateExit="url(#controlDehover)"/>
+                <state name="hovered"
+                            fill="url(#bmp.checkbox.selected.disabled)"
+                                animate="url(#controlHover)"
+                                animateExit="url(#controlDehover)"/>
+            </state>
+        </part>
+        <part name="label" inherits="#controlText" hAlign="left">
+            <attribute name="autoHighlight" value="on" textHighlight="url(#brush.searchHilight)"/>
+            <attribute name="autoHighlight" value="off" textHighlight="none"/>
+        </part>
+    </style>
+	
+	
+    <style tag="aolRadioButton" id="aolRadioButtonStyle" inherits="#control" padding="2" hSpace="2" vSpace="2">
+        <attribute name="axis" value="x" vAlign="center" hAlign="center"/>
+        <attribute name="axis" value="y"  orient="vertical" vAlign="center" hAlign="center"/>
+        <state name="focused" inherits="#sGlbTabsBorder" width="auto"/>
+        <part name="checkmark" icon="url(#bmp.radiobutton)">
+           <state name="hovered"
+                colorAdd="#00002233"
+                animate="url(#controlHover)"
+                animateExit="url(#controlDehover)"/>
+            <state name="selected" icon="url(#bmp.radiobutton.on)">
+               <state name="hovered"
+                    colorAdd="#00002233"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+            </state>
+        </part>
+        <part name="label" inherits="#controlText" hAlign="left">
+            <attribute name="autoHighlight" value="on" textHighlight="url(#brush.searchHilight)"/>
+            <attribute name="autoHighlight" value="off" textHighlight="none"/>
+        </part>
+    </style>
+
+    <style tag="aolTextButton" id="aolTextButtonStyle" cursor="pointer">
+        <part name="text" padding="0" margin="0" inherits="#sGlbLink">
+            <state name="hovered" inherits="#sGlbLinkOver"/>
+	        <state name="focused" inherits="#sGlbTabsBorder"/>
+            <state name="pressed">
+                <state name="hovered" inherits="#sGlbLinkPress"/>
+            </state>
+            <state name="focused" />
+            <state name="disabled" />
+        </part>
+    </style>
+
+    <style id="aolPaneStyle" fill="white" shadowColor="#000000" shadowRadius="2" shadowLeft="0" shadowTop="1" shadowOpacity="40%" />
+
+	<!-- BEGIN OVERWRITE style for aolInput -->		
+    <style id="aolInput" tag="aolInput" fill="url(#brush.icq_input_normal)" padding="2 4 1 4" minWidth="50"
+        cursor="text" margin="0 0 0 2" hAlign="center" vAlign="center" crop="right" overflow="scroll" inherits="#sGblInputBaseText">
+        <part name="selection" textColor="#ffffff" fill="#4da3de"> 
+        </part>
+        <state name="disabled" textColor="#a5a5a5" fill="url(#brush.icq_input_normal.disabled)" />
+        <state name="focused" fill="url(#brush.icq_input_normal.focused)"/>
+        <attribute name="invalidInput" animate="url(#inputInvalid)"/>
+        <attribute name="invalidData" value="true" fill="url(#brush.icq_input_normal.focused)"/>
+        <attribute name="search" value="true" fill="url(#brush.input_search)" >
+            <state name="disabled" textColor="#94C37F" fill="url(#brush.icq_input_normal.disabled)" />
+            <state name="focused" fill="url(#brush.icq_input_normal.focused)"/>
+        </attribute>
+    </style>
+	<!-- END -->	
+
+    <style id="aolPromptInput" tag="aolPromptInput" inherits="#aolInput">
+        <part name="selection"
+            textColor="#ffffff"
+            fill="#4da3de">
+        </part>
+    </style>
+
+    <style id="passwordInput" tag="aolPasswordInput" inherits="#aolInput,#sGblInputPasswordText" cursor="auto" width="110" minHeight="14" padding="4 0 1 5">
+        <part name="selection" inherits="#aolInput" height="20"/>
+    </style>
+
+    <style id="aolMenuItem" tag="aolMenuItem" inherits="#controlNoFocus" margin="0" padding="0 3 0 4" vAlign="center">
+        <!--<part name="leftGutter" padding="0 3 0 0" width="16" minWidth="16"/>-->
+        <part name="leftGutter" padding="0 3 0 0"/>
+        <part name="menuLabel" inherits="#controlTextNoFocus,#sGlbMainMenuPopupTxtWidth" fontSize="10" hAlign="start" overflow="hidden" maxWidth="350">
+            <attribute name="current" value="true" textColor="#000000" fontSize="10">
+                <state name="disabled" textColor="#6a6a6a"  /> 
+            </attribute>
+        </part>
+        <part name="acceleratorText" inherits="#controlTextNoFocus" fontSize="10">
+            <attribute name="current" value="true" textColor="#000000">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <attribute name="current" value="true" inherits="#sGlbMenuGradientBgColor"  />
+		<part name="idItemChangeStatusPopup-1" />
+    </style>
+
+  	
+	
+	<!-- ====================== SELECT CONTROLS ====================== -->
+
+    <!-- ====================== CONTROL HELPERS ====================== -->
+
+    <!-- ======================== CONTAINERS ========================= -->
+
+    <style id="popupLook" tag="menuPopup" top="100%" inherits="#sGlbMainMenuPopupDefaultWidth">
+        <attribute name="opened" value="true" animate="url(#ani.showPopup)" animateExit="url(#ani.hidePopup)"/>
+        <part name="container" inherits="#sGlbMenuPopup"/>
+        <part name="scrollUp" margin="1 2 1 2" padding="2 1 1 1">
+            <state name="hovered" fill="#CCE2F1"/>
+        </part>
+        <part name="scrollDown" margin="1 2 1 2" padding="2 1 1 1">
+            <state name="hovered" fill="#CCE2F1"/>
+        </part>
+    </style>
+
+    <style tag="tooltipPopup" id="tooltipPopupStyle" opacity="90%" fill="none" top="100%">
+        <attribute name="opened" value="true" animate="url(#ani.showPopup)" animateExit="url(#ani.hidePopup)"/>
+        <part name="container" inherits="#sGlbToolTipPopup" />
+        <part name="toolText" textColor="sysColorTooltipText" crop="right"/>
+    </style>
+    <!-- ====================== LAYOUT HELPERS ======================= -->
+
+    <style tag="aolResizer" id="aolResizerStyle" fill="url(#bmp.aolresizer)" fillSize="both" width="11" height="12" position="fixed" >
+        <state name="pressed" fill="url(#bmp.aolresizer.drag)" fillSize="both"/>
+        <attribute name="edge" value="bottomRight" layer="stack" right="3" bottom="3"/>
+    </style>
+
+    <style tag="aolSplitter" id="aolSplitterStyle" opacity="0">
+        <part name="icon">
+            <attribute name="axis" value="y" left="center" width="6*" flex="1" top="center" icon="url(#bmp.splitter.gripper.vert)"/>
+            <attribute name="axis" value="x" left="right"  height="6*" icon="url(#bmp.splitter.gripper.horiz)"/>
+        </part>
+        <attribute name="axis" value="y" hAlign="center" fill="url(#splitterGradientVert)" fillSize="both" width="6"/>
+        <attribute name="axis" value="x" vAlign="center" fill="url(#splitterGradientHoriz)" fillSize="both" height="6"/>
+        <state name="hovered" opacity="100" animateExit="url(#opacityAnimate)"/>
+    </style>
+
+
+
+    <style tag="separator" id="separatorStyle" width="15" height="15"/>
+
+    <!-- ======================= SPECIALTIES ========================= -->
+
+    <style id="aolScrollButton" margin="0" width="25" height="25" padding="0" fill="url(#buttonGradient)"
+        fillSlice="10 10 11 8" fillSize="both">
+        <state name="pressed" fill="url(#buttonPressedGradient)" fillSlice="13 11 10 11"/>
+    </style>
+
+
+    <style tag="aolSlider" id="aolSliderStyle" margin="2 4" fill="url(#sliderGradient)">
+        <attribute name="axis" value="x" maxHeight="6*" minHeight="6*" orient="horizontal" paddingRight="15"/>
+        <attribute name="axis" value="y" maxWidth="6*" minWidth="6*" orient="vertical"/>
+        <state name="focused" inherits="#sGlbTabsBorder" width="auto" />
+        <part name="paging" fill="#55000000" />
+        <part name="thumb" layer="above" vAlign="center" hAlign="center">
+            <attribute name="axis" value="x" offsetTop="-3"/>
+            <attribute name="axis" value="y" offsetLeft="-8"/>
+            <part name="gripper" layer="above" fill="url(#bmp.slider.thumb)" fillSlice="2" fillSize="both" minWidth="20*" minHeight="12*">
+                <state name="pressed" colorSubtract="#000C0C0A"/>
+                <state name="hovered" colorAdd="#00002233"
+                    animate="url(#controlHover)"
+                    animateExit="url(#controlDehover)"/>
+            </part>
+        </part>
+    </style>
+
+    <style tag="aolProgressBar" id="aolProgressBarStyle" padding="0" height="11*" minHeight="11*" minWidth="60*" fill="#D6EADE" fillCornerRadius="1" flex="1">
+        <part name="numeratorContainer"
+            position="fixed"
+            left="0"
+            top="0"
+            bottom="0"
+            />
+        
+		<part name="numerator"
+            inherits="#sGlbSmsProgressBarBackground"
+            fillSize="y"
+            fillRepeat="x"
+            fillRepeatOriginX="0"
+            fillRepeatOriginY="0"
+            animate="url(#ani.progress.animation)"
+            position="fixed"
+            left="1"
+            top="1"
+            right="1"
+            bottom="1"
+			maxHeight="13"
+            zIndex="1"
+            />
+        <part name="numeratorStroke"
+            inherits="#sGlbSmsProgressBar"
+            fillCornerRadius="1"
+            position="fixed"
+            left="1"
+            top="1"
+            bottom="1"
+			right="1"
+			margin="1"
+            zIndex="0"
+            />
+    </style>
+
+    <!-- STYLES USED ACROSS APPLICATIONS -->
+    <!-- style for container of buttons across bottom of app -->
+    <style id="bottomButtonGroupContainer" height="29" padding="0 8 0 8" vAlign="center" hAlign="center" fill="url(#grayWhiteGradient)"/>
+
+
+    <!-- Pane gradient for when the user is typing in the search input -->
+    <linearGradientBrush id="isTypingGradient">
+        <rotateTransform angle="270"/>
+        <gradientStops>
+            <gradientStop color="#ffffffff" offset="0%"/>
+            <gradientStop color="#ff5aa865" offset="100%"/>
+        </gradientStops>
+    </linearGradientBrush>
+
+    <style id="quickFindReactiveStyle" fill="url(#grayWhiteGradient)" >
+        <attribute name="isTyping" value="true" fill="url(#isTypingGradient)" animate="url(#fillAnimate)" animateExit="url(#fillAnimate)"/>
+    </style>
+
+
+    <!-- used to style the faux-header buttons over search views (for sort by, change sort order, etc.) -->
+    <style id="sortHeaderStyle" hAlign="start" fill="url(#sortSelectGradient)" stroke="#8ec5cc" strokeCornerRadius="0" fillCornerRadius="0">
+        <state name="focused" fill="url(#sortSelectGradient)" stroke="#8ec5cc"/>
+        <state name="pressed" >
+            <state name="hovered" fill="url(#sortSelectGradientPressed)" stroke="#8ec5cc"/>
+        </state>
+        <part name="preLightLayer" fill="none"/>
+        <part name="label" flex="0"/>
+        <attribute name="label" value="" hSpace="0" vSpace="0"/>
+    </style>
+
+
+    <!-- flowed boxes -->
+    <style tag="hflow" id="hflowStyle" orient="horizontal"/>
+    <style tag="vflow" id="vflowStyle" orient="vertical"/>
+
+</library>
+

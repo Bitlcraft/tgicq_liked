@@ -1,0 +1,84 @@
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/theme/MUICore/AddUserDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICore/DetailsDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICore/UserSearchDlg.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/AddUserDlg.dtd">
+
+<icqWindow	  xmlns="http://www.aol.com/boxely/box.xsd"
+			  xmlns:s="http://www.aol.com/boxely/style.xsd"
+			  xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+			  chromeless="true"  translucent="false" maximizable="false" resizable="false" 
+			  title="&addUserDlg.windowTitle;" style="sAddUserDlg" icon="#image.AddUserDlg.Main.Icon">
+			  
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+	
+	<hbox style="headerStyle">
+			<aolLabel style="sGlbTitleBluePaddingL" wordwrap="true" multiline="true" id="idHeader" value=""/>
+	</hbox>
+	<vbox style="mainBox">
+
+		<hbox style="mainBox_1">
+			<hbox>
+				<image id="idUserStatus" collapsed="true"/>
+			</hbox>
+			<!--<hbox style="nickAreaStyle">
+        <aolInput id="idDisplayName" value="" style="sGeneralNameInput" maxlength="20" s:stroke="green" s:strokeWidth="1"/>
+      </hbox>-->
+    </hbox>
+
+    <hbox id="idResponseArea" style="mainBox_2">
+      <hbox style="imgDevilHbox">
+        <icqDevil id="UserDevil" style="imgDevil"/>
+      </hbox>
+      <vbox>
+        <hbox style="nickAreaStyle">
+          <hbox>
+            <aolInput id="idDisplayName" value="" style="sGeneralNameInput" maxlength="20"/>
+          </hbox>
+
+          <hbox style="uinAreaStyle">
+              <aolLabel id="icqUinHeader" value="&AddUserDlg.icqUinHeader;" style="sGlbMaxWidth_40"/>
+              <aolLabel id="idUinTitle" value="&addUserDlg.uinText;" style="idUinTitleStyle"/>
+              <aolLabel id="idUin" style="sGlbMaxWidth_70"/>
+          </hbox>
+
+        </hbox>
+       
+        <hbox style="msgInputHboxStyle">
+          <aolMultilineInput id="idMsgInput" style="msgInputStyle" value="" maxlength="250"/>
+        </hbox>
+      </vbox>
+    </hbox>
+    
+    <hbox style="mainBox_3">
+      <hbox>
+        <aolCheckButton id="idShareStatusCheck" tooltip="&addUserDlg.shareStatusCheck;" label="&addUserDlg.shareStatusCheck;" accessKey="&addUserDlg.shareStatusCheck_accessKey;" style="sGlbMaxWidth_125" toggled="true"/>
+      </hbox>
+      <hbox  style="mainBox_3_1">
+        <hbox style="mainBox_3_1_1">
+          <aolLabel id="idGroupLbl" tooltip="&addUserDlg.groupLabel;" value="&addUserDlg.groupLabel;" style="sGlbMaxWidth_100"/>
+        </hbox>
+        <hbox>
+          <aolEditableCombobox id="idGroupName" style="mainBox_3_1_2"/>
+        </hbox>
+      </hbox>
+    </hbox>
+    <hbox>
+      <icqSeparator style="mainBox_4" />
+    </hbox>
+    <hbox style="btnAreaStyle">
+			<hbox>
+				<icqPushButton width="70" id="idAddBtn" tooltip="&addUserDlg.addButtonTooltip;" label="&addUserDlg.addButton;" accessKey="&addUserDlg.addButton_accessKey;"/>
+			</hbox>
+			<hbox>
+				<icqPushButton width="70" tooltip="&addUserDlg.cancelButtonTooltip;" id="idCancel" label="&addUserDlg.cancelButton;" accessKey="&addUserDlg.cancelButton_accessKey;"/>
+			</hbox>
+		</hbox>
+	</vbox>
+	
+</icqWindow>

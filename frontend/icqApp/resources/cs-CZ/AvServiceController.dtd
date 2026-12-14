@@ -1,0 +1,17 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "Telefonní služba ICQ není ve vaší zemi dosud k dispozici.">
+<!ENTITY AvServiceController.ProviderLabelFormat "Napájení &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Vyvážení: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Dotaz na účet se nezdařil.">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Koupit kredit">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Podrobnosti o účtu">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Historie volání">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Předvolby">
+<!ENTITY AvServiceAccountBar.menuItem.About "O telefonní službe ICQ">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

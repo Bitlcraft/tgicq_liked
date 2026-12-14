@@ -1,0 +1,34 @@
+﻿ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Lisa kontakt">
+<!ENTITY AddUserDlg.Title "Lisa &#37;s minu kontaktide nimekirja">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Kirjuta sõnum &#37;s-le  ">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Näita minu olekut ühiskasutusega">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "s">
+<!ENTITY addUserDlg.groupLabel "Lisa grupile: ">
+
+<!ENTITY addUserDlg.cancelButton "Tühista">
+<!ENTITY addUserDlg.cancelButton_accessKey "h">
+<!ENTITY addUserDlg.cancelButtonTooltip "Tühista">
+<!ENTITY addUserDlg.addButton "Lisa">
+<!ENTITY addUserDlg.addButton_accessKey "a">
+<!ENTITY addUserDlg.addButtonTooltip "Lisa">
+
+<!ENTITY AddUserDlg.CantAddOwner "Iseennast te oma kontaktide nimekirja lisada ei saa.">
+<!ENTITY AddUserDlg.FailedAddingUser "Oih, midagi läks valesti. &#37;s ei lisandunud teie kontaktide nimekirja.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Te ei saa oma kontaktide nimekirja rohkem kasutajaid lisada.">
+<!ENTITY AddUserBaseDlg.GroupError "Oih, midagi läks valesti. &#37;s lisandus Üldgruppi. ">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s on juba teie kontaktide nimekirjas ">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;slisati teie kontaktide nimekirja ">
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

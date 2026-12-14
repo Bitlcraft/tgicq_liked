@@ -1,0 +1,16 @@
+<!ENTITY SpellCheckerDlg.WindowTitle			"Stavningskontroll - ICQ-meddelande">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Ej i ordlistan:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Ändra till:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Förslag:">
+<!ENTITY SpellCheckerDlg.Close					"Stäng">
+<!ENTITY SpellCheckerDlg.Help					"Hjälp">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignorera">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Ignorera alla">
+<!ENTITY SpellCheckerDlg.Change					"Ändra">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Ändra alla">
+<!ENTITY SpellCheckerDlg.Add					"Lägg till">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Det finns inga stavningsfel.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,62 @@
+﻿<!-- Commonly used strings -->
+
+<!ENTITY common.dialog.title "ICQ">
+  
+<!ENTITY common.dialog.ok "OK">
+  <!ENTITY common.dialog.ok_accessKey "O">
+
+<!ENTITY common.dialog.cancel "Peruuta">
+  <!ENTITY common.dialog.cancel_accessKey "P">
+
+<!ENTITY common.dialog.yes "Kyllä">
+  <!ENTITY common.dialog.yes_accessKey "K">
+
+<!ENTITY common.dialog.no "Ei">
+  <!ENTITY common.dialog.no_accessKey "E">
+
+<!ENTITY common.dialog.set "Aseta">
+  <!ENTITY common.dialog.set_accessKey "A">
+
+<!ENTITY common.dialog.apply "Käytä">
+<!ENTITY common.dialog.apply_accessKey "y">
+
+<!ENTITY ConnectAs.OnLine "Online">
+<!ENTITY ConnectAs.Away "Poissa">
+<!ENTITY ConnectAs.NotAvailable "Ei tavattavissa">
+<!ENTITY ConnectAs.Busy "Varattu">
+<!ENTITY ConnectAs.OffLine "Katkaise yhteys">
+<!ENTITY ConnectAs.Waiting "Odottaa">
+<!ENTITY ConnectAs.Standby "Valmiustila">
+<!ENTITY ConnectAs.NoConnection "Katkaise yhteys">
+<!ENTITY ConnectAs.Connecting "Yhdistetään">
+<!ENTITY ConnectAs.AutoSMS "Seuraa minua">
+<!ENTITY ConnectAs.AutoSmsPrompt "Kaikki viestit välitetään tähän matkapuhelinnumeroon:">
+
+<!ENTITY ConnectInvisibility.NotActive "Ei aktiivinen">
+<!ENTITY ConnectInvisibility.Active "Aktiivinen">
+
+<!ENTITY ConnectMood.Standard "ICQ:n oletus">
+<!ENTITY ConnectMenu.MoodsMenu "Henkilökohtaiset tilat">
+<!ENTITY ConnectMenu.VisibilityMenu "Näkymätön-tila">
+<!ENTITY ConnectMenu.MoodsManager "Henkilökohtainen tilanhallinta">
+
+<!ENTITY Error.PhoneDisabled "Puhelinsoitot eivät ole käytettävissä ICQ 6 Beta -versiossa.">
+
+<!ENTITY Authorization.ReRequestSent "Statuspyyntö lähetettiin henkilölle &#37;s">
+
+<!-- Drag'n'dropped files while FileXfer is disabled (for example offline user) -->
+<!ENTITY FileXfer.XferDisabled "Et voi lähettää tiedostoja tälle kontaktille. Tämä kontakti on offline tai käyttää versiota, joka ei tue tiedoston siirtoa">
+
+<!ENTITY PhoneNumberEntry.DefaultPrompt "Anna kelvollinen puhelinnumero:">
+
+<!ENTITY Time.OneMinute "1 minuutti">
+<!ENTITY Time.Minutes "minuuttia">
+<!ENTITY Time.OneHour "1 tunti">
+<!ENTITY Time.Hours "tuntia">
+<!ENTITY Time.OneDay "1 päivä">
+<!ENTITY Time.Days "päivää">
+
+<!ENTITY ExternalCommand.OfflineUser "Toimintoa ei voida suorittaa. Sinun täytyy kirjautua ICQ:hun.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/common.dtd">
+%englishFallbackDTD;

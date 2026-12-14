@@ -1,0 +1,11 @@
+<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Cronologia dei tuoi messaggi ICQ">
+<!ENTITY HistoryMigration.MessageBody					"Clicca qui per vedere la cronologia dei tuoi vecchi messaggi nella nuova versione ICQ.">
+<!ENTITY HistoryMigration.FinishPrompt					"Migrazione cronologia completata. Vuoi eliminare i file della vecchia cronologia?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Migrazione cronologia completata, tuttavia alcuni file non sono migrabili. Vuoi eliminare i file della vecchia cronologia?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Impossibile eliminare i file della vecchia cronologia.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

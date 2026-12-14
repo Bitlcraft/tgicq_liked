@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd">
+
+<!-- background image for details screen -->
+<bitmap id="image.DetailsDlg.icon" src="../images/LoginDlg/icq_login.png"/>
+
+</library>

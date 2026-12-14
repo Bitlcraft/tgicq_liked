@@ -1,0 +1,10 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "ICQ-Phone service is not yet available in your country">
+<!ENTITY AvServiceController.ProviderLabelFormat "Powered by &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Your balance: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Account query failed">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Buy Credit">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Account Details">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Call History">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Preferences">
+<!ENTITY AvServiceAccountBar.menuItem.About "About ICQ-Phone">

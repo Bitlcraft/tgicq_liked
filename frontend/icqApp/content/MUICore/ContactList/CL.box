@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE window [
+  <!ENTITY % cl SYSTEM "box://icqApp/resources/CL.dtd">
+  <!ENTITY % csDlg SYSTEM "box://icqApp/resources/CLUserCommLine.dtd">
+  %cl;
+  %csDlg;
+]>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUIUtils/Blinker.box"?>
+<?import href="box://icqApp/content/MUICoreLib/DevilFlash.box"?>
+
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/theme/MUICore/ContactList/CL.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd" >
+
+	<!-- icqCLItemUser -->
+	<gadget id="icqCLItemUser" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes
+			expanded="false"
+			labelText=""
+			labelEditable="false"
+			navigActive="1"
+			navigSelected="0"
+			navigHilited="0"
+			showDevil="true"
+		/>
+		<parts>
+			<box:vbox s:flex="1">
+				<box:hbox id="HeadingBox" s:flex="1">
+					<box:hbox id="partTitleAndStatus" s:flex="1" dragMode="data" on:dragStart="gadget:OnBoxEvent_dragStart();"
+							on:mouseOver="gadget:OnLabelMouseOver();" on:mouseOut="gadget:OnLabelMouseOut();" >
+					    <box:image id="partBuddyFeedIcon" ignoreEvents="false" ornament="false" collapsed="true" framesRepeatCount="1"
+								src="#image.icqCL.buddy_feed_indicator" toolTip="&UserCommLine.tooltip.feed;"
+								on:click="gadget:OnBuddyFeedClicked();"/>
+						<box:icqUserStatus id="partUserStatus" hideName="true"/>
+						<box:image id="partBirthdayIcon" ignoreEvents="true" collapsed="true"
+								src="box://icqApp/theme/images/Common/IcqIcons/SpecificIcons/ContactList/birthday_baloon.png"/>
+						<box:aolLabel id="partLabel" s:flex="1" inherits="value=labelText" ignoreEvents="true"/>
+					</box:hbox>
+					<box:aolImageButton id="quickIMBtn" inherits="expanded,collapsed=labelEditable" tooltip="&UserCommLine.tooltip.quickIM;"
+							on:command="gadget:OnCommand_QuickIM();"/>
+				</box:hbox>
+				<box:hbox id="CommunicationBox" s:flex="1" quickIMMode="false">
+					<box:aolLabel id="partStatusMsgTitle" s:flex="1" style="stsMessage" plaintext="true"
+							inherits="collapsed=expanded" on:presented="gadget:OnStatusMsgTitle_presented();">
+					</box:aolLabel>
+					<box:reaction event="attributeSet" attributeName="quickIMMode" action="gadget:OnCommunicationBoxQuickImModeSet();" />
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showDevil" sourceTransformer="toolkit:not" />
+				</box:hbox>
+			</box:vbox>
+			<box:icqDevil id="partDevil" style="sContactDevil" borderWidth="2"
+					on:initialized="gadget:OnDevilInitialized();"
+					on:mouseOver="gadget:OnDevilMouseOver();" on:mouseOut="gadget:OnDevilMouseOut();">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="showDevil" sourceTransformer="toolkit:not" />
+			</box:icqDevil>
+		</parts>
+		<behavior>
+			<reaction event="attributeSet" attributeName="expanded" action="gadget:OnAttribSet_Expanded();"/>
+			<reaction event="attributeSet" attributeName="navigSelected" action="gadget:OnAttribSet_navigSelected();"/>
+			<reaction event="attributeSet" attributeName="navigHilited" action="gadget:OnAttribSet_navigHilited();"/>
+			<reaction event="attributeSet" attributeName="labelEditable" action="gadget:OnAttribSet_labelEditable();"/>
+			<reaction event="mouseOut" action="gadget:OnBoxEvent_MouseOut();"/>
+			<reaction event="mouseOver" action="gadget:OnBoxEvent_MouseOver();"/>
+			<reaction event="contextMenu"  action="gadget:OnBoxEvent_ContextMenu();"/>
+			<reaction event="blur" action="gadget:OnBoxEvent_blur();"/>
+			<reaction event="doubleClick" action="gadget:OnBoxEvent_doubleClick();"/>
+			<reaction event="click" action="gadget:OnBoxEvent_click();"/>
+			<reaction event="presented" action="gadget:OnBoxEvent_presented();"/>
+			<reaction event="dragOver" action="gadget:OnBoxEvent_dragOver();"/>
+			<reaction event="dragOut" action="gadget:OnBoxEvent_dragOut();"/>
+			<reaction event="dragDrop" action="gadget:OnBoxEvent_dragDrop();"/>
+		</behavior>
+	</gadget>
+		
+	<!-- icqCLItemGroup -->
+	<gadget id="icqCLItemGroup" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes
+			expanded="true"
+			knobTooltip=""
+			labelText=""
+			userCountsText=""
+			labelEditable="false"
+			navigActive="1"
+			navigSelected="0"
+			navigHilited="0"
+		/>
+		<parts>
+			<box:hbox id="partLabelBox" s:flex="1" inherits="navigActive,navigSelected,navigHilited"
+					dragMode="data" on:dragStart="gadget:OnBoxEvent_dragStart();">
+				<box:aolTwisty id="partTwistyKnob" ignoreEvents="true" on:command="gadget:OnCommand_ToggleGroup();" inherits="tooltip=knobTooltip">					
+					<box:binding elementSource="_gadget" targetProperty="expanded" path="expanded" method="twoWay"/>
+				</box:aolTwisty>
+				<box:icqEditableLabel ignoreEvents="true" labelStyle="sGroupLabel" id="partLabel" s:flex="1" plaintext="true" inherits="value=labelText" inputStyle="sGroupRenameInput" >	
+					<box:binding elementSource="_gadget" targetProperty="editable" path="labelEditable" method="twoWay"/>
+				</box:icqEditableLabel>
+				<box:aolLabel ignoreEvents="true" id="partUserCounts" style="sCountsLabel" plaintext="true" inherits="value=userCountsText,collapsed=labelEditable" />
+			</box:hbox>
+			<box:vbox id="partUserItems">
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="expanded" method="oneWay"
+						sourceTransformer="toolkit:not"/>
+			</box:vbox>
+		</parts>
+		<behavior>
+			<reaction event="attributeSet" attributeName="expanded" action="gadget:OnAttribSet_Expanded();"/>
+			<reaction event="attributeSet" attributeName="labelEditable" action="gadget:OnAttribSet_labelEditable();"/>
+			<reaction event="contextMenu"  action="gadget:OnBoxEvent_ContextMenu();"/>
+			<reaction event="blur" action="gadget:OnBoxEvent_blur();"/>
+			<reaction event="mouseOut" action="gadget:OnBoxEvent_MouseOut();"/>
+			<reaction event="mouseOver" action="gadget:OnBoxEvent_MouseOver();"/>
+			<reaction event="doubleClick" action="gadget:OnBoxEvent_doubleClick();"/>
+			<reaction event="click" action="gadget:OnBoxEvent_click();"/>
+			<reaction event="attributeSet" attributeName="navigSelected" action="gadget:OnAttribSet_navigSelected();"/>
+			<reaction event="attributeSet" attributeName="navigHilited" action="gadget:OnAttribSet_navigHilited();"/>
+			<reaction event="dragOver" action="gadget:OnBoxEvent_dragOver();"/>
+			<reaction event="dragOut" action="gadget:OnBoxEvent_dragOut();"/>
+			<reaction event="dragDrop" action="gadget:OnBoxEvent_dragDrop();"/>
+		</behavior>
+	</gadget>
+
+	<!-- icqCL -->
+	<gadget id="icqCL" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes
+			focusMode="normal"
+			showContactsAndGroups="true"
+			delayExpand="0" delayCollapse="0"
+		/> <!-- delayExpand="250" delayCollapse="500" -->
+		<parts>
+			<box:vbox id="idAddContactVBox">
+				<box:image id="idSearchImage" on:click="gadget:SearchForContacts();">
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="showGoOnlineLink" />
+				</box:image>
+				<box:aolMultilineStatic id="idAddContacts" wordwrap="true" multiline="true" justify="center" value="&EmptyCLBox.AddContacts;" on:click="gadget:SearchForContacts();" >
+					<box:binding elementSource="_gadget" targetProperty="disabled" path="showGoOnlineLink" />
+				</box:aolMultilineStatic>
+				<box:aolMultilineStatic id="idShowOfflineContacts" wordwrap="true" multiline="true" justify="center" value="&EmptyCLBox.ShowOfflineContacts;" on:click="gadget:ShowOfflineContacts();">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showOfflineLink" sourceTransformer="toolkit:not" />
+				</box:aolMultilineStatic>
+				<box:aolMultilineStatic id="idGoOnline" wordwrap="true" multiline="true" justify="center" value="&EmptyCLBox.GoOnline;" on:click="gadget:GoOnline();">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showGoOnlineLink" sourceTransformer="toolkit:not" />
+				</box:aolMultilineStatic>
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="showContactsAndGroups"  />
+			</box:vbox>
+			<box:vbox id="partTreeRows"
+					on:dragOver="gadget:OnBoxEvent_dragOver();"
+					on:dragStop="gadget:OnBoxEvent_dragStop();"
+					on:dragDrop="gadget:OnBoxEvent_dragDrop();" >
+				<box:binding elementSource="_gadget" targetProperty="collapsed" path="showContactsAndGroups" sourceTransformer="toolkit:not" />
+			</box:vbox>
+		</parts>
+		<behavior>
+			<reaction event="mouseDown" action="gadget:OnBoxEvent_mouseDown();"/>
+			<!-- <reaction event="mouseMove" action="gadget:OnBoxEvent_mouseMove();"/> -->
+			<reaction event="contextMenu"  action="gadget:OnBoxEvent_ContextMenu();"/>			
+			<reaction event="mouseOut" action="gadget:OnBoxEvent_mouseOut();"/>
+			<reaction event="focus" action="gadget:OnBoxEvent_focus();"/>
+			<reaction event="blur" action="gadget:OnBoxEvent_blur();"/>
+			<reaction event="keyPress" action="gadget:OnBoxEvent_keyPress();"/>
+			<reaction event="keyPress" shift="true" action="gadget:OnBoxEvent_keyPress();"/>
+			<reaction event="mouseWheel" action="gadget:OnBoxEvent_mouseWheel();"/>			
+		</behavior>
+	</gadget>
+
+</library>

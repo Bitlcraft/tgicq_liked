@@ -1,0 +1,81 @@
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/PhoneNumberInput.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/CountriesFlags.style.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/InterestsIcons.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+			 	
+	<!-- ****************************************************************************
+		Specialization of config data combo gadget for countries
+	****************************************************************************  -->
+    <gadget id="icqCountryCombo" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" hideCodes="true"/>
+		<parts>
+			<box:aolComboBox id="combo" inherits="listHeight,maxWidthLabel,dropdownColor" autoTooltip="label" s:flex="1" on:command="gadget:OnComboSelection();" style="aolCombobox_flag">
+				<box:binding collectionSource="_DataSource" method="oneWay" replication="full">
+					<box:template>
+						<box:aolMenuItem id="item" label="{v}" icon="{i}" toolTip="{v}" style="PopupDefaultWidth"/>
+					</box:template>
+				</box:binding>			
+			</box:aolComboBox>
+		</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="selectedIndex" action="gadget:OnSelectedIndexChanged();" />
+            <reaction event="attributeSet" attributeName="selectedKey" action="gadget:OnSelectedKeyChanged();" />
+		</behavior>
+	</gadget>	
+
+	<!-- ****************************************************************************
+		Item of phone country combo list
+	****************************************************************************  -->
+    <gadget id="phoneMenuItem" type="control">
+        <attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true"
+                    accRole="menuItem" accNameAt="displayText" accAcceleratorAt="acceleratorText" hidePlus="false"/>
+        <parts>
+            <box:text id="displayText" inherits="value=label" collapsed="true" />
+            <box:text id="menuLabel" s:flex="1" inherits="plaintext,value=fullLabel,$fontFamily=fontFamily,accelChar=accessKey"/>
+			<box:hbox id="codeBox">
+				<box:text id="codeLabelPlus" value="+" inherits="plaintext,$fontFamily=fontFamily,accelChar=accessKey" >
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="hidePlus" method="oneWay"/>
+				</box:text>
+				<box:text id="codeLabel" inherits="plaintext,value=codeLabel,$fontFamily=fontFamily,accelChar=accessKey" />
+			</box:hbox>			
+            <box:text id="acceleratorText" inherits="value=acceltext,$fontFamily=fontFamily"/>
+            <box:box id="leftGutter">
+                <box:image id="icon" inherits="src=icon"/>
+            </box:box>
+			
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+    </gadget>	
+					
+	<!-- ****************************************************************************
+		Specialization of config data combo gadget for countries
+	****************************************************************************  -->
+	 <gadget id="icqCountryPhoneCombo" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes toolTipText="" blockEvents="false"/>
+		<parts>
+			<box:hbox>
+				<box:aolComboBox id="combo" blockEvents="false" inherits="listHeight,maxWidthLabel,dropdownColor" autoTooltip="label" on:command="gadget:OnComboSelection();" style="aolCombobox_phone">
+					<box:binding elementSource="_gadget" targetProperty="tooltip" path="toolTipText" method="oneWay"/>
+					<box:binding collectionSource="_DataSource" method="oneWay" replication="full">
+						<box:template>
+							<box:phoneMenuItem id="item" fullLabel="{v}" codeLabel="{c}"  hidePlus="{p}" icon="{i}" toolTip="{v}" label="{c}" style="phoneMenuItem"/>
+						</box:template>
+					</box:binding>			
+				</box:aolComboBox>
+			</box:hbox>				
+		</parts>
+		<behavior>
+            <reaction event="attributeSet" attributeName="selectedIndex" action="gadget:OnSelectedIndexChanged();" />
+            <reaction event="attributeSet" attributeName="selectedKey" action="gadget:OnSelectedKeyChanged();" />
+        </behavior>
+	</gadget>
+
+</library>
+

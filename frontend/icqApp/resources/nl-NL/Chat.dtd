@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"U hebt &#37;s om een chat te beginnen met &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"U hebt &#37;s toegevoegd aan deze chat">
+<!ENTITY Chat.IncomingMsgFormat			"U hebt een uitnodiging voor een chat ontvangen van &#37;s">
+<!ENTITY Chat.JoinChatFormat			"U bent door &#37;s toegevoegd aan een chat">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s heeft uw uitnodiging voor een chat geweigerd">
+<!ENTITY Chat.IncomingMsgRejectFormat	"U hebt een uitnodiging voor een chat &#37;s geweigerd">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s heeft uw uitnodiging voor een chat aanvaard">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"U doet nu mee aan een chat mete &#37;s ">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"U hebt uw uitnodiging voor een chat aan &#37;s geannuleerd">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s heeft zijn uitnodiging voor een chat geannuleerd">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Verbinding met chatroom&lt;br&gt;&#37;s is mislukt, probeer opnieuw.">
+
+
+<!ENTITY Chat.ActionAccept				"Aanvaarden">
+<!ENTITY Chat.ActionReject				"Weigeren">
+<!ENTITY Chat.ActionCancel				"Annuleren">
+<!ENTITY Chat.ActionDontWait			"Nu chat beginnen">
+<!ENTITY Chat.ActionOpenChat			"Klik hier om de chat te beginnen">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Nu chat beginnen">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Chat">
+<!ENTITY Chat.SessionEnded				"De chat-sessie is afgelopen">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

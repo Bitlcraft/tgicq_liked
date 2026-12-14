@@ -1,0 +1,245 @@
+﻿<!ENTITY 0 " Määrittämätön">
+<!ENTITY 1 "Yhdysvallat">
+<!ENTITY 101 "Anguilla">
+<!ENTITY 1021 "Antigua ja Barbuda">
+<!ENTITY 103 "Bahamasaaret">
+<!ENTITY 104 "Barbados">
+<!ENTITY 105 "Bermuda">
+<!ENTITY 106 "Brittiläiset neitsytsaaret">
+<!ENTITY 107 "Kanada">
+<!ENTITY 108 "Caymansaaret">
+<!ENTITY 109 "Dominica">
+<!ENTITY 110 "Dominikaaninen tasavalta">
+<!ENTITY 111 "Grenada">
+<!ENTITY 112 "Jamaika">
+<!ENTITY 113 "Montserrat">
+<!ENTITY 114 "Nevis">
+<!ENTITY 115 "St. Kitts">
+<!ENTITY 1141 "Saint Kitts ja Nevis">
+<!ENTITY 116 "St. Vincent ja Grenadiinit">
+<!ENTITY 117 "Trinidad ja Tobago">
+<!ENTITY 118 "Turks- ja Caicos-saaret">
+<!ENTITY 120 "Barbuda">
+<!ENTITY 121 "Puerto Ricon itsehallintoalue">
+<!ENTITY 122 "Saint Lucia">
+<!ENTITY 123 "Amerikkalaiset neitsytsaaret">
+<!ENTITY 178 "Kanarian saaret">
+<!ENTITY 20 "Egypti">
+<!ENTITY 212 "Marokko">
+<!ENTITY 213 "Algeria">
+<!ENTITY 216 "Tunisia">
+<!ENTITY 218 "Libyan Arab Jamahiriya">
+<!ENTITY 220 "Gambia">
+<!ENTITY 221 "Senegal">
+<!ENTITY 222 "Mauritania">
+<!ENTITY 223 "Mali">
+<!ENTITY 224 "Guinea">
+<!ENTITY 226 "Burkina Faso">
+<!ENTITY 227 "Niger">
+<!ENTITY 228 "Togo">
+<!ENTITY 229 "Benin">
+<!ENTITY 230 "Mauritius">
+<!ENTITY 231 "Liberia">
+<!ENTITY 232 "Sierra Leone">
+<!ENTITY 233 "Ghana">
+<!ENTITY 234 "Nigeria">
+<!ENTITY 235 "Tšad">
+<!ENTITY 236 "Keski-Afrikan Tasavalta">
+<!ENTITY 237 "Kamerun">
+<!ENTITY 238 "Kap Verde">
+<!ENTITY 240 "Päiväntasaajan Guinea">
+<!ENTITY 241 "Gabon">
+<!ENTITY 242 "Kongon tasavalta">
+<!ENTITY 243 "Kongon demokraattinen tasavalta (entinen Zaire)">
+<!ENTITY 244 "Angola">
+<!ENTITY 246 "Diego Garcia">
+<!ENTITY 247 "Ascension Island">
+<!ENTITY 248 "Seychellit">
+<!ENTITY 249 "Sudan">
+<!ENTITY 250 "Ruanda">
+<!ENTITY 251 "Etiopia">
+<!ENTITY 252 "Somalia">
+<!ENTITY 253 "Djibouti">
+<!ENTITY 254 "Kenia">
+<!ENTITY 255 "Tansanian yhdistynyt tasavalta">
+<!ENTITY 256 "Uganda">
+<!ENTITY 257 "Burundi">
+<!ENTITY 258 "Mosambik">
+<!ENTITY 260 "Sambia">
+<!ENTITY 261 "Madagaskar">
+<!ENTITY 262 "Réunion">
+<!ENTITY 263 "Zimbabwe">
+<!ENTITY 264 "Namibia">
+<!ENTITY 265 "Malawi">
+<!ENTITY 266 "Lesotho">
+<!ENTITY 267 "Botswana">
+<!ENTITY 268 "Swazimaa">
+<!ENTITY 269 "Mayotte">
+<!ENTITY 2691 "Komoro-saaret">
+<!ENTITY 27 "Etelä-Afrikka">
+<!ENTITY 291 "Eritrea">
+<!ENTITY 297 "Aruba">
+<!ENTITY 298 "Färsaaret">
+<!ENTITY 299 "Grönlanti">
+<!ENTITY 30 "Kreikka">
+<!ENTITY 31 "Alankomaat">
+<!ENTITY 32 "Belgia">
+<!ENTITY 33 "Ranska">
+<!ENTITY 34 "Espanja">
+<!ENTITY 350 "Gibraltar">
+<!ENTITY 351 "Portugali">
+<!ENTITY 352 "Luxemburg">
+<!ENTITY 353 "Irlanti">
+<!ENTITY 354 "Islanti">
+<!ENTITY 355 "Albania">
+<!ENTITY 356 "Malta">
+<!ENTITY 357 "Kypros">
+<!ENTITY 358 "Suomi">
+<!ENTITY 359 "Bulgaria">
+<!ENTITY 36 "Unkari">
+<!ENTITY 370 "Liettua">
+<!ENTITY 371 "Latvia">
+<!ENTITY 372 "Viro">
+<!ENTITY 373 "Moldovan tasavalta">
+<!ENTITY 374 "Armenia">
+<!ENTITY 375 "Valko-Venäjä">
+<!ENTITY 376 "Andorra">
+<!ENTITY 377 "Monaco">
+<!ENTITY 378 "San Marino">
+<!ENTITY 379 "Vatikaani">
+<!ENTITY 380 "Ukraina">
+<!ENTITY 381 "Jugoslavia">
+<!ENTITY 385 "Kroatia">
+<!ENTITY 386 "Slovenia">
+<!ENTITY 387 "Bosnia ja Hertsegovina">
+<!ENTITY 39 "Italia">
+<!ENTITY 40 "Romania">
+<!ENTITY 41 "Sveitsi">
+<!ENTITY 4101 "Liechtenstein">
+<!ENTITY 42 "Tšekin tasavalta">
+<!ENTITY 4201 "Slovakia">
+<!ENTITY 43 "Itävalta">
+<!ENTITY 44 "Iso-Britannia">
+<!ENTITY 441 "Wales">
+<!ENTITY 442 "Skotlanti">
+<!ENTITY 45 "Tanska">
+<!ENTITY 46 "Ruotsi">
+<!ENTITY 47 "Norja">
+<!ENTITY 48 "Puola">
+<!ENTITY 49 "Saksa">
+<!ENTITY 500 "Falkland-saaret">
+<!ENTITY 501 "Belize">
+<!ENTITY 502 "Guatemala">
+<!ENTITY 503 "El Salvador">
+<!ENTITY 504 "Honduras">
+<!ENTITY 505 "Nicaragua">
+<!ENTITY 506 "Costa Rica">
+<!ENTITY 507 "Panama">
+<!ENTITY 509 "Haiti">
+<!ENTITY 51 "Peru">
+<!ENTITY 52 "Meksiko">
+<!ENTITY 53 "Kuuba">
+<!ENTITY 54 "Argentiina">
+<!ENTITY 55 "Brasilia">
+<!ENTITY 56 "Chilen tasavalta">
+<!ENTITY 57 "Kolumbia">
+<!ENTITY 58 "Venezuela">
+<!ENTITY 590 "Guadeloupe">
+<!ENTITY 5901 "Ranskan Antillit">
+<!ENTITY 5902 "Antillit">
+<!ENTITY 591 "Bolivia">
+<!ENTITY 592 "Guyana">
+<!ENTITY 593 "Ecuador">
+<!ENTITY 594 "Ranskan Guayana">
+<!ENTITY 595 "Paraguay">
+<!ENTITY 596 "Martinique">
+<!ENTITY 597 "Suriname">
+<!ENTITY 598 "Uruguay">
+<!ENTITY 599 "Alankomaiden Antillit">
+<!ENTITY 60 "Malesia">
+<!ENTITY 61 "Australia">
+<!ENTITY 6102 "Kookossaaret (Keeling-saaret)">
+<!ENTITY 62 "Indonesia">
+<!ENTITY 63 "Filippiinit">
+<!ENTITY 64 "Uusi-Seelanti">
+<!ENTITY 65 "Singapore">
+<!ENTITY 66 "Thaimaa">
+<!ENTITY 670 "Saipan">
+<!ENTITY 6701 "Rota">
+<!ENTITY 6702 "Tinian">
+<!ENTITY 671 "Guam (Yhdysvallat)">
+<!ENTITY 672 "Joulusaari">
+<!ENTITY 6722 "Norfolk-saari">
+<!ENTITY 673 "Brunei">
+<!ENTITY 674 "Nauru">
+<!ENTITY 675 "Papua-Uusi-Guinea">
+<!ENTITY 676 "Tonga">
+<!ENTITY 677 "Salomon-saaret">
+<!ENTITY 678 "Vanuatu">
+<!ENTITY 679 "Fidži">
+<!ENTITY 680 "Palau">
+<!ENTITY 681 "Wallis- ja Futuna-saaret">
+<!ENTITY 682 "Cookin saaret">
+<!ENTITY 683 "Niue">
+<!ENTITY 684 "Samoa">
+<!ENTITY 685 "Länsi-Samoa">
+<!ENTITY 686 "Kiribati">
+<!ENTITY 687 "Uusi-Kaledonia">
+<!ENTITY 688 "Tuvalu">
+<!ENTITY 689 "Ranskan Polynesia">
+<!ENTITY 690 "Tokelau">
+<!ENTITY 691 "Micronesia, yhdistyneet osavaltiot">
+<!ENTITY 692 "Marshall-saaret">
+<!ENTITY 7 "Venäjä">
+<!ENTITY 705 "Kazakstan">
+<!ENTITY 706 "Kirgisia">
+<!ENTITY 708 "Tadzhikistan">
+<!ENTITY 709 "Turkmenistan">
+<!ENTITY 711 "Uzbekistan">
+<!ENTITY 81 "Japani">
+<!ENTITY 82 "Korean tasavalta (Etelä-Korea)">
+<!ENTITY 84 "Vietnam">
+<!ENTITY 852 "Hongkong   ">
+<!ENTITY 853 "Macau">
+<!ENTITY 855 "Kamputsea">
+<!ENTITY 86 "Kiina">
+<!ENTITY 880 "Bangladesh">
+<!ENTITY 886 "Taiwan">
+<!ENTITY 90 "Turkki">
+<!ENTITY 91 "Intia">
+<!ENTITY 92 "Pakistan">
+<!ENTITY 93 "Afganistan">
+<!ENTITY 94 "Sri Lanka">
+<!ENTITY 95 "Myanmar">
+<!ENTITY 960 "Malediivit">
+<!ENTITY 961 "Libanon">
+<!ENTITY 962 "Jordania">
+<!ENTITY 963 "Syyrian arabitasavalta">
+<!ENTITY 964 "Irak">
+<!ENTITY 965 "Kuwait">
+<!ENTITY 966 "Saudi-Arabia">
+<!ENTITY 967 "Jemen">
+<!ENTITY 968 "Oman">
+<!ENTITY 971 "Yhdistyneet Arabiemiraatit">
+<!ENTITY 972 "Israel">
+<!ENTITY 973 "Bahrain">
+<!ENTITY 974 "Qatar">
+<!ENTITY 975 "Bhutan">
+<!ENTITY 976 "Mongolia">
+<!ENTITY 977 "Nepali">
+<!ENTITY 98 "Iran (islamilainen tasavalta)">
+<!ENTITY 994 "Azerbaidzhan">
+<!ENTITY 995 "Georgian tasavalta">
+<!ENTITY 225 "Norsunluurannikko">
+<!ENTITY 239 "Sao Tome ja Principe">
+<!ENTITY 245 "Guinea-Bissau">
+<!ENTITY 290 "St. Helena">
+<!ENTITY 3811 "Serbia">
+<!ENTITY 382 "Montenegro">
+<!ENTITY 389 "Makedonia (EJTM)">
+<!ENTITY 508 "St. Pierre ja Miquelon">
+<!ENTITY 850 "Korean demokraattinen kansantasavalta (Pohjois-Korea)">
+<!ENTITY 856 "Laosin demokraattinen kansantasavalta">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigCountries.dtd">
+%englishFallbackDTD;

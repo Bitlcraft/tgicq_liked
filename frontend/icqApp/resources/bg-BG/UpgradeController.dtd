@@ -1,0 +1,23 @@
+<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Има нова актуализация за ICQ">
+<!ENTITY UpgradeController.DownloadingUpgrade "Сваляне на актуализация за ICQ...">
+<!ENTITY UpgradeController.UpgradeAvailable "Има нова версия на ICQ Желаете ли да я инсталирате сега?">
+<!ENTITY UpgradeController.DownloadStarted "В момента се сваля новата версия на ICQ. Щракнете тук, за да видите хода на свалянето.">
+<!ENTITY UpgradeController.DownloadFinished "Новата версия на ICQ е свалена. Щракнете тук, за да затворите ICQ и да я инсталирате сега.">
+<!ENTITY UpgradeController.DownloadFailed "Свалянето на новата версия на ICQ беше неуспешно.">
+<!ENTITY UpgradeController.ClosingICQ "Изключване на ICQ…">
+<!ENTITY UpgradeController.InstallationPrompt "Новата версия на ICQ е свалена. Желаете ли да затворите ICQ и да инсталирате сега?">
+<!ENTITY UpgradeController.InstallationFailed "Инсталирането на новата версия на ICQ беше неуспешно.">
+
+<!ENTITY UpdateController.MessageTitle "Актуализация за ICQ">
+<!ENTITY UpdateController.DownloadingFiles "Сваляне на актуализации за ICQ...">
+<!ENTITY UpdateController.DownloadFinished "Актуализациите за ICQ са свалени.">
+<!ENTITY UpdateController.DownloadFailed "Неуспешно сваляне на актуализациите за ICQ.">
+<!ENTITY UpdateController.VersionUpdated "ICQ е актуализиран.">
+<!ENTITY UpdateController.InstallationPrompt "Една актуализация за ICQ е свалена. Щракнете тук, за да затворите ICQ и да я инсталирате сега.">
+<!ENTITY UpdateController.ClosingICQ "Изключване на ICQ…">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

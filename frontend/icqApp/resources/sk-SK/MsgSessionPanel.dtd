@@ -1,0 +1,164 @@
+<!-- ***** en-US\MsgPanel.dtd ***** -->
+
+<!-- Communication toolbar definitions -->
+<!ENTITY CommToolbar.AddUser_tooltip "Pridať kontakt do tejto konverzácie (Alt+A)">
+  <!ENTITY CommToolbar.AddUser_tooltip_accessKey "a">
+<!ENTITY CommToolbar.IM_tooltip "Odoslať rýchlu správu (Alt+O)">
+  <!ENTITY CommToolbar.IM_tooltip_accessKey "o">
+<!ENTITY CommToolbar.SMS_tooltip "Odoslať správu SMS (Alt+D)">
+  <!ENTITY CommToolbar.SMS_tooltip_accessKey "d">
+<!ENTITY CommToolbar.Voice_tooltip "Začať hlasový hovor (Alt+H)">
+  <!ENTITY CommToolbar.Voice_tooltip_accessKey "h">
+<!ENTITY CommToolbar.Video_tooltip "Začať videohovor (Alt+V)">
+  <!ENTITY CommToolbar.Video_tooltip_accessKey "v">
+<!ENTITY CommToolbar.Phone_tooltip "Začať telefonický hovor (Alt+T)">
+  <!ENTITY CommToolbar.Phone_tooltip_accessKey "t">
+<!ENTITY CommToolbar.FileTransfer_tooltip "Odoslať súbor (Alt+S)">
+  <!ENTITY CommToolbar.FileTransfer_tooltip_accessKey "s">
+
+<!-- Message Panel definitions -->
+<!ENTITY MsgSessionPanel.Toolbar.AddUser_tooltip "Pridať kontakt do tejto konverzácie">
+<!ENTITY MsgSessionPanel.Toolbar.AttachPanel_tooltip "Vrátiť túto konverzáciu na hlavný panel">
+<!ENTITY MsgSessionPanel.Toolbar.DetachPanel_tooltip "Oddeliť túto konverzáciu (Alt+K)">
+<!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip "Oddeliť hovor (Alt+H)">
+  <!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip_accessKey "h">
+
+<!ENTITY MsgSessionPanel.InviteToICQ "Škoda, že nepoužívate najnovšiu verziu aplikácie ICQ, pretože som vám chcel(-a) niečo poslať. Na webe http://www.icq.com/download si môžete stiahnuť najnovšiu verziu.">
+
+<!-- Indicator's texts -->
+<!ENTITY MsgSessionPanel.TypingIndicator "Používateľ &#37;s píše...">
+<!ENTITY MsgSessionPanel.OfflineIndicator "&#37;s je offline">
+<!ENTITY MsgSessionPanel.OccupiedIndicator "Používateľ &#37;s je zaneprázdnený">
+<!ENTITY MsgSessionPanel.SessionClosedIndicator "Používateľ &#37;s ukončil konverzáciu">
+<!ENTITY MsgSessionPanel.IdleIndicator "Používateľ &#37;s nie je pri počítači">
+
+<!-- Spell Checker button -->
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip "Kontrola pravopisu (F7)">
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip_accessKey "F7">
+
+<!-- Spell Checker menu items -->
+<!ENTITY MsgSessionPanel.SpellChecker.Languages_Menu "Vybrať jazyk">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCheckOnSend "Pred odoslaním automaticky vykonať kontrolu pravopisu">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCorrectMisspeledWord "Automaticky opraviť slová s chybou">
+<!ENTITY MsgSessionPanel.SpellChecker.EditCustomLexicon "Upraviť slovníky">
+<!ENTITY MsgSessionPanel.SpellChecker.Options "Ďalšie možnosti kontroly pravopisu">
+<!ENTITY MsgSessionPanel.SpellChecker.MoreLexicons "Ďalšie slovníky">
+
+
+<!-- Featured Tabs -->
+<!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp "Zmeniť písmo (Alt+T)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp_accessKey "t">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp "Pridať smajlíka (Alt+J)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp_accessKey "j">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp "Odoslať animáciu tZer (Alt+Z)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp_accessKey "Z">
+<!ENTITY MsgSessionPanel.FeaturedTabs.close_tab "Zatvoriť kartu">
+
+<!-- FontEffects Bar -->
+<!ENTITY MsgSessionPanel.barFontEffects.Bold "Tučné (Ctrl+T)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Bold_accessKey "T">
+<!ENTITY MsgSessionPanel.barFontEffects.Italic "Kurzíva (Ctrl+K)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Italic_accessKey "K">
+<!ENTITY MsgSessionPanel.barFontEffects.Underline "Podčiarknuté (Ctrl+P)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Underline_accessKey "P">
+<!ENTITY MsgSessionPanel.barFontEffects.TextColor_tooltip "Farba písma">
+
+<!ENTITY MsgSessionPanel.AddContact "Pridať">
+<!ENTITY MsgSessionPanel.AddContact_tlp "Pridať tento kontakt do zoznamu kontaktov">
+<!ENTITY MsgSessionPanel.Ignore "Blokovať">
+<!ENTITY MsgSessionPanel.Ignore_tlp "Pridať tento kontakt do zoznamu blokovaných kontaktov">
+<!ENTITY MsgSessionPanel.Spam "Nahlásiť nevyžiadané správy">
+<!ENTITY MsgSessionPanel.Spam_tlp "Toto je nevyžiadaná správa, nahláste tento kontakt službe ICQ">
+
+<!ENTITY MsgSessionPanel.Request "Získať stav">
+  <!ENTITY MsgSessionPanel.Request_accessKey "a">
+<!ENTITY MsgSessionPanel.Request_tlp "Kliknutím sem požiadajte tento kontakt o zdieľanie stavu (Alt+A)">
+
+<!ENTITY MsgSessionPanel.Send "Odoslať">
+  <!ENTITY MsgSessionPanel.Send_accessKey "s">
+<!ENTITY MsgSessionPanel.Send_tlp "Odoslať správu">
+
+<!ENTITY MsgSessionPanel.HTMLErrorTemplate "&lt;DIV style=&quot;font-family:Tahoma;font-size:13px;margin-top:5px;font-weight:bold;color:red;&quot;&gt;Chyba (&#37;X) &#37;s&lt;/DIV&gt;">
+
+<!-- <html><head><link rel="stylesheet" href="%s\images\icqMessageDlg\Combined.css" type="text/css" /></head> -->
+<!-- <div id="head"><div id="divCurtain" class="D-Cur"></div></div><div id="content"></div></html> -->
+<!ENTITY MsgSessionPanel.HistoryHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Combined.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;div id=&quot;head&quot;&gt;&lt;div id=&quot;divCurtain&quot; class=&quot;D-Cur&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;content&quot;&gt;&lt;/div&gt;&lt;/html&gt;">
+
+<!ENTITY MsgSessionPanel.ChatRolloverSeparator "&lt;HR&gt;">
+<!-- <div><div class="d-note-user"><b>&#37;s</b> has joined chat</div></div> -->
+<!ENTITY MsgSessionPanel.UserJoinedHtml "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;Používateľ&#37;s&lt;/b&gt; sa pripojil ku konverzácii &lt;/div&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.UserLeftChat "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;Používateľ&#37;s&lt;/b&gt; sa odpojil od konverzácie&lt;/div&gt;&lt;/div&gt;">
+
+<!-- <html><head><link rel="stylesheet" href="%s\images\icqMessageDlg\Edit.css" type="text/css" /></head><body><font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font></body></html> -->
+<!ENTITY MsgSessionPanel.InputHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Edit.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;body dir=&#37;s&gt;&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;&lt;/body&gt;&lt;/html&gt;">
+<!-- <font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font> -->
+<!ENTITY MsgSessionPanel.NewMessageHTML "&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;">
+
+<!-- "Používateľ: Text" <div><div class="d-note-user">%s, note:</div><div class="d-note-message">%s</div></div>-->
+<!ENTITY MsgSessionPanel.UserStatusHTML "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&#37;s, note:&lt;/div&gt;&lt;div class=&quot;d-note-message&quot;&gt;&#37;s&lt;/div&gt;&lt;/div&gt;">
+
+<!-- Area name, Local number -->
+<!ENTITY MsgSessionPanel.SMSNumberDisplayBrackets " (&#37;s-&#37;s)">
+<!ENTITY MsgSessionPanel.SMSNumberDisplay "&#37;s-&#37;s">
+
+<!-- Devil Toggler -->
+<!ENTITY MsgSessionPanel.ShowUserDevil "Zobraziť ikonu (Alt+N)">
+  <!ENTITY MsgSessionPanel.ShowUserDevil_accessKey "n">
+<!ENTITY MsgSessionPanel.HideUserDevil "Skryť ikonu (Alt+N)">
+<!ENTITY MsgSessionPanel.ShowOwnerDevil "Zobraziť moju ikonu (Alt+K)">
+  <!ENTITY MsgSessionPanel.ShowOwnerDevil_accessKey "k">
+<!ENTITY MsgSessionPanel.HideOwnerDevil "Skryť moju ikonu (Alt+K)">
+
+<!-- Shown if this was 1st incoming file(s) from user and Auto-Accept is OFF -->
+
+<!-- Show Devil -->
+<!ENTITY MsgSessionPanel.userDetails "Zobraziť profil">
+
+<!-- <div class="d-legal-bkg"><a class="d-2-link" href="http://filesPrefs">Click</a> to auto-accept files from &#37;s.</div> -->
+<!ENTITY MsgSessionPanel.YouCanAutoAccept "&lt;div class=&quot;d-legal-bkg&quot;&gt;&lt;a class=&quot;d-2-link&quot; href=&quot;http://filesPrefs&quot;&gt; Kliknutím na&lt;/a&gt; automaticky prijmete súbory od používateľa &#37;s.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">This contact is offline.<br>The message will be delivered when the contact goes Online.</div> -->
+<!ENTITY MsgSessionPanel.MessageSentOffline "&lt;div class=&quot;d-legal-bkg&quot;&gt; Tento kontakt je offline.&lt;br&gt;Správa bude doručená, len čo kontakt prejde do stavu online.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">Your conversations with &#37;s are currently being saved.<BR>To change this setting, <a class="d-2-link" href="http://historyprefs/">click here</a>.</div> -->
+<!ENTITY MsgSessionPanel.YouCanDisableHistory "&lt;div class=&quot;d-legal-bkg&quot;&gt; Vaše konverzácie sa ukladajú.&lt;br&gt;Ak chcete toto nastavenie zmeniť, &lt;a class=&quot;d-2-link&quot; href=&quot;http://historyprefs/&quot;&gt;kliknite sem&lt;/a&gt;.&lt;/div&gt;">
+
+<!-- Prompts -->
+<!ENTITY MsgSessionPanel.CloseAvSession "Aktuálne prebieha volanie s používateľom &#37;s. Chcete ukončiť tento hovor?">
+<!ENTITY MsgSessionPanel.SaveExternalUser "Chcete uložiť toto číslo ako telefonický kontakt?">
+<!ENTITY MsgSessionPanel.CantSendMsgToOwner "Nemôžete odoslať správu sami sebe">
+<!ENTITY MsgSessionPanel.SwitchToChatCloseAvSession "Aktuálne prebieha volanie s používateľom &#37;s. Prepnutím na hromadnú konverzáciu ukončíte volanie. Chcete pokračovať?">
+<!ENTITY MsgSessionPanel.CloseChatSession "Zatvorením tejto karty ukončíte konverzáciu. Chcete pokračovať?">
+<!ENTITY MsgSessionPanel.DontSaveHistoryWarrning "Podľa vašich nastavení sa história tejto konverzácie po zatvorení okna neuloží.">
+
+<!-- Nickname - Status text -->
+<!ENTITY MsgSessionPanel.PanelTitle "&#37;s - &#37;s">
+<!ENTITY MsgSessionPanel.EmptyChatRoomTitle "V diskusnej miestnosti ste sami">
+<!ENTITY MsgSessionPanel.ConnectingToChatRoomTitle "Pripojenie k diskusnej miestnosti...">
+<!ENTITY MsgSessionPanel.DisconnectedChatRoomTitle "Boli ste odpojený z diskusnej miestnosti">
+
+<!-- Birthday -->
+<!-- <div class=\"d-note-user\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayUserHTML "&lt;div class=&quot;d-note-user&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayUser "Používateľ &#37;s má narodeniny">
+<!-- <div class=\"d-note-title\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayTitleHTML "&lt;div class=&quot;d-note-title&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayTitle "Používateľ &#37;s má dnes narodeniny!">
+<!-- <div class=\"d-note-message\">%s <a href=\"http:\\greetings.icq.com\">%s</a></div> -->
+<!ENTITY MsgSessionPanel.BirthdayMessageHTML "&lt;div class=&quot;d-note-message&quot;&gt;&#37;s &lt;a href=&quot;http://greetings.icq.com&quot;&gt;&#37;s&lt;/a&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayMessage "Odoslať používateľovi &#37;s">
+<!ENTITY MsgSessionPanel.GreetingCard "blahoprianie">
+
+<!ENTITY MsgSessionPanel.WhiteLineColor "#FFFFFF">
+<!ENTITY MsgSessionPanel.GrayLineColor  "#F3F9F9">
+
+<!ENTITY MsgSessionPanel.zlango.alwaysAutoConvert	"Vždy previesť text na Zlango">
+<!ENTITY MsgSessionPanel.zlango.convertOn			"Automatické prevádzanie zapnuté">
+<!ENTITY MsgSessionPanel.zlango.convertOff			"Automatické prevádzanie vypnuté">
+
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusChanged "Používateľ &#37;s odoslal nový kanál.">
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusURLText "Prečítať">
+
+<!ENTITY HistoryRecord.NickAndTime "&#37;s&nbsp;&lrm;&#37;s:">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionPanel.dtd">
+%englishFallbackDTD;

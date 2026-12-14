@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/content/MUICore/TrayPopupMenu.box"?>
+<?import href="box://icqApp/content/MUICoreLib/UserStatus.box"?>
+
+<window 
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	translucent="false" chromeless="true"
+	floating="true" s:width="1" s:height="0" s:left="0" s:top="0"
+	minimizable="false" resizable="false">
+
+<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+	<icqTrayPopupMenu id="idTrayPopup" />
+	<icqUserStatus id="idTrayUserStatus" />
+</window>

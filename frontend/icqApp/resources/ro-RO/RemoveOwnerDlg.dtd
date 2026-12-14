@@ -1,0 +1,24 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Elimină un cont">
+
+<!ENTITY removeOwnerDlg.basicRemove "Eliminare simplă:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Elimină contul din lista de conturi pentru autentificare">
+<!ENTITY removeOwnerDlg.fullRemove "Eliminare totală:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Elimină orice memorie legată de acest cont de pe acest computer.">
+<!ENTITY removeOwnerDlg.passwordLabel "Parola pentru cont:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Introduceţi parola pentru acest cont">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Revocare (Alt+R)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "R">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Parola este în curs de verificare...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Contul nu a putut fi eliminat">
+<!ENTITY RemoveOwnerDlg.Header	  "Elimină">
+<!ENTITY RemoveOwnerDlg.Header_2  "de pe acest computer:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Introduceţi o parolă">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Parolă incorectă">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

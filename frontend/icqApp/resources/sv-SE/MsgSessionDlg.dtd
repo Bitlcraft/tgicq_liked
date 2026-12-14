@@ -1,0 +1,72 @@
+<!-- ***** en-US\MsgSessionDlg.dtd ***** -->
+
+<!-- Window Title in case there are more than 1 panel opened -->
+<!ENTITY MsgSessionDlg.MultiPanelsTitle "&#37;d konversationer - &#37;s">
+
+<!-- Menu Items Text and Accelerators -->
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy "Kopiera">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Copy_accelText "Ctrl + C">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut "Klipp ut">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Cut_accelText "Ctrl + X">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear "Radera">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Clear_accelText "Del">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste "Klistra in">
+<!ENTITY MsgSessionDlg.dhtmlMenu.Paste_accelText "Ctrl + V">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll "Markera alla">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SelectAll_accelText "Ctrl + A">
+<!ENTITY MsgSessionDlg.dhtmlMenu.SearchWeb "Sök efter #PHRASE# på webben">
+<!ENTITY MsgSessionDlg.tabMenu.DetachSession "Dela upp meddelandepanelen">
+<!ENTITY MsgSessionDlg.tabMenu.CloseSession "Stäng meddelandepanelen">
+<!ENTITY MsgSessionDlg.tabs.prevTooltip "Bakåt">
+<!ENTITY MsgSessionDlg.tabs.nextTooltip "Nästa">
+<!ENTITY MsgSessionDlg.tabs.showAllUsersTooltip "Fler konversationer" >
+
+<!-- File Xfer strings -->
+<!ENTITY MsgSessionDlg.XferFileDialogTitle "Markera filer">
+<!ENTITY MsgSessionDlg.FileXferFilter "All filer">
+<!ENTITY MsgSessionDlg.NoFileXfer "Denna kontakt använder en version som inte stödjer filöverföring">
+
+<!-- Failure sending text message -->
+<!ENTITY MsgSessionDlg.ResendMessage "Skicka igen">
+<!ENTITY MsgSessionDlg.SendMessageFailed "Det gick inte att skicka meddelandet">
+<!ENTITY MsgSessionDlg.SendErrorColor "röd" >
+
+<!ENTITY Error.EmptyMessage "Det går inte att skicka ett tomt meddelande.">
+<!ENTITY Error.MessageIsTooLong "Meddelandet är för långt. Skriv ett kortare meddelande.">
+
+<!-- Dialog strings -->
+<!ENTITY MsgSessionDlg.LotsOfTabs "Om du stänger detta fönster stängs alla aktuella konversationer">
+<!ENTITY MsgSessionDlg.ContinueFileTransfer "Vill du fortsätta filöverföringen även om meddelandefönstret är stängt?">
+
+<!-- Prompt to ask if user really should go to Ignore list -->
+<!ENTITY MsgSessionPanel.SureToIgnore "Vill du verkligen blockera denna kontakt? Kom ihåg att du inte kan ta emot någon kommunikation från blockerade kontakter.">
+<!-- Prompt to ask if user is really a spammer -->
+<!ENTITY MsgSessionPanel.SureToSpam "Vill du verkligen anmäla denna användare?">
+
+<!-- "Skicka/ta emot kontakt" (AKA "Kompisdelning") strings -->
+<!ENTITY MsgSessionPanel.SendContactTargetNotAllowed "Det går inte att skicka kontakter till denna kompis. Kompisen är offline eller använder en version som inte stödjer kontaktdelning.">
+<!ENTITY MsgSessionPanel.SendContactTargetIsContact "Det går inte att skicka en användares kontakt till henne/honom själv.">
+<!ENTITY MsgSessionPanel.SendContactTypeNotAllowed "Det går inte att skicka denna kontakt till användaren.">
+<!ENTITY SendContact.MsgSucceeded "Du har presenterat &#37;s för &#37;s">
+<!ENTITY SendContact.MsgFailed "Det gick inte att presentera &#37;s för &#37;s">
+<!ENTITY SendContact.MsgFailedError "Misslyckades">
+<!ENTITY ReceiveContact.Msg "&#37;s presenteras för dig av &#37;s">
+<!ENTITY ReceiveContact.InContactList "&#37;ss kontakt finns i din kontaktlista">
+<!ENTITY ReceiveContact.InBlockList "&#37;ss kontakt finns i din lista med blockerade!">
+<!ENTITY ReceiveContact.ToasterTitle "Kontaktpresentation">
+<!ENTITY ReceiveContact.ToasterBody "&#37;s har skickat en kontakt till dig">
+
+<!ENTITY SendContactLinks.Resend "Skicka kontakt igen">
+
+<!ENTITY ReceiveContactLinks.AddUser "Lägg till användare">
+<!ENTITY ReceiveContactLinks.ViewProfile "Visa profil">
+<!ENTITY ReceiveContactLinks.SendMsg "Skicka meddelande">
+<!ENTITY ReceiveContactLinks.OpenMsg "Läs">
+
+<!-- Birthday strings -->
+<!ENTITY MsgSessionDlg.BirthdayToasterTitle "Födelsedagsfirande">
+<!ENTITY MsgSessionDlg.BirthdayToasterMsg "Det är &#37;ss födelsedag!">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionDlg.dtd">
+%englishFallbackDTD;

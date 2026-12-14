@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?boxely version="1.0"?>
+
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/SuggestBox.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+   <gadget id="icqSuggestBox" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+        <attributes blockEvents="false" wantEnter="true" gadgetFocused="false"/>
+        <parts>
+
+			<box:hbox id="main" s:flex="1" s:padding="0" s:margin="0">
+				<box:hbox id="aroundInput" style="aroundInput" inherits="gadgetFocused=gadgetFocused">
+					<box:aolInput id="inputField" style="inputFieldStyle" focusMode="normal" vscrollbar="false" hscrollable="true" multiline="false" s:crop="right"
+						on:focus="gadget:onInputFocused();" on:blur="gadget:onInputBlurred();"
+						inherits="accName,accUseLabel,tooltip,instantTooltip,disabled,tabIndex,hscrollable,$fontSize,$textColor,$fontUnderline,$fontBold,$fontItalics">
+						<box:binding elementSource="_gadget" targetProperty="value" path="value" method="twoWay"/>
+						<box:binding elementSource="_gadget" targetProperty="maxlength" path="maxlength" method="twoWay"/>
+						<box:binding elementSource="_gadget" targetProperty="focused" path="gadgetFocused" method="twoWay" />						
+						<box:reaction event="attributeSet" attributeName="value" action="gadget:onInputValueSet();"/>
+					</box:aolInput>
+				</box:hbox>
+			</box:hbox>
+						
+			<box:menuPopup id="suggestPopup" style="suggestPopup" showNoActivate="true" popupAlign="start_before">
+				<box:content />
+				<box:vbox id="history"/>
+			</box:menuPopup>
+        </parts>
+		<behavior>
+			<reaction event="mouseDown" action="gadget:onMouseDown();"/>
+			<reaction event="keyDown" keyCode="LEFT" action="gadget:onLeft();"/>
+			<reaction event="keyDown" keyCode="RIGHT" action="gadget:onRight();"/>
+			<reaction event="keyDown" keyCode="ENTER" action="gadget:onEnter();"/>
+			<reaction event="keyUp" keyCode="UP" action="gadget:onSelectUp();"/>
+			<reaction event="keyUp" keyCode="DOWN" alt="false" ctrl="false" action="gadget:onSelectDown();"/>
+			<reaction event="keyPress" keyCode="TAB" action="gadget:onTab();"/>
+			<reaction event="keyPress" keyCode="ESCAPE" action="gadget:onEsc();"/>
+			<reaction event="keyPress" keyCode="DELETE" action="gadget:onDelete();"/>
+			<reaction event="keyPress" keyCode="BACK" action="gadget:onBack();"/>
+			<reaction event="keyPress" keyCode="V" alt="false" ctrl="true" action="gadget:onPaste();"/>
+			<reaction event="keyPress" keyCode="C" alt="false" ctrl="true" action="gadget:onCopy();"/>
+		</behavior>
+    </gadget>    
+	
+    <gadget id="icqClearHistoryButton" type="control">
+        <attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true" iconHeight="16" iconWidth="16" />
+        <parts>
+			<box:binding elementSource="_self" targetProperty="tooltip" path="displayName" method="oneway" />
+			<box:binding elementSource="_self" targetProperty="value" path="displayName" method="oneway" />
+            <box:box id="leftGutter">
+                <box:image id="icon" inherits="src=icon,$width=iconWidth,$height=iconHeight" />
+            </box:box>
+            <box:text id="idDisplay"  inherits="plaintext,$fontFamily=fontFamily,accelChar=accessKey,style=textStyle" overflow="hidden">
+				<box:binding elementSource="_gadget" targetProperty="value" path="label" method="oneWay" />
+            </box:text>            
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+    </gadget>
+
+    <gadget id="icqSuggestIconTextButton" type="control" >
+        <attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true" iconHeight="16" iconWidth="16" style="searchIcqLabel" label=""/>
+        <parts>
+			<box:binding elementSource="_self" targetProperty="tooltip" path="displayName" method="oneway" />
+			<box:binding elementSource="_self" targetProperty="value" path="displayName" method="oneway" />
+            <box:box id="leftGutter">
+                <box:image id="icon" inherits="src=icon,$width=iconWidth,$height=iconHeight" />
+            </box:box>
+            <box:text id="idDisplay"  inherits="plaintext,$fontFamily=fontFamily,accelChar=accessKey,style=textStyle" overflow="hidden">
+				<box:binding elementSource="_gadget" targetProperty="value" path="label" method="oneWay" />
+            </box:text>            
+            <box:aolLabel id="idHeader" overflow="hidden" s:hAlign="right">
+				<box:binding elementSource="_gadget" targetProperty="value" path="headerText" method="oneWay" />
+            </box:aolLabel>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+    </gadget>
+
+    <gadget id="icqSuggestHeader" style="icqSuggestHeader" type="control">
+        <attributes selectableMode="item" selectablePopupChild="false" focusMode="ignore"  blockEvents="true" textStyle="icqSuggestHeader"/>
+        <parts>
+			<box:box id="spacer" s:width="16"/>
+            <box:text id="idHeader" inherits="style=textStyle,value=value" s:marginLeft="5" overflow="hidden" />
+        </parts>
+    </gadget>
+	
+	<gadget id="suggestInput" type="nativeText" language="jscript" code="box://boxelyToolkit/content/core/aolInput.js">
+        <attributes engaged="true" hscrollable="true" accRole="text" context="_inputContext"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#input">
+            <reaction event="contextMenu" action="gadget:onContextMenu();"/>
+        </behavior>
+    </gadget>
+    
+    <gadget id="icqSuggestSeparator" type="box">
+		<parts>
+			<box:hbox id="spaceBox" />
+		</parts>
+    </gadget>
+    
+    <gadget id="icqCLSuggestUser" type="control">
+        <attributes selectableMode="item" selectablePopupChild="true" focusMode="ignore"  blockEvents="true" />
+        <parts>
+			<box:hbox s:flex="1">
+			<box:binding elementSource="_self" targetProperty="tooltip" path="displayName" method="oneway" />
+			<box:binding elementSource="_self" targetProperty="value" path="displayName" method="oneway" />
+            
+            <box:hbox s:width="16" s:height="16">
+				<box:icqUserStatus id="userStatus" hideName="true"/>
+			</box:hbox>
+
+            <box:aolLabel id="idDisplayAndMatch"  inherits="$fontFamily=fontFamily,accelChar=accessKey,htmlValue=displayAndMatch" overflow="hidden" />
+            <box:aolLabel id="idHeader" value="" overflow="hidden">
+				<box:binding elementSource="_gadget" targetProperty="value" path="headerText" method="oneway"/>
+            </box:aolLabel>
+            </box:hbox>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#menuitem" />
+    </gadget>
+    
+</library>

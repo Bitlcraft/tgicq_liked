@@ -1,0 +1,9 @@
+<!ENTITY UserCommLine.tooltip.im "Send an instant message">
+<!ENTITY UserCommLine.tooltip.sms "Send an SMS message">
+<!ENTITY UserCommLine.tooltip.voice "Start a voice call">
+<!ENTITY UserCommLine.tooltip.video "Start a video call">
+<!ENTITY UserCommLine.tooltip.phone "Start a phone call">
+<!ENTITY UserCommLine.tooltip.filetransfer "Send a file">
+<!ENTITY UserCommLine.tooltip.moreTools "More &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Start typing to send a QuickIM">
+<!ENTITY UserCommLine.tooltip.feed "View new feeds from this contact">

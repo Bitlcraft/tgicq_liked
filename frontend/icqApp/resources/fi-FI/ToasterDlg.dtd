@@ -1,0 +1,19 @@
+﻿<!-- Toaster -->
+<!ENTITY  ToasterDialog.UserOnlineEvent "&#37;s on online">
+<!ENTITY  ToasterDialog.UserOfflineEvent "&#37;s on offline">
+<!ENTITY  ToasterDialog.OnlineNotification "Kontakti online">
+<!ENTITY  ToasterDialog.OfflineNotification "Kontakti offline">
+
+<!ENTITY ToasterDlg.ReplyToText "Vastaa henkilölle &#37;s nyt">
+<!ENTITY ToasterDlg.ReplyToChatRoom "Vastaa chattikanavalle nyt">
+<!ENTITY ToasterDlg.Next_toolTip "Seuraava viesti">
+<!ENTITY ToasterDlg.Prev_toolTip "Edellinen viesti">
+<!ENTITY ToasterDlg.Send_toolTip "Lähetä">
+	
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ToasterDlg.dtd">
+%englishFallbackDTD;

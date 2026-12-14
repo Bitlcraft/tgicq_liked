@@ -1,0 +1,40 @@
+<r>
+	<fs>	
+		<f name="shortcut"	type="string"	alias="s"	index="true"/>
+		<f name="emotion"	type="string"	alias="e" />
+	</fs>
+	<is>
+		<i s=":-)" e="smile"/>
+		<i s=":)" e="smile"/>
+		<i s=";)" e="smile"/>
+		<i s="*Thumbs up*" e="smile"/>
+		<i s="O:-)" e="smile"/>
+		<i s=":P" e="smile"/>
+		<i s=":-P" e="smile"/>
+		<i s="*Drink*" e="smile"/>
+		<i s=":-(" e="sad"/>
+		<i s=":(" e="sad"/>
+		<i s=":-$" e="sad"/>
+		<i s=":-!" e="sad"/>
+		<i s=":-|" e="sad"/>
+		<i s=":-X" e="sad"/>
+		<i s="*JOKINGLY*" e="laugh"/>
+		<i s=":D" e="laugh"/>
+		<i s=":-D" e="laugh"/>
+		<i s=">:o" e="mad"/>
+		<i s=":-@" e="mad"/>
+		<i s="*STOP*" e="mad"/>
+		<i s="]:->" e="mad"/>
+		<i s="@=" e="mad"/>
+		<i s=":'(" e="cry"/>
+		<i s=":'-(" e="cry"/>
+		<i s=":-{}" e="love"/>
+		<i s=":-*" e="love"/>
+		<i s=":-[" e="love"/>
+		<i s=":-&lt;" e="love"/>
+		<i s="*KISSED*" e="love"/>
+		<i s="*KISSING*" e="love"/>
+		<i s="@}->--" e="love"/>
+		<i s="*IN LOVE*" e="love"/>
+	</is>
+</r>

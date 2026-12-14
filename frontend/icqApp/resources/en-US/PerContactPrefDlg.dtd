@@ -1,0 +1,15 @@
+<!ENTITY perContactPrefDlg.title									"Set per contact">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Enable">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Disable">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Save history">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Don't save history">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Auto-accept">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Don't auto-accept">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Show notification">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Don't show notification">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Show notification">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Don't show notification">

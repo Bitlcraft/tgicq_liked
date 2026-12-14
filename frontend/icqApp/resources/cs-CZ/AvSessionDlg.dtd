@@ -1,0 +1,13 @@
+
+<!ENTITY AvSessionDlg.TitleFormat "&#37;s - &#37;s">
+
+<!ENTITY AvSessionDlg.CloseWarning "Zavřením tohoto okna dojde k zavešení aktuálního volání. Opravdu chcete pokračovat?">
+<!ENTITY AvSessionDlg.Attach_tooltip "Skupina (Alt+Z)">
+<!ENTITY AvSessionDlg.Attach_tooltip_accessKey "Z">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionDlg.dtd">
+%englishFallbackDTD;

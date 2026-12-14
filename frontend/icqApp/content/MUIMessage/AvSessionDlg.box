@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUIMessage/CommToolbar.box"?>
+<?import href="box://icqApp/content/MUIMessage/AvSessionPanel.box"?>
+<?import href="box://icqApp/theme/MUIMessage/AvSessionDlg.style.box"?>
+
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % csDlg SYSTEM "box://icqApp/resources/AvSessionDlg.dtd">
+  %common;
+  %csDlg;
+]>
+
+<icqWindow style="icqAvSessionDlg" 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+       	xmlns:s="http://www.aol.com/boxely/style.xsd"
+		xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		id="AvSessionDialog" 
+		hidden="true"
+		translucent="false" 
+		chromeless="true"
+		maximizable="false"
+		minimizable="true"
+		resizable="false"
+		fullScreen="false"
+        iconBeforeHide="true"
+        iconAfterHide="true"
+        titleWidthPct="38%"
+		iconHide="true"
+		titleAfterHide="true"
+		closeOnEscape="true"
+		icon="#image.AvSessionDlg.PhoneCall">
+
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+	<binding elementSource="idSessionPanel" targetProperty="callActive" path="callActive" method="oneWay"/>
+
+	<vbox id="container" s:flex="1">
+	
+		<icqCommToolbar id="idToolbar" smallIcons="true" addUserBlocked="true"> 
+			<binding elementSource="_root" targetProperty="collapsed" path="fullScreen" method="oneWay"/>
+			<binding elementSource="idSessionPanel" targetProperty="avMode" path="callMode" method="oneWay"/>
+			<icqImageButton id="idBtnAttach" focusMode="ignore" command="cmdIM" tooltip="&AvSessionDlg.Attach_tooltip;" accessKey="&AvSessionDlg.Attach_tooltip_accessKey;"/>
+		</icqCommToolbar>
+		
+		<spacer id="idToolbarSpacerV">
+			<binding elementSource="_root" targetProperty="collapsed" path="fullScreen" method="oneWay"/>
+		</spacer>
+
+		<icqContentAnchor id="idPanelAnchor">
+			<icqAvSessionPanel id="idSessionPanel"/>
+		</icqContentAnchor>
+
+	</vbox>
+	
+</icqWindow>

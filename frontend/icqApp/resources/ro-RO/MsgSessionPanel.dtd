@@ -1,0 +1,163 @@
+<!-- ***** en-US\MsgPanel.dtd ***** -->
+
+<!-- Communication toolbar definitions -->
+<!ENTITY CommToolbar.AddUser_tooltip "Adaugă un contact la această conversaţie (Alt+A)">
+  <!ENTITY CommToolbar.AddUser_tooltip_accessKey "A">
+<!ENTITY CommToolbar.IM_tooltip "Trimite un mesaj direct (Alt+M)">
+  <!ENTITY CommToolbar.IM_tooltip_accessKey "m">
+<!ENTITY CommToolbar.SMS_tooltip "Trimite un mesaj sms (Alt+S)">
+  <!ENTITY CommToolbar.SMS_tooltip_accessKey "s">
+<!ENTITY CommToolbar.Voice_tooltip "Începe un apel de voce (Alt+C)">
+  <!ENTITY CommToolbar.Voice_tooltip_accessKey "c">
+<!ENTITY CommToolbar.Video_tooltip "Începe un apel video (Alt+V)">
+  <!ENTITY CommToolbar.Video_tooltip_accessKey "v">
+<!ENTITY CommToolbar.Phone_tooltip "Începe un apel telefonic (Alt+T)">
+  <!ENTITY CommToolbar.Phone_tooltip_accessKey "t">
+<!ENTITY CommToolbar.FileTransfer_tooltip "Trimite un fişier (Alt+F)">
+  <!ENTITY CommToolbar.FileTransfer_tooltip_accessKey "f">
+
+<!-- Message Panel definitions -->
+<!ENTITY MsgSessionPanel.Toolbar.AddUser_tooltip "Adaugă un contact la această conversaţie">
+<!ENTITY MsgSessionPanel.Toolbar.AttachPanel_tooltip "Readu această conversaţi în panoul principal">
+<!ENTITY MsgSessionPanel.Toolbar.DetachPanel_tooltip "Separă această conversaţie (Alt+X)">
+<!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip "Separă apelul (Alt+S)">
+  <!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip_accessKey "S">
+
+<!ENTITY MsgSessionPanel.InviteToICQ "Păcat că nu foloseşti versiunea cea mai recentă de ICQ, pentru că doream să-ţi trimit ceva. Poţi merge chiar acum la http://www.icq.com/download pentru a descărca versiunea cea mai recentă.">
+
+<!-- Indicator's texts -->
+<!ENTITY MsgSessionPanel.TypingIndicator "&#37;s scrie...">
+<!ENTITY MsgSessionPanel.OfflineIndicator "&#37;s este offline">
+<!ENTITY MsgSessionPanel.OccupiedIndicator "Utilizatorul &#37;s este ocupat">
+<!ENTITY MsgSessionPanel.SessionClosedIndicator "&#37;s a părăsit conversaţia">
+<!ENTITY MsgSessionPanel.IdleIndicator "&#37;s nu este acolo">
+
+<!-- Spell Checker button -->
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip "Verificare ortografică (F7)">
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip_accessKey "F7">
+
+<!-- Spell Checker menu items -->
+<!ENTITY MsgSessionPanel.SpellChecker.Languages_Menu "Alegeţi o limbă">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCheckOnSend "Verifică automat înainte de trimitere">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCorrectMisspeledWord "Corectează automat cuvintele scrise greşit">
+<!ENTITY MsgSessionPanel.SpellChecker.EditCustomLexicon "Personalizează dicţionarele">
+<!ENTITY MsgSessionPanel.SpellChecker.Options "Mai multe opţiuni ortografice">
+<!ENTITY MsgSessionPanel.SpellChecker.MoreLexicons "Dicţionare adiţionale">
+
+
+<!-- Featured Tabs -->
+<!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp "Schimbă fontul (Alt+O)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp_accessKey "o">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp "Adaugă un smiley (Alt+Y)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp_accessKey "y">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp "Trimite un tZer (Alt+Z)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp_accessKey "Z">
+<!ENTITY MsgSessionPanel.FeaturedTabs.close_tab "Închide acest tab">
+
+<!-- FontEffects Bar -->
+<!ENTITY MsgSessionPanel.barFontEffects.Bold "Aldin (Ctrl+D)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Bold_accessKey "d">
+<!ENTITY MsgSessionPanel.barFontEffects.Italic "Cursiv (Ctrl+I)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Italic_accessKey "i">
+<!ENTITY MsgSessionPanel.barFontEffects.Underline "Subliniat (Ctrl+U)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Underline_accessKey "u">
+<!ENTITY MsgSessionPanel.barFontEffects.TextColor_tooltip "Culoare font">
+
+<!ENTITY MsgSessionPanel.AddContact "Adaugă">
+<!ENTITY MsgSessionPanel.AddContact_tlp "Adaugă acest contact la Lista mea de contacte">
+<!ENTITY MsgSessionPanel.Ignore "Blochează accesul">
+<!ENTITY MsgSessionPanel.Ignore_tlp "Adaugă acest contact la lista mea de acces blocat">
+<!ENTITY MsgSessionPanel.Spam "Raportează drept corespondenţă nesolicitată">
+<!ENTITY MsgSessionPanel.Spam_tlp "Aceasta este corespondenţă nesolicitată, doresc să îi fac acestui contact un raport către ICQ">
+
+<!ENTITY MsgSessionPanel.Request "Interogare status">
+  <!ENTITY MsgSessionPanel.Request_accessKey "a">
+<!ENTITY MsgSessionPanel.Request_tlp "Faceţi clic aici pentru a solicita acestui contact să îşi facă status-ul cunoscut (Alt+A)">
+
+<!ENTITY MsgSessionPanel.Send "Trimite">
+  <!ENTITY MsgSessionPanel.Send_accessKey "T">
+<!ENTITY MsgSessionPanel.Send_tlp "Trimite mesajul">
+
+<!ENTITY MsgSessionPanel.HTMLErrorTemplate "&lt;DIV style=&quot;font-family:Tahoma;font-size:13px;margin-top:5px;font-weight:bold;color:red;&quot;&gt;Eroare (&#37;X) &#37;s&lt;/DIV&gt;">
+
+<!-- <html><head><link rel="foaie de stil" href="%s\images\icqMessageDlg\Combined.css" type="text/css" /></head> -->
+<!-- <div id="antet"><div id="divCurtain" class="D-Cur"></div></div><div id="cuprins"></div></html> -->
+<!ENTITY MsgSessionPanel.HistoryHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Combined.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;div id=&quot;head&quot;&gt;&lt;div id=&quot;divCurtain&quot; class=&quot;D-Cur&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;content&quot;&gt;&lt;/div&gt;&lt;/html&gt;">
+
+<!ENTITY MsgSessionPanel.ChatRolloverSeparator "&lt;HR&gt;">
+<!-- <div><div class="utilizator d-note"><b>&#37;s</b> has joined chat</div></div> -->
+<!ENTITY MsgSessionPanel.UserJoinedHtml "&lt;div&gt;&lt;div class=&quot;utilizatorul d-note&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; a intrat în conversaţie chat&lt;/div&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.UserLeftChat "&lt;div&gt;&lt;div class=&quot;utilizatorul d-note&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; a părăsit conversaţia&lt;/div&gt;&lt;/div&gt;">
+
+<!-- <html><head><link rel="foaie de stil" href="%s\images\icqMessageDlg\Edit.css" type="text/css" /></head><body><font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font></body></html> -->
+<!ENTITY MsgSessionPanel.InputHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Edit.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;body dir=&#37;s&gt;&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;&lt;/body&gt;&lt;/html&gt;">
+<!-- <font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font> -->
+<!ENTITY MsgSessionPanel.NewMessageHTML "&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;">
+
+<!-- "Utilizator: Text" <div><div class="utilizator d-note">%s, note:</div><div class="mesaj d-note">%s</div></div>-->
+<!ENTITY MsgSessionPanel.UserStatusHTML "&lt;div&gt;&lt;div class=&quot;utilizator d-note&quot;&gt;&#37;s, note:&lt;/div&gt;&lt;div class=&quot;mesaj d-note&quot;&gt;&#37;s&lt;/div&gt;&lt;/div&gt;">
+
+<!-- Area name, Local number -->
+<!ENTITY MsgSessionPanel.SMSNumberDisplayBrackets " (&#37;s-&#37;s)">
+<!ENTITY MsgSessionPanel.SMSNumberDisplay "&#37;s-&#37;s">
+
+<!-- Devil Toggler -->
+<!ENTITY MsgSessionPanel.ShowUserDevil "Afişează demonul (Alt+D)">
+  <!ENTITY MsgSessionPanel.ShowUserDevil_accessKey "d">
+<!ENTITY MsgSessionPanel.HideUserDevil "Ascunde demonul (Alt+D)">
+<!ENTITY MsgSessionPanel.ShowOwnerDevil "Afişează demonul meu (Alt+A)">
+  <!ENTITY MsgSessionPanel.ShowOwnerDevil_accessKey "A">
+<!ENTITY MsgSessionPanel.HideOwnerDevil "Ascunde demonul meu (Alt+A)">
+
+<!-- Shown if this was 1st incoming file(s) from user and Auto-Accept is OFF -->
+
+<!-- Show Devil -->
+<!ENTITY MsgSessionPanel.userDetails "Vizualizare profil">
+
+<!-- <div class="d-legal-bkg"><a class="d-2-link" href="http://filesPrefs">Click</a> to auto-accept files from &#37;s.</div> -->
+<!ENTITY MsgSessionPanel.YouCanAutoAccept "&lt;div class=&quot;d-legal-bkg&quot;&gt;&lt;a class=&quot;d-2-link&quot; href=&quot;http://filesPrefs&quot;&gt;Click&lt;/a&gt; pentru a accepta automat fişiere de la &#37;s.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">This contact is offline.<br>The message will be delivered when the contact goes Online.</div> -->
+<!ENTITY MsgSessionPanel.MessageSentOffline "&lt;div class=&quot;d-legal-bkg&quot;&gt;Acest contact este offline.&lt;br&gt;Persoana va primi mesajul când se conectează.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">Your conversations with &#37;s are currently being saved.<BR>To change this setting, <a class="d-2-link" href="http://historyprefs/">click here</a>.</div> -->
+<!ENTITY MsgSessionPanel.YouCanDisableHistory "&lt;div class=&quot;d-legal-bkg&quot;&gt;Conversaţiile dumneavoastră se salvează în prezent.&lt;br&gt;Pentru a modifica această setare, &lt;a class=&quot;d-2-link&quot; href=&quot;http://historyprefs/&quot;&gt;faceţi clic aici&lt;/a&gt;.&lt;/div&gt;">
+
+<!-- Prompts -->
+<!ENTITY MsgSessionPanel.CloseAvSession "Vă aflaţi în acest moment într-o convorbire cu &#37;s. Doriţi să încheiaţi această convorbire?">
+<!ENTITY MsgSessionPanel.SaveExternalUser "Doriţi să salvaţi acest număr în lista de contacte telefonice?">
+<!ENTITY MsgSessionPanel.CantSendMsgToOwner "Nu puteţi trimite un mesaj către propriul dumneavoastră utilizator">
+<!ENTITY MsgSessionPanel.SwitchToChatCloseAvSession "Vă aflaţi în cursul unei convorbiri cu &#37;s. Dacă treceţi la conversaţie multiplă, acest apel se va termina. Doriţi să continuaţi?">
+<!ENTITY MsgSessionPanel.CloseChatSession "Dacă închideţi acest tab, sesiunea de conversaţie se va termina. Doriţi să continuaţi?">
+<!ENTITY MsgSessionPanel.DontSaveHistoryWarrning "Conform setărilor dumneavoastră, acest mesaj nu va fi păstrat în evidenţă după ce închideţi fereastra.">
+
+<!-- Nickname - Status text -->
+<!ENTITY MsgSessionPanel.PanelTitle "&#37;s - &#37;s">
+<!ENTITY MsgSessionPanel.EmptyChatRoomTitle "Sunteţi singur în această cameră de discuţii.">
+<!ENTITY MsgSessionPanel.ConnectingToChatRoomTitle "În curs de conectare la camera de discuţii...">
+<!ENTITY MsgSessionPanel.DisconnectedChatRoomTitle "Aţi fost deconectat de la camera de discuţii">
+
+<!-- Birthday -->
+<!-- <div class=\"utilizator d-note\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayUserHTML "&lt;div class=&quot;d-note-user&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayUser "&#37;s îşi serbează ziua de naştere">
+<!-- <div class=\"titlu d-note\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayTitleHTML "&lt;div class=&quot;d-note-title&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayTitle "&#37;s îşi serbează azi ziua de naştere!">
+<!-- <div class=\"mesaj d-note\">%s <a href=\"http:\\greetings.icq.com\">%s</a></div> -->
+<!ENTITY MsgSessionPanel.BirthdayMessageHTML "&lt;div class=&quot;d-note-message&quot;&gt;&#37;s &lt;a href=&quot;http://greetings.icq.com&quot;&gt;&#37;s&lt;/a&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayMessage "Trimiteţi utilizatorului &#37;s">
+<!ENTITY MsgSessionPanel.GreetingCard "o felicitare">
+
+<!ENTITY MsgSessionPanel.WhiteLineColor "#FFFFFF">
+<!ENTITY MsgSessionPanel.GrayLineColor  "#F3F9F9">
+
+<!ENTITY MsgSessionPanel.zlango.alwaysAutoConvert	"Converteşte întotdeauna textul la Zlango">
+<!ENTITY MsgSessionPanel.zlango.convertOn			"Activează conversia automată">
+<!ENTITY MsgSessionPanel.zlango.convertOff			"Dezactivează conversia automată">
+
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusChanged "&#37;s a încărcat un nou mesaj.">
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusURLText "Citire">
+
+<!ENTITY HistoryRecord.NickAndTime "&#37;s&nbsp;&lrm;&#37;s:">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionPanel.dtd">
+%englishFallbackDTD;

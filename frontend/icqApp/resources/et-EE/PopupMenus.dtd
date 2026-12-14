@@ -1,0 +1,104 @@
+﻿<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Näita/Peida">
+  <!ENTITY popup.ShowOrHide_accessKey "N">
+
+<!ENTITY contacts.showHide.ShowGroups "Grupid">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "G">
+<!ENTITY contacts.showHide.ShowOffline "Offlain kontaktid">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "O">
+
+<!ENTITY contacts.showHide.ShowContactLine "Kiire juurdepääs">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "K">
+<!ENTITY contacts.showHide.ShowContactDevil "Devil`id">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Sordi">
+    <!ENTITY popup.SortContacts_accessKey   "S">
+
+<!ENTITY contacts.sortContacts.ByName   "Nime järgi">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "j">
+<!ENTITY contacts.sortContacts.ByStatus   "Oleku järgi">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "e">
+<!ENTITY contacts.sortContacts.ByPopularity   "Populaarsuse järgi">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Viimatise kontakti järgi">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Viimatise kontakti järgi">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Privaatnimekirjad">
+  <!ENTITY popup.PrivacyLists_accessKey   "P">
+<!ENTITY contacts.privacyLists.AddToVisible				"Lisa minu nähtavasse nimekirja">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"v">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Eemalda minu nähtavast nimekirjast">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"m">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Lisa minu nähtamatusse nimekirja">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"i">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Eemalda minu nähtamatust nimekirjast">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"t">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Lisa minu blokeeritud nimekirja">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"b">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Eemalda minu blokeeritud nimekirjast">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"r">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Lisa minu kontaktide nimekirja">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Lisa minu blokeeritud nimekirja">
+<!ENTITY contacts.notInList.ReportAsSpam				"Teavita spämmist">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Muuda minu olekut">
+  <!ENTITY status.ChangeStatus_accessKey   "u">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Käivita...">
+  <!ENTITY popup.CommTools_accessKey  "a">
+<!ENTITY user.commTools.IM "Sõnum">
+  <!ENTITY user.commTools.IM_accessKey "m">
+<!ENTITY user.commTools.SMS "SMS-sõnum">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Häälkõne">
+  <!ENTITY user.commTools.VoiceCall_accessKey "k">
+<!ENTITY user.commTools.VideoCall "Videokõne">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Telefonikõne">
+  <!ENTITY user.commTools.PhoneCall_accessKey "T">
+<!ENTITY user.commTools.FileTransfter "Failiedastus">
+  <!ENTITY user.commTools.FileTransfter_accessKey "F">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Kustuta">
+  <!ENTITY user.contact.Delete_accessKey "K">
+<!ENTITY user.contact.Rename "Anna uus nimi">
+  <!ENTITY user.contact.Rename_accessKey "A">
+<!ENTITY user.contact.MoveToGroup "Teisalda">
+  <!ENTITY user.contact.MoveToGroup_accessKey "T">
+<!ENTITY user.contact.RequestAuthorization "Hangi olek">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "H">
+<!ENTITY user.contact.AddNotInListUser "Lisa minu kontaktide nimekirja">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "L">
+<!ENTITY user.contact.ReportAsSpam "Teavita spämmist">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "i">
+
+<!ENTITY user.receivePendingEvent "Ava sõnumid">
+<!ENTITY user.ignorePendingEvent "Loobu sõnumitest">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Grupid">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Loo uus grupp">
+  <!ENTITY groups.NewGroup_accessKey "L">
+<!ENTITY groups.CloseAll "Vähenda kõiki gruppe">
+  <!ENTITY groups.CloseAll_accessKey "V">
+<!ENTITY groups.OpenAll "Laienda kõiki gruppe">
+  <!ENTITY groups.OpenAll_accessKey "e">
+<!ENTITY groups.Rename "Anna uus nimi">
+  <!ENTITY groups.Rename_accessKey "i">
+<!ENTITY groups.Delete "Kustuta">
+  <!ENTITY groups.Delete_accessKey "t">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

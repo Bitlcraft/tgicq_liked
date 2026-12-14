@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Om ICQ">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Gå til ICQ-webstedet">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Servicebetingelser">
+<!ENTITY AboutDlg.icqLegal_toolTip "Servicebetingelser">
+
+<!ENTITY AboutDlg.Label "ICQ-version:">
+
+<!ENTITY AboutDlg.TextLineFirst "ICQ, ICQ-logoet, blomsterenheden samt andre mærker (se ICQ-servicebetingelser under http://www.icq.com/legal/) er varemærker tilhørende ICQ Inc.&lt;br&gt;&lt;br&gt;Andre virksomheder, mærker, produkter og servicenavne er varemærker eller registrerede varemærker, eller varemærker tilhørende deres respektive ejere.&lt;br&gt;References to other companies' trademarks throughout this software are not intended to imply any endorsement of or affiliations with this software or ICQ.">
+
+<!ENTITY AboutDlg.TextLineSecond "Denne ICQ-version indeholder Adobe&#174; Flash&#174; Player-software tilhørende Adobe Systems Incorporated, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Alle rettigheder forbeholdes. Adobe og Flash er varemærker tilhørende Adobe Systems Incorporated.">
+
+<!ENTITY AboutDlg.TextLineThird "Lyde fra denne version er leveret af og udført af Infected Mushroom.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Kontroller altid, om der er opdatering af servicebetingelserne tilgængelig eller via ">
+
+
+<!ENTITY AboutDlg.TextBuild "Build: ">
+<!ENTITY AboutDlg.TextLicenseVer "Licens-version: April, 2006*">
+<!ENTITY AboutDlg.TextRights "Alle rettigheder forbeholdes.">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "Denne software hører under U.S. Patent 6.449.344">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

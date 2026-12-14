@@ -1,0 +1,25 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Премахване на акаунт">
+
+<!ENTITY removeOwnerDlg.basicRemove "Обикновено премахване:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Премахва акаунта от списъка с акаунти за влизане.">
+<!ENTITY removeOwnerDlg.fullRemove "Пълно премахване:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Премахва цялата информация за акаунта от този компютър.">
+<!ENTITY removeOwnerDlg.passwordLabel "Парола за акаунта:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Въведете паролата за акаунта">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Отмени (Alt+Т)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "т">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Проверка на паролата...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Акаунтът не може да се премахне">
+<!ENTITY RemoveOwnerDlg.Header	  "Премахни">
+<!ENTITY RemoveOwnerDlg.Header_2  "от този компютър:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Въведете парола">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Невалидна парола">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

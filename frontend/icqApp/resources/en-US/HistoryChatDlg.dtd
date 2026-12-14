@@ -1,0 +1,7 @@
+
+<!ENTITY HistoryChatDlg.showMore			"Show More...">
+<!ENTITY HistoryChatDlg.close				"Close">
+
+<!ENTITY HistoryChatDlg.WhiteLineColor		"#FFFFFF">
+<!ENTITY HistoryChatDlg.GrayLineColor		"#F3F9F9">
+<!ENTITY HistoryChatDlg.SelectedLineColor	"#BCF384">

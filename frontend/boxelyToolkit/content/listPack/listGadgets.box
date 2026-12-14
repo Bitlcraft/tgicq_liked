@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/***************************************************************************
+
+ File Name:   dist/win/services/Release/boxelyToolkit/ver2_5_5_1/content/listPack/listGadgets.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+<!--
+/***************************************************************************
+
+ File Name:   listGadgets.box
+
+****************************************************************************
+C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+****************************************************************************
+
+  Copyright (c) 2007 AOL, LLC.  All rights reserved.
+  This software contains valuable confidential and proprietary
+  information of AOL, LLC. and is subject to applicable licensing
+  agreements.  Unauthorized reproduction, transmission or
+  distribution of this file and its contents is a violation of
+  applicable laws.
+
+                      A O L    C O N F I D E N T I A L
+
+***************************************************************************/
+-->
+
+
+<?boxely version="1.0"?>
+
+<!DOCTYPE window SYSTEM "box://boxelyToolkit/resources/localization.dtd">
+
+
+
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+
+    <gadget id="aolListBox" type="select">
+        <attributes view="grid" accRole="list" rightMouseMode="cursor" clearSelectionOnBlankClick="true"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#listBox"/>
+    </gadget>
+    
+
+    <gadget id="aolDataGrid" type="select">
+        <attributes view="datagrid" accRole="list" rightMouseMode="cursor"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#listBox"/>
+    </gadget>
+
+
+    <gadget id="columns" language="jscript" code="box://boxelyToolkit/content/listPack/columnHeader.js">
+        <attributes collapsable="false"/>
+        <behavior>
+            <reaction event="initialized" action="gadget:onInitialized();"/>
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolColumn" language="jscript" code="box://boxelyToolkit/content/listPack/aolColumn.js">
+        <attributes resizable="true"/>
+        <parts>
+            <box:aolButton id="name" focusMode="ignore" blockEvents="true" s:flex="1" s:maxWidth="auto" inherits="label=name,focused,toggled,tooltip,disabled=static">
+                <box:content/>
+                <box:image id="image">
+                    <box:binding elementSource="_gadget" targetProperty="sortIcon" path="sortIcon"/>
+                </box:image>
+            </box:aolButton>
+            <box:aolSplitter id="splitter" focusMode="ignore" blockEvents="true">
+                <box:binding elementSource="_gadget" targetProperty="disabled" path="resizable" sourceTransformer="toolkit:not" method="oneWay"/>
+            </box:aolSplitter>
+        </parts>
+        <behavior>
+            <reaction event="attributeSet" attributeName="collapsed" action="gadget:onCollapsed();"/>
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolRow" type="control">
+        <attributes focusMode="defer" selectableMode="item" engaged="true" blockEvents="false"/>
+    </gadget>
+
+
+
+    <gadget id="aolListItem" type="control">
+            <attributes focusMode="defer" selectableMode="item" engaged="true" blockEvents="false" accRole="listItem"/>
+    </gadget>
+
+
+
+    <gadget id="aolCell" type="text">
+        <attributes focusMode="ignore" autoTooltip="aolCell" accRole="staticText" tooltipAlign="overlap"/>
+    </gadget>
+
+
+
+    <gadget id="aolTree" type="select" language="jscript" code="box://boxelyToolkit/content/listPack/aolTree.js">
+        <attributes view="grid" treeIndent="0" accRole="outline" rightMouseMode="cursor" clearSelectionOnBlankClick="true"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#listBox">
+            <reaction event="attributeSet" attributeName="cursorIndex" action="gadget:selectionChanged();" />
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolTreeRow" type="control">
+        <attributes focusMode="defer" selectableMode="item" engaged="true" blockEvents="false" rowStroke="false" accRole="outlineItem"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandableGroupRow"/>
+    </gadget>
+
+
+
+    <gadget id="aolGroupRow" type="control">
+        <attributes colspan="1" focusMode="defer" icon="" toggled="true" toggleMode="two" selectableMode="block" engaged="true" blockEvents="false" bottomDiv="true" accRole="outlineItem"/>
+        <parts>
+            <box:aolTwistyBox id="twistyBox" ornament="false" inherits="label,icon,colspan">
+                <box:binding elementSource="_gadget" targetProperty="hideTwisty" path="icon" sourceTransformer="toolkit:notEmpty"/>
+                <box:binding id="toggled-to-expanded" elementSource="_gadget" targetProperty="expanded" path="toggled"/>
+            </box:aolTwistyBox>
+            <box:content/>
+        </parts>
+    </gadget>
+
+
+    <gadget id="aolSpanRow" type="control">
+        <attributes focusMode="defer" selectableMode="block" engaged="true" blockEvents="true" indent="0"/>
+        <parts>
+            <box:hbox id="span" inherits="colspan">
+                <box:vbox id="topLine" >
+                    <box:spacer id="spacer1"/>
+                    <box:spacer id="spacer2"/>
+                    <box:spacer id="spacer3"/>
+                </box:vbox>
+                <box:aolLabel  id="text" ornament="true" inherits="value=label,$offsetLeft=indent" s:flex="0"/>
+                <box:vbox id="bottomLine">
+                    <box:spacer id="spacer4"/>
+                    <box:spacer id="spacer5"/>
+                    <box:spacer id="spacer6"/>
+                </box:vbox>
+            </box:hbox>
+        </parts>
+    </gadget>
+    
+
+
+
+    <gadget id="aolTextCell" type="box">
+        <attributes accNameAt="aolTextCell_label" />
+        <parts>            
+            <box:binding elementSource="_parent" targetProperty="selected" path="selected" method="twoWay" />
+            <box:binding elementSource="_parent" targetProperty="$height" path="$height" method="twoWay" />
+            <box:hbox id="container" blockEvents="true" inherits="$minHeight=cellHeight,tooltip,instantTooltip,customTooltip" autoTooltip="aolTextCell_label" tooltipAlign="overlap">
+                <box:aolLabel id="aolTextCell_label" inherits="$crop=crop,$fontSize=fontSize,$fontBold=fontBold,$fontFamily=fontFamily,$textColor=textColor,value" autoTooltip="none"/>                    
+            </box:hbox>
+            <box:content/>
+        </parts>
+    </gadget>
+
+
+    <gadget id="aolTreeCell" type="box" language="jscript" code="box://boxelyToolkit/content/listPack/aolTreeControl.js">
+        <attributes focusMode="defer" label="" expanded="true" icon="" iconSelected="" container="false" textHighlightColor="white" highlightOnSelected="false" dragMode="data" accNameAt="aolTreeCell_label"/>
+        <parts>
+            <box:binding elementSource="_parent" targetProperty="container" path="container" method="twoWay" />
+            <box:hbox id="labelBox" inherits="tooltip,instantTooltip,customTooltip" autoTooltip="aolTreeCell_label" tooltipAlign="overlap">
+                <box:aolTwisty id="twistyKnob" focusMode="ignore" s:layer="above">
+                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="container" sourceTransformer="toolkit:not"
+                        targetTransformer="toolkit:not" method="twoWay" />
+                    <box:binding elementSource="_gadget" targetProperty="small" path="expanded" method="twoWay" sourceTransformer="toolkit:not"
+                        targetTransformer="toolkit:not" />
+                </box:aolTwisty>
+                <box:aolCheckButton id="checkbutton" focusMode="ignore" inherits="toggled=checked">
+                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="checkable"
+                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                </box:aolCheckButton>
+                <box:image id="icon" ornament="true">
+                    <box:binding elementSource="_gadget" targetProperty="src" path="itemSelected" sourceTransformer="gadget:getIcon();" method="oneWay" />
+                    <box:binding elementSource="_gadget" targetProperty="src" path="icon"         sourceTransformer="gadget:getIcon();" method="oneWay" />
+                    <box:binding elementSource="_gadget" targetProperty="src" path="iconSelected" sourceTransformer="gadget:getIcon();" method="oneWay" />
+                </box:image>
+                <box:aolLabel dragMode="data" id="aolTreeCell_label" inherits="value=label,collapsed=renaming,$fontSize=fontSize,$fontBold=fontBold,$fontItalics=fontItalics,$textColor=textColor,selected,expanded,container,highlightOnSelected"/>
+            </box:hbox>
+            <box:vbox id="container">
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="expanded"
+                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                <box:content/>
+            </box:vbox>
+        </parts>
+        <behavior>
+            <reaction event="doubleClick" action="gadget:toggleExpanded();"/>
+            <reaction event="keyPress" keyCode="ESCAPE" action="gadget:disableRenaming(false);"/>
+            <reaction event="keyPress" keyCode="ENTER" action="gadget:disableRenaming(true);"/>
+        </behavior>
+    </gadget>
+
+
+    <gadget id="aolListColumn" type="column">
+        <parts>
+            <box:text id="label" s:flex="1" inherits="value=label,icon,collapsed=hideHeader,accelChar=accessKey"/>
+        </parts>
+    </gadget>
+
+
+
+    <gadget id="aolTwisty" type="control">
+        <attributes focusMode="ignore" message="expand" toggleMode="two" small="false" accRole="pushButton" accName="Open" accDefaultAction="Open"/>
+        <parts>
+            <box:binding elementSource="_gadget" targetProperty="toggled" path="expanded" method="twoWay"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+
+    <gadget id="aolTwistyBox" type="box">
+        <attributes focusMode="defer" hideTwisty="false" icon="" expanded="true" accNameAt="aolTwistyBoxLabel"/>
+        <parts>
+            <box:hbox id="labelBox">
+                <box:aolTwisty id="twistyKnob" focusMode="ignore" selectableMode="block" inherits="collapsed=hideTwisty,accName"/>
+                <box:image id="icon" inherits="src=icon" ornament="true"/>
+                <box:aolLabel id="aolTwistyBoxLabel" inherits="value=label,$fontSize=fontSize,$fontBold=fontBold,dragMode" s:flex="1"/>
+            </box:hbox>
+            <box:vbox id="container">
+                <box:binding elementSource="_gadget" targetProperty="collapsed" path="expanded"
+                             method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                <box:content/>
+            </box:vbox>
+        </parts>
+        <behavior>
+            <reaction event="doubleClick" action="toolkit:Command"/>
+        </behavior>
+    </gadget>
+
+
+
+</library>

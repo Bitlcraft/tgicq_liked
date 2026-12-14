@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ICQ6 Delete user dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common 	SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % deleteDlg 	SYSTEM "box://icqApp/resources/DeleteUserDlg.dtd">
+  %common;
+  %deleteDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/theme/MUIcore/DeleteUserDlg.style.box"?>
+
+<icqWindow 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	    id="window" translucent="false" chromeless="true"
+        minimizable="true"
+        resizable="false"
+		maximizable="false"
+		defaultButton="idNo"
+		title="&deleteUserDlg.title;" style="sDelUDlg" icon="#image.icqWindow.win-default-icon">
+
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+	
+<vbox id="inputArea" style="inputAreaStyle">
+	<vbox style="DeletUser1">
+		
+		<hbox>
+			<hbox style="DeletUser1_1">
+				<image src="#image.icqError"/>
+			</hbox>
+			<hbox style="DeletUser1_2">
+				<aolMultilineStatic id="idMessage" style="moveToIgnoreLabel"/>
+			</hbox>
+		</hbox>
+
+    <hbox>
+      <hbox style="DeletUser1_3">
+        <aolCheckButton id="idMoveToIgnore" toolTip="&DeleteUserDlg.MoveToIgnore_toolTip;" accessKey="&DeleteUserDlg.MoveToIgnore_accessKey;"/>
+      </hbox>
+      <hbox style="DeletUser1_4">
+        <aolMultilineStatic id="idMoveToIgnoreLabel" style="moveToIgnoreLabel"/>
+			</hbox>
+		</hbox>
+		
+        <icqSeparator style="DeletUser1_5"/>
+    </vbox>
+		<hbox style="DeletUser2">
+			<icqPushButton id="idYes" label="&common.dialog.yes;"  style="icqPushButton1" accessKey="&common.dialog.yes_accessKey;"/>
+			<icqPushButton id="idNo" label="&common.dialog.no;"  style="icqPushButton2" accessKey="&common.dialog.no_accessKey;"/>
+		</hbox>
+	</vbox>
+
+</icqWindow>
+ 

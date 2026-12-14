@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/theme/MUICore/MiscWindows.style.box"?>
+
+<icqWindow
+	xmlns="http://www.aol.com/boxely/box.xsd"
+	xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+	id="window" style="sIcqDevilsDlg"
+	translucent="false" chromeless="true"
+	title="ICQ Devils"
+	maximizable="false"
+	minimizable="false">
+
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+	<icqFlashPlayer id="idFlashPlayer" style="sIcqDevilsDlg_1">
+		<param name="Scale" value="Default"/>
+	</icqFlashPlayer>
+
+</icqWindow>

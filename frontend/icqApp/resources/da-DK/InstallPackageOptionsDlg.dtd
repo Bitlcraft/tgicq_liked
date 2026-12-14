@@ -1,0 +1,11 @@
+<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"ICQ-pakkeinstallation">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Hvad vil du have installeret med &#37;s-pakken?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"Gør &#37;s til min standardsøgning">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"Gør &#37;s til min standardhjemmeside">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"Installer &#37;s-værktøjslinjen">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

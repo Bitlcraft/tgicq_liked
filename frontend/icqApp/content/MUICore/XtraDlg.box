@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/XtraHost.box"?>
+<icqXtrazWindow  
+		xmlns="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd"
+		xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		id="window" 
+		translucent="false" 
+		s:width="auto" 
+		s:height="auto" 
+		chromeless="true">
+	
+	<code id="nobj" language="nativeObject" src="MNObjFactory.createInstance" />
+	
+	<hbox id="XtraHostBox" s:stack="layer" s:fill="none" s:hAlign="start" s:flex="1" >
+		<icqXtraHost id="XtraHost" s:flex="1" s:hAlign="start" />	
+	</hbox>	
+	
+</icqXtrazWindow>
+

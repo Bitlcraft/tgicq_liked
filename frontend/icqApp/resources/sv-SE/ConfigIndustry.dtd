@@ -1,0 +1,23 @@
+<!ENTITY  2 "Jordbruk">
+<!ENTITY  3 "Konst">
+<!ENTITY  4 "Byggbransch">
+<!ENTITY  5 "Konsumentvaror">
+<!ENTITY  6 "Företagstjänster">
+<!ENTITY  7 "Utbildning">
+<!ENTITY  8 "Finans">
+<!ENTITY  9 "Myndigheter">
+<!ENTITY  10 "Högteknologi">
+<!ENTITY  11 "Juridik">
+<!ENTITY  12 "Tillverkning">
+<!ENTITY  13 "Media">
+<!ENTITY  14 "Medicin och sjukvård">
+<!ENTITY  15 "Ideell förening">
+<!ENTITY  16 "Friluftsliv, resor och underhållning">
+<!ENTITY  17 "Servicebransch">
+<!ENTITY  18 "Transport">
+<!ENTITY  19 "Annat">				
+<!ENTITY  0 " Ej specificerat">					
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

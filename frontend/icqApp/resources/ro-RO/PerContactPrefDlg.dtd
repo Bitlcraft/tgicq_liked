@@ -1,0 +1,18 @@
+﻿<!ENTITY perContactPrefDlg.title									"Setare pentru fiecare contact">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Activare">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Dezactivare">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Salvează istoricul">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Nu salva istoricul">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Acceptare automată">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Nu activa acceptarea automată">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Afişează anunţ">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Nu afişa anunţ">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Afişează anunţ">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Nu afişa anunţ">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

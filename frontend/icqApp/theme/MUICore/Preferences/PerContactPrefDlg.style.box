@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % opDlg SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+  %common;
+  %opDlg;
+]>
+
+<!-- Filename: OPrefsPanelPassword.style.box -->
+<?import href="box://icqApp/theme/MUITOOLKIT/coreStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+    
+	<solidBrush id="brush.rowHovered" fill="#DEE1E5" />
+	<solidBrush id="brush.rowHoveredNoAlpha" fill="#00E9EDFA" />
+	<solidBrush id="brush.rowSelected" fill="#FF9900" />
+	<solidBrush id="brush.rowSelectedFocused" fill="#FFBB56"/>
+	<solidBrush id="brush.rowFocusedStroke" fill="#6CA353"/> <!-- doesn't work for stroke yet -->
+	<solidBrush id="brush.listViewBackground" fill="#FFFFFF"/>
+	
+	<bitmap id="contactList.chevron.left.regular"   src="../../images/Preferences/arrows-back.png" />
+	<bitmap id="contactList.chevron.left.disabled"   src="../../images/Preferences/arrows-back-dis.png" />
+	<bitmap id="contactList.chevron.left.focus"   src="../../images/Preferences/arrows-back-focus.png" />
+	<bitmap id="contactList.chevron.left.hover"   src="../../images/Preferences/arrows-back-over.png" />
+	<bitmap id="contactList.chevron.left.pressed"   src="../../images/Preferences/arrows-back-press.png" />
+	<bitmap id="contactList.chevron.right.regular"  src="../../images/Preferences/arrows-forward.png" />
+	<bitmap id="contactList.chevron.right.disabled"  src="../../images/Preferences/arrows-forward-disabled.png" />
+	<bitmap id="contactList.chevron.right.focus"  src="../../images/Preferences/arrows-forward-focus.png" />
+	<bitmap id="contactList.chevron.right.hover"  src="../../images/Preferences/arrows-forward-over.png" />
+	<bitmap id="contactList.chevron.right.pressed"  src="../../images/Preferences/arrows-forward-press.png" />
+
+  	<bitmap id="stamPic" src="../../images/Preferences/small-btn.png" />
+
+	<bitmap id="image.set.per.contact.Main.Icon" src="../../images/Common/IcqIcons/WindowsIcons/win-set-per-contact.png" />
+
+  	<style tag="aolListItem" inherits="box://icqApp/theme/MUITOOLKIT/listGadgetStyles.box#aolListItem" maxWidth="auto">
+        <attribute name="hoverRowStroke" value="true" stroke="#9CC7E9"/>
+        <state name="hovered" inherits="#sGlbCLRowBgOver,#sGlbTabsBorder" strokeLayer="above" strokeCornerRadius="0"/>
+        <state name="selected" inherits="#sGlbCLRowBgPress,#sGlbTabsBorder" strokeLayer="above" strokeCornerRadius="0"/>
+        <state name="focused" inherits="#sGlbCLRowBgPress,#sGlbTabsBorder" strokeLayer="above" strokeCornerRadius="0"/>
+        <state name="disabled" opacity="50%"/>
+	</style>
+	
+	<style id="PerContactListStyle" tag="PerContactListStyle" inherits="#basicBox,#sGlbBorderColor" maxWidth="108" width="108" minWidth="108" flex="1" overflow="scroll"  margin="0"
+		padding="1" fill="#FFFFFF">
+    </style>
+	
+	<style id="icqSeparator" padding="10 0 0 0"/>
+
+  <style id="chevronBoxStyle" vAlign="center" padding="0 5 0 5"/>
+
+  <style id="goToShow" maxWidth="23" maxHeight="21">
+    <part name="label" fill="url(#contactList.chevron.right.regular)">
+      <state name="hovered" fill="url(#contactList.chevron.right.hover)"/>
+      <state name="pressed" fill="url(#contactList.chevron.right.pressed)"/>
+      <state name="disabled" fill="url(#contactList.chevron.right.disabled)"/>
+      <state name="focused" fill="url(#contactList.chevron.right.focus)">
+        <state name="pressed" fill="url(#contactList.chevron.right.pressed)"/>
+      </state>
+    </part>
+  </style>
+
+  <style id="goToNotShow" maxWidth="23" maxHeight="21" marginBottom="15">
+    <part name="label" fill="url(#contactList.chevron.left.regular)">
+      <state name="hovered" fill="url(#contactList.chevron.left.hover)"/>
+      <state name="pressed" fill="url(#contactList.chevron.left.pressed)"/>
+      <state name="disabled" fill="url(#contactList.chevron.left.disabled)"/>
+      <state name="focused" fill="url(#contactList.chevron.left.focus)">
+        <state name="pressed" fill="url(#contactList.chevron.left.pressed)"/>
+      </state>
+    </part>
+  </style>
+  
+</library>

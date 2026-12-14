@@ -1,0 +1,13 @@
+<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Ta bort grupp">
+<!ENTITY DeleteGroupDlg.Message "Vill du verkligen ta bort gruppen &#37;s?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Flytta kontakter till:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Ta bort alla kontakter i &#37;s">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Flytta kontakter till din lista med ignorerade">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "F">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

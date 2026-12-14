@@ -1,0 +1,18 @@
+<!-- Installing Package progress dialog strings -->
+<!ENTITY InstallPackageProgressDlg.Title "Сваляне на новата версия">
+<!ENTITY InstallPackageProgressDlg.PercentageFormat "&#37;d\&#37;">
+<!ENTITY InstallPackageProgressDlg.AbortDownload "Сигурни ли сте, че искате да спрете свалянето на новата версия?">
+
+<!-- -->
+<!ENTITY InstallPackage.Start				"В ход">
+<!ENTITY InstallPackage.AlreadyExistWarning	"Пакетът &#37;s е вече инсталиран. Желаете ли да инсталирате отново?">
+<!ENTITY InstallPackage.LspExistWarning		"Понастоящем ICQ се изпълнява под LSP на &#37;s. Ако изберете да продължите, ICQ ще инсталира &#37;s. Желаете ли да продължите?">
+<!ENTITY InstallPackage.DownloadingUpdates	"Сваляне на актуализации...">
+<!ENTITY InstallPackage.DownloadToolBar		"Сваляне на лента с инструменти...">
+<!ENTITY InstallPackage.Completed			"Инсталирането завърши">
+<!ENTITY InstallPackage.RestartNeededMessage "За да се изпълнят промените, ICQ трябва да се рестартира. Желаете ли ICQ да рестартира сега? ">
+<!ENTITY InstallPackage.ErrorOccurred		 "Инсталиращата програма на пакета откри грешка. Пакетът ще бъде премахнат.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageProgressDlg.dtd">
+%englishFallbackDTD;

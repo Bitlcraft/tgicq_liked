@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: AboutDlg.style.box -->
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+		
+	<style id="sMiniUPCDetailsDlg" height="200" width="190" top="center" separator_width="351" left="center" />	 
+	<style id="phoneContact" maxHeight="110" hegiht="110"/>
+	<style id="phoneContact-1" margin="0" padding="0" height="27" width="165"/>
+	<style id="phoneContact-2" paddingTop="-15"/>
+	<style id="Name" maxWidth="100"/>
+    <style id="gradian" height="43"  width="167" fill="url(#image.userMiniInfo.mm)" fillrepeat="x"/>
+	<style id="link" hspace="1" padding="20 0 0 50"/>
+</library>
+
+ 

@@ -1,0 +1,13 @@
+<!ENTITY AvServiceController.Pc2PhoneUnavailable "ICQ-telefonservice er endnu ikke tilgængelig i dit land">
+<!ENTITY AvServiceController.ProviderLabelFormat "Styret af &#37;s">
+<!ENTITY AvServiceController.AccountBalanceFormat "Din balance: &#37;0.2f$">
+<!ENTITY AvServiceController.AccountQueryFailed "Kontoforespørgsel mislykkedes">
+
+<!ENTITY AvServiceAccountBar.menuItem.BuyCredit "Køb kredit">
+<!ENTITY AvServiceAccountBar.menuItem.AccountDetails "Kontodetaljer">
+<!ENTITY AvServiceAccountBar.menuItem.CallHistory "Hent historik">
+<!ENTITY AvServiceAccountBar.menuItem.Preferences "Foretrukne">
+<!ENTITY AvServiceAccountBar.menuItem.About "Om ICQ-telefon">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvServiceController.dtd">
+%englishFallbackDTD;

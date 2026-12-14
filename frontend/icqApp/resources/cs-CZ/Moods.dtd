@@ -1,0 +1,29 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Zadejte poznámku&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Text poznámky je příliš dlouhý.">
+<!ENTITY MoodEditDlg.UnknownError "Vnitřní chyba">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Klepnutím na &#34;&#37;s&#34; můžete pokračovat v editaci &#10;nebo &#34;&#37;s&#34; zrušit změny.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Opravdu chcete odebrat tento osobní stav?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Vytvořte osobní stav, který se bude zobrazovat ostatním!&lt;br&gt; Vyberte ikonu, která nejlépe odpovídá vaší náladě,&lt;br&gt;a zadejte poznámku, kterou mohou vidět ostatní.">
+<!ENTITY MoodEditDlg.title "Správce osobního stavu">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Vyberte ikonu stavu">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "Standardní ikona ICQ">
+
+<!ENTITY Moods.StandardMoodTitle "Standard ICQ">
+<!ENTITY Moods.EmptyMoodMenuItem "Žádná poznámka">
+<!ENTITY Moods.EmptyMoodButtonTitle "Napsat poznámku…">
+
+<!ENTITY MoodsGallery.DownloadIcons "Stáhnout další ikony...">
+<!ENTITY MoodsGallery.LSPTitle "Stavy &#37;s">
+<!ENTITY MoodsGallery.SponsoredTitle "Sponzor - &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "http://webtest.il.office.aol.com/tst/ICQ6/Hagit_Handler_New.html">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

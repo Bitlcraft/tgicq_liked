@@ -1,0 +1,44 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Вие сте добавени">
+<!ENTITY BeenAddedDlg.Header "&#37;s ви добави в своя списък с контакти.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Профил">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "П">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Изпрати съобщение">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "И">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Какво да правя?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Добави към моя списък с контакти">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Добави към моя списък с контакти">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Показвай моето състояние">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Блокирай">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Блокирай и премахни от списъка с контакти">
+
+<!ENTITY BeenAddedDlg.Discard "Откажи">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Докладвай нежеланите съобщения">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s беше добавен към вашия списък с контакти">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s беше добавен към вашия списък с блокирани">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Вие сте добавени">
+<!ENTITY AuthorizationController.SelfAddedTitle "Вие сте добавени">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) ви добави">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) ви добави">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Вие добавихте &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Вие блокирахте &#37;s">
+<!ENTITY AuthorizationController.DiscardToaster "Вие отстранихте &#37;s">
+
+<!ENTITY AuthorizationController.Add "Добави">
+<!ENTITY AuthorizationController.Share "Сподели">
+<!ENTITY AuthorizationController.Accept "Добави">
+<!ENTITY AuthorizationController.Ignore "Блокирай">
+<!ENTITY AuthorizationController.Discard "Откажи">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

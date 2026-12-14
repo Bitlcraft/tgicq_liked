@@ -1,0 +1,30 @@
+<r>
+	<fs>	
+		<f name="id"	type="string" alias="c" index="true"/>
+		<f name="URL" type="string" alias="d" />
+	</fs>
+	<is>
+		<i c="RegURL"		d="http://labs.icq.com/compad/register/"/>
+		<i c="ForgotPasswURL"	d="http://labs.icq.com/compad/password/"/>
+		<i c="ChangeEmail"	d="http://labs.icq.com/compad/change_email/"/>				
+		<i c="Report"		d="http://labs.icq.com/compad/report_problem/"/>				
+		<i c="RetID"		d="http://labs.icq.com/compad/retid/"/>
+		<i c="HelpURL"		d="http://labs.icq.com/compad/faq/"/>
+
+		<i c="ForceUpgradeHelpURL" d="http://labs.icq.com/compad/faq/"/>
+
+		<i c="LegalURL"		d="http://www.icq.com/legal"/>
+		<i c="WEB"		d="http://labs.icq.com/compad/"/>
+		<i c="PasswordStrength" d="http://labs.icq.com/compad/popup.html?action=password_strength"/>
+		<i c="ConnHelpLink"	d="http://labs.icq.com/compad/faq/" /> 
+		<i c="DownloadLink"	d="http://labs.icq.com/compad/" /> 
+		<i c="EmoticonsList"	d="http://labs.icq.com/compad/emoticons/" /> 
+		<i c="SWFindContact"	d="http://labs.icq.com/compad/guides/vg_wrapper.swf?data_url=vg_data2.xml" /> 
+		<i c="SWSendIM"		d="http://labs.icq.com/compad/guides/vg_wrapper.swf?data_url=vg_data1.xml" /> 
+		<i c="SWImport"		d="http://labs.icq.com/compad/guides/vg_wrapper.swf?data_url=vg_data3.xml" /> 
+		<i c="SWUpdateProfile"	d="http://labs.icq.com/compad/guides/vg_wrapper.swf?data_url=vg_data4.xml" /> 
+		<i c="SWOptions"	d="http://labs.icq.com/compad/guides/vg_wrapper.swf?data_url=vg_data5.xml" /> 
+		<i c="SWManageCL"	d="http://labs.icq.com/compad/guides/vg_wrapper.swf?data_url=vg_data6.xml" /> 
+		<i c="SWSWMoreGuides"	d="http://labs.icq.com/compad/guides/vg_wrapper.swf?data_url=vg_data50.xml" /> 
+	</is>
+</r>	

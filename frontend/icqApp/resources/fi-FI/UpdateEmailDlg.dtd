@@ -1,0 +1,22 @@
+<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Muokkaa sähköpostia">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Vaihda &#37;s:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Syötä sähköpostiosoite:">
+<!ENTITY UpdateEmailDlg.EmailLabel "Sähköposti:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Et voi syöttää samaa sähköpostiosoitetta kahta kertaa">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Käsittellään...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Peruuta">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Peruuta">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "P">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;

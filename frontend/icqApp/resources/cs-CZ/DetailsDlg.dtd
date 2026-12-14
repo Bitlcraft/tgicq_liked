@@ -1,0 +1,125 @@
+﻿<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Telefon: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Zadejte platný datum narození.">
+<!ENTITY DetailsDialog.WWWInputError "Zadejte platnou webovou adresu.">
+<!ENTITY DetailsDialog.NoteInputError "Text poznámky ke kontaktu je príliš dlouhý.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Toto telefonní číslo již existuje.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Toto telefonní číslo již existuje.">
+<!ENTITY DetailsDialog.DialogIsDirty "Chcete uložit provedené změny?">
+<!ENTITY DetailsDialog.InvalidNickName "Musíte zadat přezdívku.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Tip! Máte k dispozici různé úrovně ochrany soukromí, které vám umožňují sdílet určité údaje (e-mail, telefonní čísla apod.) pouze s vašimi kontakty. Pokud chcete změnit úroveň zabezpečení, klepněte na položku hlavní nabídka (Main) &gt; Nastavení (Options) &gt; Ochrana soukromí (Privacy).&lt;BR&gt;Mějte na paměti, že pokud položku nenastavíte jinak, budou vámi poskytnuté údaje publikovány v adresáři ICQ a mohou je prohlížet ostatní uživatelé. Uživatelé vás budou moci vyhledat na základě těchto údajů.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Opravdu chcete odstranit své osobní údaje z aplikace ICQ?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Obecné">
+<!ENTITY DetailsDialog.ContactPanel "Kontakt">
+<!ENTITY DetailsDialog.PersonalPanel "Osobní">
+<!ENTITY DetailsDialog.UgcPanel "Moje prezentace">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Můj profil č. &#37;s">
+<!ENTITY detailsDlg.UserDetails "&#37;s– profil č.&#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "&#37;s – profil">
+<!ENTITY detailsDlg.changeOwnerDevil "Změnit moji ikonu">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Obecné informace">
+<!ENTITY DetailsDlg.EmailLabel "E-mail:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Nové e-maily:">
+<!ENTITY DetailsDlg.UpdateEmail "Upravit">
+<!ENTITY DetailsDlg.AddEmail "Přidat">
+<!ENTITY DetailsDlg.EmptyEmail "Žádná data">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Upravit nebo změnit e-mailovou adresu (Alt+U)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "U">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "Opětovně odeslat e-mail">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Klepnutím zde opakovaně odešlete e-mail s oveřením na tuto adresu (Alt+K)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "K">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Odesílání…">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "E-mail s oveřením byl odeslán uživateli &#37;s Podle pokynu v e-mailu prověřte oveření vaší adresy.">
+
+<!ENTITY detailsDlg.NameLabel "Jméno: ">
+<!ENTITY detailsDlg.FirstNameLabel "Křestní jméno:">
+<!ENTITY detailsDlg.LastNameLabel "Příjmení:">
+<!ENTITY detailsDlg.NickNameLabel "Přezdívka:">
+<!ENTITY detailsDlg.ScreenNameLabel "Číslo ICQ">
+<!ENTITY detailsDlg.DisplayNameLabel "Zobrazované jméno:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Telefon: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Více">
+<!ENTITY detailsDlg.AddPhoneEntry "Přidat telefonní číslo">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Odstranit telefonní číslo">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "n">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Přidat telefonní číslo">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "P">
+
+<!ENTITY detailsDlg.GenderLabel "Pohlaví:">
+<!ENTITY detailsDlg.BirhdayLabel "Narozeniny:">
+<!ENTITY detailsDlg.DayLabel "Den">
+<!ENTITY detailsDlg.MonthLabel "Měsíc">
+<!ENTITY detailsDlg.YearLabel "Rok">
+<!ENTITY detailsDlg.AgeLabel "Věk: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "let)">
+
+<!ENTITY detailsDlg.AboutMeLabel "O mně: ">
+<!ENTITY detailsDlg.NoteLabel "Poznámka ke kontaktu:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Adresa domu:">
+<!ENTITY detailsDlg.StreetAddressLabel "Ulice:">
+<!ENTITY detailsDlg.CityLabel "Město:">
+<!ENTITY detailsDlg.StateLabel "Stát:">
+<!ENTITY detailsDlg.CountryLabel "Země:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Místo původu:">
+
+<!ENTITY detailsDlg.WorkHealine "Práce:">
+<!ENTITY detailsDlg.CompanyLabel "Společnost:">
+<!ENTITY detailsDlg.OcupationLabel "Zaměstnání:">
+<!ENTITY detailsDlg.PositionLabel "Pozice:">
+<!ENTITY detailsDlg.WebSiteLabel "Web:">
+
+<!ENTITY detailsDlg.IcqPage "Moje stránka:">
+<!ENTITY detailsDlg.MyIcqPage "Moje stránka na webu ICQ (Alt+M)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "M">
+<!ENTITY detailsDlg.MoreWebContent "Další webový obsah >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Zobrazit další webový obsah">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Mluvím těmito jazyky: ">
+<!ENTITY detailsDlg.InterestsLabel "Zájmy: ">
+<!ENTITY detailsDlg.HomePageLabel "Domovská stránka: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Domů">
+<!ENTITY detailsDlg.Work "Práce">
+<!ENTITY detailsDlg.Mobile "Mobilní telefon">
+<!ENTITY detailsDlg.Other "Ostatní">
+<!ENTITY detailsDlg.Default "Výchozí">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Storno">
+<!ENTITY detailsDlg.cancel_toolTip "Storno">
+<!ENTITY detailsDlg.cancel_accessKey "S">
+
+<!ENTITY detailsDlg.Delete "Odstranit mé podrobnosti">
+<!ENTITY detailsDlg.Delete_toolTip "Odstranit mé podrobnosti">
+<!ENTITY detailsDlg.Delete_accessKey "d">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

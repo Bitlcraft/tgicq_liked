@@ -1,0 +1,54 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Make a call (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "g">
+<!ENTITY AvSessionPanel.Redial_tooltip "Redial (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Put call on hold (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Take call off hold (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Hang up (Alt+R)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "r">
+<!ENTITY AvSessionPanel.Accept_tooltip "Answer call (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Reject call (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Switch to waiting call (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Cancel call (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Mute microphone (Alt+U)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "u">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Mute speakers (Alt+K)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "k">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Unmute microphone (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Unmute speakers (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Adjust volume (Alt+J)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "j">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Video camera is not connected or does not function properly">
+
+<!ENTITY AvSessionPanel.Record "Record">
+<!ENTITY AvSessionPanel.MuteMic "Mute">
+<!ENTITY AvSessionPanel.MuteSpeaker "Mute">
+
+<!ENTITY AvSessionPanel.CallInitiated "Calling...">
+<!ENTITY AvSessionPanel.CallReceived "Incoming call">
+<!ENTITY AvSessionPanel.CallWaiting "Waiting call">
+<!ENTITY AvSessionPanel.CallConnecting "Connecting...">
+<!ENTITY AvSessionPanel.CallRejected "Call rejected">
+<!ENTITY AvSessionPanel.CallCanceled "Call canceled">
+<!ENTITY AvSessionPanel.CallTimeout "Call not answered">
+<!ENTITY AvSessionPanel.CallBusy "User is busy">
+<!ENTITY AvSessionPanel.CallMissed "Call missed">
+<!ENTITY AvSessionPanel.CallFailed "Call failed">
+<!ENTITY AvSessionPanel.CallConnected "Connected">
+<!ENTITY AvSessionPanel.CallDisconnected "Call ended">
+<!ENTITY AvSessionPanel.CallPaused "Call on hold">
+
+<!ENTITY AvSessionPanel.CallDuration "Talking: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s has been on hold for a long time. Do you want to end this call?">
+<!ENTITY AvSessionPanel.VideoDevices "Select Camera">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "View Profile">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "V">
+<!ENTITY AvSessionPartyMenu.Mute "Mute">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "M">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Capture Frame">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Video Settings">
+<!ENTITY AvSessionPartyMenu.FullScreen "Full Screen">

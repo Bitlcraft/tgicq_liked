@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "Opa, o ICQ tem um problema!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Clique aqui para refinar suas configurações de conexão.">
+
+<!ENTITY Error.ErrorGeneric		"Erro geral (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "Você não pode mais adicionar mais grupos ou usuários à sua Lista de contatos.">
+<!ENTITY Error.0x80040201   "Sua mensagem é muito longa. Escreva uma mensagem mais curta.">
+<!ENTITY Error.0x80040202   "Não podemos executar sua solicitação.">
+<!ENTITY Error.0x80040203   "Opa, alguma coisa saiu errado. Tente novamente mais tarde.">
+<!ENTITY Error.0x80040204   "Não podemos executar sua solicitação.">
+<!ENTITY Error.0x80040205   "Não podemos executar sua solicitação.">
+<!ENTITY Error.0x80040210   "Você tentou executar esta ação um excessivo número de vezes. Tente novamente mais tarde.">
+<!ENTITY Error.0x80040211   "Você está desconectado do ICQ e não foi possível executar sua solicitação.">
+<!ENTITY Error.0x80040213   "Senha ou conta ICQ incorreta.">
+<!ENTITY Error.0x80040214   "Não podemos executar sua solicitação.">
+<!ENTITY Error.0x80040215   "Não podemos executar sua solicitação.">
+<!ENTITY Error.0x80040218   "Liberarbate-papo: O usuário atual não tem permissão para executar esta operação.">
+<!ENTITY Error.0x80040220   "Impossível encontrar o arquivo que você está tentando enviar.">
+<!ENTITY Error.0x80040221   "O arquivo não pôde ser salvo.">
+<!ENTITY Error.0x80040222   "Senha ou conta ICQ incorreta.">
+<!ENTITY Error.0x80040223   "O arquivo não pôde ser recebido.">
+<!ENTITY Error.0x80040224   "O arquivo que você recebeu parece estar corrompido.">
+<!ENTITY Error.0x80040225   "Não é possível enviar mensagens.">
+<!ENTITY Error.0x80040226   "A chamada não pôde ser completada.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "Epa, alguma coisa saiu errado. Tente novamente.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "O hostname especificado para o servidor é inválido. ">
+<!ENTITY Error.0x80040231   "Não foi possível conectar-se ao servidor.">
+<!ENTITY Error.0x80040232   "O hostname especificado para o proxy é inválido.">
+<!ENTITY Error.0x80040233   "Não foi possível conectar-se ao proxy.">
+<!ENTITY Error.0x80040234   "Nome de usuário ou senha do servidor de proxy inválido.">
+<!ENTITY Error.0x80040235   "O hostname especificado para o túnel HTTP é inválido.">
+<!ENTITY Error.0x80040236   "Não foi possível conectar-se ao túnel HTTP."> 
+<!ENTITY Error.0x80040237   "Alguém iniciou uma seção com sua conta num computador diferente.">
+<!ENTITY Error.0x8004023f   "A conexão à rede ICQ foi perdida."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "Você não pode iniciar uma seção uma vez que sua conta foi suspensa.">
+<!ENTITY Error.0x80040241   "Para iniciar a seção você deve fazer o download da última versão do ICQ.">
+<!ENTITY Error.0x80040242   "Seu número SecureID é inválido."> 
+<!ENTITY Error.0x80040243   "Restrições de faixa etária não permitem que você inicie uma seção.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "Liberarbate-papo: A seção está cheia, não é possível adicionar mais usuários."> 
+<!ENTITY Error.0x80040254   "Liberarbate-papo: O nome especificado para esta seção era inválido."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "Liberarbate-papo: O convidado especificado foi bloqueado.">
+<!ENTITY Error.0x80040261   "Aparentemente seu contato não suporta este recurso.">
+<!ENTITY Error.0x80040262   "Este contato não pode receber mensagens off-line.">
+<!ENTITY Error.0x80040263   "Não é possível executarmos sua solicitação devido a restrições de controle dos pais do contato.">
+<!ENTITY Error.0x80040267   "Só é possível denunciar spammers se eles lhe enviarem uma mensagem.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "O contato rejeitou seu convite.">
+<!ENTITY Error.0x80040271   "O contato está ausente e, desta forma, não pode aceitar seu convite.">
+<!ENTITY Error.0x80040272   "Não podemos executar sua solicitação.">
+<!ENTITY Error.0x80040273   "Não podemos executar sua solicitação.">
+<!ENTITY Error.0x80040274   "O contato está ocupado e, desta forma, não pode aceitar seu convite.">
+<!ENTITY Error.0x80040278   "Convite cancelado. Convide este contato novamente.">
+<!ENTITY Error.0x80040279   "Seu convite atingiu o tempo limite.">
+<!ENTITY Error.0x8004027a   "Não podemos executar sua solicitação."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "Liberarbate-papo de voz: A seção foi encerrada pelo proprietário.">
+<!ENTITY Error.0x80040281   "Liberarbate-papo de voz: A seção excedeu o limite de tempo.">
+<!ENTITY Error.0x80040282   "Liberarbate-papo de voz: A seção foi encerrada porque o servidor está sendo desconectado.">
+<!ENTITY Error.0x80040283   "Liberarbate-papo de voz: O participante foi retirado por outro usuário.">
+<!ENTITY Error.0x8004028f   "Sua solicitação não pode ser executada, a seção está sendo conectada, tente novamente mais tarde.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Assegure-se de que o microfone ou a câmera foi adequadamente instalado.">
+<!ENTITY Error.0x80040324   "O dispositivo multimídia está sendo usado por outro aplicativo."> 
+<!ENTITY Error.0x80042006   "Não foi possível completar sua chamada."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Não foi possível adicionar o contato.">
+<!ENTITY Error.0x80040628   "Não é possível adicionar a si próprio na sua Lista de contatos.">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "As portas da versão de Pré-visualização do ICQ estão fechadas. Você precisa ser convidado ou deve se registrar quando disponível.">
+<!ENTITY Error.0x80040901   "O contato está ausente e, desta forma, não pode aceitar seu convite.">
+<!ENTITY Error.0x80040902   "Aparentemente sua conexão com a Internet caiu.">
+<!ENTITY Error.0x80040903   "Para usar este recurso é necessário ter o Flash instalado. Para fazer o download do Flash agora &lt;a href=http://www.macromedia.com&gt;Clique aqui&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Este e-mail já está em uso em outro número ICQ.">
+<!ENTITY Error.0x80040941	"Insira um endereço de e-mail válido.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Você tem somente &#37;s mensagens SMS para enviar.">
+<!ENTITY Error.0x80040951   "Insira um número de telefone celular válido.">
+<!ENTITY Error.0x80040952   "Atualmente você não pode enviar mensagens SMS para esse país ou para essa rede de telefonia celular.">
+<!ENTITY Error.0x80040953   "Você não pode enviar mais mensagens SMS hoje. Volte amanhã.">
+<!ENTITY Error.0x80040954   "Você deve ativar sua conta para enviar mensagens SMS.">
+<!ENTITY Error.0x80040955   "Você não pode enviar mais mensagens SMS.">
+<!ENTITY Error.0x80040956   "É necessário assinar o serviço para enviar mensagens SMS.">
+<!ENTITY Error.0x80040957   "É necessário inserir os detalhes da conta para enviar mensagens SMS.">
+<!ENTITY Error.0x80040958   "Sua conta está atualmente suspensa.">
+<!ENTITY Error.0x80040959   "Você não pode enviar mais mensagens SMS.">
+<!ENTITY Error.0x80040960   "É necessário inserir os detalhes da conta para enviar mensagens SMS.">
+<!ENTITY Error.0x80040961   "Você não pode enviar mais mensagens SMS.">
+<!ENTITY Error.0x80040962   "É necessário inserir um número de celular para enviar mensagens SMS.">
+<!ENTITY Error.0x00040951   "Nenhuma mensagem SMS pendente. Foi cobrado HK$0,8.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "Não foi possível carregar o Xtra. ">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

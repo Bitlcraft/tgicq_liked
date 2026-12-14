@@ -1,0 +1,135 @@
+<!-- ICQ6 Owner Details Skin Panel content box file -->
+<!DOCTYPE window [
+  <!ENTITY % sounds SYSTEM "box://icqApp/resources/Sounds.dtd">
+  <!ENTITY % opDlg SYSTEM "box://icqApp/resources/OwnerPrefsDlg.dtd">
+  %sounds;
+  %opDlg;
+]>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/Preferences/OwnerPrefsDlg.gadgets.box"?>
+<?import href="box://icqApp/theme/MUICore/Preferences/OPrefsPanelSkin.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+         
+    <gadget id="icqSoundCell" type="box">
+		<attributes blockEvents="false" noPreview="false" />
+		<parts>
+			<box:hbox s:vAlign="center">
+				<box:aolCheckButton id="idCheckBox" inherits="label=text">
+					<box:binding elementSource="_gadget" targetProperty="toggled" path="toggled" method="twoWay" />
+					</box:aolCheckButton>
+					<box:icqPushButton style="sBtnIcon" inherits="disabled=noPreview">
+						<box:binding elementSource="_gadget" targetProperty="id" path="id" method="oneWay" />
+					</box:icqPushButton>
+			</box:hbox>
+		</parts>
+    </gadget>
+         
+    <gadget id="icqOPrefsPanelSkin" type="box" language="nativeObject" code="MNObjFactory.createInstance" >	
+		<attributes disableOwner="false" showRestartWarning="false" />
+		<parts>
+			<box:vbox id="sOPrefsPanelSkinMainContainer">
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+				<box:vbox style="sOwContactBox">			
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.skin.headers.skins;" >
+						<box:hbox style="mainTweakMyIcqTextBox">
+							<box:aolLabel id="idSelectSkin" value="&ownerPrefsDlg.skin.selectSkin;" />
+							<box:aolCombobox style="tweakComboBoxMargin" id="idSkinsCombo">
+								<box:aolMenuItem label="&ownerPrefsDlg.skin.defaultSkin;"/>
+							</box:aolCombobox>
+							<box:aolTextButton id="idMoreSkins" label="&ownerPrefsDlg.skin.moreSkins;" disabled="false" toolTip="&ownerPrefsDlg.skin.moreSkins_toolTip;" accessKey="&ownerPrefsDlg.skin.moreSkins_accessKey;" style="sGlbMaxWidth_90" s:flex="1"/>
+						</box:hbox>
+					</box:icqPrefsGroupBox>
+					<box:icqSeparator style="prefIcqSeparator" />
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.skin.headers.languages;" accessKey="&ownerPrefsDlg.skin.headers.languages_accessKey;">
+						<box:hbox style="mainTweakMyIcqTextBox">
+							<box:aolLabel id="idSelectLanguage" value="&ownerPrefsDlg.skin.selectLanguage;" />
+							<box:aolCombobox style="tweakComboBoxMargin" id="idLanguagesCombo" />
+							<box:aolTextButton id="idMoreLanguages" label="&ownerPrefsDlg.skin.moreLanguages;" disabled="false" toolTip="&ownerPrefsDlg.skin.moreLanguages_toolTip;" accessKey="&ownerPrefsDlg.skin.moreLanguages_accessKey;" style="sGlbMaxWidth_90" s:flex="1"/>				
+						</box:hbox>
+					</box:icqPrefsGroupBox>
+					<box:icqSeparator style="prefIcqSeparator" />								
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.skin.headers.sounds;" accessKey="&ownerPrefsDlg.skin.headers.sounds_accessKey;">
+						<box:hbox style="mainTweakMyIcqTextBox">
+							<box:aolLabel id="idSelectSoundMode" value="&ownerPrefsDlg.skin.selectSoundMode;" />
+							<box:aolCombobox style="tweakComboBoxMargin" id="idSoundModesCombo" />
+						</box:hbox>				
+						<box:hbox style="mainTweakMyIcqTextBox">
+							<box:aolLabel id="idSelectSound" value="&ownerPrefsDlg.skin.selectSound;" />
+							<box:aolCombobox style="tweakComboBoxMargin" id="idSoundsCombo">
+								<box:aolMenuItem id="idDefaultScheme" label="&SoundScheme.Default;" />
+							</box:aolCombobox>
+							<box:aolTextButton id="idMoreSounds" label="&ownerPrefsDlg.skin.moreSounds;" disabled="false" toolTip="&ownerPrefsDlg.skin.moreSounds_toolTip;" accessKey="&ownerPrefsDlg.skin.moreSounds_accessKey;" style="sGlbMaxWidth_90" s:flex="1"/>
+						</box:hbox>				
+						<box:vbox style="mainTweakMyIcqWindow">
+							<!-- box:aolListBox id="idSoundList" selectMode="multiple">
+								<box:aolColumn header="false">
+									<box:column label="" s:flex="1"/>
+								</box:aolColumn>						
+								<box:rows>
+									<box:aolListItem><box:aolCell value="Test"/></box:aolListItem>
+								</box:rows>
+							</box:aolListBox -->
+							<box:box id="idSoundList">
+										<box:vbox id="idSoundListVBox">
+											<box:icqSoundCell id="ContactSignIn" text="&SoundAlias.ContactSignIn;" />
+											<box:icqSoundCell id="ContactSignOut" text="&SoundAlias.ContactSignOut;" />
+											<box:icqSoundCell id="ContactAdded" text="&SoundAlias.ContactAdded;" />
+											<box:icqSoundCell id="AddedByContact" text="&SoundAlias.AddedByContact;" />
+											<box:icqSoundCell id="IncomingXtra" text="&SoundAlias.IncomingXtra;" />
+											<box:icqSoundCell id="IncomingTzer" text="&SoundAlias.IncomingTzer;" />
+											<box:icqSoundCell id="IncomingSMS" text="&SoundAlias.IncomingSMS;" />
+											<box:icqSoundCell id="IncomingIM" text="&SoundAlias.IncomingIM;" />
+											<box:icqSoundCell id="IncomingFile" text="&SoundAlias.IncomingFile;" />
+											<box:icqSoundCell id="IncomingChat" text="&SoundAlias.IncomingChat;" />
+											<box:icqSoundCell id="IncomingMail" text="&SoundAlias.IncomingMail;" collapsed="true" />
+											<box:icqSoundCell id="IncomingAlert" text="&SoundAlias.IncomingAlert;"/>
+											<box:icqSoundCell id="OutgoingIM" text="&SoundAlias.OutgoingIM;" />
+											<box:icqSoundCell id="TypingIM" text="&SoundAlias.TypingIM;" />
+											<box:icqSoundCell id="OutgoingSMS" text="&SoundAlias.OutgoingSMS;" />
+											<box:icqSoundCell id="FileTransferDone" text="&SoundAlias.FileTransferDone;" />
+											<box:icqSoundCell id="FileTransferFailed" text="&SoundAlias.FileTransferFailed;" />
+											<box:icqSoundCell id="UserSignIn" text="&SoundAlias.UserSignIn;" />
+											<box:icqSoundCell id="UserSignOut" text="&SoundAlias.UserSignOut;" />
+											<box:icqSoundCell id="IncomingCall" text="&SoundAlias.IncomingCall;" />
+											<box:icqSoundCell id="DigitsPressed" text="&SoundAlias.DigitsPressed;" noPreview="true" />
+											<box:icqSoundCell id="SystemSound" text="&SoundAlias.System;" />
+											<box:icqSoundCell id="BirthdayReminder" text="&SoundAlias.BirthdayReminder;" />
+										</box:vbox>
+							</box:box>
+						</box:vbox>
+
+					</box:icqPrefsGroupBox>
+
+					<box:icqSeparator style="prefIcqSeparator" />
+
+					<box:icqPrefsGroupBox title="&ownerPrefsDlg.skin.headers.packages;">
+						<box:hbox style="mainTweakMyIcqPackages">
+							<box:aolTextButton id="idUninstallPackage" label="&ownerPrefsDlg.advanced.uninstallPackage;" toolTip="&ownerPrefsDlg.advanced.uninstallPackage_toolTip;" accessKey="&ownerPrefsDlg.advanced.uninstallPackage_accessKey;" style="sGlbMaxWidth_135" s:flex="1"/>
+						</box:hbox>
+					</box:icqPrefsGroupBox>
+					
+				<!--box:binding elementSource="_gadget" targetProperty="disabled" path="disableOwner" method="twoWay" / -->					
+				</box:vbox>
+				<box:aolLabel style="sRestartWarningLabel" value="&OwnerPrefsDlg.RestartNeededWarning;">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="showRestartWarning" sourceTransformer="toolkit:not" method="oneWay" />
+				</box:aolLabel>
+				<box:vbox style="sContactBorder" >
+					<box:icqSeparator col_left="true" col_right="false" />		
+				</box:vbox>		
+			</box:vbox>			
+		</parts>    
+		<behavior>
+			<reaction event="presented" action="gadget:OnPresented();" />
+		</behavior>
+    </gadget>
+
+</library>

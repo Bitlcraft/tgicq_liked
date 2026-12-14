@@ -1,0 +1,21 @@
+﻿<!-- MiniUserProfileDlg.dtd -->
+
+<!ENTITY miniUserDetails.icqPoundTitle "ICQ#">
+
+<!ENTITY miniUserDetails.aolTitle "AOL s/n:">
+
+<!ENTITY miniUserDetails.idleLogin "Jõudeolekus: ">
+
+<!ENTITY miniUserDetails.lastLogin "Onlain: ">
+
+<!ENTITY miniUserDetails.moodTitle "Personaalolek:">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContact "Vaata täisprofiili">
+
+<!ENTITY miniUserDetails.idNotifyOnlineSetPerContactPhone "Seonda ICQ numbriga">
+
+<!ENTITY miniUserDetails.autoSmsLine "Kõik sõnumid on edasi saadetud SMS-ile">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MiniUserProfileDlg.dtd">
+%englishFallbackDTD;

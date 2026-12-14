@@ -1,0 +1,25 @@
+<!-- Remove owner dialog strings -->
+<!ENTITY removeOwnerDlg.title "Odobrať účet">
+
+<!ENTITY removeOwnerDlg.basicRemove "Jednoduché odoberanie:">
+<!ENTITY removeOwnerDlg.basicRemoveDescr "Odoberie účet zo zoznamu účtov na prihlásenie.">
+<!ENTITY removeOwnerDlg.fullRemove "Úplné odoberanie:">
+<!ENTITY removeOwnerDlg.fullRemoveDescr "Odstráni z počítača všetky záznamy o účte.">
+<!ENTITY removeOwnerDlg.passwordLabel "Heslo účtu:">
+
+<!-- Remove owner tooltips and accelarator keys -->
+<!ENTITY removeOwnerDlg.password_toolTip "Zadajte správne heslo">
+<!ENTITY removeOwnerDlg.cancel_toolTip "Zrušiť (Alt+Z)">
+<!ENTITY removeOwnerDlg.cancel_accessKey "Z">
+
+<!-- dynamically loaded strings -->
+<!ENTITY RemoveOwnerDlg.Verifying "Overovanie hesla...">
+<!ENTITY RemoveOwnerDlg.Failed	  "Účet sa nepodarilo odobrať">
+<!ENTITY RemoveOwnerDlg.Header	  "Odstrániť">
+<!ENTITY RemoveOwnerDlg.Header_2  "z tohto počítača:">
+<!ENTITY RemoveOwnerDlg.EmptyPassword "Zadajte heslo">
+<!ENTITY RemoveOwnerDlg.WrongPassword "Chybné heslo">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/RemoveOwnerDlg.dtd">
+%englishFallbackDTD;

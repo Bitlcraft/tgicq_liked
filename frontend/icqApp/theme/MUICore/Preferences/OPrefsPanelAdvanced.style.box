@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: OPrefsPanelAdvanced.style.box -->
+
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<!-- ****************************************************************************
+	****************************************************************************  -->
+
+    <style id="icqOPrefsPanelAdvanced" tag="icqOPrefsPanelAdvanced" >
+		<part name="idShowNMessagesInput" minWidth="30" width="30" />
+		<part name="idOpenAndMinimizeMsgWindow" flex="1"/>
+<!--		<part name="idOpenAndMinimizeMsgWindow" flex="1" maxWidth__="auto" />  -->
+		<part name="idShortcutList" inherits="#aolInput" width="250" height="150" overflow="scroll" marginBottom="20" marginTop="20" />		
+	</style>
+
+  <style id="AdvMsgOptLastMsg" vAlign="center"/>
+  <style id="KeyBrdShortCut" vAlign="center" hAlign="center"/>
+  
+</library>

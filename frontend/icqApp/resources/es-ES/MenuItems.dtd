@@ -1,0 +1,12 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "Ver perfil">
+  <!ENTITY user.contact.UserDetails_accessKey "V">
+<!ENTITY user.contact.History "Ver histórico">
+  <!ENTITY user.contact.History_accessKey "h">
+<!ENTITY user.contact.Files "Ver archivos">
+  <!ENTITY user.contact.Files_accessKey "a">
+<!ENTITY user.contact.moreXtraz "Más...">
+  <!ENTITY user.contact.moreXtraz_accessKey "M">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

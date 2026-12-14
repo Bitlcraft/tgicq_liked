@@ -1,0 +1,33 @@
+ <!-- Remove owner dialog strings -->
+<!ENTITY addUserDlg.windowTitle   "Partner felvétele">
+<!ENTITY AddUserDlg.Title "&#37;s felvétele a partnerlistába">
+<!ENTITY addUserDlg.uinText  "">
+
+<!ENTITY AddUserDlg.DefaultMsgText "Üzenet írása &#37;s számára">
+<!ENTITY AddUserDlg.icqUinHeader "ICQ#:">
+
+<!ENTITY addUserDlg.shareStatusCheck "Állapotom mutatása">
+<!ENTITY addUserDlg.shareStatusCheck_accessKey "l">
+<!ENTITY addUserDlg.groupLabel "Hozzáadás csoporthoz:">
+
+<!ENTITY addUserDlg.cancelButton "Mégse">
+<!ENTITY addUserDlg.cancelButton_accessKey "M">
+<!ENTITY addUserDlg.cancelButtonTooltip "Mégse">
+<!ENTITY addUserDlg.addButton "Hozzáadás">
+<!ENTITY addUserDlg.addButton_accessKey "H">
+<!ENTITY addUserDlg.addButtonTooltip "Hozzáadás">
+
+<!ENTITY AddUserDlg.CantAddOwner "Saját magad nem veheted fel a partnerlistára.">
+<!ENTITY AddUserDlg.FailedAddingUser "Valamibe hiba csúszott. &#37;s nem lett felvéve a partnerlistára.">
+
+<!ENTITY AddUserBaseDlg.TooManyItemsFailure "Nem vehetsz fel több felhasználót a partnerlistába.">
+<!ENTITY AddUserBaseDlg.GroupError "Valamibe hiba csúszott. &#37;s partner az Általános csoportba lett felvéve.">
+<!ENTITY AddUserBaseDlg.UserAlreadyOnCL "&#37;s már szerepel a partnerlistán">
+<!ENTITY AddUserBaseDlg.UserAdded "&#37;s fel lett véve a partnerlistába.">
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AddUserDlg.dtd">
+%englishFallbackDTD;

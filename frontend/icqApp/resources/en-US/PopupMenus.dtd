@@ -1,0 +1,100 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Show/Hide">
+  <!ENTITY popup.ShowOrHide_accessKey "w">
+
+<!ENTITY contacts.showHide.ShowGroups "Groups">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "G">
+<!ENTITY contacts.showHide.ShowOffline "Offline Contacts">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "O">
+
+<!ENTITY contacts.showHide.ShowContactLine "Quick Access">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "Q">
+<!ENTITY contacts.showHide.ShowContactDevil "Devils">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Sort By">
+    <!ENTITY popup.SortContacts_accessKey   "B">
+
+<!ENTITY contacts.sortContacts.ByName   "Name">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "N">
+<!ENTITY contacts.sortContacts.ByStatus   "Status">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "S">
+<!ENTITY contacts.sortContacts.ByPopularity   "Popularity">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Recent Contact">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Recent Contact">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Privacy Lists">
+  <!ENTITY popup.PrivacyLists_accessKey   "P">
+<!ENTITY contacts.privacyLists.AddToVisible				"Add to my visible list">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"v">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Remove from my visible list">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"v">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Add to my invisible list">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"i">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Remove from my invisible list">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"i">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Add to my block list">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"b">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Remove from my block list">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"b">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Add to my Contact List">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Add to my block list">
+<!ENTITY contacts.notInList.ReportAsSpam				"Report as spam">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Change My Status">
+  <!ENTITY status.ChangeStatus_accessKey   "S">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Start...">
+  <!ENTITY popup.CommTools_accessKey  "S">
+<!ENTITY user.commTools.IM "Message">
+  <!ENTITY user.commTools.IM_accessKey "M">
+<!ENTITY user.commTools.SMS "SMS message">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Voice Call">
+  <!ENTITY user.commTools.VoiceCall_accessKey "o">
+<!ENTITY user.commTools.VideoCall "Video Call">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Phone Call">
+  <!ENTITY user.commTools.PhoneCall_accessKey "C">
+<!ENTITY user.commTools.FileTransfter "File Transfer">
+  <!ENTITY user.commTools.FileTransfter_accessKey "F">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Delete">
+  <!ENTITY user.contact.Delete_accessKey "D">
+<!ENTITY user.contact.Rename "Rename">
+  <!ENTITY user.contact.Rename_accessKey "R">
+<!ENTITY user.contact.MoveToGroup "Move">
+  <!ENTITY user.contact.MoveToGroup_accessKey "M">
+<!ENTITY user.contact.RequestAuthorization "Get status">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "s">
+<!ENTITY user.contact.AddNotInListUser "Add to my Contact List">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "A">
+<!ENTITY user.contact.ReportAsSpam "Report as spam">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "p">
+
+<!ENTITY user.receivePendingEvent "Open Messages">
+<!ENTITY user.ignorePendingEvent "Discard Messages">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Groups">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Create a New Group">
+  <!ENTITY groups.NewGroup_accessKey "N">
+<!ENTITY groups.CloseAll "Collapse All Groups">
+  <!ENTITY groups.CloseAll_accessKey "C">
+<!ENTITY groups.OpenAll "Expand All Groups">
+  <!ENTITY groups.OpenAll_accessKey "E">
+<!ENTITY groups.Rename "Rename">
+  <!ENTITY groups.Rename_accessKey "R">
+<!ENTITY groups.Delete "Delete">
+  <!ENTITY groups.Delete_accessKey "D">

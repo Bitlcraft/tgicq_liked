@@ -1,0 +1,14 @@
+﻿<!ENTITY EditPhoneDlg.Title "Rediger telefon">
+<!ENTITY EditPhoneDlg.InvalidNumber "Det angivne telefonnummer er ugyldigt">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+	<!ENTITY detailsDlg.OK_toolTip "OK">
+	<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Annuller">
+	<!ENTITY detailsDlg.cancel_toolTip "Annuller">
+	<!ENTITY detailsDlg.cancel_accessKey "A">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EditPhoneDlg.dtd">
+%englishFallbackDTD;

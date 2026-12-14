@@ -1,0 +1,13 @@
+<!ENTITY CLSuggest.SearchICQFor "ICQ nach &#37;s durchsuchen">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "&#37;s anrufen">
+<!ENTITY CLSuggest.SmsFormat "SMS an &#37;s senden">
+<!ENTITY CLSuggest.SearchWebFormat "Web nach &#37;s durchsuchen">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Verlauf">
+<!ENTITY CLSuggest.ClearHistory "Verlauf löschen">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz-Services kommen bald - Game-Center, Liebe, Freundschaft, Handy und mehr.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

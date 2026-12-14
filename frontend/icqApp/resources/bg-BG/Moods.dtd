@@ -1,0 +1,27 @@
+﻿<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div стил='color:#9ecad7;шрифт-размер:12px;шрифт-семейство:tahoma;поле-отгоре:-5px:;'&gt;Напишете вашата бележка&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Текстът на бележката ви е твърде дълъг.">
+<!ENTITY MoodEditDlg.UnknownError "Вътрешна грешка">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Щракнете върху &#34;&#37;s&#34;, за да продължите с редактирането на &#10;, или върху &#34;&#37;s&#34;, за да отмените промените.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Наистина ли искате да премахнете това лично състояние?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "О">
+<!ENTITY MoodEditDlg.headerEnterMessage "Създайте лично състояние, което да се вижда от всички!&lt;br&gt; Изберете икона, която отразява най-добре вашето състояние&lt;br&gt;и/или въведете бележка, която искате да се вижда от всички">
+<!ENTITY MoodEditDlg.title "Диспечер на личните състояния">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Изберете икона за статус">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "Стандартна ICQ икона">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ стандарт">
+<!ENTITY Moods.EmptyMoodMenuItem "Няма бележка">
+<!ENTITY Moods.EmptyMoodButtonTitle "Писане на бележка...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Изтегляне на допълнителни икони...">
+<!ENTITY MoodsGallery.LSPTitle "Настроения на &#37;s">
+<!ENTITY MoodsGallery.SponsoredTitle "Спонсорирано от &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Moods.dtd">
+%englishFallbackDTD;

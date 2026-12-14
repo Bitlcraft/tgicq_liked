@@ -1,0 +1,14 @@
+<r>
+	<fs>
+		<f name="Code"			type="string"	alias="c" index="true"	/>
+		<f name="LangId"		type="int"		alias="l"				/>
+		<f name="LangName"		type="string"	alias="d"				/>
+		<f name="Path"			type="string"	alias="f"				/>
+		<f name="Type"			type="int"		alias="t"				/>
+	</fs>
+	<is>
+		<i c="0"	l="24941" d="English (US)"	f="ssceam2.clx"		t="0" />
+		<i c="1"	l="24941" d="English (US)"	f="correctam.tlx"	t="2"/>
+		<i c="2"	l="24941" d="English (US)"	f="ssceam.tlx"		t="1"/>
+	</is>
+</r>

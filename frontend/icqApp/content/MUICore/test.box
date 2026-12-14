@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/WINDOWINGPACK/windowGadgets.box"?>
+
+<aolWindow xmlns="http://www.aol.com/boxely/box.xsd" xmlns:s="http://www.aol.com/boxely/style.xsd"
+	xmlns:on="http://www.aol.com/boxely/reaction.xsd" id="window" translucent="false" chromeless="true"
+	title="Test Dialog" hidden="false" s:opacity="100" s:width="450" s:height="500">
+	
+	<vbox s:flex="1">
+	</vbox>
+	
+</aolWindow>

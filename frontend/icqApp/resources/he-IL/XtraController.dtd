@@ -1,0 +1,47 @@
+﻿<!-- Strings which are dynamically loaded by the Xtra controller -->
+
+<!ENTITY XtraController.InvitationReceived "&lt;B&gt;&#37;s&lt;/B&gt; שלח לך הזמנה ל&lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationSent "שלחת ל&lt;B&gt;&#37;s&lt;/B&gt; הזמנה ל&lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationAccepted "&lt;B&gt;&#37;s&lt;/B&gt; קיבל את ההזמנה שלך ל &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationAcceptedReciever "קיבלת את ההזמנה של &lt;B&gt;&#37;s&lt;/B&gt; ל&lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationCanceled "ביטלת את &lt;B&gt;&#37;s's&lt;/B&gt; שלח ל&lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationCanceledReciever "הייתה לך הזמנה שלא נענתה מ&lt;B&gt;&#37;s&lt;/B&gt; ל&lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationRejected "&lt;B&gt;&#37;s&lt;/B&gt; דחה את ההזמנה שלך ל&lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.InvitationRejectedReciever "דחית את ההזמנה של &lt;B&gt;&#37;s&lt;/B&gt; ל&lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.MessageReceived "&lt;B&gt;&#37;s&lt;/B&gt; שלח לך &lt;B&gt;&#37;s&lt;/B&gt;">
+<!ENTITY XtraController.MessageSent "שלחת &lt;B&gt;&#37;s&lt;/B&gt; ל&lt;B&gt;&#37;s&lt;/B&gt;">
+
+<!ENTITY XtraController.InvitationToasterTitle "ICQ Xtra">
+<!ENTITY XtraController.MessageToasterTitle "ICQ Xtra">
+
+<!ENTITY XtraController.XtraNotAvailable "Xtra אינו זמין">
+<!ENTITY XtraController.DesktopShortcutPrompt "האם ברצונך להציב את קיצור הדרך של &#37;s בשולחן העבודה שלך?">
+<!ENTITY XtraController.DefaultDesktopShortcutName "ICQ Xtra">
+
+<!ENTITY XtraController.ActionAccept "קבל">
+<!ENTITY XtraController.ActionDecline "דחה">
+<!ENTITY XtraController.ActionOpen "פתח">
+<!ENTITY XtraController.ActionDiscard "השלך">
+<!ENTITY XtraController.ActionCancel "ביטול">
+<!ENTITY XtraController.ActionResend "שלח שוב">
+
+<!ENTITY XtraController.Accept_AccelKey "ק">
+<!ENTITY XtraController.Decline_AccelKey "ב">
+<!ENTITY XtraController.Open_AccelKey "פ">
+<!ENTITY XtraController.Discard_AccelKey "ה">
+<!ENTITY XtraController.Cancel_AccelKey "Esc">
+<!ENTITY XtraController.Resend_AccelKey "ש">
+
+<!ENTITY XtraController.Accept_AccelText "Alt + ק">
+<!ENTITY XtraController.Decline_AccelText "Alt + ב">
+<!ENTITY XtraController.Open_AccelText "Alt + פ">
+<!ENTITY XtraController.Discard_AccelText "Alt + ך">
+<!ENTITY XtraController.Cancel_AccelText "Esc">
+<!ENTITY XtraController.Resend_AccelText "Alt + ש">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/XtraController.dtd">
+%englishFallbackDTD;

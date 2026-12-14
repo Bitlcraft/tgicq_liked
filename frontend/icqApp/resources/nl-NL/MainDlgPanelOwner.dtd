@@ -1,0 +1,13 @@
+﻿<!ENTITY CLSuggest.SearchICQFor "Op ICQ zoeken naar '&#37;s">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "&#37;s bellen">
+<!ENTITY CLSuggest.SmsFormat "SMS verzenden naar &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Op het web zoeken naar '&#37;s">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Geschiedenis">
+<!ENTITY CLSuggest.ClearHistory "Geschiedenis wissen">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz-diensten in aantocht - game center, liefde, vriendschap, mobiel en meer.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,62 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "Konto:">
+<!ENTITY loginDlg.passwordLabel "lösenord:">
+
+<!ENTITY loginDlg.savePassword "Spara mitt lösenord">
+<!ENTITY loginDlg.savePassword_toolTip "Kom ihåg mitt lösenord nästa gång ICQ startar">
+<!ENTITY loginDlg.savePassword_accessKey "K">
+<!ENTITY loginDlg.autoLogin "Automatisk inloggning">
+<!ENTITY loginDlg.autoLogin_toolTip "Logga in mig automatiskt nästa gång ICQ startar">
+<!ENTITY loginDlg.autoLogin_accessKey "a">
+<!ENTITY loginDlg.guest "Kom inte ihåg mig">
+<!ENTITY loginDlg.guest_toolTip "Kom inte ihåg min information eller historik">
+<!ENTITY loginDlg.guest_accessKey "o">
+<!ENTITY loginDlg.startICQ "Öppna vid start">
+<!ENTITY loginDlg.startICQ_toolTip "Öppna ICQ när jag startar Windows">
+<!ENTITY loginDlg.startICQ_accessKey "p">
+<!ENTITY loginDlg.connectAs "Logga in">
+<!ENTITY loginDlg.connectAs_toolTip "Logga in till ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "g">
+<!ENTITY loginDlg.cancel "Avbryt">
+<!ENTITY loginDlg.cancel_toolTip "Avbryt">
+<!ENTITY loginDlg.cancel_accessKey "v">
+
+<!ENTITY loginDlg.newAccount "Skaffa nytt konto">
+<!ENTITY loginDlg.newAccount_toolTip "Om du inte har ett ICQ-konto kan du klicka här för att anmäla dig.">
+<!ENTITY loginDlg.removeAccount_toolTip "Ta bort konto">
+<!ENTITY loginDlg.retrievePassword "Bortglömt lösenord">
+<!ENTITY loginDlg.retrievePassword_toolTip "Klicka här om du har glömt bort din kontoinformation eller ditt lösenord.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s har tagits bort ur din dator">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "Välj ett ICQ-konto">
+<!ENTITY loginDlg.password_toolTip "Ange ditt ICQ-lösenord">
+<!ENTITY loginDlg.loginStatus_toolTip "Välj status">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "Det finns en ny version. Du måste installera den för att kunna logga in till ICQ. Vill du installera den nu?">
+<!ENTITY LoginDlgError.EmptyPassword		"Ange ett lösenord.">
+<!ENTITY LoginDlgError.EmptyScreenName		"Markera eller ange ett konto.">
+<!ENTITY LoginDlgError.InvalidScreenName	"Markera eller ange ett giltigt konto.">
+<!ENTITY LoginDlgError.InvalidPassword		"Din konto- eller lösenordsinformation är felaktig.">
+<!ENTITY LoginDlgError.SignInFailed			"Ett fel har inträffat. Försök logga in igen.">
+
+<!ENTITY ConnectionStatus.Connecting		"Ansluter...">
+<!ENTITY ConnectionStatus.Challenging		"Ansluter...">
+<!ENTITY ConnectionStatus.Discovering		"Ansluter...">
+<!ENTITY ConnectionStatus.Validating		"Verifierar...">
+<!ENTITY ConnectionStatus.Transferring		"Startar...">
+<!ENTITY ConnectionStatus.Negotiating		"Startar...">
+<!ENTITY ConnectionStatus.Starting			"Startar...">
+<!ENTITY ConnectionStatus.Online			"Läser in kontakter...">
+<!ENTITY ConnectionStatus.Disconnected		"Frånkopplad">
+<!ENTITY ConnectionStatus.Standby			"Vänteläge">
+<!ENTITY ConnectionStatus.Waiting			"Väntar...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "Återansluter om &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "Återansluter om &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"Uppdaterar data &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

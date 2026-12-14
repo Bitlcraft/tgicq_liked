@@ -1,0 +1,22 @@
+﻿<!ENTITY  2 "Mezőgazdaság">
+<!ENTITY  3 "Művészet">
+<!ENTITY  4 "Építőipar">
+<!ENTITY  5 "Fogyasztói termékek">
+<!ENTITY  6 "Vállalati szolgáltatások">
+<!ENTITY  7 "Oktatás">
+<!ENTITY  8 "Pénzügy">
+<!ENTITY  9 "Állami szektor">
+<!ENTITY  10 "Technológia">
+<!ENTITY  11 "Jog">
+<!ENTITY  12 "Gyártás">
+<!ENTITY  13 "Média">
+<!ENTITY  14 "Gyógyszeripar és egészségügy">
+<!ENTITY  15 "Nonprofit szervezet irányítása">
+<!ENTITY  16 "Szabadidősport, utazás és szórakozás">
+<!ENTITY  17 "Szolgáltatóipar">
+<!ENTITY  18 "Közlekedés">
+<!ENTITY  19 "Egyéb">				
+<!ENTITY  0 " Nincs megadva">					
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIMessage/CommToolbar.style.box"?>
+
+<!-- Filename: AvSessionDlg.style.box -->
+<library	xmlns="http://www.aol.com/boxely/resource.xsd" 
+			xmlns:box="http://www.aol.com/boxely/box.xsd"
+			xmlns:s="http://www.aol.com/boxely/style.xsd" 
+			xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+				
+	<style id="icqAvSessionDlg" minWidth="265" width="265" minHeight="520" height="520" margin="0 0 0 0"/>
+	
+	<style target="idToolbarSpacerV" inherits="#CommToolbar_Spacer"/>
+	<style target="idToolbarSpacerH" inherits="#CommToolbar_sm_Spacer"/>
+	<style target="idPanelAnchor" flex="1" padding="0 0 15 0">
+		<attribute name="fullScreen" value="true" padding="0"/>
+	</style>
+		
+	<bitmap id="image.AvSessionDlg.VoiceCall" src="../images/Common/IcqIcons/WindowsIcons/win-icon-voice-call.png"/>
+	<bitmap id="image.AvSessionDlg.VideoCall" src="../images/Common/IcqIcons/WindowsIcons/win-icon-video-call.png"/>
+	<bitmap id="image.AvSessionDlg.PhoneCall" src="../images/Common/IcqIcons/WindowsIcons/win-icon-phone-call.png"/>
+		
+	<bitmap id="Toolbar.attach" src="../images/IcqMessageDlg/Toolbar/SmallIcons/attach.png" />
+	<bitmap id="Toolbar.attachPressed" src="../images/IcqMessageDlg/Toolbar/SmallIcons/attach-press.png" />
+	<bitmap id="Toolbar.attachFocused" src="../images/IcqMessageDlg/Toolbar/SmallIcons/attach-focus.png" />
+	<bitmap id="Toolbar.attachHovered" src="../images/IcqMessageDlg/Toolbar/SmallIcons/attach-over.png" />	
+			
+	<style target="idBtnAttach">
+		<part name="icon" icon="url(#Toolbar.attach)">
+			<state name="pressed" icon="url(#Toolbar.attachPressed)"/>
+			<state name="disabled" icon="url(#Toolbar.attachDisabled)"/>
+			<state name="hovered" icon="url(#Toolbar.attachHovered)">
+				<state name="pressed" icon="url(#Toolbar.attachPressed)"/>
+			</state>
+		</part>
+	</style>	
+	
+</library>

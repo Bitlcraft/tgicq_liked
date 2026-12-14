@@ -1,0 +1,84 @@
+<!-- ICQ6 Tray Popup Menu content box file -->
+<!DOCTYPE window SYSTEM "box://icqApp/resources/TrayPopupMenu.dtd">
+
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/theme/MUICore/MainDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<!-- ****************************************************************************
+		States button with drop down gadget
+	****************************************************************************  -->
+	
+	<gadget id="icqTrayPopupMenu" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" open="false" topLevel="true" loginScreen="true" connected="false" disconnected="false"
+		waitingEvent="false" waitingInivitation="false" waitingMultiEvents="false" openText="" discardText="" msgMenuText="" focusMode="ignore"/>
+		<parts>
+			<box:menuPopup id="Popup" style="sGlbMainMenuPopupWidth" on:shutting="gadget:OnShutting()"  >
+				<box:icqMenu id="idMsgMenu" topLevelMenu="false" collapsed="true">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="waitingEvent" method="oneWay"  
+							sourceTransformer="toolkit:not"	/>
+					<box:binding elementSource="_gadget" targetProperty="label" path="msgMenuText" method="oneWay" />
+					<box:menuPopup id="idEventPopup" style="sGlbMainMenuPopupWidth"  collapsed="true">
+						<box:icqMenuItem id="idOpenEvent" label="&trayPopupMenu.open;" on:command="gadget:OnCmdOpenEvent()">
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="waitingEvent" method="oneWay"  
+							sourceTransformer="toolkit:not"	/>
+							<box:binding elementSource="_gadget" targetProperty="label" path="openText" method="oneWay" />
+						</box:icqMenuItem>
+
+						<box:icqMenuItem id="idOpenAll" label="&trayPopupMenu.openAll;" on:command="gadget:OnCmdOpenAllEvents()">
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="waitingMultiEvents" method="oneWay"  
+							sourceTransformer="toolkit:not"	/>					
+						</box:icqMenuItem>
+
+						<box:icqMenuItem id="idDiscard" label="&trayPopupMenu.discard;" on:command="gadget:OnCmdDiscardEvent()">
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="waitingEvent" method="oneWay"  
+							sourceTransformer="toolkit:not"	/>
+							<box:binding elementSource="_gadget" targetProperty="label" path="discardText" method="oneWay" />
+						</box:icqMenuItem>				
+						
+						<box:icqMenuItem id="idDiscardAll" label="&trayPopupMenu.discardAll;" on:command="gadget:OnCmdDiscardAll()">
+							<box:binding elementSource="_gadget" targetProperty="collapsed" path="waitingMultiEvents" method="oneWay"  
+							sourceTransformer="toolkit:not"	/>
+						</box:icqMenuItem>
+					</box:menuPopup>					
+				</box:icqMenu>
+
+				<box:aolMenuSeparator>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="waitingEvent" method="oneWay"  
+						sourceTransformer="toolkit:not"	/>
+				</box:aolMenuSeparator>
+				<box:icqMenuItem id="idOpenIcq" label="&trayPopupMenu.openIcq;" on:command="gadget:OnCmdOpenIcq()">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="open" method="oneWay" 
+					sourceTransformer="toolkit:not"	/>
+				</box:icqMenuItem>
+				<box:icqMenuItem id="idMin" label="&trayPopupMenu.minimize;" on:command="gadget:OnCmdMinimizeIcq()">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="minimize" method="oneWay"	/>
+				</box:icqMenuItem>
+
+				<box:box id="idActionsPlaceHolder" />
+				<box:content/>
+				<box:icqMenu label="&trayPopupMenu.statusMenu;" topLevelMenu="false">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="loginScreen" method="oneWay" />
+					<box:icqChangeStatusPopupMenu />
+				</box:icqMenu>
+				<box:icqMenuItem collapsed="true" id="idSignIn" label="&trayPopupMenu.signIn;" on:command="gadget:OnCmdSignIn()">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="disconnected" method="oneWay" 
+					sourceTransformer="toolkit:not"	/>
+				</box:icqMenuItem>
+				<box:icqMenuItem collapsed="true" id="idSignOut" label="&trayPopupMenu.signOut;" on:command="gadget:OnCmdSignOut()">
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="connected" method="oneWay"  
+					sourceTransformer="toolkit:not"	/>
+				</box:icqMenuItem>
+				
+				<box:aolMenuSeparator />
+				<box:aolMenuItem id="idExit" label="&trayPopupMenu.exit;" on:command="gadget:OnCmdExit()" icon="#image.mainMenu.ShutDown"/>				
+			</box:menuPopup>
+		</parts>
+    </gadget>
+    
+</library>

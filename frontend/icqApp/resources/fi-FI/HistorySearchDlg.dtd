@@ -1,0 +1,70 @@
+<!ENTITY HistorySearchDlg.lblHeaderTitle "Historia">
+
+<!ENTITY HistorySearchDlg.title "Hae viestejä, puheluita, tiedostoja ja muita tapahtumia:">
+
+<!ENTITY HistorySearchDlg.btnSearch "Haku">
+	<!ENTITY HistorySearchDlg.btnSearch_accessKey "H">
+<!ENTITY HistorySearchDlg.advancedTxt "Edistynyt haku">
+	<!ENTITY HistorySearchDlg.advancedTxt_accessKey "E">
+	<!ENTITY HistorySearchDlg.advancedTxt_toolTip "Vaihda Haku (Alt+E)">
+<!ENTITY HistorySearchDlg.basicTxt "Perushaku">
+	
+<!ENTITY HistorySearchDlg.lblNoResults "Historiaa ei löydy. Tarkenna hakua ja yritä uudelleen.">
+<!ENTITY HistorySearchDlg.lblFromTo "Yhteys:"> 
+<!ENTITY HistorySearchDlg.lblType "Tyyppi:">
+<!ENTITY HistorySearchDlg.lblDirection "Hae:">
+<!ENTITY HistorySearchDlg.lblFrom "Päivästä:">
+<!ENTITY HistorySearchDlg.lblUntil "Päivään:">
+<!ENTITY HistorySearchDlg.lblFreeText "Mitä haetaan:">
+
+<!ENTITY HistorySearchDlg.searchFromAll "Kaikki käyttäjät">
+
+<!ENTITY HistorySearchDlg.direction.From "Lähettäjä">
+<!ENTITY HistorySearchDlg.direction.To "Vastaanottaja">
+<!ENTITY HistorySearchDlg.direction.Both "Kaikki">
+
+<!-- Types used for combo box -->
+<!ENTITY HistorySearchDlg.msgType.All "Kaikki">
+<!ENTITY HistorySearchDlg.msgType.IM "Viestit">
+<!ENTITY HistorySearchDlg.msgType.SMS "Tekstiviestit">
+<!ENTITY HistorySearchDlg.msgType.Call "Puhelut">
+<!ENTITY HistorySearchDlg.msgType.BeenAdded "Lisää viestejä">
+<!ENTITY HistorySearchDlg.msgType.AddContact "Lisää viestejä">
+<!ENTITY HistorySearchDlg.msgType.FileTransfer "Tiedostot">
+<!ENTITY HistorySearchDlg.msgType.XtrazInvitation "Xtra-kutsut">
+<!ENTITY HistorySearchDlg.msgType.Alert "Info-hälytykset">
+<!ENTITY HistorySearchDlg.msgType.Tzer "tZers">
+   
+<!ENTITY HistorySearchDlg.IM_tooltip "Pikaviesti">
+<!ENTITY HistorySearchDlg.SMS_tooltip "Tekstiviesti">
+<!ENTITY HistorySearchDlg.URL_tooltip "URL-osoite">
+<!ENTITY HistorySearchDlg.Tzer_tooltip "Tzer">
+<!ENTITY HistorySearchDlg.ChatInvitation_tooltip "Chattikutsu">
+<!ENTITY HistorySearchDlg.Birthday_tooltip "Syntymäpäivämuistutus">
+<!ENTITY HistorySearchDlg.FileXfer_tooltip "Tiedoston siirto">
+<!ENTITY HistorySearchDlg.Xtra_tooltip "Xtra">
+<!ENTITY HistorySearchDlg.Phone_tooltip "Puhelu">
+<!ENTITY HistorySearchDlg.Voice_tooltip "Äänipuhelu">
+<!ENTITY HistorySearchDlg.Video_tooltip "Videopuhelu">
+<!ENTITY HistorySearchDlg.Alert_tooltip "Varoitus">
+<!ENTITY HistorySearchDlg.Authorization_tooltip "Kontakti lisätty">
+<!ENTITY HistorySearchDlg.BuddySharing_tooltip "Kontakti lähetetty">
+
+<!ENTITY HistorySearchDlg.closeBtn "Sulje">
+  <!ENTITY HistorySearchDlg.closeBtn_accessKey "S">
+
+<!ENTITY HistorySearchDlg.Columns.MsgType "Tyyppi">
+<!ENTITY HistorySearchDlg.Columns.MsgDirection "Tuleva/lähtevä">
+<!ENTITY HistorySearchDlg.Columns.FromTo "Yhteydenotto">
+<!ENTITY HistorySearchDlg.Columns.DateTime "Päivämäärä ja aika">
+<!ENTITY HistorySearchDlg.Columns.Preview "Viestin esikatselu">
+
+<!ENTITY HistorySearchDlg.deletePrompt "Haluatko varmasti poistaa kaikki valitut historian kohteet?">
+<!ENTITY HistorySearchDlg.resultsFormat "&#37;d historian kohtaa löydetty">
+<!ENTITY HistorySearchDlg.singleResult "1 historian kohta löydetty">
+
+<!ENTITY HistorySearchDlg.openChatWindow "Näytä sinun ja henkilön &#37;s chattihistoria">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistorySearchDlg.dtd">
+%englishFallbackDTD;

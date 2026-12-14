@@ -1,0 +1,22 @@
+﻿<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "A apărut o opţiune suplimentară pentru ICQ.">
+<!ENTITY UpgradeController.DownloadingUpgrade "Opţiunea suplimentară ICQ este în curs de descărcare...">
+<!ENTITY UpgradeController.UpgradeAvailable "A apărut o nouă versiune de ICQ. Doriţi să o instalaţi acum?">
+<!ENTITY UpgradeController.DownloadStarted "Noua versiune de ICQ este în curs de descărcare. Faceţi clic aici pentru a vedea cum decurge descărcarea.">
+<!ENTITY UpgradeController.DownloadFinished "Noua versiune de ICQ a fost descărcată. Faceţi clic aici pentru a închide ICQ şi a instala acum noua versiune.">
+<!ENTITY UpgradeController.DownloadFailed "Noua versiune de ICQ nu a putut fi descărcată.">
+<!ENTITY UpgradeController.ClosingICQ "ICQ se închide...">
+<!ENTITY UpgradeController.InstallationPrompt "Noua versiune de ICQ a fost descărcată. Doriţi să închideţi ICQ şi să o instalaţi acum?">
+<!ENTITY UpgradeController.InstallationFailed "Noua versiune de ICQ nu a putut fi instalată.">
+
+<!ENTITY UpdateController.MessageTitle "Actualizare ICQ">
+<!ENTITY UpdateController.DownloadingFiles "Actualizarea ICQ este în curs de descărcare...">
+<!ENTITY UpdateController.DownloadFinished "Actualizarea ICQ a fost descărcată.">
+<!ENTITY UpdateController.DownloadFailed "Actualizarea ICQ nu a putut fi descărcată.">
+<!ENTITY UpdateController.VersionUpdated "ICQ este actualizat.">
+<!ENTITY UpdateController.InstallationPrompt "A fost descărcată o actualizare pentru ICQ. Faceţi clic aici pentru a închide ICQ şi a instala acum noua versiune.">
+<!ENTITY UpdateController.ClosingICQ "ICQ se închide...">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

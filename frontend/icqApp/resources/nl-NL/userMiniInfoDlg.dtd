@@ -1,0 +1,12 @@
+﻿<!ENTITY userMiniInfo.text   	"Iedereen een prettige dag gewenst">
+<!ENTITY userMiniInfo.text1   	"Ik ben momenteel niet...">
+<!ENTITY userMiniInfo.text2   	"Niet-actieve login:">
+<!ENTITY userMiniInfo.text3   	"Laatste login:">
+<!ENTITY userMiniInfo.lable  	"Over mij: ">
+<!ENTITY userMiniInfo.lable1  	"Opmerking over de gebruiker: ">
+<!ENTITY userMiniInfo.lable2  	"Geen e-mail gevonden">
+<!ENTITY userMiniInfo.lable3  	"Geen telefoon toegevoegd">
+<!ENTITY userMiniInfo.link 		"Raadpleeg het volledige profiel"> 
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/userMiniInfoDlg.dtd">
+%englishFallbackDTD;

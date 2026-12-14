@@ -1,0 +1,13 @@
+﻿<!ENTITY SaveSMSContactDlg.windowTitle "Salvesta SMS kontakt">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Kas te soovite selle kasutaja salvestada oma kontaktide nimekirja?">
+<!ENTITY SaveSMSContact.Nickname "Nimi:">
+<!ENTITY SaveSMSContact.Group "Grupp:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Ära edaspidi küsi, kas SMS kontakt tuleb salvestada">
+<!ENTITY SaveSMSContact.Yes "Jah">
+<!ENTITY SaveSMSContact.No "Ei">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

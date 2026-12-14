@@ -1,0 +1,57 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Fazer uma chamada (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "g">
+<!ENTITY AvSessionPanel.Redial_tooltip "Rediscar (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Colocar uma chamada em espera (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Tirar uma chamada da espera (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Desligar (Alt+R)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "r">
+<!ENTITY AvSessionPanel.Accept_tooltip "Atender a chamada (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Recusar a chamada (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Alternar para chamada em espera (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Cancelar a chamada (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Silenciar o microfone (Alt+L)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "l">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Silenciar os alto-falantes (Alt+F)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "f">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Reativar o microfone (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Reativar os alto-falantes (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Ajustar volume (Alt+J)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "j">
+<!ENTITY AvSessionPanel.VideoError_tooltip "A câmera de vídeo não está conectada ou não funciona de forma adequada">
+
+<!ENTITY AvSessionPanel.Record "Gravar">
+<!ENTITY AvSessionPanel.MuteMic "Mudo">
+<!ENTITY AvSessionPanel.MuteSpeaker "Mudo">
+
+<!ENTITY AvSessionPanel.CallInitiated "Chamando...">
+<!ENTITY AvSessionPanel.CallReceived "Chamada recebida">
+<!ENTITY AvSessionPanel.CallWaiting "Chamada em espera">
+<!ENTITY AvSessionPanel.CallConnecting "Conectando...">
+<!ENTITY AvSessionPanel.CallRejected "Chamada recusada">
+<!ENTITY AvSessionPanel.CallCanceled "Chamada cancelada ">
+<!ENTITY AvSessionPanel.CallTimeout "Chamada não atendida">
+<!ENTITY AvSessionPanel.CallBusy "O usuário está ocupado">
+<!ENTITY AvSessionPanel.CallMissed "Chamada perdida">
+<!ENTITY AvSessionPanel.CallFailed "A chamada falhou">
+<!ENTITY AvSessionPanel.CallConnected "Conectado">
+<!ENTITY AvSessionPanel.CallDisconnected "Chamada encerrada">
+<!ENTITY AvSessionPanel.CallPaused "Chamada suspensa">
+
+<!ENTITY AvSessionPanel.CallDuration "Falando: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&quot;&#37;s está em espera a um longo tempo.&quot; Deseja encerrar esta chamada?">
+<!ENTITY AvSessionPanel.VideoDevices "Selecionar câmera">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Exibir perfil">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "x">
+<!ENTITY AvSessionPartyMenu.Mute "Mudo">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "M">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Capturar quadro">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Configurações de vídeo">
+<!ENTITY AvSessionPartyMenu.FullScreen "Tela cheia">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

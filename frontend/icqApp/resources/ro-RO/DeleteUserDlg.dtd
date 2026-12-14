@@ -1,0 +1,10 @@
+﻿<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Şterge contactul">
+<!ENTITY DeleteUserDlg.Message "Sunteţi sigur că doriţi să ştergeţi contactul &#37;s?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "Mută contactul &#37;s pe lista de ignorare">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "M">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Mută pe lista de ignorare (Alt+M)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

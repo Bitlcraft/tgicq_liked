@@ -1,0 +1,111 @@
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/tabPack/tabGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+
+<!DOCTYPE window SYSTEM "box://boxelyToolkit/resources/localization.dtd">
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+
+
+	<gadget id="icqToasterWindow" type="window" language="jscript" code="box://boxelyToolkit/content/windowingPack/aolWindow.js">
+        <attributes focusMode="defer" resizable="false" accRole="window" icon="#bmp.icon.default"
+                    minimizable="false" maximizable="false" closable="true"/>
+        <parts>
+            <box:vbox s:vAlign="center" id="titleBarIconBox">
+               <box:image id="titleBarIcon" dragMode="" inherits="src=icon,active" s:padding="0" />
+            </box:vbox>						
+            <box:hbox id="titleGroup" inherits="active"  on:mouseDown="gadget:onClickTitleBar();" on:doubleClick="gadget:onDoubleClickTitlebar();" >
+                <box:hbox id="titleBarBox">
+                	<box:aolLabel dragMode="" id="titleBarLabel" inherits="value=title,active" autoTooltip="none"/>
+                </box:hbox>
+                <box:hbox id="titleLeftCorner" dragMode="">				
+                </box:hbox>
+                <box:vbox s:flex="1" id="windowBar"> 
+                    <box:aolTitleBar id="titleBar"  s:flex="0" inherits="active" dragMode="" >					
+		                <box:hbox s:flex="1">													
+		                </box:hbox>												
+                        <box:hbox id="windowControls">
+                            <box:icqTitleBarMinButton id="titleBarMin" message="minimize" inherits="active,flash,isFlashing">
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="minimizable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                            </box:icqTitleBarMinButton>
+                            <box:box> 
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximizable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                <box:icqTitleBarMaxButton id="titleBarMax" message="maximize" inherits="active,flash,isFlashing">
+                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized" method="twoWay"/>
+                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized" method="twoWay"/>
+                                </box:icqTitleBarMaxButton>
+                                <box:icqTitleBarRestoreButton id="titleBarRestore" message="restore" inherits="active,flash,isFlashing">
+                                    <box:binding elementSource="_gadget" targetProperty="collapsed" path="maximized"
+                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                    <box:binding elementSource="_gadget" targetProperty="hidden" path="maximized"
+                                                method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                                </box:icqTitleBarRestoreButton>
+                            </box:box>
+                            <box:icqTitleBarCloseButton id="titleBarClose" inherits="active=allways_active,flash,isFlashing">
+                                <box:binding elementSource="_gadget" targetProperty="collapsed" path="closable"
+                                            method="twoWay" sourceTransformer="toolkit:not" targetTransformer="toolkit:not"/>
+                            </box:icqTitleBarCloseButton>
+                        </box:hbox>
+                    </box:aolTitleBar>
+                </box:vbox>
+                <box:vbox id="titleRightCorner">
+                </box:vbox>
+            </box:hbox>
+            <box:box id="windowGripTop" inherits="active"/>
+            <box:hbox s:flex="1">
+                <box:box id="windowGripLeft" inherits="active"/> 
+                <box:vbox id="aolWindowContent" inherits="$overflow=overflow,$padding=internalPadding" >
+                    <box:content/>
+                </box:vbox>
+                <box:box id="windowGripRight" inherits="active"/>
+            </box:hbox>
+            <box:hbox id="windowGripBottom" inherits="active">
+				<box:image id="windowGripBottomLeft" src="url(#image.icqToasterWindow.blc)" />
+				<box:hbox id="windowGripBottomMiddle"> 
+				</box:hbox>
+				<box:image id="windowGripBottomRight" src="url(#image.icqToasterWindow.brc)"/>
+            </box:hbox>			
+        </parts>
+        <behavior>
+            <reaction event="doubleclick" action="gadget:onDoubleClickWindow();"/>
+            <reaction event="attributeSet" attributeName="accTheme" action="gadget:onAccThemeChange();"/>
+        </behavior>
+    </gadget>
+	
+	 <gadget id="toasterButton" type="control">
+        <attributes accRole="pushButton" focusMode="ignore"/>
+        <parts>
+            <box:image id="iconbox" inherits="src=iconbox"/>
+            <box:image id="icon" inherits="src=icon"/>
+        </parts>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable">
+            <reaction event="keyPress" ctrl="false" shift="false" keyCode="SPACE" action="toolkit:Command" />
+        </behavior>
+    </gadget>
+		
+	 <gadget id="toasterInput" type="nativeText" language="jscript" code="box://boxelyToolkit/content/core/aolInput.js">
+        <attributes engaged="true" hscrollable="true" accRole="text" context="_inputContext"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#input">
+            <reaction event="contextMenu" action="gadget:onContextMenu();"/>
+        </behavior>
+    </gadget>
+	
+	 <gadget id="summaryInput" type="nativeText" language="jscript" code="box://boxelyToolkit/content/core/aolInput.js">
+        <attributes engaged="true" hscrollable="true" accRole="text" context="_inputContext"/>
+        <behavior inherits="box://boxelyToolkit/content/behaviors.box#input">
+            <reaction event="contextMenu" action="gadget:onContextMenu();"/>
+        </behavior>
+    </gadget>
+	
+</library>

@@ -1,0 +1,103 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Afişează/Ascunde">
+  <!ENTITY popup.ShowOrHide_accessKey "A">
+
+<!ENTITY contacts.showHide.ShowGroups "Grupuri">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "G">
+<!ENTITY contacts.showHide.ShowOffline "Contacte offline">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "o">
+
+<!ENTITY contacts.showHide.ShowContactLine "Acces rapid">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "r">
+<!ENTITY contacts.showHide.ShowContactDevil "Demoni">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Sortare după">
+    <!ENTITY popup.SortContacts_accessKey   "d">
+
+<!ENTITY contacts.sortContacts.ByName   "Nume">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "N">
+<!ENTITY contacts.sortContacts.ByStatus   "Status">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "S">
+<!ENTITY contacts.sortContacts.ByPopularity   "Popularitate">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Contact recent">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Contact recent">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Liste discrete">
+  <!ENTITY popup.PrivacyLists_accessKey   "L">
+<!ENTITY contacts.privacyLists.AddToVisible				"Adaugă pe lista mea vizibilă">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"v">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Şterge din lista mea vizibilă">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"t">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Adaugă pe lista mea invizibilă">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"i">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Şterge din lista mea invizibilă">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"e">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Adaugă pe lista mea de blocare a accesului">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"b">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Şterge din lista mea de blocare a accesului">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"g">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Adaugă pe Lista mea de contacte">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Adaugă pe lista mea de blocare a accesului">
+<!ENTITY contacts.notInList.ReportAsSpam				"Raportează drept corespondenţă nesolicitată">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Modificare status">
+  <!ENTITY status.ChangeStatus_accessKey   "s">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "În curs de lansare...">
+  <!ENTITY popup.CommTools_accessKey  "l">
+<!ENTITY user.commTools.IM "Mesaj">
+  <!ENTITY user.commTools.IM_accessKey "j">
+<!ENTITY user.commTools.SMS "Mesaj SMS">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Apel de voce">
+  <!ENTITY user.commTools.VoiceCall_accessKey "o">
+<!ENTITY user.commTools.VideoCall "Apel video">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Apel telefonic">
+  <!ENTITY user.commTools.PhoneCall_accessKey "t">
+<!ENTITY user.commTools.FileTransfter "Transfer de fişiere">
+  <!ENTITY user.commTools.FileTransfter_accessKey "f">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Ştergere">
+  <!ENTITY user.contact.Delete_accessKey "g">
+<!ENTITY user.contact.Rename "Redenumeşte">
+  <!ENTITY user.contact.Rename_accessKey "n">
+<!ENTITY user.contact.MoveToGroup "Mută">
+  <!ENTITY user.contact.MoveToGroup_accessKey "M">
+<!ENTITY user.contact.RequestAuthorization "Interogare status">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "I">
+<!ENTITY user.contact.AddNotInListUser "Adaugă pe Lista mea de contacte">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "c">
+<!ENTITY user.contact.ReportAsSpam "Raportează drept corespondenţă nesolicitată">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "p">
+
+<!ENTITY user.receivePendingEvent "Deschidere mesaje">
+<!ENTITY user.ignorePendingEvent "Ştergere mesaje">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Grupuri">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Creează un nou grup">
+  <!ENTITY groups.NewGroup_accessKey "n">
+<!ENTITY groups.CloseAll "Restrânge afişarea tuturor grupurilor">
+  <!ENTITY groups.CloseAll_accessKey "a">
+<!ENTITY groups.OpenAll "Extinde afişarea tuturor grupurilor">
+  <!ENTITY groups.OpenAll_accessKey "E">
+<!ENTITY groups.Rename "Redenumeşte">
+  <!ENTITY groups.Rename_accessKey "m">
+<!ENTITY groups.Delete "Ştergere">
+  <!ENTITY groups.Delete_accessKey "t">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

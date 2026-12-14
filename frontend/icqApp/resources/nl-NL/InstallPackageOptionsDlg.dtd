@@ -1,0 +1,11 @@
+﻿<!-- Install Package Options Dialog strings -->
+<!ENTITY enterPasswordDlg.OK_accessKey "ENTER">
+<!ENTITY InstallPackageOptionsDlg.title				"Installatie ICQ-pakket">
+<!ENTITY InstallPackageOptionsDlg.explenation		"Wat wilt u met pakket &#37;s installeren?">
+<!ENTITY InstallPackageOptionsDlg.DefaultSearch		"&#37;s als mijn standaard zoekmachine instellen">
+<!ENTITY InstallPackageOptionsDlg.DefaultHomePage	"&#37;s als mijn standaard startpagina instellen">
+<!ENTITY InstallPackageOptionsDlg.InstallToolbar	"De toolbar van &#37;s installeren">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/InstallPackageOptionsDlg.dtd">
+%englishFallbackDTD;

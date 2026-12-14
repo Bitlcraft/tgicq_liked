@@ -1,0 +1,163 @@
+<!-- ***** en-US\MsgPanel.dtd ***** -->
+
+<!-- Communication toolbar definitions -->
+<!ENTITY CommToolbar.AddUser_tooltip "Agregar un contacto a esta conversación (Alt+A)">
+  <!ENTITY CommToolbar.AddUser_tooltip_accessKey "A">
+<!ENTITY CommToolbar.IM_tooltip "Enviar mensaje instantáneo (Alt+E)">
+  <!ENTITY CommToolbar.IM_tooltip_accessKey "E">
+<!ENTITY CommToolbar.SMS_tooltip "Enviar un SMS (Alt+S)">
+  <!ENTITY CommToolbar.SMS_tooltip_accessKey "S">
+<!ENTITY CommToolbar.Voice_tooltip "Iniciar llamada de voz (Alt+I)">
+  <!ENTITY CommToolbar.Voice_tooltip_accessKey "I">
+<!ENTITY CommToolbar.Video_tooltip "Iniciar llamada de vídeo (Alt+V)">
+  <!ENTITY CommToolbar.Video_tooltip_accessKey "v">
+<!ENTITY CommToolbar.Phone_tooltip "Iniciar llamada telefónica (Alt+T)">
+  <!ENTITY CommToolbar.Phone_tooltip_accessKey "t">
+<!ENTITY CommToolbar.FileTransfer_tooltip "Enviar un archivo (Alt+H)">
+  <!ENTITY CommToolbar.FileTransfer_tooltip_accessKey "h">
+
+<!-- Message Panel definitions -->
+<!ENTITY MsgSessionPanel.Toolbar.AddUser_tooltip "Añadir un contacto a esta conversación">
+<!ENTITY MsgSessionPanel.Toolbar.AttachPanel_tooltip "Devolver esta conversación a la pizarra principal">
+<!ENTITY MsgSessionPanel.Toolbar.DetachPanel_tooltip "Separar esta conversación (Alt+X)">
+<!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip "Separar la llamada (Alt+S)">
+  <!ENTITY MsgSessionPanel.Toolbar.DetachAv_tooltip_accessKey "S">
+
+<!ENTITY MsgSessionPanel.InviteToICQ "Es una pena que no tengas la última versión de ICQ, porque quería enviarte algo. Entra en http://www.icq.com/download para descargar ahora la última versión.">
+
+<!-- Indicator's texts -->
+<!ENTITY MsgSessionPanel.TypingIndicator "&#37;s está escribiendo...">
+<!ENTITY MsgSessionPanel.OfflineIndicator "&#37;s no está en línea">
+<!ENTITY MsgSessionPanel.OccupiedIndicator "&#37;s está ocupado/a">
+<!ENTITY MsgSessionPanel.SessionClosedIndicator "&#37;s ha salido de la conversación">
+<!ENTITY MsgSessionPanel.IdleIndicator "&#37;s no está">
+
+<!-- Spell Checker button -->
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip "Ortografía (F7)">
+<!ENTITY MsgSessionPanel.SpellChecker_tooltip_accessKey "F7">
+
+<!-- Spell Checker menu items -->
+<!ENTITY MsgSessionPanel.SpellChecker.Languages_Menu "Escoger un idioma">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCheckOnSend "Corregir ortografía automáticamente antes de enviar">
+<!ENTITY MsgSessionPanel.SpellChecker.AutoCorrectMisspeledWord "Corregir automáticamente las palabras mal escritas">
+<!ENTITY MsgSessionPanel.SpellChecker.EditCustomLexicon "Personalizar diccionarios">
+<!ENTITY MsgSessionPanel.SpellChecker.Options "Más opciones de ortografía">
+<!ENTITY MsgSessionPanel.SpellChecker.MoreLexicons "Diccionarios adicionales">
+
+
+<!-- Featured Tabs -->
+<!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp "Cambia el tipo de letra (Alt+T)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Text_tlp_accessKey "t">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp "Añadir un Smiley (Alt+Y)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Smiley_tlp_accessKey "y">
+<!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp "Envía un tZer (Alt+Z)">
+  <!ENTITY MsgSessionPanel.FeaturedTabs.Teaser_tlp_accessKey "Z">
+<!ENTITY MsgSessionPanel.FeaturedTabs.close_tab "Cerrar la pestaña">
+
+<!-- FontEffects Bar -->
+<!ENTITY MsgSessionPanel.barFontEffects.Bold "Negrita (Ctrl+N)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Bold_accessKey "N">
+<!ENTITY MsgSessionPanel.barFontEffects.Italic "Cursiva (Ctrl+C)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Italic_accessKey "C">
+<!ENTITY MsgSessionPanel.barFontEffects.Underline "Subrayado (Ctrl+S)">
+  <!ENTITY MsgSessionPanel.barFontEffects.Underline_accessKey "S">
+<!ENTITY MsgSessionPanel.barFontEffects.TextColor_tooltip "Color de letra">
+
+<!ENTITY MsgSessionPanel.AddContact "Añadir ">
+<!ENTITY MsgSessionPanel.AddContact_tlp "Añadir este contacto a mi Lista de contactos">
+<!ENTITY MsgSessionPanel.Ignore "Bloquear">
+<!ENTITY MsgSessionPanel.Ignore_tlp "Añadir este contacto a mi lista de bloqueados">
+<!ENTITY MsgSessionPanel.Spam "Informar spam">
+<!ENTITY MsgSessionPanel.Spam_tlp "Esto es spam, informar sobre este contacto a ICQ">
+
+<!ENTITY MsgSessionPanel.Request "Obtener estado">
+  <!ENTITY MsgSessionPanel.Request_accessKey "a">
+<!ENTITY MsgSessionPanel.Request_tlp "Pincha aquí para pedirle a este contacto compartir su estado (ALT+A)">
+
+<!ENTITY MsgSessionPanel.Send "Enviar">
+  <!ENTITY MsgSessionPanel.Send_accessKey "E">
+<!ENTITY MsgSessionPanel.Send_tlp "Enviar el mensaje">
+
+<!ENTITY MsgSessionPanel.HTMLErrorTemplate "&lt;DIV style=&quot;font-family:Tahoma;font-size:13px;margin-top:5px;font-weight:bold;color:red;&quot;&gt;Error (&#37;X) &#37;s&lt;/DIV&gt;">
+
+<!-- <html><head><link rel="hoja de estilo" href="%s\images\icqMessageDlg\Combined.css" type="text/css" /></head> -->
+<!-- <div id="cabecera"><div id="divCurtain" class="D-Cur"></div></div><div id="contenido"></div></html> -->
+<!ENTITY MsgSessionPanel.HistoryHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Combined.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;div id=&quot;head&quot;&gt;&lt;div id=&quot;divCurtain&quot; class=&quot;D-Cur&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;content&quot;&gt;&lt;/div&gt;&lt;/html&gt;">
+
+<!ENTITY MsgSessionPanel.ChatRolloverSeparator "&lt;HR&gt;">
+<!-- <div><div class="d-note-user"><b>&#37;s</b> has joined chat</div></div> -->
+<!ENTITY MsgSessionPanel.UserJoinedHtml "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; se ha unido al chat&lt;/div&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.UserLeftChat "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&lt;b&gt;&#37;s&lt;/b&gt; ha abandonado el chat&lt;/div&gt;&lt;/div&gt;">
+
+<!-- <html><head><link rel="hoja de estilo" href="%s\images\icqMessageDlg\Edit.css" type="text/css" /></head><body><font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font></body></html> -->
+<!ENTITY MsgSessionPanel.InputHTML "&lt;html&gt;&lt;head&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;&#37;s\images\icqMessageDlg\Edit.css&quot; type=&quot;text/css&quot; /&gt;&lt;/head&gt;&lt;body dir=&#37;s&gt;&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;&lt;/body&gt;&lt;/html&gt;">
+<!-- <font face="&#37;s" color="&#37;s" size="&#37;s">&#37;s</font> -->
+<!ENTITY MsgSessionPanel.NewMessageHTML "&lt;font face=&quot;&#37;s&quot; color=&quot;&#37;s&quot; size=&quot;&#37;s&quot;&gt;&#37;s&lt;/font&gt;">
+
+<!-- "Usuario: Texto" <div><div class="d-note-user">%s, note:</div><div class="d-note-message">%s</div></div>-->
+<!ENTITY MsgSessionPanel.UserStatusHTML "&lt;div&gt;&lt;div class=&quot;d-note-user&quot;&gt;&#37;s, note:&lt;/div&gt;&lt;div class=&quot;d-note-message&quot;&gt;&#37;s&lt;/div&gt;&lt;/div&gt;">
+
+<!-- Area name, Local number -->
+<!ENTITY MsgSessionPanel.SMSNumberDisplayBrackets " (&#37;s-&#37;s)">
+<!ENTITY MsgSessionPanel.SMSNumberDisplay "&#37;s-&#37;s">
+
+<!-- Devil Toggler -->
+<!ENTITY MsgSessionPanel.ShowUserDevil "Mostrar Avatar (Alt+A)">
+  <!ENTITY MsgSessionPanel.ShowUserDevil_accessKey "A">
+<!ENTITY MsgSessionPanel.HideUserDevil "Ocultar Avatar (Alt+A)">
+<!ENTITY MsgSessionPanel.ShowOwnerDevil "Mostrar mi Avatar (Alt+T)">
+  <!ENTITY MsgSessionPanel.ShowOwnerDevil_accessKey "t">
+<!ENTITY MsgSessionPanel.HideOwnerDevil "Ocultar mi Avatar (Alt+T)">
+
+<!-- Shown if this was 1st incoming file(s) from user and Auto-Accept is OFF -->
+
+<!-- Show Devil -->
+<!ENTITY MsgSessionPanel.userDetails "Ver perfil">
+
+<!-- <div class="d-legal-bkg"><a class="d-2-link" href="http://filesPrefs">Click</a> to auto-accept files from &#37;s.</div> -->
+<!ENTITY MsgSessionPanel.YouCanAutoAccept "&lt;div class=&quot;d-legal-bkg&quot;&gt;&lt;a class=&quot;d-2-link&quot; href=&quot;http://filesPrefs&quot;&gt;Click&lt;/a&gt; para aceptar automáticamente archivos de &#37;s.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">This contact is offline.<br>The message will be delivered when the contact goes Online.</div> -->
+<!ENTITY MsgSessionPanel.MessageSentOffline "&lt;div class=&quot;d-legal-bkg&quot;&gt;Este contacto no está en línea.&lt;br&gt;El mensaje será entregado cuando el contacto vuelva a estar en línea.&lt;/div&gt;">
+<!-- <div class="d-legal-bkg">Your conversations with &#37;s are currently being saved.<BR>To change this setting, <a class="d-2-link" href="http://historyprefs/">click here</a>.</div> -->
+<!ENTITY MsgSessionPanel.YouCanDisableHistory "&lt;div class=&quot;d-legal-bkg&quot;&gt;Se están guardando tus conversaciones.&lt;br&gt;Para cambiar esta configuración, &lt;a class=&quot;d-2-link&quot; href=&quot;http://historyprefs/&quot;&gt;click here&lt;/a&gt;.&lt;/div&gt;">
+
+<!-- Prompts -->
+<!ENTITY MsgSessionPanel.CloseAvSession "Estás en medio de una llamada con &#37;s. ¿Quieres cortar esta llamada?">
+<!ENTITY MsgSessionPanel.SaveExternalUser "¿Quieres guardar este número como contacto telefónico?">
+<!ENTITY MsgSessionPanel.CantSendMsgToOwner "No puedes enviarte un mensaje a ti mismo">
+<!ENTITY MsgSessionPanel.SwitchToChatCloseAvSession "Estás en medio de una llamada con &#37;s. Cambiar a multi chat terminará la llamada. ¿Deseas continuar?">
+<!ENTITY MsgSessionPanel.CloseChatSession "Cerrar esta ficha terminará tu sesión de chat. ¿Deseas continuar?">
+<!ENTITY MsgSessionPanel.DontSaveHistoryWarrning "Según tu configuración, la historia de esta conversación no será recordada después de que hayas cerrado la ventana.">
+
+<!-- Nickname - Status text -->
+<!ENTITY MsgSessionPanel.PanelTitle "&#37;s - &#37;s">
+<!ENTITY MsgSessionPanel.EmptyChatRoomTitle "Estás solo en esta sala de chat">
+<!ENTITY MsgSessionPanel.ConnectingToChatRoomTitle "Conectando a sala de chat...">
+<!ENTITY MsgSessionPanel.DisconnectedChatRoomTitle "Has sido desconectado de la sala de chat">
+
+<!-- Birthday -->
+<!-- <div class=\"d-note-user\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayUserHTML "&lt;div class=&quot;d-note-user&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayUser "&#37;s tiene un cumpleaños">
+<!-- <div class=\"d-note-title\">%s</div> -->
+<!ENTITY MsgSessionPanel.BirthdayTitleHTML "&lt;div class=&quot;d-note-title&quot;&gt;&#37;s&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayTitle "¡Hoy es el cumpleaños de &#37;s's!">
+<!-- <div class=\"d-note-message\">%s <a href=\"http:\\greetings.icq.com\">%s</a></div> -->
+<!ENTITY MsgSessionPanel.BirthdayMessageHTML "&lt;div class=&quot;d-note-message&quot;&gt;&#37;s &lt;a href=&quot;http://greetings.icq.com&quot;&gt;&#37;s&lt;/a&gt;&lt;/div&gt;">
+<!ENTITY MsgSessionPanel.BirthdayMessage "Enviar a &#37;s">
+<!ENTITY MsgSessionPanel.GreetingCard "una tarjeta">
+
+<!ENTITY MsgSessionPanel.WhiteLineColor "#FFFFFF">
+<!ENTITY MsgSessionPanel.GrayLineColor  "#F3F9F9">
+
+<!ENTITY MsgSessionPanel.zlango.alwaysAutoConvert	"Siempre convertir texto a Zlango">
+<!ENTITY MsgSessionPanel.zlango.convertOn			"Convertir automáticamente activado">
+<!ENTITY MsgSessionPanel.zlango.convertOff			"Convertir automáticamente desactivado">
+
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusChanged "&#37;s ha cargado una nueva información.">
+<!ENTITY MsgSessionPanel.UserBuddyFeedStatusURLText "Leerlo">
+
+<!ENTITY HistoryRecord.NickAndTime "&#37;s&nbsp;&lrm;&#37;s:">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MsgSessionPanel.dtd">
+%englishFallbackDTD;

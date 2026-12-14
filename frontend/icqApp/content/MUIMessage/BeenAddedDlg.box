@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/core/coreGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+<?import href="box://icqApp/content/MUIMessage/BeenAddedDlg.gadgets.box"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<?import href="box://icqApp/theme/MUIUtils/ToolkitEx.style.box"?>
+<?import href="box://icqApp/theme/MUIMessage/BeenAddedDlg.style.box"?>
+
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % csDlg SYSTEM "box://icqApp/resources/BeenAddedDlg.dtd">
+  %common;
+  %csDlg;
+]>
+
+<icqWindow style="icqBeenAddedDialog" 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        id="BeenAddedDialog" translucent="false" chromeless="true"
+        title="&BeenAddedMsgDlg.windowTitle;"
+        s:width="392" s:height="360" 
+        minimizable="true"
+        maximizable="false"
+        resizable="false"
+        icon="#image.icqWindow.win-default-icon"
+	>
+
+  <commandGroup>
+    <command id="cmdSendMsg" />
+    <command id="cmdUserInfo" />
+  </commandGroup>
+
+  <code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+
+  <vbox>
+    <hbox style="titleBox">
+      <image id="idStatusIcon" src="#image.BeenAddedMsgDlg.online" style="statusIconStyle"/>
+      <aolLabel id="idBeenAddedHeader" style="headerStyle" value="" wordwrap="true"/>
+    </hbox>
+    <hbox style="userBox" s:height="65" s:paddingBottom="10">
+      <vbox s:vAlign="end" s:maxHeight="65">
+        <image id="idAvatar" src="#image.BeenAddedMsgDlg.icqDevil" style="avatarStyle" />
+      </vbox>
+      <vbox s:margin="0 0 1 12" s:height="65" s:maxHeight="65" >
+        <hbox s:width="250" s:crop="right">
+          <aolLabel id="idPersonalNote" style="userMsgStyle" value="" multiline="true" wordwrap="true" s:maxWidth="245" s:crop="right"/>
+        </hbox>
+        <icqSeparator id="idSeperator" s:height="4"/>
+        <hbox >
+          <hbox>
+            <icqBeenAddedButton label="&BeendAddedMsgDlg.UserDetails;" command="cmdUserInfo" icon="#image.BeenAddedMsgDlg.details" labelWidth="100" accessKey="&BeendAddedMsgDlg.UserDetails_accessKey;"/>
+          </hbox>
+          <hbox s:flex="1" />
+          <hbox >
+            <icqBeenAddedButton label="&BeendAddedMsgDlg.SendMsg;" command="cmdSendMsg" icon="#image.BeenAddedMsgDlg.sendMsg" labelWidth="100" accessKey="&BeendAddedMsgDlg.SendMsg_accessKey;"/>
+          </hbox>
+        </hbox>
+      </vbox>
+    </hbox>
+    <hbox style="actionBox" s:vAlign="center">
+      <aolLabel id="idActionLabel" style="actionTitle" value="&BeendAddedMsgDlg.ActionTitle;"/>
+    </hbox>
+    <radioBox id="idActionType" >
+      <vbox style="actionOptions">
+        <aolRadioButton s:margin="0" id="idShareAndAdd" selected="true" style="sGlbMaxWidth_340"/>
+        <aolRadioButton s:margin="0" id="idIgnoreUser" style="sGlbMaxWidth_340"/>
+        <aolRadioButton s:margin="0" id="idDiscard" style="sGlbMaxWidth_340"/>
+      </vbox>
+    </radioBox>
+    <icqSeparator id="idSeperator2" s:height="5"/>
+    <hbox s:margin="0 20 0 0" s:hAlign="end">
+      <icqPushButton id="idOK" label="&common.dialog.ok;" s:marginRight="5" accessKey="&common.dialog.ok_accessKey;"/>
+      <icqPushButton id="idCancel" label="&common.dialog.cancel;" accessKey="&common.dialog.cancel_accessKey;"/>
+    </hbox>
+  </vbox>
+
+</icqWindow>

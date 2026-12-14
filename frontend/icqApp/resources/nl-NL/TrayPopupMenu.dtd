@@ -1,0 +1,40 @@
+<!ENTITY trayPopupMenu.openIcq "ICQ openen">
+  <!ENTITY trayPopupMenu.openIcq_accessKey "o">
+<!ENTITY trayPopupMenu.minimize "Minimaliseren">
+  <!ENTITY trayPopupMenu.minimize_accessKey "M">
+<!ENTITY trayPopupMenu.signIn "Aanmelden">
+  <!ENTITY trayPopupMenu.signIn_accessKey "A">
+<!ENTITY trayPopupMenu.signOut "Afmelden">
+  <!ENTITY trayPopupMenu.signOut_accessKey "f">
+<!ENTITY trayPopupMenu.exit "Afsluiten">
+<!ENTITY trayPopupMenu.open "Openen">
+<!ENTITY trayPopupMenu.accept "Aanvaarden">
+<!ENTITY trayPopupMenu.decline "Weigeren">
+<!ENTITY trayPopupMenu.openAll "Alles openen">
+<!ENTITY trayPopupMenu.discard "Verwijderen">
+<!ENTITY trayPopupMenu.discardAll "Alles verwijderen">
+<!ENTITY TrayIcon.OpenMessage "Bericht openen">
+<!ENTITY TrayIcon.DiscardMessage "Bericht verwijderen">
+<!ENTITY trayPopupMenu.statusMenu "Mijn status wijzigen">
+  <!ENTITY trayPopupMenu.statusMenu_accessKey "S">
+<!ENTITY TrayPopupMenu.OneMessageWaitingMenu "Ongelezen bericht">
+<!ENTITY TrayPopupMenu.MessagesWaitingMenu "&#37;d ongelezen berichten">
+
+<!ENTITY TrayIcon.LoginTooltip "Aanmelden op ICQ">
+<!ENTITY TrayIcon.OnlineTooltip "ICQ - Online">
+<!ENTITY TrayIcon.AwayTooltip "ICQ - Weg">
+<!ENTITY TrayIcon.BusyTooltip "ICQ - Bezig">
+<!ENTITY TrayIcon.NaTooltip "ICQ - N/A">
+<!ENTITY TrayIcon.OfflineTooltip "ICQ - Offline">
+<!ENTITY TrayIcon.AutoSmsTooltip "ICQ - Volg mij">
+
+<!ENTITY TrayIcon.MsgTooltip "&#37;s heeft u iets gestuurd">
+<!ENTITY TrayIcon.ConnectingTooltip "Aanmelden bezig...">
+<!ENTITY TrayIcon.StandbyTooltip "Wachten...">
+<!ENTITY TrayIcon.WaitingTooltip "Opnieuw verbinden...">
+<!ENTITY TrayIcon.BirthdayTooltip "&#37;s verjaart">
+
+<!ENTITY TrayIcon.GhostTooltip "ICQ - Onzichtbaar">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/TrayPopupMenu.dtd">
+%englishFallbackDTD;

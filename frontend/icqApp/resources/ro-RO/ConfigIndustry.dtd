@@ -1,0 +1,22 @@
+﻿<!ENTITY  2 "Agricultură">
+<!ENTITY  3 "Arte">
+<!ENTITY  4 "Construcţii">
+<!ENTITY  5 "Bunuri de consum">
+<!ENTITY  6 "Servicii corporative">
+<!ENTITY  7 "Educaţie">
+<!ENTITY  8 "Finanţe">
+<!ENTITY  9 "Guvern">
+<!ENTITY  10 "Tehnologie avansată">
+<!ENTITY  11 "Juridic">
+<!ENTITY  12 "Producţie">
+<!ENTITY  13 "Mass-media">
+<!ENTITY  14 "Domeniul medical &amp; de sănătate">
+<!ENTITY  15 "Managementul organizaţiilor nonprofit">
+<!ENTITY  16 "Recreaţie, călătorii şi divertisment">
+<!ENTITY  17 "Industria serviciilor">
+<!ENTITY  18 "Transport">
+<!ENTITY  19 "Altele">				
+<!ENTITY  0 " Nespecificată">					
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ConfigIndustry.dtd">
+%englishFallbackDTD;

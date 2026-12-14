@@ -1,0 +1,13 @@
+﻿<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Kustuta grupp">
+<!ENTITY DeleteGroupDlg.Message "Kas olete kindel, et soovite kustutada grupi '&#37;s'?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Teisalda kontaktid: ">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Kustuta kõik kontaktid '&#37;s'-s ">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Teisalda kontaktid eiratavate kontaktide nimekirja">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "T">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

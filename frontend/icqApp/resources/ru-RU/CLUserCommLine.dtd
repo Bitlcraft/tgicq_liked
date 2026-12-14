@@ -1,0 +1,11 @@
+<!ENTITY UserCommLine.tooltip.im "Открыть окно переписки">
+<!ENTITY UserCommLine.tooltip.sms "Отправить SMS-сообщение">
+<!ENTITY UserCommLine.tooltip.voice "Начать голосовой вызов">
+<!ENTITY UserCommLine.tooltip.video "Начать видео-вызов">
+<!ENTITY UserCommLine.tooltip.phone "Позвонить по телефону ">
+<!ENTITY UserCommLine.tooltip.filetransfer "Отправить файл">
+<!ENTITY UserCommLine.tooltip.moreTools "Еще &#62;&#62;">
+<!ENTITY UserCommLine.tooltip.quickIM "Введите текст для отправки короткого сообщения">
+<!ENTITY UserCommLine.tooltip.feed "KALIA:новые поступления с этого разговора">
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CLUserCommLine.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,102 @@
+<!-- Search for an ICQ User Strings -->
+
+<!ENTITY UserSearchDlg.lblHeaderTitle "Lägg till kontakter">
+<!ENTITY UserSearchDlg.title "Sök efter:">
+
+<!ENTITY UserSearchDlg.basicICQ "ICQ-nr.">
+<!ENTITY UserSearchDlg.basicEmail "E-postadress">
+<!ENTITY UserSearchDlg.basicNick "Smeknamn">
+<!ENTITY UserSearchDlg.basic1stName "Förnamn">
+<!ENTITY UserSearchDlg.basicLastName "Efternamn">
+<!ENTITY UserSearchDlg.basicHintFormat "Ange &#37;s...">
+
+<!ENTITY UserSearchDlg.lblScreenName "Sök efter:">
+<!ENTITY UserSearchDlg.btnSearch "Sök">
+  <!ENTITY UserSearchDlg.btnSearch_accessKey "S">
+<!ENTITY UserSearchDlg.advancedTxt "Avancerad sökning">
+  <!ENTITY UserSearchDlg.advancedTxt_toolTip "Växla sökning (Alt+X)">
+  <!ENTITY UserSearchDlg.advancedTxt_accessKey "x">
+<!ENTITY UserSearchDlg.basicTxt "Enkel sökning">
+<!ENTITY UserSearchDlg.lblNickname "Smeknamn: ">
+<!ENTITY UserSearchDlg.lblFname "Förnamn:">
+<!ENTITY UserSearchDlg.lblLname "Efternamn:">
+<!ENTITY UserSearchDlg.lblAge "Ålder:">
+<!ENTITY UserSearchDlg.lblCountry "Land:">
+<!ENTITY UserSearchDlg.lblGender "Kön:">
+<!ENTITY UserSearchDlg.lblLanguage "Språk:">
+<!ENTITY UserSearchDlg.maleBtn "Man">
+<!ENTITY UserSearchDlg.femaleBtn "Kvinna">
+<!ENTITY UserSearchDlg.lblShowOnline "Visa endast online-användare">
+  <!ENTITY UserSearchDlg.lblShowOnline_accessKey "V">
+
+<!ENTITY UserSearchDlg.addNonIcq "Om din vän inte använder ICQ:">
+<!ENTITY UserSearchDlg.addPhoneTitle "Lägg till henne/honom som telefonkontakt">
+  <!ENTITY UserSearchDlg.addPhoneTitle_toolTip "Lägg till henne/honom som telefonkontakt (Alt+L)">
+  <!ENTITY UserSearchDlg.addPhoneTitle_accessKey "L">
+<!ENTITY UserSearchDlg.lblPhoneDisplayName "Namn:">
+<!ENTITY UserSearchDlg.lblPhone "Telefonnummer:">
+<!ENTITY UserSearchDlg.lblPhoneGroup "Grupp:">
+<!ENTITY UserSearchDlg.btnAdd "Lägg till">
+  <!ENTITY UserSearchDlg.btnAdd_accessKey "g">
+<!ENTITY UserSearchDlg.addAolTooltip "Lägg till ett AOL-användarnamn">
+<!ENTITY UserSearchDlg.addPhoneTooltip "Lägg till en telefonkontakt">
+
+<!ENTITY UserSearchDlg.addAolTitle "Lägg till hennes/hans AOL-användarnamn">
+  <!ENTITY UserSearchDlg.addAolTitle_toolTip "Lägg till hennes/hans AOL-användarnamn (Alt+A)">
+  <!ENTITY UserSearchDlg.addAolTitle_accessKey "A">
+<!ENTITY UserSearchDlg.lblAol "Användarnamn:">
+<!ENTITY UserSearchDlg.btnAolAdd "Lägg till">
+    
+<!ENTITY UserSearchDlg.prevBtn "Föregående">    
+<!ENTITY UserSearchDlg.nextBtn "Nästa">    
+<!ENTITY UserSearchDlg.closeBtn "Stäng">
+  <!ENTITY UserSearchDlg.closeBtn_accessKey "t">
+<!ENTITY UserSearchDlg.addAnotherBtn "Bakåt">
+  <!ENTITY UserSearchDlg.addAnotherBtn_accessKey "B">
+
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.ScreenName "ICQ-nummer">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Nickname "Smeknamn">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.FirstName "Förnamn">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.LastName "Efternamn">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Email "E-postadress">
+<!ENTITY UserSearchDlg.ResultsGrid.Columns.Gender "Kön">
+<!ENTITY UserSearchDlg.UserInfoTooltip "Visa profil för &#37;s">
+
+<!ENTITY UserSearchDlg.btnAddUser "Lägg till användare">
+  <!ENTITY UserSearchDlg.btnAddUser_accessKey "n">
+<!ENTITY UserSearchDlg.btnSendMessage "Skicka meddelande">
+  <!ENTITY UserSearchDlg.btnSendMessage_accessKey "m">
+
+<!--loaded from code-->
+<!ENTITY UserSearchDlg.DisplayNameError "Ange ett namn.">
+<!ENTITY UserSearchDlg.MobileNumberError "Ogiltigt telefonnummer.">
+<!ENTITY UserSearchDlg.PhoneUserAdded "Telefonkontakten har lagts till.">
+<!ENTITY UserSearchDlg.PhoneUserAddFailed "Det gick inte att lägga till telefonkontakten.">
+<!ENTITY UserSearchDlg.EmptySearch "Ange minst ett sökkriterium.">
+<!ENTITY UserSearchDlg.NotConnected "Du har kopplats ned från ICQ.">
+<!ENTITY UserSearchDlg.UserAlreadyOnCL "&#37;s finns redan i din kontaktlista.">
+<!ENTITY UserSearchDlg.PhoneAlreadyOnCL "Detta telefonnummer används redan för &#37;s. Vill du ändå lägga till denna telefonkontakt?">
+<!ENTITY UserSearchDlg.InvalidScreenName "Ange ett giltigt AOL-användarnamn.">
+<!ENTITY UserSearchDlg.AimUserAdded "AOL-användarnamnet har lagts till.">
+<!ENTITY UserSearchDlg.AimUserAddFailed "Det gick inte att lägga till AOL-kontakten.">
+<!ENTITY UserSearchDlg.InsertError "Ett fel har inträffat. &#37;s har inte lagts till i din kontaktlista.">
+<!ENTITY UserSearchDlg.GroupError "Ett fel har inträffat. #USER# har lagts till i den allmänna gruppen.">
+<!ENTITY UserSearchDlg.SearchError "Din sökning har inte utförts. Försök igen senare.">
+<!ENTITY UserSearchDlg.Male "Man">
+<!ENTITY UserSearchDlg.Female "Kvinna">
+<!ENTITY UserSearchDlg.EmptyResults "Det gick inte att hitta användare som matchar din sökning. Precisera sökningen och försök igen.">
+<!ENTITY UserSearchDlg.LoseSearchResults "Din nya sökning åsidosätter de aktuella sökresultaten. Vill du fortsätta?">
+<!--end of strings loaded from code-->
+
+<!-- sort -->
+<!ENTITY UserSearchDlg.SortByStatus "Sortera enligt status">
+<!ENTITY UserSearchDlg.SortByScreenName "Sortera enligt UIN">
+<!ENTITY UserSearchDlg.SortByNickname "Sortera enligt smeknamn">
+<!ENTITY UserSearchDlg.SortByFirstName "Sortera enligt förnamn">
+<!ENTITY UserSearchDlg.SortByLastName "Sortera enligt efternamn">
+<!ENTITY UserSearchDlg.SortByEmail "Sortera enligt e-postadress">
+<!ENTITY UserSearchDlg.SortByGender "Sortera enligt kön">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UserSearchDlg.dtd">
+%englishFallbackDTD;

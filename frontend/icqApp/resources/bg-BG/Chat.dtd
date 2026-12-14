@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Вие поискахте от &#37;s да започне чат с &#37;s">
+<!ENTITY Chat.OutgoingMsgFormat			"Вие добавихте &#37;s към този чат">
+<!ENTITY Chat.IncomingMsgFormat			"Получихте покана за чат от &#37;s">
+<!ENTITY Chat.JoinChatFormat			"Вие сте добавени към чат от &#37;s">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s отхвърли вашата покана за чат">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Вие отхвърлихте покана за чат от &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s прие вашата покана за чат">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Вие се присъединихте към чат с &#37;s">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Вие отменихте вашата покана за чат към &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s отмени тази покана за чат">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Връзката с чат стаята&lt;br&gt;&#37;s пропадна, опитайте по-късно отново.">
+
+<!ENTITY Chat.ActionAccept				"Приеми">
+<!ENTITY Chat.ActionReject				"Отхвърли">
+<!ENTITY Chat.ActionCancel				"Отмени">
+<!ENTITY Chat.ActionDontWait			"Започни чат сега">
+<!ENTITY Chat.ActionOpenChat			"Щракнете тук, за да влезете в чата">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Започни чат сега">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Чат">
+<!ENTITY Chat.SessionEnded				"Чат сесията приключи">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

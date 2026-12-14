@@ -1,0 +1,73 @@
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICore/PopupMenus.box"?>
+<?import href="box://icqApp/theme/MUICore/ContactList/CLUserCommLine.style.box"?>
+
+<!DOCTYPE window SYSTEM "box://icqApp/resources/CLUserCommLine.dtd">
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd" xmlns:box="http://www.aol.com/boxely/box.xsd"
+		xmlns:s="http://www.aol.com/boxely/style.xsd" xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+		persists="true">
+		
+	<!-- icqUserCommLine -->
+    <gadget id="icqUserCommLine" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes quickIMMode="false" />
+		<parts>
+			<box:vbox id="idContainer">
+				<box:hbox s:flex="1" >
+					<box:icqUserCommLineToolbar id="idToolbar" on:presented="gadget:OnToolbarPresented();"/>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="quickIMMode"/>
+				</box:hbox>
+				<box:hbox s:flex="1">
+					<box:icqUserCommLineQuickIMbar id="idQuickIMbar" on:presented="gadget:OnQuickIMbarPresented();"/>
+					<box:binding elementSource="_gadget" targetProperty="collapsed" path="quickIMMode"
+							sourceTransformer="toolkit:not"/>
+				</box:hbox>
+			</box:vbox>
+		</parts>
+		<behavior>
+            <reaction event="initialized" action="gadget:OnBoxEvent_initialized();"/>
+        </behavior>
+	</gadget>
+
+	<!-- icqCLItemUserCommLineQuickIMbar -->
+	<gadget id="icqUserCommLineQuickIMbar" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes messageText="" />
+		<parts>		
+			<box:hbox id="idContainer">
+				<box:aolInput id="idInput" on:blur="gadget:OnInputFocusLost();">
+					<box:binding elementSource="_gadget" targetProperty="value" path="messageText" method="twoWay"/>
+				</box:aolInput>
+				<box:hbox id="idSendBtnContainer" on:command="gadget:OnSend();" >
+					<box:aolImageButton id="idSendBtn" icon="#image.icqCL.quickIMbtn"/>
+				</box:hbox>
+			</box:hbox>
+		</parts>
+		<behavior>
+			<reaction event="attributeSet" attributeName="messageText" action="gadget:OnAttribSet_messageText();"/>
+            <reaction event="keyPress" keyCode="ESCAPE" action="gadget:OnEscapePressed();"/>
+            <reaction event="keyPress" keyCode="ENTER" action="gadget:OnEnterPressed();"/>
+        </behavior>
+	</gadget>
+
+	<!-- icqUserCommLineToolbar -->
+    <gadget id="icqUserCommLineToolbar" type="control" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" /> <!-- toolBtnWidth="16" moreToolsBtnWidth="9" -->
+		<parts>
+			<box:hbox id="idContent"
+					on:layout="gadget:OnEvent_contentLayout();">
+				<box:aolImageButton style="ToolbarButtonStyle" s:left="2" />
+				<box:aolImageButton style="ToolbarButtonStyle" s:left="22" />
+				<box:aolImageButton style="ToolbarButtonStyle" s:left="42" />
+				<box:aolImageButton style="ToolbarButtonStyle" s:left="62" />
+				<box:aolImageButton style="ToolbarButtonStyle" s:left="82" />
+				<box:aolImageButton style="ToolbarButtonStyle" s:left="102" />
+				<box:aolImageButton id="MoreTools" popup="_child" tooltip="&UserCommLine.tooltip.moreTools;">
+					<box:menupopup id="MoreToolsPopupMenu" blockEvents="false" style="sGlbMainMenuPopupWidth" collapsed="true"
+							on:popping="gadget:OnMoreToolsMenuPopping();" />
+				</box:aolImageButton>
+			</box:hbox>
+		</parts>
+		<behavior inherits="box://boxelyToolkit/content/behaviors.box#commandable"/>
+    </gadget>
+
+</library>

@@ -1,0 +1,12 @@
+<!-- user contact related -->
+<!ENTITY user.contact.UserDetails "הצג פרופיל">
+  <!ENTITY user.contact.UserDetails_accessKey "פ">
+<!ENTITY user.contact.History "הצג היסטוריה">
+  <!ENTITY user.contact.History_accessKey "ט">
+<!ENTITY user.contact.Files "הצג קבצים">
+  <!ENTITY user.contact.Files_accessKey "ק">
+<!ENTITY user.contact.moreXtraz "עוד...">
+  <!ENTITY user.contact.moreXtraz_accessKey "X">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MenuItems.dtd">
+%englishFallbackDTD;

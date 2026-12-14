@@ -1,0 +1,61 @@
+<!-- Login screen strings -->
+<!ENTITY loginDlg.accountLabel "חשבון:">
+<!ENTITY loginDlg.passwordLabel "סיסמה:">
+
+<!ENTITY loginDlg.savePassword "שמור את הסיסמה שלי">
+<!ENTITY loginDlg.savePassword_toolTip "זכור את הסיסמה בהפעלה הבאה של ICQ">
+<!ENTITY loginDlg.savePassword_accessKey "ס">
+<!ENTITY loginDlg.autoLogin "כניסה אוטומטית">
+<!ENTITY loginDlg.autoLogin_toolTip "הכנס אותי אוטומטית בהפעלה הבאה של ICQ">
+<!ENTITY loginDlg.autoLogin_accessKey "ט">
+<!ENTITY loginDlg.guest "אל תזכור אותי">
+<!ENTITY loginDlg.guest_toolTip "לא זוכר את הפרטים או את ההיסטוריה שלי">
+<!ENTITY loginDlg.guest_accessKey "ז">
+<!ENTITY loginDlg.startICQ "פתח בהפעלה">
+<!ENTITY loginDlg.startICQ_toolTip "פתח את ICQ בהפעלה של Windows">
+<!ENTITY loginDlg.startICQ_accessKey "פ">
+<!ENTITY loginDlg.connectAs "כניסה">
+<!ENTITY loginDlg.connectAs_toolTip "כניסה ל-ICQ">
+<!ENTITY loginDlg.connectAs_accessKey "כ">
+<!ENTITY loginDlg.cancel "ביטול">
+<!ENTITY loginDlg.cancel_toolTip "ביטול">
+<!ENTITY loginDlg.cancel_accessKey "ב">
+
+<!ENTITY loginDlg.newAccount "קבל חשבון חדש">
+<!ENTITY loginDlg.newAccount_toolTip "אם אין לך חשבון ICQ לחץ כאן כדי להרשם.">
+<!ENTITY loginDlg.removeAccount_toolTip "הסר חשבון">
+<!ENTITY loginDlg.retrievePassword "שכחתי את הסיסמה שלי">
+<!ENTITY loginDlg.retrievePassword_toolTip "לחץ כאן אם שכחת את פרטי החשבון שלך או את הסיסמה.">
+<!ENTITY loginDlg.ownerRemoved "&#37;s הוסר בהצלחה מהמחשב שלך">
+
+<!-- Login screen tooltip strings - controls with labels have the same name with the tooltips prefix !-->
+<!ENTITY loginDlg.combo_toolTip "בחר חשבון ICQ">
+<!ENTITY loginDlg.password_toolTip "הקלד את הסיסמה שלך ל-ICQ">
+<!ENTITY loginDlg.loginStatus_toolTip "בחר סטטוס">
+
+<!ENTITY LoginDlgError.MandatoryUpgradeAvailable "גירסה חדשה זמינה. עליך להתקין את הגירסה החדשה כדי להיכנס ל-ICQ. האם ברצונך להתקין אותה כעת?">
+<!ENTITY LoginDlgError.EmptyPassword		"הקלד סיסמה.">
+<!ENTITY LoginDlgError.EmptyScreenName		"בחר או הקלד חשבון.">
+<!ENTITY LoginDlgError.InvalidScreenName	"בחר או הקלד חשבון חוקי.">
+<!ENTITY LoginDlgError.InvalidPassword		"פרטי החשבון או הסיסמה שלך שגויים.">
+<!ENTITY LoginDlgError.SignInFailed			"אופס, משהו השתבש. נסה להיכנס שוב.">
+
+<!ENTITY ConnectionStatus.Connecting		"מתחבר...">
+<!ENTITY ConnectionStatus.Challenging		"מתחבר...">
+<!ENTITY ConnectionStatus.Discovering		"מתחבר...">
+<!ENTITY ConnectionStatus.Validating		"מבצע אימות...">
+<!ENTITY ConnectionStatus.Transferring		"מפעיל...">
+<!ENTITY ConnectionStatus.Negotiating		"מפעיל...">
+<!ENTITY ConnectionStatus.Starting			"מפעיל...">
+<!ENTITY ConnectionStatus.Online			"טוען רשימת אנשי קשר...">
+<!ENTITY ConnectionStatus.Disconnected		"מנותק">
+<!ENTITY ConnectionStatus.Standby			"המתן">
+<!ENTITY ConnectionStatus.Waiting			"ממתין...">
+<!ENTITY ConnectionStatus.ReconnectSeconds  "מתחבר מחדש בעוד &#37;d">
+<!ENTITY ConnectionStatus.ReconnectMinutes  "מתחבר מחדש בעוד &#37;s">
+<!ENTITY ConnectionStatus.UpdatingDatabase	"מעדכן נתונים &#37;d&#37;&#37;">
+<!ENTITY LoginDlg.RelativeFlashLocation		"&#37;s\images\LoginDlg\sign-in.swf">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelLogin.dtd">
+%englishFallbackDTD;

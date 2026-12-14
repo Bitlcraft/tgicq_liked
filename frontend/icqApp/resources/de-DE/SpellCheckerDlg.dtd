@@ -1,0 +1,15 @@
+﻿<!ENTITY SpellCheckerDlg.WindowTitle			"ICQ-Rechtschreibprüfung">
+<!ENTITY SpellCheckerDlg.NotInDictionary		"Nicht im Wörterbuch:">
+<!ENTITY SpellCheckerDlg.ChangeTo				"Ändern in:">
+<!ENTITY SpellCheckerDlg.Suggestions			"Vorschläge:">
+<!ENTITY SpellCheckerDlg.Close					"Schließen">
+<!ENTITY SpellCheckerDlg.Help					"Hilfe">
+<!ENTITY SpellCheckerDlg.Ignore					"Ignorieren">
+<!ENTITY SpellCheckerDlg.IgnoreAll				"Alle ignorieren">
+<!ENTITY SpellCheckerDlg.Change					"Ändern">
+<!ENTITY SpellCheckerDlg.ChangeAll				"Alle ändern">
+<!ENTITY SpellCheckerDlg.Add					"Hinzufügen">
+<!ENTITY SpellCheckerDlg.NoSpellingErrorsMsg	"Keine Rechtschreibfehler gefunden.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SpellCheckerDlg.dtd">
+%englishFallbackDTD;

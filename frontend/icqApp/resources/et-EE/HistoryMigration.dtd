@@ -1,0 +1,11 @@
+﻿<!-- History migration balloon and delete files prompt strings -->
+
+<!ENTITY HistoryMigration.MessageTitle					"Teie ICQ sõnumiajalugu">
+<!ENTITY HistoryMigration.MessageBody					"Klõpsake siia, et näha oma vanade sõnumite ajalugu uues ICQ versioonis.">
+<!ENTITY HistoryMigration.FinishPrompt					"Ajaloofailide migratsioon lõpuni viidud. Kas soovite oma vanad ajaloofailid kustutada?">
+<!ENTITY HistoryMigration.FinishedWithErrorsPrompt		"Ajaloofailide migratsioon on lõpuni viidud, aga mõnesid teie faile ei olnud võimalik migreerida. Kas soovite oma vanad ajaloofailid kustutada?">
+<!ENTITY HistoryMigration.DeleteFilesError				"Vabandust, meil ei olnud võimalik teie vanu ajaloofaile kustutada.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigration.dtd">
+%englishFallbackDTD;

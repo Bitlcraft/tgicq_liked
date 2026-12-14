@@ -1,0 +1,10 @@
+<!-- Login screen strings -->
+<!ENTITY deleteUserDlg.title "Contactpersoon verwijderen">
+<!ENTITY DeleteUserDlg.Message "Weet u zeker dat u &#37;s wilt verwijderen?">
+<!ENTITY DeleteUserDlg.MoveToIgnore "&#37;s verplaatsen naar uw lijst van te negeren contacten">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_accessKey "v">
+  <!ENTITY DeleteUserDlg.MoveToIgnore_toolTip "Verplaatsen naar uw lijst van te negeren contacten (Alt+V)">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteUserDlg.dtd">
+%englishFallbackDTD;

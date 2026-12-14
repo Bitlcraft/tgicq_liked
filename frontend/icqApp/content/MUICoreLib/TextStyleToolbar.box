@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- TextStyleToolbar.box -->
+
+<!DOCTYPE window [
+	<!ENTITY % MsgSessionPanel 	SYSTEM "box://icqApp/resources/MsgSessionPanel.dtd">
+	<!ENTITY % MsgSessionDlg 	SYSTEM "box://icqApp/resources/MsgSessionDlg.dtd">
+	%MsgSessionPanel;
+	%MsgSessionDlg;
+]>
+
+<?import href="box://boxelyToolkit/content/editorPack/editorGadgets.box"?>
+<?import href="box://icqApp/content/MUIUtils/Pickers.box"?>
+<?import href="box://icqApp/theme/MUICoreLib/TextStyleToolbar.style.box"?>
+<?import href="box://icqApp/theme/MUIMessage/MsgSessionDlg.style.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+         persists="true">
+
+	<gadget id="icqTextStyleToolbar" type="box" language="nativeObject" code="MNObjFactory.createInstance">
+		<attributes blockEvents="false" 
+			textBold="false" textItalic="false" textUnderline="false"
+			textFontFace="Arial" textFontColor="#000000" textFontSize="2" />
+		<parts>
+			<box:hbox s:flex="1" style="msgEditFontChangeContainer">
+				<box:hbox s:flex="1" style="msgEditFontChangeButtonsHbox">
+					<box:icqFontFacePicker id="pickFontFace" s:flex="1" style="msgWinIcqFontFacePickerStyle">
+						<box:binding elementSource="_gadget" targetProperty="selectedFont" path="textFontFace" method="twoWay"/>
+					</box:icqFontFacePicker>
+					<box:icqFontSizePicker id="pickFontSize" style="msgWinIcqFontSizePickerStyle">
+						<box:binding elementSource="_gadget" targetProperty="selectedIndex" path="textFontSize" method="twoWay"/>
+					</box:icqFontSizePicker>
+					<box:aolTextToolbarPushButton style="msgWinIcqTextToolbarPushButtonStyle2" id="btnTextBold" focusMode="ignore"
+							icon="#MsgSessionDlg.TextEffects.bold" tooltip="&MsgSessionPanel.barFontEffects.Bold;"
+							accessKey="&MsgSessionPanel.barFontEffects.Bold_accessKey;">
+						<binding elementSource="_gadget" targetProperty="toggled" path="textBold" method="twoWay"/>
+					</box:aolTextToolbarPushButton>
+					<box:aolTextToolbarPushButton style="msgWinIcqTextToolbarPushButtonStyle2" id="btnTextItalic" focusMode="ignore"
+							icon="#MsgSessionDlg.TextEffects.italic" tooltip="&MsgSessionPanel.barFontEffects.Italic;"
+							accessKey="&MsgSessionPanel.barFontEffects.Italic_accessKey;">
+						<binding elementSource="_gadget" targetProperty="toggled" path="textItalic" method="twoWay"/>
+					</box:aolTextToolbarPushButton>
+					<box:aolTextToolbarPushButton  style="msgWinIcqTextToolbarPushButtonStyle2" id="btnTextUnderline" focusMode="ignore"
+							icon="#MsgSessionDlg.TextEffects.underline" tooltip="&MsgSessionPanel.barFontEffects.Underline;"
+							accessKey="&MsgSessionPanel.barFontEffects.Underline_accessKey;">
+						<binding elementSource="_gadget" targetProperty="toggled" path="textUnderline" method="twoWay"/>
+					</box:aolTextToolbarPushButton>
+					<box:icqColorPicker id="pickFontColor" style="msgWinIcqFontColorPickerStyle">
+						<box:binding elementSource="_gadget" targetProperty="selectedColor" path="textFontColor" method="twoWay"/>
+					</box:icqColorPicker>
+				</box:hbox>
+            </box:hbox>
+		</parts>
+		<box:behavior>
+			<reaction event="attributeSet" attributeName="textBold" action="gadget:OnBoxAttributeSet_textBold();"/>
+			<reaction event="attributeSet" attributeName="textItalic" action="gadget:OnBoxAttributeSet_textItalic();"/>
+			<reaction event="attributeSet" attributeName="textUnderline" action="gadget:OnBoxAttributeSet_textUnderline();"/>
+		</box:behavior>
+	</gadget>
+
+</library>

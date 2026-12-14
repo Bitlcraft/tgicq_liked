@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?boxely version="1.0"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+
+<!--
+******************************************************************************
+*
+*     File Name:    menuGadgetStyles.box
+*
+******************************************************************************
+*   C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+**********************************************************************
+*
+*      Copyright (c) 2004-2005 America Online, Inc.  All rights reserved.
+*      This software contains valuable confidential and proprietary
+*      information of America Online, Inc. and is subject to applicable
+*      licensing agreements.  Unauthorized reproduction, transmission or
+*      distribution of this file and its contents is a violation of
+*      applicable laws.
+*
+*            A M E R I C A   O N L I N E   C O N F I D E N T I A L
+*
+**********************************************************************
+-->
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+ accStyles="box://icqApp/theme/MUIToolkit/accMenuGadgetStyles.box">
+ 
+    <bitmap id="bmp.menuPopupDropmark" src="../images/Common/IcqOverWriteElem/menu-popup-mark.png"/>
+	<bitmap id="image.icqWindow.sp-line-h" src="../images/Common/sp-line.png"/>	
+
+	<!-- aolMenuBarItem images -->
+	<imageBrush id="image.common.menu-pr" fill="../images/Common/menu-press.png" fillSlice="9"/>
+	<imageBrush id="image.common.menu-ov" fill="../images/Common/menu-over.png" fillSlice="9"/>
+	
+	<style id="menuPopup-1" paddingLeft="6" />
+    <style tag="aolMenuBar" id="aolMenuBarStyle" />
+
+    <style id="aolMenuLook" tag="aolMenu" inherits="#aolMenuItem,#sGlbMainMenuPopupTxtWidth">
+        <part name="leftGutter" width="auto"  />
+        <part name="dropmark" width="5" right="15" paddingBottom="9" fill="url(#mask.menuPopupDropmark)"/>
+        <part name="topMenuLabel" crop="right" maxWidth="350" fontSize="10">
+            <attribute name="current" value="true" inherits="#sGlbLabelPopUpWithSubOver">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <attribute name="current" value="true" inherits="#sGlbMenuGradientBgColor"/>
+    </style>
+
+	<style tag="aolMenuBar" id="aolMenuBarStyle" />
+  
+  
+	<style tag="aolMenuBarItem" id="aolMenuBarItemStyle" inherits="#aolMenuLook" maxWidth="0" padding="0 3">
+        <part name="topMenuLabel" crop="none" textColor="#000000">
+            <attribute name="current" value="true" inherits="#sGlbLabelPopUpWithSubOver">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+    </style>
+
+  <style id="arrowButton" width="11" paddingLeft="4" paddingTop="4">
+    <state name="hovered" fill="url(#image.common.menu-ov)" />
+    <state name="pressed" fill="url(#image.common.menu-pr)"/>
+    <state name="focused" fill="url(#image.common.menu-pr)"/>
+  </style>
+  
+	<style tag="icqMenuBarItem" id="aolMenuBarItemStyle" minWidth="58" maxWidth="70" flex="1">
+		<part name="idMenuScope"  padding="0 1 0 3" flex="1" maxWidth="auto" width="auto" crop="right" minWidth="52">
+			<state name="hovered" fill="url(#image.common.menu-ov)" />
+			<state name="pressed" fill="url(#image.common.menu-pr)"/>			
+			<state name="focused" fill="url(#image.common.menu-pr)"/>	
+		</part>
+        <part name="topMenuLabel" crop="right" maxWidth="90" marginTop="2" minWidth="auto" flex="1" inherits="#sGlbMainMenu">
+            <attribute name="current" value="true" inherits="#sGlbMainMenuPress" >
+                <state  name="disabled" inherits="#sGlbMainMenuDis"/>
+            </attribute>
+        </part>		
+		/*
+		<part name="leftImg" width="4">
+			<state name="hovered" fill="url(#image.icqMainDialog.menu-o-l)" />
+			<state name="pressed" fill="url(#image.icqMainDialog.menu-d-l)"/>			
+			<state name="focused" fill="url(#image.icqMainDialog.menu-d-l)"/>	
+		</part>
+		<part name="midImg" hAlign="center"  flex="1" padding="1">		
+			<state name="hovered" fill="url(#image.icqMainDialog.menu-o-m)" fillrepeat="x"/>
+			<state name="pressed" fill="url(#image.icqMainDialog.menu-d-m)" fillrepeat="x"/>			
+			<state name="focused" fill="url(#image.icqMainDialog.menu-d-m)" fillrepeat="x"/>	
+		</part>
+		<part name="rightImg" width="4">			
+			<state name="hovered" fill="url(#image.icqMainDialog.menu-o-r)"/>
+			<state name="pressed" fill="url(#image.icqMainDialog.menu-d-r)"/>
+			<state name="focused" fill="url(#image.icqMainDialog.menu-d-r)"/>
+		</part>
+		*/
+    </style>
+	
+    <style tag="aolMenuItemBlockCommand" id="aolMenuItemBlockCommandStyle" inherits="#aolMenuItem"/>
+
+    <style tag="aolCheckMenuItem" id="aolCheckMenuItemStyle" inherits="#aolMenuItem">
+        <part name="leftGutter" width="12" vAlign="center" hAlign="center" padding="1">
+            <attribute name="flipping" value="rtl" flip="x"/>
+        </part>
+        <part name="checkmark" width="7" height="6">
+            <attribute name="toggled" value="true" fill="#1C6166" mask="url(#mask.aolmenucheckmark.on)">
+                <attribute name="current" value="true" fill="#1C6166" mask="url(#mask.aolmenucheckmark.on)">
+                    <state name="disabled" fill="#1C6166" mask="url(#mask.aolmenucheckmark.on)"/>
+                </attribute>
+            </attribute>
+        </part>
+        <part name="menuLabel" inherits="#controlTextNoFocus" fontSize="10" hAlign="start" flex="1" crop="right" overflow="hidden" maxWidth="350">
+            <attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver" >
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <part name="acceleratorText" inherits="#controlTextNoFocus" fontSize="10">
+            <attribute name="current" value="true" inherits="#sGlbLabelComboOrMenuOver">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <attribute name="current" value="true" fill="url(#menuGradient)"/>
+    </style>
+
+    <style tag="aolMenuSeparator" id="aolMenuSeparatorStyle" height="1" fill="url(#image.icqWindow.sp-line-h)" fillrepeat="x" margin="1 6" />
+
+    <style tag="aolMenuButton" id="aolMenuButtonStyle" inherits="#aolButtonLook" hSpace="5" vSpace="5" vAlign="center">
+        <part name="menuBoxLabel" inherits="#controlText" textColor="#042E4F" margin="0" padding="-1 0 0 0"
+                crop="right" flex="1" vAlign="center" hAlign="center">
+            <state name="disabled" textColor="#6a6a6a" animate="url(#controlTextDisable)" animateExit="url(#controlTextEnable)"/>
+        </part>
+        <part name="dropmark" width="8" height="4" fill="sysColorButtonText" mask="url(#mask.comboDropArrow)"/>
+        <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.blue)">
+            <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)">
+                <attribute name="defaultButton" value="true" fill="url(#brush.button_halo.green)"/>
+            </state>
+        </part>
+        <state name="popped" padding="5 5 3 7" fill="url(#buttonPressedGradient)"/>
+    </style>
+
+
+    <style tag="aolMenuBox" id="aolMenuBoxStyle" inherits="#aolButtonLook" hSpace="5" vSpace="5" vAlign="center">
+        <part name="menuBoxLabel" inherits="#controlText" textColor="#042E4F" margin="0"
+                crop="right" flex="1" vAlign="center" hAlign="center">
+            <state name="disabled" textColor="#6a6a6a" animate="url(#controlTextDisable)" animateExit="url(#controlTextEnable)"/>
+        </part>
+        <part name="dropmark" margin="0" icon="url(#bmp.aoldropmark)"/>
+        <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.blue)">
+            <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)">
+                <attribute name="defaultButton" value="true" fill="url(#brush.button_halo.green)"/>
+            </state>
+        </part>
+        <state name="popped" padding="5 5 3 7" fill="url(#buttonPressedGradient)"/>
+    </style>
+
+	<style tag="comboPopup" id="comboPopupStyle" top="100%">
+		<attribute name="opened" value="true" animate="url(#ani.showPopup)" animateExit="url(#ani.hidePopup)"/>
+		<part name="container" fill="white" padding="0 1" margin="0 4 4 0" overflow="scroll" inherits="#sGlbMenuPopup"/>
+	</style>
+
+	
+	<!-- BEGIN ONVERWRITE style for aolEditableCombobox -->					
+    <style tag="aolEditableCombobox" id="aolEditableComboboxStyle" height="20" fill="url(#brush.icq_input_normal)" padding="0" vAlign="stretch" >
+        <attribute name="search" value="true" fill="url(#inputSearchGradient)" stroke="#41A115" />
+        <part name="preLightLayer__" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.blue)">
+            <attribute name="search" value="true" fill="url(#brush.button_halo.green)"/>
+            <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)"/>
+        </part>
+        <part name="inputContainer" flex="1" overflow="hidden" maxWidth="auto"/>
+        <part name="inputField" flex="1" padding="3 4 1 4" fill="none" minWidth="10" maxWidth="auto" hscrollable="true" stroke="none" margin="0"/>
+        <part name="dropdown" width="22" height="20" fill="url(#brush.icq_combo_btn)" />		
+        <part name="menuArea" vAlign="center" hAlign="center" width="20" cursor="arrow">
+            <attribute name="search" value="true" />
+            <state name="pressed">
+                <attribute name="search" value="true"/>
+            </state>
+            <state name="popped">
+                <attribute name="search" value="true"/>
+            </state>
+        </part>
+        <part name="thePopup" cursor="arrow"/>
+    </style>
+	<!-- END -->
+		
+	<!-- BEGIN OVERWRITE style for aolCombobox -->					
+    <style tag="aolCombobox" padding="0" vAlign="stretch" height="20" hAlign="end" fill="url(#brush.icq_input_normal)">	
+        <part name="preLightLayer__" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.blue)">
+            <attribute name="search" value="true" fill="url(#brush.button_halo.blue)"/>
+            <state name="focused" opacity="100" animate__="url(#buttonFocusFadeIn)" animateExit__="url(#buttonFocusFadeOut)"/>
+        </part>
+        <part name="icon" padding="1 1 1 1" margin="0"/>
+        <part name="label" flex="1" stroke="none" inherits="#sGlbLabelComboTitle" padding="3 2 0 2" minWidth="50" minHeight="16" crop="right"/>
+        <part name="separator" minWidth="1" />
+        <part name="dropdown" width="22" height="20" fill="url(#brush.icq_combo_btn)">
+            <attribute name="ButtonPressed" value="true" fill="red"/>
+            <attribute name="ButtonFocused" value="true" fill="url(#brush.icq_combo_btn)"/>			
+            <attribute name="ButtonPopped" value="true" fill="url(#brush.icq_combo_btn.over)"/>
+            <attribute name="ButtonDisabled" value="true" fill="url(#brush.icq_combo_btn.dis)"/>
+            <attribute name="ButtonHovered" value="true" fill="url(#brush.icq_combo_btn.over)">
+                <attribute name="ButtonPressed" value="true" fill="red"/>
+                <attribute name="ButtonPopped" value="true" fill="url(#brush.icq_combo_btn.over)"/>
+            </attribute>			
+		</part>
+        <part name="menuArea" vAlign="center" hAlign="center" width="20" >
+            <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>
+            <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+            <state name="hovered" fill="url(#brush.icq_input_normal.focused)">
+                <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>
+                <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+            </state>
+        </part>
+        <state name="focused" fill="url(#brush.icq_input_normal.focused)"/>
+        <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>		
+        <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+        <state name="hovered" fill="url(#brush.icq_input_normal.focused)">
+            <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>
+            <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+        </state>
+    </style>
+	<!-- END -->	
+
+    <style tag="controlOverflowPane" id="controlOverflowPaneStyle" margin="0" vAlign="center">
+        <attribute name="axis" value="y" orient="vertical"   />
+        <attribute name="axis" value="x" orient="horizontal"/>
+
+        <part name="mainContainer" flex="1" vAlign="center">
+            <attribute name="axis" value="y" orient="vertical"  />
+            <attribute name="axis" value="x" orient="horizontal"/>
+        </part>
+
+        <part name="spilloverButton">
+            <part name="preLightLayer" fill="none"/>
+        </part>
+
+        <part name="contentArea" overflow="hidden" maxWidth="auto" flex="1" minHeight="1" minWidth="1">
+            <attribute name="axis" value="y" maxHeight="auto" orient="vertical"/>
+            <attribute name="axis" value="x" maxWidth="auto"  orient="horizontal"/>
+        </part>
+
+        <part name="contentBox" flex="1">
+            <attribute name="axis" value="y" orient="vertical"/>
+            <attribute name="axis" value="x" orient="horizontal"/>
+        </part>
+    </style>
+
+    <style tag="controlOverflowMenuItem" id="controlOverflowMenuItemStyle" inherits="#aolMenuItem" hSpace="2">
+        <part name="leftGutter" width="12"/>
+        <part name="menuLabel" inherits="#controlTextNoFocus" hAlign="start" flex="1" crop="right" overflow="hidden" maxWidth="350">
+            <attribute name="current" value="true" textColor="#FFFFFF">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <part name="acceleratorText" inherits="#controlTextNoFocus">
+            <attribute name="current" value="true" textColor="#FFFFFF">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <part name="checkmark" width="7" height="6">
+            <attribute name="selected" value="true" fill="#1F5394" mask="url(#mask.aolmenucheckmark.on)">
+                <attribute name="current" value="true" fill="white" mask="url(#mask.aolmenucheckmark.on)">
+                    <state name="disabled" fill="#1F5394" mask="url(#mask.aolmenucheckmark.on)"/>
+                </attribute>
+            </attribute>
+        </part>
+
+    </style>
+
+    <!-- Exactly the same as aolmenu -->
+    <style tag="controlOverflowMenu"  id="controlOverflowMenuStyle" inherits="#aolMenuItem" fill="none" hSpace="2">
+        <part name="leftGutter" width="12"/>
+        <part name="dropmark" icon="url(#bmp.menuPopupDropmark)" right="15" top="middle"/>
+        <part name="topMenuLabel" crop="right" maxWidth="350" fontSize="10">
+            <attribute name="current" value="true" textColor="#FFFFFF">
+                <state name="disabled" textColor="#6a6a6a"/>
+            </attribute>
+        </part>
+        <attribute name="current" value="true" fill="url(#menuGradient)"/>
+    </style>
+</library>

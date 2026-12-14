@@ -1,0 +1,58 @@
+<!-- ***** en-US\AvSessionPanel.dtd ***** -->
+
+<!-- A/V session panel strings -->
+<!ENTITY AvSessionPanel.Call_tooltip "Ring ett samtal (Alt+G)">
+  <!ENTITY AvSessionPanel.Call_tooltip_accessKey "g">
+<!ENTITY AvSessionPanel.Redial_tooltip "Ring upp igen (Alt+G)">
+<!ENTITY AvSessionPanel.Hold_tooltip "Parkera samtalet (Alt+G)">
+<!ENTITY AvSessionPanel.Unhold_tooltip "Återuppta samtalet (Alt+G)">
+<!ENTITY AvSessionPanel.Hangup_tooltip "Lägg på (Alt+L)">
+  <!ENTITY AvSessionPanel.Hangup_tooltip_accessKey "L">
+<!ENTITY AvSessionPanel.Accept_tooltip "Svara på samtalet (Alt+G)">
+<!ENTITY AvSessionPanel.Reject_tooltip "Avvisa samtalet (Alt+R)">
+<!ENTITY AvSessionPanel.Switch_tooltip "Växla till samtal väntar (Alt+G)">
+<!ENTITY AvSessionPanel.Cancel_tooltip "Avbryt samtalet (Alt+R)">
+<!ENTITY AvSessionPanel.MuteMic_tooltip "Stäng av mikrofonen (Alt+S)">
+  <!ENTITY AvSessionPanel.MuteMic_tooltip_accessKey "S">
+<!ENTITY AvSessionPanel.MuteSpeaker_tooltip "Stäng av högtalarna (Alt+H)">
+  <!ENTITY AvSessionPanel.MuteSpeaker_tooltip_accessKey "h">
+<!ENTITY AvSessionPanel.UnmuteMic_tooltip "Slå på mikrofonen (Alt+U)">
+<!ENTITY AvSessionPanel.UnmuteSpeaker_tooltip "Slå på högtalarna (Alt+K)">
+<!ENTITY AvSessionPanel.SpeakerVolume_tooltip "Justera ljudvolymen (Alt+J)">
+  <!ENTITY AvSessionPanel.SpeakerVolume_tooltip_accessKey "J">
+<!ENTITY AvSessionPanel.VideoError_tooltip "Videokameran är inte ansluten eller också fungerar den inte korrekt">
+
+<!ENTITY AvSessionPanel.Record "Spela in">
+<!ENTITY AvSessionPanel.MuteMic "Stäng av ljud">
+<!ENTITY AvSessionPanel.MuteSpeaker "Stäng av ljud">
+
+<!ENTITY AvSessionPanel.CallInitiated "Ringer...">
+<!ENTITY AvSessionPanel.CallReceived "Inkommande samtal">
+<!ENTITY AvSessionPanel.CallWaiting "Väntande samtal">
+<!ENTITY AvSessionPanel.CallConnecting "Ansluter...">
+<!ENTITY AvSessionPanel.CallRejected "Samtal avvisat">
+<!ENTITY AvSessionPanel.CallCanceled "Samtal avbrutet">
+<!ENTITY AvSessionPanel.CallTimeout "Inget svar på samtalet">
+<!ENTITY AvSessionPanel.CallBusy "Användaren är upptagen">
+<!ENTITY AvSessionPanel.CallMissed "Samtal missat">
+<!ENTITY AvSessionPanel.CallFailed "Samtal misslyckat">
+<!ENTITY AvSessionPanel.CallConnected "Ansluten">
+<!ENTITY AvSessionPanel.CallDisconnected "Samtal avslutat">
+<!ENTITY AvSessionPanel.CallPaused "Samtal parkerat">
+
+<!ENTITY AvSessionPanel.CallDuration "Talar: &#37;H:&#37;M:&#37;S">
+<!ENTITY AvSessionPanel.InactivityWarning "&#37;s har varit parkerat länge. Vill du avsluta detta samtal?">
+<!ENTITY AvSessionPanel.VideoDevices "Välj kamera">
+
+<!-- A/V session participant definitions -->
+<!ENTITY AvSessionPartyMenu.UserDetails "Visa profil">
+<!ENTITY AvSessionPartyMenu.UserDetails_accessKey "V">
+<!ENTITY AvSessionPartyMenu.Mute "Stäng av ljud">
+  <!ENTITY AvSessionPartyMenu.Mute_accessKey "S">
+<!ENTITY AvSessionPartyMenu.CaptureFrame "Spela in bildruta">
+<!ENTITY AvSessionPartyMenu.VideoSettings "Videoinställningar">
+<!ENTITY AvSessionPartyMenu.FullScreen "Helskärm">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionPanel.dtd">
+%englishFallbackDTD;

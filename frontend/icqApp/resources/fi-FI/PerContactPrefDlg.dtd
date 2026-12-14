@@ -1,0 +1,18 @@
+﻿<!ENTITY perContactPrefDlg.title									"Aseta kontaktia kohti">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Päällä">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Pois päältä">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Tallenna historia">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Älä tallenna historiaa">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Autom. hyväksyntä">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Älä hyväksy automaattisesti">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Näytä ilmoitus">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Älä näytä ilmoitusta">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Näytä ilmoitus">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Älä näytä ilmoitusta">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

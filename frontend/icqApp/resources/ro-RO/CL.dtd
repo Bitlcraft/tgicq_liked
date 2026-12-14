@@ -1,0 +1,34 @@
+﻿<!ENTITY CLItemGroup.OpenGroup "Extinde suprafaţa de afişare a grupului">
+<!ENTITY CLItemGroup.CloseGroup "Redu suprafaţa de afişare a grupului">
+<!ENTITY CLItemGroup.UserCountsTextFormat "&#37;d/&#37;d">
+
+<!ENTITY GroupNameError.Invalid "Numele grupului introdus nu este corect.">
+<!ENTITY GroupNameError.TooLong "Numele grupului introdus este prea lung.">
+<!ENTITY GroupNameError.Exists "Există deja un grup cu acest nume.">
+<!ENTITY Group.InitialNewName "Grup nou">
+<!ENTITY Group.InitialNewNameNextTemplate "Grup nou &#37;d">
+<!ENTITY UserDisplayNameError.Invalid "Numele de afişare introdus nu este corect.">
+<!ENTITY UserDisplayNameError.TooLong "Numele de afişare introdus este prea lung.">
+
+<!ENTITY EmptyCLBox.AddContacts				"Faceţi clic aici pentru a căuta şi a adăuga contacte">
+<!ENTITY EmptyCLBox.ShowOfflineContacts		"Aveţi contacte offline, puteţi face clic aici pentru a le afişa">
+<!ENTITY EmptyCLBox.GoOnline				"Nu sunteţi conectat la ICQ, faceţi clic aici pentru a vă autentifica">
+
+<!-- privacy lists operations -->
+<!ENTITY IgnoreList.AddUserSucceeded "Utilizatorul &#37;s a fost adăugat pe lista dumneavoastră de blocare a accesului.">
+<!ENTITY IgnoreList.AddUserFailed "Utilizatorul &#37;s nu a putut fi adăugat la lista de blocare a accesului">
+<!ENTITY IgnoreList.RemoveUserSucceeded "Utilizatorul &#37;s a fost şters de pe lista dumneavoastră de blocare a accesului.">
+<!ENTITY IgnoreList.RemoveUserFailed "Utilizatorul &#37;s nu a putut fi şters de pe lista de blocare a accesului">
+
+<!ENTITY InvisibleList.AddUserSucceeded "Utilizatorul &#37;s a fost adăugat pe lista dumneavoastră de prezenţă invizibilă.">
+<!ENTITY InvisibleList.AddUserFailed "Utilizatorul &#37;s nu a putut fi adăugat la lista de prezenţă invizibilă.">
+<!ENTITY InvisibleList.RemoveUserSucceeded "Utilizatorul &#37;s a fost şters de pe lista dumneavoastră de prezenţă invizibilă.">
+<!ENTITY InvisibleList.RemoveUserFailed "Utilizatorul &#37;s nu a putut fi şters de pe lista de prezenţă invizibilă">
+
+<!ENTITY VisibleList.AddUserSucceeded "Utilizatorul &#37;s a fost adăugat pe lista dumneavoastră de prezenţă vizibilă.">
+<!ENTITY VisibleList.AddUserFailed "Utilizatorul &#37;s nu a putut fi adăugat la lista de prezenţă vizibilă.">
+<!ENTITY VisibleList.RemoveUserSucceeded "Utilizatorul &#37;s a fost şters de pe lista dumneavoastră de prezenţă vizibilă.">
+<!ENTITY VisibleList.RemoveUserFailed "Utilizatorul &#37;s nu a putut fi şters de pe lista de prezenţă vizibilă">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/CL.dtd">
+%englishFallbackDTD;

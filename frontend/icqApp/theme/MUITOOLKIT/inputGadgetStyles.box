@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?boxely version="1.0"?>
+
+<?import href="box://icqApp/theme/MUIToolkit/coreStyles.box"?>
+<!--
+******************************************************************************
+*
+*     File Name:    inputGadgetStyles.box
+*
+******************************************************************************
+*   C O P Y R I G H T   A N D   C O N F I D E N T I A L I T Y   N O T I C E
+**********************************************************************
+*
+*      Copyright (c) 2004-2005 America Online, Inc.  All rights reserved.
+*      This software contains valuable confidential and proprietary
+*      information of America Online, Inc. and is subject to applicable
+*      licensing agreements.  Unauthorized reproduction, transmission or
+*      distribution of this file and its contents is a violation of
+*      applicable laws.
+*
+*            A M E R I C A   O N L I N E   C O N F I D E N T I A L
+*
+**********************************************************************
+-->
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+ accStyles="box://icqApp/theme/MUITOOLKIT/accInputGadgetStyles.box">
+
+    <!-- Search Input -->
+    <bitmap id="bmp.searchInputIcon" src="box://boxelyToolkit/theme/images/searchInput_searchIcon.png" />
+    <bitmap id="bmp.searchInputDropDown" src="box://boxelyToolkit/theme/images/searchInput_dropDownArrow.png" />
+    <bitmap id="bmp.searchInputClear" src="box://boxelyToolkit/theme/images/searchInput_clearText_enabled.png" />
+
+
+    <animation id="expandInput">
+        <animate name="height" type="style" from="before" to="expandedHeight" dur="500ms" dynamics="spring4"/>
+    </animation>
+
+    <animation id="collapseInput">
+        <animate name="height" type="style" from="expandedHeight" to="collapseHeight" dur="400ms" dynamics="ease"/>
+    </animation>
+
+    <style id="aolinputExpandable" tag="aolinputExpandable" inherits="#aolinput">
+        <attribute name="expandOverflow" animate="url(#expandInput)" animateExit="url(#collapseInput)" fill="url(#brush.input_normal)">
+            <state name="focused" fill="url(#brush.input_normal.focused)"/>
+            <attribute name="search" value="true" fill="url(#brush.input_search)">
+                <state name="focused" fill="url(#brush.input_search.focused)"/>
+            </attribute>
+        </attribute>
+    </style>
+
+    <style id="multilineInput" tag="aolMultilineInput" inherits="#aolInput"
+        cursor="auto"
+        padding="2 4 2 4">
+        <part name="selection" inherits="#aolInput"/>
+    </style>
+
+    <style id="readonlyText" tag="aolReadonlyText" inherits="#aolInput" fill="#efebde" stroke="#000000" strokeWidth="1">
+        <part name="selection" inherits="#aolInput"/>
+    </style>
+
+    <style tag="aolMultilineStatic" id="aolMultilineStaticStyle" inherits="#baseText"
+         minWidth="60">
+  </style>
+
+
+    <style tag="aolHintInput" id="aolHintInputStyle" fill="url(#brush.input_normal)" padding="5 4 3 4" margin="2 4">
+        <attribute name="search" value="true" fill="url(#brush.input_search)" >
+            <state name="disabled" textColor="#94C37F" fill="url(#brush.input_search.disabled)" />
+            <state name="focused" fill="url(#brush.input_search.focused)"/>
+        </attribute>
+        <part name="inputContainer" flex="1" overflow="hidden" maxWidth="auto"/>
+        <part name="unfocusedTextDisplay" fill="none" position="fixed" layer="above" top="0" left="0" padding="0" margin="0" minWidth="10"/>
+        <part name="inputField" flex="1" padding="0" stroke="none" fill="none" minWidth="10" margin="0" textColor="#000000"/>
+        <state name="focused" fill="url(#brush.input_search.focused)"/>
+    </style>
+
+    <style id="aolSearchInput" tag="aolSearchInput" fill="url(#brush.icq_input_normal)"  stroke="none" strokeWiodth="0" strokeCornerRadius="2" fillCornerRadius="2" padding="1 0 1 4" margin="0" height="15">
+       	<attribute name="inputFocused" value="true" fill="url(#brush.icq_input_normal.focused)"/>
+	   	<part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="0" bottom="0" left="0" right="0" fill="none">
+            <state name="focused" opacity="0" fill="none" stroke="red" strokeWiodth="1" />
+        </part>
+		<part name="searchIcon" vAlign="center" hAlign="start" />
+        <part name="searchCriteria" vAlign="center" hAlign="start" />
+        <part name="inputContainer" flex="1" overflow="hidden" maxWidth="auto"/>
+        <part name="unfocusedTextDisplay" fill="none" layer="above" top="0" left="0" padding="3 2 1 2" margin="0" minWidth="10"/>
+        <part name="inputField" flex="1" padding="2" stroke="none" fill="none" minWidth="10" margin="0" textColor="#000000" height="14"/>
+                <part name="clearTextButton" padding="0" marginLeft="0" opacity="100%" >
+            <state name="disabled" opacity="0%"/>
+        </part>
+        <part name="separator" minWidth="0" padding="0" margin="0" fill="none"/>
+        <part name="searchResults" width="20" cursor="arrow" fill="url(#brush.icq_combo_btn)" padding="0" margin="-1 0 0 0" >
+            <state name="hovered" fill="url(#brush.icq_combo_btn.over)"/>
+            <state name="pressed" fill="url(#brush.icq_combo_btn.press)"/>			
+            <state name="popped" fill="url(#brush.icq_combo_btn.press)"/>
+			<state name="focused" fill="url(#brush.icq_combo_btn.press)"/>
+        </part>
+	       <part name="separator2" minWidth="1" fill="black"/>
+        <part name="goButton" inherits="#aolButtonLook" stroke="none" minWidth="30" strokeWidth="0" strokeCornerRadius="0" fillCornerRadius="0"
+                            bevelRadius="0" bevelOpacity="0%" bevelColor="none" padding="0 2 0 2" margin="0">
+            <attribute name="hovered" value="true" animate="url(#buttonHover)">
+                <attribute name="boxCaptured" value="true">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+                </attribute>
+                <attribute name="boxCaptured" value="false">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+                    <attribute name="pressed" value="false" fill="url(#aolDefaultButtonHoverGradient)"  padding="0 2 0 2"/>
+                </attribute>
+            </attribute>
+
+            <attribute name="hovered" value="false" animate="url(#buttonDehover)">
+                <attribute name="boxCaptured" value="true">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonHoverGradient)"  padding="0 2 0 2"/>
+                </attribute>
+                <attribute name="boxCaptured" value="false">
+                    <attribute name="pressed" value="true" fill="url(#aolDefaultButtonPressedGradient)"  padding="1 1 -1 3"/>
+                    <attribute name="pressed" value="false" fill="url(#aolDefaultButtonGradient)"  padding="0 2 0 2"/>
+                </attribute>
+            </attribute>
+            <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.green)">
+                <state name="focused" opacity="100" animate__="url(#buttonFocusFadeIn)" animateExit__="url(#buttonFocusFadeOut)"/>
+            </part>
+        </part>
+	    <part name="searchResultsDropdown" width="0" height="0" fill="none" mask="none"/>
+        <state name="focused" fill="url(#brush.icq_input_normal.focused)"/>
+		 <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>
+         <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+      
+	     <state name="hovered" fill="url(#brush.icq_input_normal.focused)">
+            <state name="pressed" fill="url(#brush.icq_input_normal.focused)"/>
+            <state name="popped" fill="url(#brush.icq_input_normal.focused)"/>
+        </state>
+	</style>
+
+    <style tag="_menuBox" id="_menuBoxStyle" vAlign="center" hAlign="start"/>
+
+    <!-- ======================= SMARTBOX (AUTOCOMPLETE) ========================= -->
+
+
+    <style tag="aolSmartInput" id="aolSmartInputStyle" fill="url(#inputGradient)" stroke="#92A2B2" strokeWidth="1" strokeCornerRadius="2" fillCornerRadius="2" padding="1 2 1 4">
+        <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(box://boxelyToolkit/theme/toolkit.box#brush.button_halo.blue)">
+            <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)"/>
+        </part>
+        <part name="inputContainer" flex="1" overflow="hidden" maxWidth="auto"/>
+        <part name="unfocusedTextDisplay" fill="none" layer="above" top="0" left="0" padding="2" margin="0" minWidth="10"/>
+        <part name="inputField" flex="1" padding="2" stroke="none" fill="none" minWidth="10" margin="0" textColor="#000000"/>
+        <part name="separator" minWidth="1" fill="black"/>
+        <part name="customButton" inherits="#aolButtonLook" stroke="none" minWidth="30" strokeWidth="0" strokeCornerRadius="0" fillCornerRadius="0"
+                            bevelRadius="0" bevelOpacity="0%" bevelColor="none" padding="0 2 0 2" margin="0">
+            <state name="pressed">
+                <state name="hovered"  fill="url(#comboBoxGradientPressed)" padding="1 1 -1 3"/>
+            </state>
+            <part name="preLightLayer" opacity="0" focusMode="ignore" position="fixed" top="-2" bottom="-6" left="-2" right="-6" fill="url(#brush.button_halo.blue)">
+                <state name="focused" opacity="100" animate="url(#buttonFocusFadeIn)" animateExit="url(#buttonFocusFadeOut)"/>
+            </part>
+        </part>
+        <state name="focused" fill="url(#brush.input_normal.focused)"/>
+    </style>
+
+    <style id="smartBoxInput" tag="smartBoxInput" inherits="#aolinputExpandable"/>
+
+    <style id="aolSmartBox" tag="aolSmartBox"
+        orient="vertical"
+        translucent="false"
+        layer="stack"
+        position="fixed"
+        left="0"
+        top="100%"
+        offsetTop="-2"
+        fill="url(#bmp.smartBoxPopup)"
+        fillSlice="0 17 19 1"
+        fillSize="both"
+        padding="1 17 20 0"
+        height="auto"
+        width="100%"
+        maxHeight="100"
+        cursor="arrow">
+    </style>
+</library>

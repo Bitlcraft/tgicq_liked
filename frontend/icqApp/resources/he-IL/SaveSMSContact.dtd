@@ -1,0 +1,12 @@
+<!ENTITY SaveSMSContactDlg.windowTitle "שמור איש קשר של SMS">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "האם ברצונך לשמור משתמש זה ברשימת אנשי הקשר שלך?">
+<!ENTITY SaveSMSContact.Nickname "שם:">
+<!ENTITY SaveSMSContact.Group "קבוצה:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "אף פעם אל תשאל אם לשמור אנשי קשר של SMS">
+<!ENTITY SaveSMSContact.Yes "כן">
+<!ENTITY SaveSMSContact.No "לא">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

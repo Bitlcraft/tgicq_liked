@@ -1,0 +1,18 @@
+﻿<!-- History migration dialog strings -->
+
+<!ENTITY HistoryMigrationDlg.Title						"Meddelelses-historik-migration">
+<!ENTITY HistoryMigrationDlg.Header						"Du har historik fra tidligere versioner. Klik på start for at migrere historik til din nye ICQ-version:">
+<!ENTITY HistoryMigrationDlg.UserFormat					"Navn: &#37;s">
+<!ENTITY HistoryMigrationDlg.UserProgressFormat			"Kontakter: &#37;d/&#37;d">
+<!ENTITY HistoryMigrationDlg.EstimateFormat				"Resterende tid: &#37;s">
+<!ENTITY HistoryMigrationDlg.XmlMonthFormat				"Måned: &#37;s &#37;d">
+<!ENTITY HistoryMigrationDlg.Note						"* Dette kan tage nogle få minutter">
+<!ENTITY HistoryMigrationDlg.Start						"Start">
+<!ENTITY HistoryMigrationDlg.DontAskAgain				"Spørg mig ikke igen">
+<!ENTITY HistoryMigrationDlg.PartialMigration			"&#37;d kontakter er migreret.">
+<!ENTITY HistoryMigrationDlg.PartialMigrationWithErrors	"&#37;d kontakter er migreret. Nogle filer kunne ikke migreres.">
+<!ENTITY HistoryMigrationDlg.AbortWarning				" Er du sikker på, at du ønsker at afslutte?">
+<!ENTITY HistoryMigrationDlg.AbortWarningDontAsk		" Du vil ikke kunne fortsætte migrationen af din historik på et senere tidspunkt. Er du sikker på, at du ønsker at afslutte?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/HistoryMigrationDlg.dtd">
+%englishFallbackDTD;

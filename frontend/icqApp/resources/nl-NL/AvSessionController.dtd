@@ -1,0 +1,48 @@
+
+<!ENTITY AvSessionController.VoiceCall "Stemoproep">
+<!ENTITY AvSessionController.VideoCall "Video-oproep">
+<!ENTITY AvSessionController.PhoneCall "Telefoonoproep">
+<!ENTITY AvSessionController.CallDuration " (&#37;Hh:&#37;Mm:&#37;Ss)">
+<!ENTITY AvSessionController.NewCallWarning "U bent in gesprek met &#37;s. Wilt u een nieuw gesprek beginnen?">
+<!ENTITY AvSessionController.EndCallWarning "U bent al in gesprek met &#37;s. Wilt u dit gesprek beëindigen?">
+<!ENTITY AvSessionController.FatalError "De oproep is mislukt Opnieuw proberen?">
+
+<!ENTITY AvSessionController.CallInitiated "&#37;s wordt gebeld...">
+<!ENTITY AvSessionController.CallReceived "&#37;s belt u...">
+<!ENTITY AvSessionController.CallWaiting "Oproep van &#37;s in wachtrij...">
+<!ENTITY AvSessionController.CallConnecting "Verbinding met &#37;s wordt gemaakt...">
+<!ENTITY AvSessionController.CallConnected "U bent in gesprek met &#37;s ">
+<!ENTITY AvSessionController.CallDisconnected "Uw gesprek met &#37;s is beëindigd &#37;s">
+<!ENTITY AvSessionController.CallRejected "&#37;s heeft uw oproep geweigerd">
+<!ENTITY AvSessionController.CallDeclined "U hebt een oproep van &#37;s geweigerd">
+<!ENTITY AvSessionController.CallCanceled "U hebt een gesprek met &#37;s geannuleerd">
+<!ENTITY AvSessionController.CallTimeout "Uw oproep naar &#37;s is niet beantwoord">
+<!ENTITY AvSessionController.CallBusy "&#37;s is bezig en kan uw oproep niet beantwoorden.">
+<!ENTITY AvSessionController.CallMissed "U hebt een oproep van &#37;s gemist">
+<!ENTITY AvSessionController.CallFailed "Uw oproep naar &#37;s is mislukt">
+
+<!ENTITY AvSessionController.Call "Terugbellen">
+<!ENTITY AvSessionController.Retry "Opnieuw bellen">
+<!ENTITY AvSessionController.Accept "Antwoorden">
+<!ENTITY AvSessionController.Reject "Weigeren">
+<!ENTITY AvSessionController.Switch "Schakelen">
+<!ENTITY AvSessionController.Cancel "Annuleren">
+<!ENTITY AvSessionController.Hangup "Ophangen">
+
+<!ENTITY AvSessionController.Call_AccelKey "T">
+<!ENTITY AvSessionController.Accept_AccelKey "A">
+<!ENTITY AvSessionController.Reject_AccelKey "W">
+<!ENTITY AvSessionController.Cancel_AccelKey "Esc">
+<!ENTITY AvSessionController.Hangup_AccelKey "h">
+
+<!ENTITY AvSessionController.Call_AccelText "Alt + T">
+<!ENTITY AvSessionController.Accept_AccelText "Alt + A">
+<!ENTITY AvSessionController.Reject_AccelText "Alt + W">
+<!ENTITY AvSessionController.Cancel_AccelText "Esc">
+<!ENTITY AvSessionController.Hangup_AccelText "Alt + H">
+
+<!ENTITY AvSessionController.PeerNameAndNumber "&#37;s om &#37;s">
+<!ENTITY AvSessionController.EnterPhoneNumber "Geef het nummer dat u wilt bellen">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AvSessionController.dtd">
+%englishFallbackDTD;

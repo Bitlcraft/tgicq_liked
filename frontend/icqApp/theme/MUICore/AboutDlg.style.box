@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: AboutDlg.style.box -->
+
+<?import href="box://icqApp/theme/MUIToolkit/windowGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/extraGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+         
+	<bitmap id="image.AboutDlg.icqflower" src="../images/AboutUs/logo_flower.png"/> 
+	<bitmap id="image.AboutDlg.icqhome" src="../images/AboutUs/home.png"/>
+	<bitmap id="image.AboutDlg.icqmessage" src="../images/AboutUs/message.png"/>
+	 
+	 <style id="sHelpWindow" width="430" height="auto"/>
+   <style id="sGlbLabel11BlueNormal" inherits="#sGlbTitleBlue" maxWidth="300" crop="right"></style>
+	
+	<style id="AboutIcq"  padding="5 5 0 10" sflex="1" sfill="none" layer="stack"/>
+	<style id="AboutIcq1" paddingLeft="10"/>
+	<style id="AboutIcq1_2" padding="10" hspace="20"/>
+	<style id="AboutIcq1_2_1" hspace="5"/>
+	<style id="AboutIcq1_3" paddingTop="5"/>
+	<style id="icqSeparator" width="385"/>
+	<style id="icqSeparator1" padding="10 0 0 0" width="385"/>
+	<style id="icqSeparator2" width="385" paddingTop="10"/>
+	<style id="icqPushButton" hAlign="right" fontBold="false" paddingLeft="150" paddingTop="10"/>
+
+	<style id="aolTextButton" cursor="pointer" paddingLeft="5">
+		<part name="text" padding="0" margin="0" inherits="#sGlbLink" maxWidth="220" crop="right">
+			<state name="hovered" inherits="#sGlbLinkOver"/>
+			<state name="pressed">
+				<state name="hovered" inherits="#sGlbLinkPress"/>
+			</state>
+			<state name="focused" />
+			<state name="disabled" />
+		</part>
+  </style>
+  
+	<style id="aolTextButtonICQLink" cursor="pointer" paddingLeft="5">
+		<part name="text" padding="0" margin="0" inherits="#sGlbLink" maxWidth="120" crop="right">
+			<state name="hovered" inherits="#sGlbLinkOver"/>
+			<state name="pressed">
+				<state name="hovered" inherits="#sGlbLinkPress"/>
+			</state>
+			<state name="focused" />
+			<state name="disabled" />
+		</part>
+	</style>
+   
+</library>

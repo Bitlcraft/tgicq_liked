@@ -1,0 +1,20 @@
+<!-- Toaster -->
+<!ENTITY  ToasterDialog.UserOnlineEvent "&#37;s е онлайн">
+<!ENTITY  ToasterDialog.UserOfflineEvent "&#37;s е офлайн">
+<!ENTITY  ToasterDialog.OnlineNotification "Свържи се онлайн">
+<!ENTITY  ToasterDialog.OfflineNotification "Свържи се офлайн">
+
+<!ENTITY ToasterDlg.ReplyToText "Отговори на &#37;s сега">
+<!ENTITY ToasterDlg.ReplyToChatRoom "Отговори в стаята за чат сега">
+<!ENTITY ToasterDlg.Next_toolTip "Следващо съобщение">
+<!ENTITY ToasterDlg.Prev_toolTip "Предишно съобщение">
+<!ENTITY ToasterDlg.Send_toolTip "Изпрати">
+	
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/ToasterDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,35 @@
+﻿<!-- Details screen strings -->
+<!ENTITY AboutDlg.Title "Az ICQ névjegye">
+
+<!ENTITY AboutDlg.icqSite_toolTip "Nyisd meg az ICQ webhelyét">
+<!ENTITY AboutDlg.icqSite_URL "http://www.icq.com">
+<!ENTITY AboutDlg.icqSite_Legal "http://www.icq.com/legal">
+<!ENTITY AboutDlg.icqSite_ViewTerms "http://www.icq.com/legal/end-user-license.html">
+
+<!ENTITY AboutDlg.icqLegal "Szolgáltatási feltételek">
+<!ENTITY AboutDlg.icqLegal_toolTip "Szolgáltatási feltételek">
+
+<!ENTITY AboutDlg.Label "ICQ verzió:">
+
+<!ENTITY AboutDlg.TextLineFirst "Az ICQ, az ICQ embléma, a virág szimbólum és a többi jel (lásd az ICQ szolgáltatási feltételeit a http://www.icq.com/legal/ webhelyen) az ICQ Inc. védjegye.&lt;br&gt;&lt;br&gt;A többi cégnév, márkanév, termék- és szolgáltatásnév a megfelelo tulajdonosok védjegye, illetve bejegyzett védjegye.&lt;br&gt;A szoftverben a más cégekhez tartozó védjegyekre való hivatkozás nem jelent semmiféle kapcsolatot ezzel a szoftverrel vagy az ICQ-val.">
+
+<!ENTITY AboutDlg.TextLineSecond "Ez az ICQ-verzió tartalmazza az Adobe Systems Incorporated által gyártott Adobe&#174; Flash&#174; Player szoftvert, Copyright &#169; 1995-2006 Adobe Macromedia Software LLC. Minden jog fenntartva. Az Adobe és a Flash az Adobe Systems Incorporated védjegyei.">
+
+<!ENTITY AboutDlg.TextLineThird "A hangokat az Infected Mushroom készítette.">
+
+<!ENTITY AboutDlg.TextLineFourth "* Mindig ellenorizd a szolgáltatási feltételek módosulásait a következo helyen: ">
+
+
+<!ENTITY AboutDlg.TextBuild "Változat: ">
+<!ENTITY AboutDlg.TextLicenseVer "Licencverzió: 2006. április*">
+<!ENTITY AboutDlg.TextRights "Minden jog fenntartva.">
+<!ENTITY AboutDlg.TextCopyRights "Copyright &#169; 2001-2008 ICQ Inc.">
+<!ENTITY AboutDlg.TextCover "A szoftvert a 6 449 344-es számú USA-beli szabadalom védi.">
+
+<!-- Buttons !-->
+<!ENTITY AboutDlg.OK "OK">
+<!ENTITY AboutDlg.OK_toolTip "OK">
+<!ENTITY AboutDlg.OK_accessKey "O">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/AboutDlg.dtd">
+%englishFallbackDTD;

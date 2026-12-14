@@ -1,0 +1,94 @@
+﻿
+<!ENTITY FileXfer.IncomingSingle "&#37;s v-a trimis un fişier">
+<!ENTITY FileXfer.IncomingMulti "&#37;s v-a trimis &#37;d fişiere (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "Aţi trimis un fişier către &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "Aţi trimis &#37;d fişiere către &#37;s (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "Fişier primit">
+
+<!ENTITY FileXfer.Elapsed "Timp scurs">
+<!ENTITY FileXfer.Remaining "Timp rămas">
+<!ENTITY FileXfer.BytesText " Octeţi">
+<!ENTITY FileXfer.KbText " KB">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Revocare">
+<!ENTITY FileXfer.ActionAccept "Acceptă">
+<!ENTITY FileXfer.ActionReject "Respinge">
+<!ENTITY FileXfer.ActionSaveAs "Salvează ca">
+<!ENTITY FileXfer.ActionResend "Retrimitere">
+<!ENTITY FileXfer.ActionOpenFile "Deschide">
+<!ENTITY FileXfer.ActionOpenFolder "Localizează">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Localizează">
+<!ENTITY FileXfer.ActionCopyTo "Salvează ca">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "În curs de trimitere a fişierului">
+<!ENTITY FileXfer.BeforeSendTitleMulti "În curs de trimitere a &#37;d fişiere">
+<!ENTITY FileXfer.BeforeSendTotal "Total">
+<!ENTITY FileXfer.BeforeSendStatus "În aşteptare...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Fişier primit">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "În curs de primire a &#37;d fişiere">
+<!ENTITY FileXfer.BeforeRecvTotal "Total">
+<!ENTITY FileXfer.BeforeRecvStatus "În aşteptare...">
+
+<!ENTITY FileXfer.NewFileSend "În curs de trimitere a fişierului &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileRecv "În curs de primire a fişierului &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileTotal "Total">
+<!ENTITY FileXfer.NewFileStatusSend "Viteza ">
+<!ENTITY FileXfer.NewFileStatusRecv "Viteza ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "Fişierul &#37;d a fost trimis">
+<!ENTITY FileXfer.DoneSendTitleMulti "Au fost trimise &#37;d fişiere">
+<!ENTITY FileXfer.DoneSendTotal "Total">
+<!ENTITY FileXfer.DoneSendStatus "Gata">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "A fost primit fişierul &#37;d">
+<!ENTITY FileXfer.DoneRecvTitleMulti "Au fost primite &#37;d fişiere">
+<!ENTITY FileXfer.DoneRecvTotal "Total">
+<!ENTITY FileXfer.DoneRecvStatus "Gata">
+
+<!ENTITY FileXfer.CanceledSendTitle "Transferul de fişier a fost revocat">
+<!ENTITY FileXfer.CanceledSendStatus "Revocat">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Transferul de fişier a fost revocat">
+<!ENTITY FileXfer.CanceledRecvStatus "Revocat">
+
+<!ENTITY FileXfer.RejectedSendTitle "Transferul de fişier a fost respins">
+<!ENTITY FileXfer.RejectedSendStatus "Respins">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Transferul de fişier a fost respins">
+<!ENTITY FileXfer.RejectedRecvStatus "Respins">
+
+<!ENTITY FileXfer.FailedSendTitle "Fişierele nu au putut fi trimise">
+<!ENTITY FileXfer.FailedSendStatus "Eşec">
+
+<!ENTITY FileXfer.FailedRecvTitle "Fişierele nu au putut fi primite">
+<!ENTITY FileXfer.FailedRecvStatus "Eşec">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Se pregăteşte trimiterea fişierelor">
+<!ENTITY FileXfer.ConnectingSendStatus "În aşteptare...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Se pregăteşte primirea fişierelor">
+<!ENTITY FileXfer.ConnectingRecvStatus "În aşteptare...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Aţi primit un fişier de la &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "Aţi primit &#37;d fişiere de la &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Aţi trimis un fişier către &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "Aţi trimis &#37;d fişiere către &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "Fişier primit">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Nu poate fi găsită calea">
+<!ENTITY FileXfer.AcceptedFileUnknown "Nu există pe calculatorul dumneavoastră niciun program asociat acestui tip de fişier">
+<!ENTITY FileXfer.VirusWarning "După cum ştiţi, unele fişiere pot fi dăunătoare pentru computer.&lt;br&gt;Înainte de a accepta fişierul, ar trebui să vă asiguraţi că expeditorul este într-adevăr cine credeţi dumneavoastră.&lt;br&gt;Recomandăm, de asemenea, să folosiţi un program antivirus înainte de a deschide fişierele.">
+
+<!ENTITY XferCollision.Skip "Sari peste aceasta">
+<!ENTITY XferCollision.Replace "Înlocuieşte">
+<!ENTITY XferCollision.Rename "Redenumeşte">
+<!ENTITY XferCollision.ApplyToAllFiles "Aplică la toate fişierele">
+<!ENTITY XferCollision.Prompt "Fişierul '&#37;s' există, dar are un alt conţinut. Ce aţi dori să faceţi?">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

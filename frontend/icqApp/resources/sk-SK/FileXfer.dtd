@@ -1,0 +1,94 @@
+<!ENTITY FileXfer.IncomingSingle "Používateľ &#37;s vám poslal súbor">
+<!ENTITY FileXfer.IncomingMulti "Používateľ &#37;s vám poslal &#37;d súborov (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "Poslali ste súbor používateľovi &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "Poslali ste &#37;d súborov používateľovi &#37;s (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "Prichádzajúci súbor">
+
+<!ENTITY FileXfer.Elapsed "Uplynulý čas">
+<!ENTITY FileXfer.Remaining "Zostáva">
+<!ENTITY FileXfer.BytesText " Bajtov">
+<!ENTITY FileXfer.KbText " kB">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Zrušiť">
+<!ENTITY FileXfer.ActionAccept "Prijať">
+<!ENTITY FileXfer.ActionReject "Odmietnuť">
+<!ENTITY FileXfer.ActionSaveAs "Uložiť ako">
+<!ENTITY FileXfer.ActionResend "Znovu odoslať">
+<!ENTITY FileXfer.ActionOpenFile "Otvoriť">
+<!ENTITY FileXfer.ActionOpenFolder "Prejsť do">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Prejsť do">
+<!ENTITY FileXfer.ActionCopyTo "Uložiť ako">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Odosielanie súboru">
+<!ENTITY FileXfer.BeforeSendTitleMulti "Posielanie súborov &#37;d">
+<!ENTITY FileXfer.BeforeSendTotal "Celkom">
+<!ENTITY FileXfer.BeforeSendStatus "Systém čaká...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "Prichádzajúci súbor">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "Prichádzajúce súbory &#37;d">
+<!ENTITY FileXfer.BeforeRecvTotal "Celkom">
+<!ENTITY FileXfer.BeforeRecvStatus "Systém čaká...">
+
+<!ENTITY FileXfer.NewFileSend "Posielanie súboru: &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileRecv "Príjem súboru: &#37;d / &#37;d">
+<!ENTITY FileXfer.NewFileTotal "Celkom">
+<!ENTITY FileXfer.NewFileStatusSend "Rýchlosť ">
+<!ENTITY FileXfer.NewFileStatusRecv "Rýchlosť ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d súbor odoslaný">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d súborov odoslaných">
+<!ENTITY FileXfer.DoneSendTotal "Celkom">
+<!ENTITY FileXfer.DoneSendStatus "Hotovo">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d súbor prijatý">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d súborov prijatých">
+<!ENTITY FileXfer.DoneRecvTotal "Celkom">
+<!ENTITY FileXfer.DoneRecvStatus "Hotovo">
+
+<!ENTITY FileXfer.CanceledSendTitle "Prenos súboru bol zrušený">
+<!ENTITY FileXfer.CanceledSendStatus "Zrušené">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Prenos súboru bol zrušený">
+<!ENTITY FileXfer.CanceledRecvStatus "Zrušené">
+
+<!ENTITY FileXfer.RejectedSendTitle "Prenos súborov bol odmietnutý">
+<!ENTITY FileXfer.RejectedSendStatus "Odmietnuté">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Prenos súborov bol odmietnutý">
+<!ENTITY FileXfer.RejectedRecvStatus "Odmietnuté">
+
+<!ENTITY FileXfer.FailedSendTitle "Súbory sa nepodarilo odoslať">
+<!ENTITY FileXfer.FailedSendStatus "Operácia sa nepodarila">
+
+<!ENTITY FileXfer.FailedRecvTitle "Súbory sa nepodarilo prijať">
+<!ENTITY FileXfer.FailedRecvStatus "Operácia sa nepodarila">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Príprava odoslania súborov">
+<!ENTITY FileXfer.ConnectingSendStatus "Systém čaká...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Príprava na prijatie súborov">
+<!ENTITY FileXfer.ConnectingRecvStatus "Systém čaká...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Prijali ste súbor od používateľa &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "Prijali ste &#37;d súborov od používateľa &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Poslali ste súbor používateľovi &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "Poslali ste &#37;d súborov používateľovi &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "Prichádzajúci súbor">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Cesta sa nedá nájsť">
+<!ENTITY FileXfer.AcceptedFileUnknown "V počítači nie je žiadny program asociovaný s týmto typom súboru">
+<!ENTITY FileXfer.VirusWarning "Ako zrejme viete, niektoré súbory môžu byť škodlivé pre váš počítač.&lt;br&gt;Pred prijatím súboru skontrolujte, či je odosielateľ skutočne ten, za koho ho považujete.&lt;br&gt;Súčasne odporúčame pred otvorením súborov používať antivírový softvér.">
+
+<!ENTITY XferCollision.Skip "Preskočiť">
+<!ENTITY XferCollision.Replace "Nahradiť">
+<!ENTITY XferCollision.Rename "Premenovať">
+<!ENTITY XferCollision.ApplyToAllFiles "Použiť na všetky súbory">
+<!ENTITY XferCollision.Prompt "Súbor '&#37;s' existuje, ale má iný obsah. Čo chcete urobiť?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

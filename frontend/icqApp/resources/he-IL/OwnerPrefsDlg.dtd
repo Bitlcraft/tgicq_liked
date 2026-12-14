@@ -1,0 +1,303 @@
+﻿<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "אפשרויות">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"דקות">
+<!ENTITY ownerPrefsDlg.setPerContact						"קבע לכל איש קשר">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"פעולה זו תאפס את הגדרות אנשי הקשר הספציפיות שלך. האם אתה בטוח שברצונך להמשיך?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"כדי להחיל את השינויים, עליך להפעיל מחדש את ICQ. האם ברצונך להפעיל את ICQ מחדש עכשיו?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"כדי להחיל את השינויים, עליך להפעיל מחדש את ICQ. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"עליך להזין מספר.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"המספר &#37;d אינו חוקי.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"כללי">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"פתח את ICQ בעת האתחול">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"פ">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"הצג את מסך 'ברוך הבא ל-ICQ'">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"ה">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"תמיד עליון">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"ת">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"רשימת אנשי קשר">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"ר">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"הצג מיני-פרופיל של אנשי הקשר שלי">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"ק">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"זכור את היסטוריית החיפושים שלי באינטרנט">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"ז">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"כאשר אני לוחץ לחיצה כפולה על רשימת אנשי הקשר שלי">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"כ">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"פתח הודעה">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"ח">
+<!ENTITY ownerPrefsDlg.general.startACall					"התחל שיחה">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"ל">
+<!ENTITY ownerPrefsDlg.general.headers.status				"אפשרויות סטטוס">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"ט">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"הצג אותי בסטטוס 'לא נמצא' לאחר אי-שימוש במחשב במשך">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"נ">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"הצג אותי בסטטוס 'לא זמין' לאחר אי-שימוש במחשב במשך">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"ג">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"הצג אותי בסטטוס 'עסוק' בעת הפעלה של יישומים במסך מלא">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"ע">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"חסום הודעות בשורת המשימות ודחה הזמנות באופן אוטומטי כאשר אני במצב 'עסוק'.">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"ו">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"העבר הודעות לטלפון הנייד שלי כאשר אני במצב 'לא זמין' או כשאינני מחובר">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "ן">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "שנה מספר">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"הפעל מצב 'בוס' עם">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"ב">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"מעטפות">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"בחירת מעטפת (סקין):">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"עוד מעטפות">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"עוד מעטפות (ת+Alt)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"ת">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"שפות">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"ש">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"בחר שפה:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"עוד שפות">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"עוד שפות (ש+Alt)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"ש">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"צלילים">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"צ">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"בחר מצב צלילים:">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"בחר צלילים:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"עוד צלילים">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"עוד צלילים (צ+Alt)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"ד">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"מעטפת רגילה">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"ר">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "דיווחים">
+<!ENTITY ownerPrefsDlg.notifications.show					"הצג דיווחים כאשר:">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"חלון ההודעות לא פתוח">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"חלון ההודעות פתוח אבל לא עליון">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"ק">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"אני מקבל הודעה">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"ב">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"אני מקבל הודעה ממשתמשים שאינם ברשימה שלי">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"א">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"מישהו מתקשר אליי">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"ע">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"מישהו מוסיף אותי">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"ף">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"אני מקבל קבצים">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"צ">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"אני מוזמן ל-Xtraz">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"X">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"אני מקבל התראות מידע">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"ת">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"הצג דיווחים כאשר איש קשר:">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"מתחבר">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"ח">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"מתנתק">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"נ">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"תקציר שלא נקרא">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"הצג תקציר שלא נקרא:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"חיוויים של רשימת אנשי קשר">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"הצג חיווי כאשר אני מקבל עדכונים לאנשי קשר">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"כאשר אני נכנס ל-ICQ">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"כ">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"כשאני חוזר ממצב 'לא נמצא', 'לא זמין', 'עסוק'">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"ו">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"הזכר לי בכל">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"ז">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"תצוגת הודעות">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"הצג סמלי הבעה">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"ה">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"הצג סמלי הבעה מותאמים אישית">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"ם">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"הפעל tZers אוטומטית בעת קבלתם">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"עקוף את הגדרות ההודעה של איש הקשר">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"ג">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"הצג חותמת זמן לכל הודעה">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"ח">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"קבץ הודעות שנשלחו או התקבלו באותו זמן">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"ק">
+<!ENTITY ownerPrefsDlg.message.headers.general				"כללי">
+<!ENTITY ownerPrefsDlg.message.showConversations			"הצג שיחות:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"באותו חלון">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"ל">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"בחלונות נפרדים">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"נ">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"קבצים">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"קבל קבצים מאנשי הקשר שלי באופן אוטומטי">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"א">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"המשך העברת קבצים גם לאחר סגירת השיחה">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"ס">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"שמור את הקבצים ב:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"שמור את הקבצים בתיקייה של איש קשר ספציפי">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"י">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"תיקייה מותאמת אישית">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "ת">
+<!ENTITY ownerPrefsDlg.message.browse						"עיון">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"עיון (ע+Alt)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"ע">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"היסטוריה">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"תחזוקת היסטוריה">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"שמור היסטוריה">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "ש">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"אנשי קשר שאינם ברשימה שלי">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"ם">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"שמור היסטוריה במשך:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"הודעות טקסט (IM, SMS וטיזרים)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"ט">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"שיחות">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"ח">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"הזמנות Xtra">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"X">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"קבצים">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"ק">
+  <!ENTITY ownerPrefsDlg.history.alerts						"התראות מידע">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"ה">
+<!ENTITY ownerPrefsDlg.history.other						"אחר">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"א">
+<!ENTITY ownerPrefsDlg.history.chat							"צ'אט">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"צ">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"שמור היסטוריה במשך:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"שבוע">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"חודש">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 חודשים">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 חודשים">
+<!ENTITY ownerPrefsDlg.history.Forever						"לתמיד">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"בצע תחזוקת היסטוריה כעת!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"בצע תחזוקת היסטוריה כעת! (ת+Alt)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"ת">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"הזכר לי לבצע פעולות תחזוקה">
+<!ENTITY ownerPrefsDlg.history.every						"בכל">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"ב">
+<!ENTITY ownerPrefsDlg.history.months						"חודשים">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"אפשרויות פרטיות">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"קבל הודעות רק ממשתמשים ברשימת אנשי הקשר שלי">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"ק">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"אל תקבל הודעות ממשתמשי אינטרנט">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"א">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"קבל שיחות רק מאנשי קשר">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"ש">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"אפשר לאחרים לראות את משך הזמן שבו הייתי לא פעיל">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"ל">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"דווח לאחרים כשאני עוזב שיחה">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"ד">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"אפשר למשתמשי ICQ ואינטרנט לראות את הסטטוס שלי">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"מ">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"פרופיל הפרטיות שלי">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"נמוך">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- אפשר לכולם לראות את הפרטים שלי">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"בינוני">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- אפשר לאנשי הקשר שלי לראות את מספר הטלפון וכתובת הדואר האלקטרוני שלי">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- אפשר לכולם לראות את שאר הפרטים שלי">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"גבוה">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- אפשר רק לאנשי קשר לראות את הפרטים שלי">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"בקרת Spam">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"שאל אותי לפני הצגת הודעות מאנשים שאני לא מכיר">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"פ">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"אפשר ל-ICQ Anti-Spam לסנן הודעות זבל">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"ר">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"סיסמה">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"שנה את הסיסמה שלי">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"שנה את הסיסמה שלי (ס+Alt)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"ס">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"חתימת SMS">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"מחשב לטלפון">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"שנה חתימה:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"חתימת ברירת מחדל">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"חתימת ברירת מחדל (ב+Alt)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"ב">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"תצוגה מקדימה של חתימה:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"הגדרות התקשרות">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"הגדרות התקשרות אוטומטית">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"א">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"הגדרות ידניות">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"י">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"שרת ICQ:">
+<!ENTITY ownerPrefsDlg.connection.host						"מארח:">
+<!ENTITY ownerPrefsDlg.connection.port						"יציאה:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"הגדר את שרת ה-proxy שלך:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"ללא">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"נדרש אימות:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"ד">
+<!ENTITY ownerPrefsDlg.connection.userName					"שם משתמש:">
+<!ENTITY ownerPrefsDlg.connection.password					"סיסמה:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"שחזר הגדרות ברירת מחדל">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"שחזר הגדרות ברירת מחדל (ש+Alt)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"ש">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"הזן כתובת שרת חוקית.">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"נא הזן מספר יציאה חוקי.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"רשימות פרטיוּת">
+<!ENTITY ownerPrefsDlg.lists.contactList			"אנשי הקשר שלי:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"חסום">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"בלתי נראה">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"נראה">
+<!ENTITY ownerPrefsDlg.lists.notInList				"אנשי קשר שאינם ברשימה שלי:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"הוסף  איש קשר">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"לחץ כאן כדי להוסיף איש קשר שאינו ברשימת אנשי הקשר לאחת מרשימות הפרטיוּת (ה+Alt)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"ה">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"המשתמש כבר נמצא ברשימת אנשי הקשר שלך.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"אפשרויות הודעה מתקדמות">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"הצג קישורי אינטרנט כהיפר קישורים באופן אוטומטי">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"א">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"הצג רק את">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"צ">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"ההודעות האחרונות של שיחה">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"סגור את השיחה עם שליחת ההודעה">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"ס">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"פתח ומזער הודעות שהתקבלו">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"פ">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"שלח הודעה בהקשה על Enter">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"ק">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"המרה אוטומטית של טקסט ל-Zlango">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"ט">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"הפעל את השירות Top Searches">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"ש">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"חבילות">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"הסר את התקנת החבילות">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"ה">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"הסר את התקנת החבילות (Alt+ה)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"כדי להחיל את השינויים, עליך להפעיל מחדש את ICQ. האם ברצונך להפעיל את ICQ מחדש כעת? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"מקלדת">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"אפשר שימוש בקיצורי מקשים">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"ו">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"כללי">
+<!ENTITY OwnerPrefsDlg.Skin				"ה-ICQ שלי">
+<!ENTITY OwnerPrefsDlg.Notifications	"דיווחים">
+<!ENTITY OwnerPrefsDlg.Message			"הודעות וקבצים">
+<!ENTITY OwnerPrefsDlg.History			"היסטוריה">
+<!ENTITY OwnerPrefsDlg.Privacy			"פרטיות">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS וטלפון">
+<!ENTITY OwnerPrefsDlg.Connection		"חיבור">
+<!ENTITY OwnerPrefsDlg.Lists			"רשימות פרטיוּת">
+<!ENTITY OwnerPrefsDlg.Advanced			"מתקדם">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"התאמה אישית">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"פרטיות ואבטחה">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"מתקדם">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,35 @@
+
+<!-- Emoticon Galleries Menu Items -->
+<!ENTITY emoticons.OpenManager "Организиране на муцунки...">
+	<!ENTITY emoticons.OpenManager_accessKey "О">
+<!ENTITY emoticons.Download "Изтегляне на муцунки...">
+	<!ENTITY emoticons.Download_accessKey "И">
+<!ENTITY emoticons.ShowCustomEmoticons "Показвай персонализираните муцунки">
+	<!ENTITY emoticons.ShowCustomEmoticons_accessKey "м">
+
+<!-- Emoticons Manager Dialog -->
+<!ENTITY emoticonsManager.windowTitle "Организиране на моите муцунки">
+<!ENTITY emoticonsManager.mainTitle "Организиране вашите муцунки">
+<!ENTITY emoticonsManager.download "Получаване на повече муцунки...">
+	<!ENTITY emoticonsManager.download_accessKey "о">
+<!ENTITY emoticonsManager.browse "Търсене на муцунки...">
+	<!ENTITY emoticonsManager.browse_accessKey "Т">
+<!ENTITY emoticonsManager.emoticonTitle "Заглавие на муцунка:">
+<!ENTITY emoticonsManager.emoticonShortcut "Бърз достъп:">
+<!ENTITY emoticonsManager.addEmoticon "Добавяне на муцунка">
+<!ENTITY emoticonsManager.deleteEmoticon "Изтрий тази муцунка">
+<!ENTITY EmoticonsManager.browseDialogTitle "Избор на изображение">
+<!ENTITY EmoticonsManager.browseDialogFilter "GIF (*.GIF)|*.GIF|Всички файлове (*.*)|*.*||">
+<!ENTITY EmoticonsManager.emptyShortcut "Въведете пряк път до муцунката">
+<!ENTITY EmoticonsManager.emptyTitle "Въведете име за муцунката">
+<!ENTITY emoticonsManager.emptyGalleryTitle "В момента нямате никакви муцунки">
+<!ENTITY emoticonsManager.emptyGalleryInstructions "За да изтеглите/търсите/добавите муцунки, щракнете върху панела за съобщения" >
+
+<!-- Emoticons Manager -->
+<!ENTITY EmoticonsManager.cannotDeleteGallery "Тази галерия с муцунки е част от пакет и не може да се изтрие!">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/EmoticonGalleriesPopupMenu.dtd">
+%englishFallbackDTD;

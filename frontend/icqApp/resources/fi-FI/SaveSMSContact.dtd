@@ -1,0 +1,12 @@
+﻿<!ENTITY SaveSMSContactDlg.windowTitle "Tallenna tekstiviestikontakti">
+
+<!ENTITY SaveSMSContact.WouldYouLikeToSave "Haluatko tallentaa tämän käyttäjän kontaktiluetteloon?">
+<!ENTITY SaveSMSContact.Nickname "Nimi:">
+<!ENTITY SaveSMSContact.Group "Ryhmä:">
+
+<!ENTITY SaveSMSContact.DontShowThisAgain "Älä koskaan kysy tekstiviestikontaktien tallentamista">
+<!ENTITY SaveSMSContact.Yes "Kyllä">
+<!ENTITY SaveSMSContact.No "Ei">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SaveSMSContact.dtd">
+%englishFallbackDTD;

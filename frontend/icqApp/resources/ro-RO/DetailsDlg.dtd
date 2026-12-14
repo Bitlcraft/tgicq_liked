@@ -1,0 +1,121 @@
+<!-- Details screen strings -->
+
+<!--REMOVE-->
+<!ENTITY detailsDlg.PhoneNoLabel "Telefon: ">
+<!--End Remove-->
+
+<!ENTITY DetailsDialog.DateError "Introduceţi data corectă a naşterii.">
+<!ENTITY DetailsDialog.WWWInputError "Introduceţi o adresă web validă.">
+<!ENTITY DetailsDialog.NoteInputError "Nota referitoare la contact este prea lungă.">
+
+<!ENTITY DetailsDialog.PhoneMatchToOwner "Acest număr de telefon există deja.">
+<!ENTITY DetailsDialog.PhoneAlreadyExists "Acest număr de telefon există deja.">
+<!ENTITY DetailsDialog.DialogIsDirty "Doriţi să salvaţi modificările?">
+<!ENTITY DetailsDialog.InvalidNickName "Trebuie să introduceţi o poreclă.">
+
+<!ENTITY DetailsDialog.OwnerDetailsPublishedPromptText "Sugestie: Aveţi mai multe niveluri de discreţie care vă permit să arătaţi anumite detalii (e-mail, numere de telefon etc.) doar contactelor dumneavoastră. Faceţi clic pe Meniul principal &gt; Opţiuni &gt; Discreţie pentru a vă modifica nivelul de discreţie.&lt;BR&gt;Reţineţi că, dacă nu stabiliţi alte setări, detaliile pe care le furnizaţi vor fi făcute publice în agenda ICQ şi pot fi vizualizate de către alţi utilizatori. Utilizatorii vă vor putea căuta folosind aceste detalii.">
+<!ENTITY DetailsDialog.DeleteDetailsPrompt "Sigur doriţi să ştergeţi datele dumneavoastră din ICQ?">
+
+<!ENTITY DetailsDialog.GeneralPanel "Opţiuni generale">
+<!ENTITY DetailsDialog.ContactPanel "Contact">
+<!ENTITY DetailsDialog.PersonalPanel "Personal">
+<!ENTITY DetailsDialog.UgcPanel "Afişarea mea">
+<!ENTITY DetailsDialog.FormattedPhoneString "+&#37;s &#37;s">
+
+<!ENTITY detailsDlg.OwnerDetails "Profilul meu #&#37;s">
+<!ENTITY detailsDlg.UserDetails "Profilul #&#37;s al utilizatorului &#37;s">
+<!ENTITY detailsDlg.UserPhoneContactDetails "Profilul utilizatorului &#37;s">
+<!ENTITY detailsDlg.changeOwnerDevil "Modificare demon">
+
+<!--General Tab-->
+<!ENTITY detailsDlg.GeneralInformation "Informaţii generale">
+<!ENTITY DetailsDlg.EmailLabel "Adresa de e-mail:">
+<!ENTITY DetailsDlg.PendingEmailLabel "Adresă de e-mail nouă">
+<!ENTITY DetailsDlg.UpdateEmail "Editează">
+<!ENTITY DetailsDlg.AddEmail "Adaugă">
+<!ENTITY DetailsDlg.EmptyEmail "Nu există date">
+<!ENTITY DetailsDlg.UpdateEmail_toolTip "Editaţi sau modificaţi adresa de e-mail (Alt+E)">
+<!ENTITY DetailsDlg.UpdateEmail_accessKey "E">
+
+<!ENTITY DetailsDlg.ResendEmailActivation "Retrimiteţi mesajul e-mail">
+<!ENTITY DetailsDlg.ResendEmailActivation_toolTip "Faceţi clic aici pentru a retrimite un mesaj e-mail de verificare către această adresă (Alt+V)">
+<!ENTITY DetailsDlg.ResendEmailActivation_accessKey "v">
+<!ENTITY DetailsDlg.ResendEmailActivationStatus "Se trimite...">
+
+<!ENTITY DetailsDlg.UpdateEmailSucceeded "A fos trimis un email de verificare la &#37;s. Urmaţi instrucţiunile din email pentru a vă verifica adresa.">
+
+<!ENTITY detailsDlg.NameLabel "Nume: ">
+<!ENTITY detailsDlg.FirstNameLabel "Prenumele:">
+<!ENTITY detailsDlg.LastNameLabel "Numele de familie:">
+<!ENTITY detailsDlg.NickNameLabel "Porecla:">
+<!ENTITY detailsDlg.ScreenNameLabel "ICQ#:">
+<!ENTITY detailsDlg.DisplayNameLabel "Numele afişat:">
+
+<!ENTITY detailsDlg.BuddysDefinedNumbersLabel "Telefon: ">
+<!ENTITY detailsDlg.AddedNumbersLabel "Mai mult">
+<!ENTITY detailsDlg.AddPhoneEntry "Adaugă un număr de telefon">
+<!ENTITY detailsDlg.RemovePhoneEntry_toolTip "Şterge numărul de telefon">
+<!ENTITY detailsDlg.RemovePhoneEntry_accessKey "n">
+<!ENTITY detailsDlg.AddPhoneEntry_toolTip "Adaugă un număr de telefon (Alt+T)">
+<!ENTITY detailsDlg.AddPhoneEntry_accessKey "t">
+
+<!ENTITY detailsDlg.GenderLabel "Sexul:">
+<!ENTITY detailsDlg.BirhdayLabel "Data naşterii:">
+<!ENTITY detailsDlg.DayLabel "Ziua">
+<!ENTITY detailsDlg.MonthLabel "Luna">
+<!ENTITY detailsDlg.YearLabel "Anul">
+<!ENTITY detailsDlg.AgeLabel "Vârsta: ">
+<!ENTITY detailsDlg.AgeLabelOpen "(">
+<!ENTITY detailsDlg.AgeLabelClose "ani)">
+
+<!ENTITY detailsDlg.AboutMeLabel "Despre: ">
+<!ENTITY detailsDlg.NoteLabel "Note privind contactul:">
+
+<!--Contact Tab-->
+<!ENTITY detailsDlg.HomeAddressLabel "Adresa de domiciliu">
+<!ENTITY detailsDlg.StreetAddressLabel "Strada:">
+<!ENTITY detailsDlg.CityLabel "Oraşul:">
+<!ENTITY detailsDlg.StateLabel "Statul:">
+<!ENTITY detailsDlg.CountryLabel "Ţara:">
+
+<!ENTITY detailsDlg.IamOriginallyFromLabel "Sunt din:">
+
+<!ENTITY detailsDlg.WorkHealine "Profesia:">
+<!ENTITY detailsDlg.CompanyLabel "Compania:">
+<!ENTITY detailsDlg.OcupationLabel "Ocupaţia:">
+<!ENTITY detailsDlg.PositionLabel "Postul:">
+<!ENTITY detailsDlg.WebSiteLabel "Pagina web:">
+
+<!ENTITY detailsDlg.IcqPage "Pagina mea:">
+<!ENTITY detailsDlg.MyIcqPage "Pagina mea pe website-ul ICQ (Alt+W)">
+<!ENTITY detailsDlg.MyIcqPage_accessKey "w">
+<!ENTITY detailsDlg.MoreWebContent "Mai mult conţinut Web >>">
+<!ENTITY detailsDlg.MoreWebContent_tooltip "Vizualizează mai mult conţinut Web >>">
+
+<!--Personal Tab-->
+<!ENTITY detailsDlg.SpokenLanguagesLabel "Limbi cunoscute: ">
+<!ENTITY detailsDlg.InterestsLabel "Interese: ">
+<!ENTITY detailsDlg.HomePageLabel "Pagina de start: ">
+
+<!--Phones -->
+<!ENTITY detailsDlg.Home "Start">
+<!ENTITY detailsDlg.Work "Profesia">
+<!ENTITY detailsDlg.Mobile "Mobil">
+<!ENTITY detailsDlg.Other "Altele">
+<!ENTITY detailsDlg.Default "Implicit">
+
+<!-- Buttons !-->
+<!ENTITY detailsDlg.OK "OK">
+<!ENTITY detailsDlg.OK_toolTip "OK">
+<!ENTITY detailsDlg.OK_accessKey "O">
+
+<!ENTITY detailsDlg.cancel "Revocare">
+<!ENTITY detailsDlg.cancel_toolTip "Revocare">
+<!ENTITY detailsDlg.cancel_accessKey "R">
+
+<!ENTITY detailsDlg.Delete "Şterge detaliile mele">
+<!ENTITY detailsDlg.Delete_toolTip "Şterge detaliile mele">
+<!ENTITY detailsDlg.Delete_accessKey "g">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DetailsDlg.dtd">
+%englishFallbackDTD;

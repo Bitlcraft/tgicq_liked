@@ -1,0 +1,12 @@
+﻿<!-- Details screen strings -->
+<!ENTITY MultiChat.Title "Kutsu kontakti">
+<!ENTITY MultiChat.Select "Lisa">
+<!ENTITY MultiChat.Cancel "Tühista">
+<!ENTITY MultiChat.ClearAll "Tühista kõik">
+<!ENTITY MultiChat.DisplayNameAndMatch "&#37;s (&#37;s)">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SelectUsersDlg.dtd">
+%englishFallbackDTD;

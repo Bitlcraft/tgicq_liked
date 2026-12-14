@@ -1,0 +1,43 @@
+<!ENTITY BeenAddedMsgDlg.windowTitle "Sinut on lisätty">
+<!ENTITY BeenAddedDlg.Header "&#37;s on lisännyt sinut kontaktiluetteloonsa.">
+<!ENTITY BeenAddedDlg.ICQUserNameFormat "&#37;s (&#37;s)">
+
+<!ENTITY BeendAddedMsgDlg.UserDetails "Profiili">
+	<!ENTITY BeendAddedMsgDlg.UserDetails_accessKey "P">
+<!ENTITY BeendAddedMsgDlg.SendMsg "Lähetä viesti">
+	<!ENTITY BeendAddedMsgDlg.SendMsg_accessKey "L">
+
+<!ENTITY BeendAddedMsgDlg.ActionTitle "Mitä minun tulisi tehdä?">
+
+<!ENTITY BeenAddedDlg.AddOnly "Lisää kontaktiluettelooni">
+<!ENTITY BeenAddedDlg.AuthorizeAndAdd "Lisää kontaktiluettelooni">
+<!ENTITY BeenAddedDlg.AuthorizeOnly "Jaa Oma status">
+
+<!ENTITY BeenAddedDlg.IgnoreUser "Estä">
+<!ENTITY BeenAddedDlg.RemoveAndIgnoreUser "Lisää sulkulistalle ja poista kontaktiluettelostani">
+
+<!ENTITY BeenAddedDlg.Discard "Hylkää">
+
+<!ENTITY BeenAddedDlg.ReportSpam "Raportoi roskaposti">
+
+<!ENTITY BeenAddedDlg.UserAdded "&#37;s lisättiin kontaktiluetteloosi">
+<!ENTITY BeenAddedDlg.UserIgnored "&#37;s lisättiin sulkulistalle">
+
+<!ENTITY AuthorizationController.ReceivedTitle "Sinut on lisätty">
+<!ENTITY AuthorizationController.SelfAddedTitle "Sinut on lisätty">
+
+<!ENTITY AuthorizationController.ReceivedToaster "&#37;s (&#37;s) on lisännyt sinut">
+<!ENTITY AuthorizationController.SelfAddedToaster "&#37;s (&#37;s) on lisännyt sinut">
+
+<!ENTITY AuthorizationController.AcceptedToaster "Lisäsit henkilön &#37;s">
+<!ENTITY AuthorizationController.IgnoredToaster "Laitoit henkilön &#37;s sulkulistalle">
+<!ENTITY AuthorizationController.DiscardToaster "Sinä hylkäsit henkilön &#37;s">
+
+<!ENTITY AuthorizationController.Add "Lisää">
+<!ENTITY AuthorizationController.Share "Jaa">
+<!ENTITY AuthorizationController.Accept "Lisää">
+<!ENTITY AuthorizationController.Ignore "Estä">
+<!ENTITY AuthorizationController.Discard "Hylkää">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/BeenAddedDlg.dtd">
+%englishFallbackDTD;

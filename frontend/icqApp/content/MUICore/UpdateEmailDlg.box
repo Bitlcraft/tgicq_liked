@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!-- ICQ6 Replace E-Mail dialog content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % roDlg SYSTEM "box://icqApp/resources/UpdateEmailDlg.dtd">
+  %common;
+  %roDlg;
+]>
+
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+<?import href="box://boxelyToolkit/content/inputPack/inputGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/content/MUICore/MainDlgPanelLogin.box"?>
+<?import href="box://icqApp/theme/MUIcore/DeleteUserDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICore/RemoveOwnerDlgStyle.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+<?import href="box://icqApp/content/MUICoreLib/ConfigDataCombo.box"?>
+<?import href="box://icqApp/theme/MUICore/UpdateEmailDlg.style.box"?>
+
+
+<icqWindow
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        id="UpdateEmailDialog" translucent="false" chromeless="true"
+        title="&UpdateEmailDlg.Title;"
+        s:width="300" s:height="220"
+        minimizable="false"
+        maximizable="false"
+        resizable="false"
+        icon="#image.icqWindow.win-default-icon">
+
+
+  <code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+
+  <vbox id="inputArea" style="updEmailInputAreaStyle">
+
+    <hbox>
+      <hbox>
+		  <image style="updEmailQstnMarkPic" src="#image.icqError"/>
+      </hbox>
+      <vbox style="updEmailInputAreaHeader">
+        <hbox>
+          <aolLabel id="idReplaceLabel" style="updEmailReplaceLabel"/>
+        </hbox>
+        <hbox style="updEmailLabelBox">
+          <aolLabel style="updEmailLabel" value="&UpdateEmailDlg.EmailLabel;"/>
+          <aolInput id="idEmailInput" style="updEmailLabelInput"/>
+        </hbox>
+      </vbox>
+    </hbox>
+
+	<hbox style="updStatusBox">
+		<aolLabel id="idStatus" style="updStatus" value="&UpdateEmailDlg.ProcessingUpdateEmail;" hidden="true"/>
+	</hbox>
+
+    <hbox style="updEmailSeparatorBox">
+      <icqSeparator style="updEmailSeparator"/>
+    </hbox>
+
+    <hbox style="updEmailButtonsBox">
+      <icqPushButton id="idOK" label="&UpdateEmailDlg.OK;" defaultButton="true" tooltip="&UpdateEmailDlg.OK_toolTip;" accessKey="&UpdateEmailDlg.OK_accessKey;" style="updEmailButtonsMargin"/>
+      <icqPushButton id="idCancel" label="&UpdateEmailDlg.Cancel;" tooltip="&UpdateEmailDlg.Cancel_toolTip;" accessKey="&UpdateEmailDlg.Cancel_accessKey;"/>
+    </hbox>
+
+  </vbox>
+
+
+
+
+
+
+</icqWindow>

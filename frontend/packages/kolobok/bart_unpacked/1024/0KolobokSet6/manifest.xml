@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DOCUMENT>
+<RESSET TYPE="SMILEYSET" ID="Kolobok">
+  <NAME LANG="EN" TEXT="Kolobok" /> 
+  <PALETTE_ICON /> 
+
+	
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="give_rose.gif">
+		<KEY TEXT="@}->--" />
+		<KEY TEXT="@}-:--" />
+		<KEY TEXT="@>}--`---" />
+		<NAME LANG="EN" TEXT="Thank you" /> 
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="blum1.gif">
+		<KEY TEXT=":-P" /> 
+		<KEY TEXT=":P" />
+		<KEY TEXT="=P" /> 
+		<NAME LANG="EN" TEXT="Tongue out" /> 
+	</RESREC>
+
+
+	<RESREC TYPE="SMILEY" FONT="3" FILE="music.gif">
+		<KEY TEXT="[:-}" />
+		<KEY TEXT="[:}" />
+		<NAME LANG="EN" TEXT="Listening to music" />
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="bomb.gif">
+		<KEY TEXT="@=" /> 
+		<NAME LANG="EN" TEXT="Bomb" /> 
+	</RESREC>
+
+
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="mocking.gif">
+		<KEY TEXT="*JOKINGLY*" />
+		<KEY TEXT="*8P*" />
+		<NAME LANG="EN" TEXT="Jokingly" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="mad.gif">
+		<KEY TEXT=":-\" /> 
+		<KEY TEXT=":-/" />
+		<NAME LANG="EN" TEXT="Mad" />
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="good.gif">
+		<KEY TEXT="*THUMBS UP*" />
+		<KEY TEXT="*GOOD*" /> 
+		<NAME LANG="EN" TEXT="Thumbs up" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="cry.gif">
+		<KEY TEXT=":'-(" /> 
+		<KEY TEXT=":'(" /> 
+		<NAME LANG="EN" TEXT="Crying" />
+
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="shout.gif">
+		<KEY TEXT=":-@" /> 
+		<KEY TEXT=">:O" />
+		<KEY TEXT="*SHOUT*" />
+		<NAME LANG="EN" TEXT="Scream/Shout" /> 
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="bad.gif">
+		<KEY TEXT=":-!" /> 
+		<KEY TEXT=":*)" />
+		<KEY TEXT=";-!" />
+		<KEY TEXT=":!" />
+		<KEY TEXT=";!" />
+		<KEY TEXT=":-~" />
+		<KEY TEXT=";-~" />
+		<KEY TEXT="*BAD*" /> 
+		<NAME LANG="EN" TEXT="Gross" />
+	</RESREC>
+
+
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="drinks.gif">
+		<KEY TEXT="*DRINK*" /> 
+		<NAME LANG="EN" TEXT="Drinking" /> 
+	</RESREC>
+
+
+
+  </RESSET>
+  </DOCUMENT>

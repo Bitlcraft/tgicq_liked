@@ -1,0 +1,31 @@
+<!-- Message description -->
+<!ENTITY Chat.InitialOutgoingMsgFormat	"Pyysit, että &#37;s aloittaa chatin henkilön &#37;s kanssa">
+<!ENTITY Chat.OutgoingMsgFormat			"Lisäsit henkilön &#37;s tähän chattiin">
+<!ENTITY Chat.IncomingMsgFormat			"Sait chattikutsun henkilöltä &#37;s">
+<!ENTITY Chat.JoinChatFormat			"&#37;s on lisännyt sinut chattiin">
+<!ENTITY Chat.OutgoingMsgRejectFormat	"&#37;s hylkäsi chattikutsusi.">
+<!ENTITY Chat.IncomingMsgRejectFormat	"Hylkäsit chattikutsun henkilöltä &#37;s">
+<!-- Chat.OutgoingMsgAcceptFormat is not used anymore -->
+<!ENTITY Chat.OutgoingMsgAcceptFormat	"&#37;s hyväksyi chattikutsusi.">
+<!ENTITY Chat.IncomingMsgAcceptFormat	"Liityit chattiin henkilön &#37;s kanssa">
+<!ENTITY Chat.OutgoingMsgCancelFormat	"Peruutit chattikutsun: &#37;s">
+<!ENTITY Chat.IncomingMsgCancelFormat	"&#37;s peruutti chattikutsunsa">
+
+<!ENTITY Chat.FailToGetSessionFormat	"Yhteys chattikanavalle &lt;br&gt;&#37;s ei onnistunut. Yritä uudelleen.">
+
+
+<!ENTITY Chat.ActionAccept				"Hyväksy">
+<!ENTITY Chat.ActionReject				"Hylkää">
+<!ENTITY Chat.ActionCancel				"Peruuta">
+<!ENTITY Chat.ActionDontWait			"Aloita chatti">
+<!ENTITY Chat.ActionOpenChat			"Voit liittyä chattiin napsauttamalla tätä">
+
+<!-- Message actions -- Currently not in use! -->
+<!ENTITY Chat.StartImmediately			"Aloita chatti">
+
+<!-- Other chat related strings -->
+<!ENTITY Chat.IncomingMsgTitle			"Chatti">
+<!ENTITY Chat.SessionEnded				"Chatti on päättynyt">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Chat.dtd">
+%englishFallbackDTD;

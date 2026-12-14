@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import href="box://icqApp/theme/MUIToolkit/menuGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIToolkit/inputGadgetStyles.box"?>
+<?import href="box://icqApp/theme/MUIMessage/SaveSMSContactDlg.style.box"?>
+<?import href="box://icqApp/content/MUICoreLib/Prompt.box"?>
+<?import href="box://icqApp/content/MUIUtils/ToolkitEx.box"?>
+
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % csDlg SYSTEM "box://icqApp/resources/SaveSMSContact.dtd">
+  %common;
+  %csDlg;
+]>
+
+
+<icqWindow 
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        id="SaveSMSContactDialog" translucent="false" chromeless="true"
+		icon="#image.icqWindow.win-default-icon" 
+		title="&common.dialog.title;" 
+		style="sSaveSMSContactDlg"
+		promptMessage="&SaveSMSContact.WouldYouLikeToSave;"
+		resizable="false"
+		maximizable="false"
+		minimizable="false"
+	>
+
+  <code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+
+	<icqPrompt>
+		<hbox>
+			<aolLabel style="sSaveSMSContact.Label" value="&SaveSMSContact.Nickname;"/>
+			<aolInput id="idSaveSMSContactNickname" style="sSaveSMSContact.nickName"/>
+		</hbox>
+		<hbox style="sSaveSMSContact.groupBox">
+			<aolLabel style="sSaveSMSContact.Label" value="&SaveSMSContact.Group;"/>
+			<aolEditableCombobox id="idSaveSMSContactGroup" style="sSaveSMSContact.groupCombo"/> <!-- aolCombobox -->
+		</hbox>
+	</icqPrompt>
+
+</icqWindow>

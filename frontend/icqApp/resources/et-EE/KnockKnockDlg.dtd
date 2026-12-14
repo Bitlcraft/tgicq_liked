@@ -1,0 +1,13 @@
+﻿<!ENTITY KnockKnockController.Title "Sõnum">
+
+<!ENTITY KnockKnockController.MessageReceived "&#37;s (ei ole teie nimekirjas) saatis teile sõnumi.">
+<!ENTITY KnockKnockController.Accepted "Sőnum &#37;s-lt on loetud.">
+
+<!ENTITY KnockKnockController.Accept "Loe">
+<!ENTITY KnockKnockController.Reject "Loobu">
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/KnockKnockDlg.dtd">
+%englishFallbackDTD;

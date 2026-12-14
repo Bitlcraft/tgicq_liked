@@ -1,0 +1,95 @@
+﻿
+<!ENTITY FileXfer.IncomingSingle "&#37;s ti ha inviato un file">
+<!ENTITY FileXfer.IncomingMulti "&#37;s ti ha inviato &#37;d file (&#37;d KB)">
+<!ENTITY FileXfer.OutgoingSingle "Hai inviato un file a &#37;s">
+<!ENTITY FileXfer.OutgoingMulti "Hai inviato &#37;d file a &#37;s (&#37;d KB)">
+<!ENTITY FileXfer.ToasterTitle "File in arrivo">
+
+<!ENTITY FileXfer.Elapsed "Trascorso">
+<!ENTITY FileXfer.Remaining "Rimanente">
+<!ENTITY FileXfer.BytesText " Byte">
+<!ENTITY FileXfer.KbText " KB">
+<!ENTITY FileXfer.MbText " MB">
+<!ENTITY FileXfer.GbText " GB">
+<!ENTITY FileXfer.PerSecond "/s">
+
+<!ENTITY FileXfer.ActionCancel "Annulla">
+<!ENTITY FileXfer.ActionAccept "Accetto">
+<!ENTITY FileXfer.ActionReject "Rifiuta">
+<!ENTITY FileXfer.ActionSaveAs "Salva con nome">
+<!ENTITY FileXfer.ActionResend "Reinvia">
+<!ENTITY FileXfer.ActionOpenFile "Apri">
+<!ENTITY FileXfer.ActionOpenFolder "Esplora">
+<!ENTITY FileXfer.ActionOpenFolderToaster "Esplora">
+<!ENTITY FileXfer.ActionCopyTo "Salva con nome">
+
+<!ENTITY FileXfer.BeforeSendTitleSingle "Invio file in corso">
+<!ENTITY FileXfer.BeforeSendTitleMulti "Invio di &#37;d file in corso">
+<!ENTITY FileXfer.BeforeSendTotal "Totale">
+<!ENTITY FileXfer.BeforeSendStatus "In attesa...">
+
+<!ENTITY FileXfer.BeforeRecvTitleSingle "File in arrivo">
+<!ENTITY FileXfer.BeforeRecvTitleMulti "&#37;d file in arrivo">
+<!ENTITY FileXfer.BeforeRecvTotal "Totale">
+<!ENTITY FileXfer.BeforeRecvStatus "In attesa...">
+
+<!ENTITY FileXfer.NewFileSend "Invio di file &#37;d / &#37;d in corso">
+<!ENTITY FileXfer.NewFileRecv "Ricezione di file &#37;d / &#37;d in corso">
+<!ENTITY FileXfer.NewFileTotal "Totale">
+<!ENTITY FileXfer.NewFileStatusSend "Velocità ">
+<!ENTITY FileXfer.NewFileStatusRecv "Velocità ">
+
+<!ENTITY FileXfer.DoneSendTitleSingle "&#37;d file inviato">
+<!ENTITY FileXfer.DoneSendTitleMulti "&#37;d file inviati">
+<!ENTITY FileXfer.DoneSendTotal "Totale">
+<!ENTITY FileXfer.DoneSendStatus "Completato">
+
+<!ENTITY FileXfer.DoneRecvTitleSingle "&#37;d file ricevuto">
+<!ENTITY FileXfer.DoneRecvTitleMulti "&#37;d file ricevuti">
+<!ENTITY FileXfer.DoneRecvTotal "Totale">
+<!ENTITY FileXfer.DoneRecvStatus "Completato">
+
+<!ENTITY FileXfer.CanceledSendTitle "Trasferimento file annullato">
+<!ENTITY FileXfer.CanceledSendStatus "Annullato">
+
+<!ENTITY FileXfer.CanceledRecvTitle "Trasferimento file annullato">
+<!ENTITY FileXfer.CanceledRecvStatus "Annullato">
+
+<!ENTITY FileXfer.RejectedSendTitle "Trasferimento file rifiutato">
+<!ENTITY FileXfer.RejectedSendStatus "Rifiutato">
+
+<!ENTITY FileXfer.RejectedRecvTitle "Trasferimento file rifiutato">
+<!ENTITY FileXfer.RejectedRecvStatus "Rifiutato">
+
+<!ENTITY FileXfer.FailedSendTitle "Invio file non riuscito">
+<!ENTITY FileXfer.FailedSendStatus "Non riuscito">
+
+<!ENTITY FileXfer.FailedRecvTitle "Ricezione file non riuscita">
+<!ENTITY FileXfer.FailedRecvStatus "Non riuscito">
+
+<!ENTITY FileXfer.ConnectingSendTitle "Preparazione in corso per invio file">
+<!ENTITY FileXfer.ConnectingSendStatus "In attesa...">
+
+<!ENTITY FileXfer.ConnectingRecvTitle "Preparazione in corso per ricezione file">
+<!ENTITY FileXfer.ConnectingRecvStatus "In attesa...">
+
+<!-- Strings for file transfer completed notification -->
+<!ENTITY FileXfer.IncomingXferCompleteSingle "Hai ricevuto un file da &#37;s">
+<!ENTITY FileXfer.IncomingXferCompleteMulti "Hai ricevuto &#37;d file da &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteSingle "Hai inviato un file a &#37;s">
+<!ENTITY FileXfer.OutgoingXferCompleteMulti "Hai inviato &#37;d file a &#37;s">
+<!ENTITY FileXfer.XferCompleteTitle "File in arrivo">
+
+<!ENTITY FileXfer.AcceptedFileNotThere "Impossibile trovare il percorso">
+<!ENTITY FileXfer.AcceptedFileUnknown "Non esiste alcun programma sul tuo computer associato a questo tipo di file">
+<!ENTITY FileXfer.VirusWarning "Come sai, alcuni file potrebbero danneggiare il tuo computer.&lt;br&gt;Prima di accettare il file, ti conviene essere sicuro dell'effettiva identità del mittente.&lt;br&gt; È anche raccomandabile utilizzare software antivirus prima di aprire un file.">
+
+<!ENTITY XferCollision.Skip "Salta">
+<!ENTITY XferCollision.Replace "Sostituisci">
+<!ENTITY XferCollision.Rename "Rinomina">
+<!ENTITY XferCollision.ApplyToAllFiles "Applica a tutti i file">
+<!ENTITY XferCollision.Prompt "Il file '&#37;s' esiste ma ha un contenuto diverso. Cosa vuoi fare?">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/FileXfer.dtd">
+%englishFallbackDTD;

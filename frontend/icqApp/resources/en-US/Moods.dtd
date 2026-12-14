@@ -1,0 +1,25 @@
+<!-- StatusMsg.dtd -->
+
+<!-- mood edit dialog -->
+<!ENTITY MoodEditDlg.InitialHTML "&lt;div style='color:#9ecad7;font-size:12px;font-family:tahoma;margin-top:-5px:;'&gt;Write your note&lt;/div&gt;">
+<!ENTITY MoodEditDlg.BodyTooLong "Your note text is too long.">
+<!ENTITY MoodEditDlg.UnknownError "Internal error.">
+<!ENTITY MoodEditDlg.ChooseOkOrCancel "&#10;&#10;Click &#34;&#37;s&#34; to continue editing &#10;or &#34;&#37;s&#34; to discard your changes.">
+<!ENTITY MoodEditDlg.DeleteMoodConfirmation "Are you sure you want to remove this personal status?">
+
+<!ENTITY MoodEditDlg.buttonSave "OK">
+<!ENTITY MoodEditDlg.buttonSave_accessKey "O">
+<!ENTITY MoodEditDlg.headerEnterMessage "Create a personal status for all to see!&lt;br&gt; Choose the icon which best depicts your mood&lt;br&gt;and/or enter a note you wish for all to see">
+<!ENTITY MoodEditDlg.title "Personal Status Manager">
+<!ENTITY MoodEditDlg.MoodButton_tooltip "Select a status icon">
+<!ENTITY MoodEditDlg.StandardMoodButton_tooltip "ICQ standard icon">
+
+<!ENTITY Moods.StandardMoodTitle "ICQ Standard">
+<!ENTITY Moods.EmptyMoodMenuItem "No Note">
+<!ENTITY Moods.EmptyMoodButtonTitle "Write a note...">
+
+<!ENTITY MoodsGallery.DownloadIcons "Download additional icons...">
+<!ENTITY MoodsGallery.LSPTitle "&#37;s's Moods">
+<!ENTITY MoodsGallery.SponsoredTitle "Sponsored by &#37;s">
+<!ENTITY MoodsGallery.DownloadIconsLink "">
+

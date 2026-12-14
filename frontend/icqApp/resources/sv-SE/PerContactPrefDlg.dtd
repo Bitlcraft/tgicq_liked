@@ -1,0 +1,19 @@
+<!ENTITY perContactPrefDlg.title									"Ställ in enligt kontakt">
+
+<!ENTITY perContactPrefDlg.headerYes.Generic						"Aktivera">
+<!ENTITY perContactPrefDlg.headerNo.Generic							"Avaktivera">
+
+<!ENTITY perContactPrefDlg.headerYes.History.SaveConversatioins		"Spara historik">
+<!ENTITY perContactPrefDlg.headerNo.History.SaveConversatioins		"Spara inte historiken">
+
+<!ENTITY perContactPrefDlg.headerYes.Files.AutoAcceptFromContacts	"Ta emot automatiskt">
+<!ENTITY perContactPrefDlg.headerNo.Files.AutoAcceptFromContacts	"Ta inte emot automatiskt">
+
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOnline		"Visa underrättelse">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOnline		"Visa inga underrättelser">
+<!ENTITY perContactPrefDlg.headerYes.Notifications.ShowOffline		"Visa underrättelse">
+<!ENTITY perContactPrefDlg.headerNo.Notifications.ShowOffline		"Visa inga underrättelser">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PerContactPrefDlg.dtd">
+%englishFallbackDTD;

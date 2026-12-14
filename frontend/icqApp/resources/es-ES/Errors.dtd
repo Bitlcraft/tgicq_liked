@@ -1,0 +1,115 @@
+
+<!ENTITY ErrorBalloon.Title   "¡Uy, ICQ tiene un problema!">
+<!ENTITY ErrorBalloon.ConnectionSettingsMsg   "Pincha aquí para refinar tus parámetros de conexión.">
+
+<!ENTITY Error.ErrorGeneric		"Error general (&#37;x)">
+
+<!-- General errors -->
+<!ENTITY Error.0x80040200   "No puedes añadir más grupos ni usuarios a tu Lista de contactos.">
+<!ENTITY Error.0x80040201   "Perdona, pero tu mensaje es demasiado largo. Escribe un mensaje más corto.">
+<!ENTITY Error.0x80040202   "Disculpa, pero no podemos hacer lo que pides.">
+<!ENTITY Error.0x80040203   "¡Uy, algo ha salido mal! Vuelve a intentar más tarde.">
+<!ENTITY Error.0x80040204   "Disculpa, pero no podemos hacer lo que pides.">
+<!ENTITY Error.0x80040205   "Disculpa, pero no podemos hacer lo que pides.">
+<!ENTITY Error.0x80040210   "Disculpa, pero has intentado esta acción demasiadas veces. Vuelve a intentar más tarde.">
+<!ENTITY Error.0x80040211   "Como estás desconectado/a de ICQ, no hemos podido hacer lo que pides.">
+<!ENTITY Error.0x80040213   "La contraseña o la cuenta de ICQ no son correctas.">
+<!ENTITY Error.0x80040214   "Disculpa, pero no podemos hacer lo que pides.">
+<!ENTITY Error.0x80040215   "Disculpa, pero no podemos hacer lo que pides.">
+<!ENTITY Error.0x80040218   "ReleaseChat: El usuario actual no está autorizado a realizar esta operación.">
+<!ENTITY Error.0x80040220   "El archivo que intentas enviar no se encuentra.">
+<!ENTITY Error.0x80040221   "No se ha podido guardar el archivo.">
+<!ENTITY Error.0x80040222   "La contraseña o la cuenta de ICQ no son correctas.">
+<!ENTITY Error.0x80040223   "No se ha podido recibir el archivo. ">
+<!ENTITY Error.0x80040224   "El archivo que has recibido parece estar alterado.">
+<!ENTITY Error.0x80040225   "Disculpa, no puedes enviar mensajes.">
+<!ENTITY Error.0x80040226   "Disculpa, la llamada no pudo realizarse.">
+
+<!-- Unknown general error -->
+<!ENTITY Error.0x80004005   "¡Uy, algo ha salido mal! Vuelve a intentar más tarde.">
+
+<!-- Connect errors -->
+<!ENTITY Error.0x80040230   "El nombre de host que has indicado para el servidor no es válido. ">
+<!ENTITY Error.0x80040231   "No se ha podido conectar al servidor.">
+<!ENTITY Error.0x80040232   "El nombre de host que has indicado para el proxy no es válido. ">
+<!ENTITY Error.0x80040233   "No se ha podido conectar al proxy. ">
+<!ENTITY Error.0x80040234   "El nombre de usuario o la contraseña del servidor proxy no son válidos.">
+<!ENTITY Error.0x80040235   "El nombre de host que has indicado para el túnel HTTP  no es válido.">
+<!ENTITY Error.0x80040236   "No se ha podido conectar al túnel HTTP."> 
+<!ENTITY Error.0x80040237   "Alguien se ha conectado a tu cuenta desde otro ordenador.">
+<!ENTITY Error.0x8004023f   "Se ha perdido la conexión a la red ICQ."> 
+
+<!-- Logon errors -->
+<!ENTITY Error.0x80040240   "No puedes conectarte porque tu cuenta está suspendida.">
+<!ENTITY Error.0x80040241   "Disculpa, para conectarte debes descargar la última versión de ICQ.">
+<!ENTITY Error.0x80040242   "Tu número de SecureID no es válido."> 
+<!ENTITY Error.0x80040243   "Disculpa, la limitación de edad no te permite conectarte.">
+
+<!-- Secondary session errors concerning local user -->
+<!ENTITY Error.0x80040252   "ReleaseChat: La sesión está completa, no se admiten más usuarios."> 
+<!ENTITY Error.0x80040254   "ReleaseChat: El nombre indicado para esta sesión no es válido."> 
+
+<!-- Secondary session errors concerning remote user -->
+<!ENTITY Error.0x80040260   "ReleaseChat: El invitado indicado está bloqueado por ti.">
+<!ENTITY Error.0x80040261   "Disculpa, parece que tu contacto no admite esta función.">
+<!ENTITY Error.0x80040262   "Este contacto no puede recibir mensajes cuando está desconectado.">
+<!ENTITY Error.0x80040263   "Disculpa, no podemos hacer lo que pides por las limitaciones de control parental de este contacto.">
+<!ENTITY Error.0x80040267   "Sólo puedes informar sobre spam si te han enviado un mensaje.">
+
+<!-- Secondary session errors sent from remote user -->
+<!ENTITY Error.0x80040270   "El contacto ha rechazado tu invitación.">
+<!ENTITY Error.0x80040271   "El contacto está ausente y no puede aceptar tu invitación.">
+<!ENTITY Error.0x80040272   "Disculpa, pero no podemos hacer lo que pides.">
+<!ENTITY Error.0x80040273   "Disculpa, pero no podemos hacer lo que pides.">
+<!ENTITY Error.0x80040274   "El contacto está ocupado y no puede aceptar tu invitación. ">
+<!ENTITY Error.0x80040278   "Invitación cancelada. Vuelve a invitar a este contacto.">
+<!ENTITY Error.0x80040279   "Tu invitación ha caducado.">
+<!ENTITY Error.0x8004027a   "Disculpa, pero no podemos hacer lo que pides."> 
+
+<!-- Secondary session disconnect errors -->
+<!ENTITY Error.0x80040280   "ReleaseVoiceChat: La sesión ha sido cerrada por su titular.">
+<!ENTITY Error.0x80040281   "ReleaseVoiceChat: La sesión ha sobrepasado el límite de tiempo.">
+<!ENTITY Error.0x80040282   "ReleaseVoiceChat: La sesión ha terminado porque el servidor sale de servicio.">
+<!ENTITY Error.0x80040283   "ReleaseVoiceChat: El participante ha sido rechazado por otro usuario.">
+<!ENTITY Error.0x8004028f   "No se puede aceptar tu solicitud; la sesión está siendo conectada, vuelve a intentarlo más tarde.">
+
+<!-- A/V errors -->
+<!ENTITY Error.0x80040323   "Comprueba la correcta instalación del micrófono o la cámara.">
+<!ENTITY Error.0x80040324   "El dispositivo de multimedia está en uso en otra aplicación."> 
+<!ENTITY Error.0x80042006   "Disculpa, no hemos podido realizar tu llamada."> 
+
+<!-- Contact-list errors -->
+<!ENTITY Error.0x80040625   "Disculpa, no hemos podido añadir el contacto.">
+<!ENTITY Error.0x80040628   "No puedes añadirte a tu Lista de contactos. ">
+
+<!-- Misc errors -->
+<!ENTITY Error.0x80040802   "Disculpa, las puertas de la versión de previsualización de ICQ están cerradas. Tienes que ser invitado o inscribirte cuando esté disponible.">
+<!ENTITY Error.0x80040901   "El contacto está ausente y no puede aceptar tu invitación.">
+<!ENTITY Error.0x80040902   "Parece que has perdido tu conexión con Internet.">
+<!ENTITY Error.0x80040903   "Tienes que tener instalado Flash para utilizar esta función. Para descargar Flash ahora, &lt;a href=http://www.macromedia.com&gt;Pincha aquí&lt;/a&gt;">
+
+<!-- Email Activation Errors -->
+<!ENTITY Error.0x80040940	"Este e-mail está siendo utilizado por otro número de ICQ.">
+<!ENTITY Error.0x80040941	"Escribe una dirección de e-mail válida.">
+
+<!-- ICQ SMS Message Errors -->
+<!ENTITY Error.0x00040950   "Te quedan sólo #&#37;s mensajes de SMS para enviar.">
+<!ENTITY Error.0x80040951   "Introduce un número válido de móvil.">
+<!ENTITY Error.0x80040952   "Por ahora no puedes enviar mensajes de SMS a este país o red móvil.">
+<!ENTITY Error.0x80040953   "Hoy no puedes enviar más mensajes de SMS. Vuelve mañana.">
+<!ENTITY Error.0x80040954   "Para enviar mensajes de SMS tienes que activar tu cuenta.">
+<!ENTITY Error.0x80040955   "No puedes enviar más mensajes de SMS. ">
+<!ENTITY Error.0x80040956   "Para enviar mensajes de SMS tienes que inscribirte en el servicio.">
+<!ENTITY Error.0x80040957   "Para enviar mensajes de SMS tienes que introducir los datos de tu cuenta.">
+<!ENTITY Error.0x80040958   "Tu cuenta está suspendida,">
+<!ENTITY Error.0x80040959   "No puedes enviar más mensajes de SMS. ">
+<!ENTITY Error.0x80040960   "Para enviar mensajes de SMS tienes que introducir los datos de tu cuenta.">
+<!ENTITY Error.0x80040961   "No puedes enviar más mensajes de SMS. ">
+<!ENTITY Error.0x80040962   "Para enviar mensajes de SMS tienes que introducir un número de móvil.">
+<!ENTITY Error.0x00040951   "No quedan mensajes de SMS. Se han facturado HK$0.8.">
+
+<!-- Xtra download errors -->
+<!ENTITY Error.0x80040101  "No se ha podido cargar el Xtra.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/Errors.dtd">
+%englishFallbackDTD;

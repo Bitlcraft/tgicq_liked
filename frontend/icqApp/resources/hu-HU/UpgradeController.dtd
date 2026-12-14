@@ -1,0 +1,22 @@
+<!-- Color picker strings -->
+<!ENTITY UpgradeController.MessageTitle "Új ICQ-frissítés érheto el">
+<!ENTITY UpgradeController.DownloadingUpgrade "ICQ-frissítés letöltése...">
+<!ENTITY UpgradeController.UpgradeAvailable "Elérheto az ICQ új verziója. Szeretnéd most telepíteni?">
+<!ENTITY UpgradeController.DownloadStarted "Az ICQ új verziójának letöltése folyamatban. Kattints ide a letöltés elorehaladásának megtekintéséhez.">
+<!ENTITY UpgradeController.DownloadFinished "Az ICQ új verziójának letöltése sikerült. Kattints ide az ICQ bezáráshoz és az új verzió telepítéséhez.">
+<!ENTITY UpgradeController.DownloadFailed "Az ICQ új verziójának letöltése nem sikerült.">
+<!ENTITY UpgradeController.ClosingICQ "Az ICQ leállítása...">
+<!ENTITY UpgradeController.InstallationPrompt "Az ICQ új verziójának letöltése sikerült. Szeretnéd bezárni az ICQ-t, és telepíteni az új verziót?">
+<!ENTITY UpgradeController.InstallationFailed "Az ICQ új verziójának telepítése nem sikerült.">
+
+<!ENTITY UpdateController.MessageTitle "ICQ-frissítés">
+<!ENTITY UpdateController.DownloadingFiles "ICQ-frissítések letöltése...">
+<!ENTITY UpdateController.DownloadFinished "ICQ-frissítések letöltve.">
+<!ENTITY UpdateController.DownloadFailed "Az ICQ-frissítések letöltése nem sikerült.">
+<!ENTITY UpdateController.VersionUpdated "Az ICQ frissítve van.">
+<!ENTITY UpdateController.InstallationPrompt "A program letöltött egy ICQ-frissítést. Kattints ide az ICQ bezáráshoz és az új verzió telepítéséhez.">
+<!ENTITY UpdateController.ClosingICQ "Az ICQ leállítása...">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpgradeController.dtd">
+%englishFallbackDTD;

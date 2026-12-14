@@ -1,0 +1,303 @@
+<!-- Details screen strings -->
+<!ENTITY ownerPrefsDlg.Title  "Optionen">
+
+<!-- general strings which are used by more than 1 preference tab -->
+<!ENTITY ownerPrefsDlg.minutes								"Minuten">
+<!ENTITY ownerPrefsDlg.setPerContact						"Pro Kontakt einstellen">
+
+<!-- prompts -->
+<!ENTITY ownerPrefsDlg.leaveTriStateWarning					"Deine speziellen Kontakteinstellungen werden zurückgesetzt. Möchtest Du wirklich fortfahren?">
+<!ENTITY OwnerPrefsDlg.ChangeRequiresRestart				"Um die Änderungen zu übernehmen muss ICQ neu gestartet werden. Möchtest Du ICQ jetzt neu starten?">
+<!ENTITY OwnerPrefsDlg.RestartNeededWarning					"Um die Änderungen zu übernehmen muss ICQ neu gestartet werden. ">
+<!ENTITY ownerPrefsDlg.error.emptyNumber					"Du musst eine Nummer eingeben.">
+<!ENTITY ownerPrefsDlg.error.invalidNumber					"Die Nummer &#37;d ist nicht gültig.">
+
+<!-- General Panel strings -->
+<!ENTITY ownerPrefsDlg.general.headers.general				"Allgemein">
+<!ENTITY ownerPrefsDlg.general.startICQOnStartup			"ICQ beim Start öffnen">
+  <!ENTITY ownerPrefsDlg.general.startICQOnStartup_accessKey			"S">
+<!ENTITY ownerPrefsDlg.general.showWelcome					"Begrüßungsbildschirm beim Start von ICQ anzeigen">
+  <!ENTITY ownerPrefsDlg.general.showWelcome_accessKey					"B">
+<!ENTITY ownerPrefsDlg.general.alwaysOnTop					"ICQ immer im Vordergrund">
+  <!ENTITY ownerPrefsDlg.general.alwaysOnTop_accessKey					"I">
+<!ENTITY ownerPrefsDlg.general.headers.contactList			"Kontaktliste">
+  <!ENTITY ownerPrefsDlg.general.headers.contactList_accessKey			"K">
+<!ENTITY ownerPrefsDlg.general.showMiniProfile				"Mini-Profil meiner Kontakte anzeigen">
+  <!ENTITY ownerPrefsDlg.general.showMiniProfile_accessKey				"M">
+<!ENTITY ownerPrefsDlg.general.rememberSearchHistory		"Verlauf meiner Web-Suchen merken">
+  <!ENTITY ownerPrefsDlg.general.rememberSearchHistory_accessKey		"L">
+<!ENTITY ownerPrefsDlg.general.whenCLDoubleClick			"Beim Doppelklicken auf meine Kontaktliste">
+  <!ENTITY ownerPrefsDlg.general.whenCLDoubleClick_accessKey			"W">
+<!ENTITY ownerPrefsDlg.general.openAMessage					"Eine Nachricht öffnen">
+  <!ENTITY ownerPrefsDlg.general.openAMessage_accessKey					"E">
+<!ENTITY ownerPrefsDlg.general.startACall					"Einen Anruf beginnen">
+  <!ENTITY ownerPrefsDlg.general.startACall_accessKey					"N">
+<!ENTITY ownerPrefsDlg.general.headers.status				"Statusoptionen">
+  <!ENTITY ownerPrefsDlg.general.headers.status_accessKey				"U">
+<!ENTITY ownerPrefsDlg.general.showMeAsAway					"'Abwesend' anzeigen, wenn ich für mehr als &quot;XXX Minuten&quot; inaktiv bin">
+  <!ENTITY ownerPrefsDlg.general.showMeAsAway_accessKey					"A">
+<!ENTITY ownerPrefsDlg.general.showMeAsNA					"'Nicht verfügbar' anzeigen, wenn ich länger &quot;XXX Minuten&quot; inaktiv bin">
+  <!ENTITY ownerPrefsDlg.general.showMeAsNA_accessKey					"V">
+<!ENTITY ownerPrefsDlg.general.showMeAsOccupied				"'Beschäftigt' anzeigen, wenn ich mit Anwendungen &quot;XXX Minuten&quot; im Vollbildschirmmodus arbeite">
+  <!ENTITY ownerPrefsDlg.general.showMeAsOccupied_accessKey				"F">
+<!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied		"Tray-Benachrichtigungen blockieren und Einladungen automatisch abweisen, wenn ich 'Beschäftigt' bin">
+  <!ENTITY ownerPrefsDlg.general.blockNotifWhenOccupied_accessKey		"T">
+<!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA	"Nachrichten an mein Handy weiterlieten, wenn ich 'Nicht verfügbar' oder offline bin">
+  <!ENTITY ownerPrefsDlg.general.enableAutoSmsWhenOfflineOrNA_accessKey "H">
+<!ENTITY ownerPrefsDlg.general.changeAutoSmsPhoneNumber "Nummer ändern">
+<!ENTITY ownerPrefsDlg.general.activateBossMode				"Boss-Modus aktivieren mit">
+  <!ENTITY ownerPrefsDlg.general.activateBossMode_accessKey				"D">
+
+<!-- Skin Panel strings -->
+<!ENTITY ownerPrefsDlg.skin.headers.skins					"Skins">
+<!ENTITY ownerPrefsDlg.skin.selectSkin						"Skin auswählen: ">
+<!ENTITY ownerPrefsDlg.skin.moreSkins						"Weitere Skins">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_toolTip						"Weitere Skins (ALT + S)">
+  <!ENTITY ownerPrefsDlg.skin.moreSkins_accessKey						"W">
+<!ENTITY ownerPrefsDlg.skin.headers.languages				"Sprachen">
+  <!ENTITY ownerPrefsDlg.skin.headers.languages_accessKey				"H">
+<!ENTITY ownerPrefsDlg.skin.selectLanguage					"Sprache auswählen:">
+<!ENTITY ownerPrefsDlg.skin.moreLanguages					"Weitere Sprachen">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_toolTip					"Weitere Sprachen (ALT + H)">
+  <!ENTITY ownerPrefsDlg.skin.moreLanguages_accessKey					"H">
+<!ENTITY ownerPrefsDlg.skin.headers.sounds					"Sounds">
+  <!ENTITY ownerPrefsDlg.skin.headers.sounds_accessKey					"U">
+<!ENTITY ownerPrefsDlg.skin.selectSoundMode					"Sound-Modus auswählen:">
+<!ENTITY ownerPrefsDlg.skin.selectSound						"Sounds auswählen:">
+<!ENTITY ownerPrefsDlg.skin.moreSounds						"Weitere Sounds">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_toolTip						"Weitere Sounds (ALT + D)">
+  <!ENTITY ownerPrefsDlg.skin.moreSounds_accessKey						"D">
+<!ENTITY ownerPrefsDlg.skin.defaultSkin						"Standard-Skin">
+  <!ENTITY ownerPrefsDlg.skin.defaultSkin_accessKey						"S">
+
+<!-- Notifications Panel strings -->
+<!ENTITY ownerPrefsDlg.notifications.headers.notifications  "Benachrichtigungen">
+<!ENTITY ownerPrefsDlg.notifications.show					"Benachrichtigungen zeigen, wenn">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotOpened		"das Nachrichtenfenster nicht geöffnet ist">
+<!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus	"das Nachrichtenfenster geöffnet aber nicht im Vordergrund ist">
+  <!ENTITY ownerPrefsDlg.notifications.msgWindowNotInFocus_accessKey	"R">
+<!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived	"ich eine Nachricht erhalte">
+  <!ENTITY ownerPrefsDlg.notifications.knownUserMsgArrrived_accessKey	"N">
+<!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived	"ich eine Nachricht von einem Benutzer erhalte, der nicht in meiner Liste steht">
+  <!ENTITY ownerPrefsDlg.notifications.unknownUserMsgArrrived_accessKey	"L">
+<!ENTITY ownerPrefsDlg.notifications.someoneCalls			"mich jemand anruft">
+  <!ENTITY ownerPrefsDlg.notifications.someoneCalls_accessKey			"J">
+<!ENTITY ownerPrefsDlg.notifications.someoneAddsMe			"Jemand fügt mich hinzu">
+  <!ENTITY ownerPrefsDlg.notifications.someoneAddsMe_accessKey			"D">
+<!ENTITY ownerPrefsDlg.notifications.receiveFiles			"ich Dateien erhalten">
+  <!ENTITY ownerPrefsDlg.notifications.receiveFiles_accessKey			"C">
+<!ENTITY ownerPrefsDlg.notifications.xtrazInvitation		"ich zu Xtraz eingeladen werden">
+  <!ENTITY ownerPrefsDlg.notifications.xtrazInvitation_accessKey		"M">
+<!ENTITY ownerPrefsDlg.notifications.receiveAlert			"ich Info-Meldungen erhalte">
+  <!ENTITY ownerPrefsDlg.notifications.receiveAlert_accessKey			"I">
+<!ENTITY ownerPrefsDlg.notifications.showWhen				"Benachrichtigungen zeigen, wenn ein Kontakt">
+<!ENTITY ownerPrefsDlg.notifications.contactOnline			"online geht">
+  <!ENTITY ownerPrefsDlg.notifications.contactOnline_accessKey			"G">
+<!ENTITY ownerPrefsDlg.notifications.contactOffline			"offline geht">
+  <!ENTITY ownerPrefsDlg.notifications.contactOffline_accessKey			"O">
+<!ENTITY ownerPrefsDlg.notifications.headers.summary		"Übersicht ungelesene">
+<!ENTITY ownerPrefsDlg.notifications.showSummary			"Übersicht ungelesene zeigen:">
+<!ENTITY ownerPrefsDlg.notifications.headers.CLIndications	"Kontaktliste-Anzeigen">
+<!ENTITY ownerPrefsDlg.notifications.showCLIndications		"Indikator anzeigen, wenn ich Kontaktaktualisierungen erhalte">
+<!ENTITY ownerPrefsDlg.notifications.signIn					"wenn ich mich bei ICQ anmelde">
+<!ENTITY ownerPrefsDlg.notifications.signIn_accessKey					"W">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline	"wenn ich von 'Abwesend', 'Nicht verfügbar' oder 'Beschäftigt' zurückkehre">
+<!ENTITY ownerPrefsDlg.notifications.returnFromNotOnline_accessKey	"Z">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery	"Erinnerung alle">
+<!ENTITY ownerPrefsDlg.notifications.summaryRemindMeEvery_accessKey	"U">
+
+<!-- Message Panel strings -->
+<!ENTITY ownerPrefsDlg.message.headers.display				"Nachrichtenanzeige">
+<!ENTITY ownerPrefsDlg.message.showEmoticons				"Emoticons anzeigen">
+  <!ENTITY ownerPrefsDlg.message.showEmoticons_accessKey				"G">
+<!ENTITY ownerPrefsDlg.message.showCustomEmoticons			"Eigene Emoticons anzeigen">
+  <!ENTITY ownerPrefsDlg.message.showCustomEmoticons_accessKey			"M">
+<!ENTITY ownerPrefsDlg.message.playTzersAutomatically		"tZers automatisch abspielen">
+  <!ENTITY ownerPrefsDlg.message.playTzersAutomatically_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.message.overrideContactSettings		"Nachrichteneinstellungen des Kontakts überschreiben">
+  <!ENTITY ownerPrefsDlg.message.overrideContactSettings_accessKey		"T">
+<!ENTITY ownerPrefsDlg.message.displayTimestampAndNick		"Zeitstempel für jede Nachricht anzeigen">
+  <!ENTITY ownerPrefsDlg.message.displayTimestampAndNick_accessKey		"P">
+<!ENTITY ownerPrefsDlg.message.groupConcurrentMessages		"Nachrichten gruppieren, die zur selben Zeit gesendet oder empfangen wurden">
+  <!ENTITY ownerPrefsDlg.message.groupConcurrentMessages_accessKey		"R">
+<!ENTITY ownerPrefsDlg.message.headers.general				"Allgemein">
+<!ENTITY ownerPrefsDlg.message.showConversations			"Gespräche anzeigen:">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow		"In demselben Fenster">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSameWindow_accessKey		"F">
+<!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows	"In eigenem Fenster">
+  <!ENTITY ownerPrefsDlg.message.showConvInTheSeparateWindows_accessKey	"E">
+
+<!ENTITY ownerPrefsDlg.message.headers.files				"Dateien">
+<!ENTITY ownerPrefsDlg.message.autoAcceptFiles				"Dateien von meinen Kontakten automatisch in Empfang nehmen">
+  <!ENTITY ownerPrefsDlg.message.autoAcceptFiles_accessKey				"A">
+<!ENTITY ownerPrefsDlg.message.continueFileTransfer			"Dateiübertragung fortsetzen, wenn ich das Gespräch beende">
+  <!ENTITY ownerPrefsDlg.message.continueFileTransfer_accessKey			"W">
+<!ENTITY ownerPrefsDlg.message.saveFilesIn					"Dateien speichern in:">
+<!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder		"Dateien in einem bestimmten Kontakt-Ordner speichern">
+  <!ENTITY ownerPrefsDlg.message.saveFilesInContactFolder_accessKey		"N">
+<!ENTITY ownerPrefsDlg.message.openFolderDefault			"Eigene Ordner">
+  <!ENTITY ownerPrefsDlg.message.openFolderDefault_accessKey "I">
+<!ENTITY ownerPrefsDlg.message.browse						"Durchsuchen">
+  <!ENTITY ownerPrefsDlg.message.browse_toolTip				"Durchsuchen (ALT + U)">
+  <!ENTITY ownerPrefsDlg.message.browse_accessKey			"U">
+
+<!-- History Panel strings -->
+<!ENTITY ownerPrefsDlg.history.headers.history				"Verlauf">
+<!ENTITY ownerPrefsDlg.history.headers.historyMaintenance	"Verlaufspflege">
+<!ENTITY ownerPrefsDlg.history.saveConversations			"Verlauf speichern">
+  <!ENTITY ownerPrefsDlg.history.saveConversations_accessKey "S">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList		"Kontakte nicht in meiner Liste">
+<!ENTITY ownerPrefsDlg.history.saveHistoryForNotInList_accessKey		"N">
+<!ENTITY ownerPrefsDlg.history.saveHistoryFor				"Verlauf speichern für:">
+<!ENTITY ownerPrefsDlg.history.textMessage					"Textnachrichten (IM, SMS &amp; tZers)">
+  <!ENTITY ownerPrefsDlg.history.textMessage_accessKey		"T">
+<!ENTITY ownerPrefsDlg.history.voiceCalls					"Anrufe">
+  <!ENTITY ownerPrefsDlg.history.voiceCalls_accessKey		"R">
+<!ENTITY ownerPrefsDlg.history.xtrazInvitations				"Xtra-Einladungen">
+  <!ENTITY ownerPrefsDlg.history.xtrazInvitations_accessKey	"M">
+<!ENTITY ownerPrefsDlg.history.fileTransfers				"Dateien">
+  <!ENTITY ownerPrefsDlg.history.fileTransfers_accessKey	"D">
+  <!ENTITY ownerPrefsDlg.history.alerts						"Info-Meldungen">
+  <!ENTITY ownerPrefsDlg.history.alerts_accessKey			"I">
+<!ENTITY ownerPrefsDlg.history.other						"Sonstige">
+  <!ENTITY ownerPrefsDlg.history.other_accessKey			"G">
+<!ENTITY ownerPrefsDlg.history.chat							"Chat">
+  <!ENTITY ownerPrefsDlg.history.chat_accessKey				"H">
+<!ENTITY ownerPrefsDlg.history.keepHistoryFor				"Verlauf speichern für:">
+<!ENTITY ownerPrefsDlg.history.oneWeek						"1 Woche">
+<!ENTITY ownerPrefsDlg.history.oneMonth						"1 Monat">
+<!ENTITY ownerPrefsDlg.history.threeMonth					"3 Monate">
+<!ENTITY ownerPrefsDlg.history.sixMonth						"6 Monate">
+<!ENTITY ownerPrefsDlg.history.Forever						"Für immer">
+<!ENTITY ownerPrefsDlg.history.performHistoryMaintenance	"Verlaufspflege jetzt durchführen!">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_toolTip	"Verlaufspflege jetzt durchführen! (ALT + P)">
+  <!ENTITY ownerPrefsDlg.history.performHistoryMaintenance_accessKey	"P	">
+<!ENTITY ownerPrefsDlg.history.remaindPerformMaintenance	"Mich an Pflege erinnern">
+<!ENTITY ownerPrefsDlg.history.every						"Alle">
+  <!ENTITY ownerPrefsDlg.history.every_accessKey						"L">
+<!ENTITY ownerPrefsDlg.history.months						"Monate">
+
+
+<!-- Privacy Panel strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.options				"Datenschutzoptionen">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts	"Nur Nachrichten von Kontakten annehmen">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromNonContacts_accessKey	"N">
+<!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers	"Keine Nachrichten von Web-Benutzer annehmen">
+  <!ENTITY ownerPrefsDlg.privacy.blockMessagesFromWebUsers_accessKey	"W">
+<!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts	"Nur Anrufe von Kontakten annehmen">
+  <!ENTITY ownerPrefsDlg.privacy.acceptCallsOnlyFromContacts_accessKey	"K">
+<!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime	"Anderen Benutzern erlauben, die Dauer der Inaktivität anzuzeigen">
+  <!ENTITY ownerPrefsDlg.privacy.allowKnowingMyInactiveTime_accessKey	"A">
+<!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession		"Andere benachrichtigen, wenn ich ein Gespräch verlasse">
+  <!ENTITY ownerPrefsDlg.privacy.discloseLeavingSession_accessKey		"V">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers		"Meinen Status für ICQ- und Web-Benutzer freigeben">
+<!ENTITY ownerPrefsDlg.privacy.shareMyStatusWithOthers_accessKey		"S">
+
+<!ENTITY ownerPrefsDlg.privacy.headers.profile				"Mein Datenschutzprofil">
+<!ENTITY ownerPrefsDlg.privacy.profileName.low				"Niedrig">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.low				"- Meine Details für jeden freigeben">
+<!ENTITY ownerPrefsDlg.privacy.profileName.medium			"Mittel">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium1			"- Meine Telefonnummer und E-Mail-Adresse für meine Kontakte freigeben">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.medium2			"- Alle meinen anderen Details für jeden freigeben">
+<!ENTITY ownerPrefsDlg.privacy.profileName.high				"Hoch">
+<!ENTITY ownerPrefsDlg.privacy.profileDesc.high				"- Meine Details nur für meine Kontakte freigeben">
+
+<!-- Needs exact definitions for all profile privacy strings -->
+<!ENTITY ownerPrefsDlg.privacy.headers.spamControl			"Spam-Filter">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown	"Fragen, bevor Nachrichten von Leuten angezeigt werden, die ich nicht kenne">
+<!ENTITY ownerPrefsDlg.privacy.askBeforeShowMsgFromUnknown_accessKey	"F">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam				"ICQ Anti-Spam zum Ausfiltern von Spam-Nachrichten aktivieren">
+<!ENTITY ownerPrefsDlg.privacy.enableAntiSpam_accessKey		"L">
+<!ENTITY ownerPrefsDlg.privacy.headers.password				"Kennwort">
+<!ENTITY ownerPrefsDlg.privacy.changePassword				"Mein Kennwort ändern">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_toolTip		"Mein Kennwort ändern (ALT + K)">
+  <!ENTITY ownerPrefsDlg.privacy.changePassword_accessKey	"D">
+
+<!-- SMS Panel strings -->
+<!ENTITY ownerPrefsDlg.SMS.headers.signature				"SMS-Signatur">
+<!ENTITY ownerPrefsDlg.SMS.headers.pc2phone					"PC-2-Phone">
+<!ENTITY ownerPrefsDlg.SMS.changeSignature					"Signatur ändern:">
+<!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink				"Standardsignatur">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_toolTip	"Standardsignatur (ALT + D)">
+  <!ENTITY ownerPrefsDlg.SMS.defaultSignatureLink_accessKey	"D">
+<!ENTITY ownerPrefsDlg.SMS.signaturePreview					"Signatur-Vorschau:">
+<!ENTITY ownerPrefsDlg.SMS.format							"(&#37;s, ICQ)">
+
+<!-- Connection Panel strings -->
+<!ENTITY ownerPrefsDlg.connection.headers.settings			"Verbindungseinstellungen">
+<!ENTITY ownerPrefsDlg.connection.automaticConnection		"Automatische Verbindungseinstellungen">
+  <!ENTITY ownerPrefsDlg.connection.automaticConnection_accessKey		"A">
+<!ENTITY ownerPrefsDlg.connection.manualConnection			"Manuelle Einstellungen">
+  <!ENTITY ownerPrefsDlg.connection.manualConnection_accessKey			"M">
+<!ENTITY ownerPrefsDlg.connection.icqServer					"ICQ-Server:">
+<!ENTITY ownerPrefsDlg.connection.host						"Host:">
+<!ENTITY ownerPrefsDlg.connection.port						"Port:">
+<!ENTITY ownerPrefsDlg.connection.proxyDefinition			"Proxyserver definieren:">
+<!ENTITY ownerPrefsDlg.connection.proxyServer.none			"Keine">
+<!ENTITY ownerPrefsDlg.connection.authenticationRequired	"Authentifizierung erforderlich:">
+  <!ENTITY ownerPrefsDlg.connection.authenticationRequired_accessKey	"Z">
+<!ENTITY ownerPrefsDlg.connection.userName					"Benutzername:">
+<!ENTITY ownerPrefsDlg.connection.password					"Kennwort:">
+<!ENTITY ownerPrefsDlg.connection.restoreDefault			"Standardeinstellungen wiederherstellen">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_toolTip			"Standardeinstellungen wiederherstellen (ALT + W)">
+  <!ENTITY ownerPrefsDlg.connection.restoreDefault_accessKey			"W">
+<!ENTITY ownerPrefsDlg.connection.error.emptyServer			"Bitte gib eine gültige Server-Adresse ein">
+<!ENTITY ownerPrefsDlg.connection.error.emptyPort			"Bitte gib eine gültige Port-Nummer ein.">
+
+<!-- Lists Panel strings -->
+<!ENTITY ownerPrefsDlg.lists.title					"Datenschutzliste">
+<!ENTITY ownerPrefsDlg.lists.contactList			"Meine Kontakte:">
+<!ENTITY ownerPrefsDlg.lists.headerTitleIgnore		"Sperren">
+<!ENTITY ownerPrefsDlg.lists.headerTitleInvisible	"Unsichtbar">
+<!ENTITY ownerPrefsDlg.lists.headerTitleVisible		"Sichtbar">
+<!ENTITY ownerPrefsDlg.lists.notInList				"Kontakte nicht in meiner Liste:">
+<!ENTITY ownerPrefsDlg.lists.addUser				"Kontakt hinzufügen">
+  <!ENTITY ownerPrefsDlg.lists.addUser_toolTip				"Hier klicken, um einen Kontakt zu einer der Datenschutzlisten hinzufügen, der nicht in Deiner Kontaktliste ist (ALT + A)">
+  <!ENTITY ownerPrefsDlg.lists.addUser_accessKey	"A">
+<!ENTITY ownerPrefsDlg.ContactAlreadyInList			"Der Benutzer ist bereits in Deiner Kontaktliste.">
+
+<!-- Advanced Panel strings -->
+<!ENTITY ownerPrefsDlg.advanced.headers.messageOptions		"Erweiterte Nachrichtenoptionen">
+<!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks	"Web-Links automatisch als Hyperlink anzeigen">
+  <!ENTITY ownerPrefsDlg.advanced.displayWebLinkAsHyperlinks_accessKey	"A">
+<!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast				"Nur letzte">
+  <!ENTITY ownerPrefsDlg.advanced.showOnlyTheLast_accessKey				"N">
+<!ENTITY ownerPrefsDlg.advanced.messagesOfAConversation		"Nachrichten eines Gesprächs anzeigen">
+<!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend			"Nachrichtenfenster nach Senden einer Nachricht schließen">
+  <!ENTITY ownerPrefsDlg.advanced.closeConvAfterSend_accessKey			"L">
+<!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow	"Empfangene Nachrichten öffnen und minimieren">
+  <!ENTITY ownerPrefsDlg.advanced.openAndMinimizeMsgWindow_accessKey	"P">
+<!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter		"Nachricht durch Drücken der Eingabetaste senden">
+  <!ENTITY ownerPrefsDlg.advanced.sendMessageWithEnter_accessKey		"H">
+<!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango		"Text automatisch in Zlango umwandeln">
+  <!ENTITY ownerPrefsDlg.advanced.autoConvertTextToZlango_accessKey		"Z">
+<!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService	"Top Searches-Service aktivieren">
+  <!ENTITY ownerPrefsDlg.advanced.enableTopSearchesService_accessKey	"T">
+<!ENTITY ownerPrefsDlg.skin.headers.packages					"Pakete">
+<!ENTITY ownerPrefsDlg.advanced.uninstallPackage		"Pakete deinstallieren">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_accessKey		"D">
+  <!ENTITY ownerPrefsDlg.advanced.uninstallPackage_toolTip		"Pakete deinstallieren (Alt + D)">
+<!ENTITY ownerPrefsDlg.advanced.RestartNeededMessage		"Um die Änderungen zu übernehmen muss ICQ neu gestartet werden. Möchtest Du ICQ jetzt neu starten? ">  
+<!ENTITY ownerPrefsDlg.advanced.headers.keyboard			"Tastatur">
+<!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts		"Tastenkombinationen aktivieren">
+  <!ENTITY ownerPrefsDlg.advanced.enableKeyboardShortcuts_accessKey		"E">
+
+<!-- Tab pages headers -->
+<!ENTITY OwnerPrefsDlg.General			"Allgemein">
+<!ENTITY OwnerPrefsDlg.Skin				"Mein ICQ einstellen">
+<!ENTITY OwnerPrefsDlg.Notifications	"Benachrichtigungen">
+<!ENTITY OwnerPrefsDlg.Message			"Nachrichten &amp; Dateien">
+<!ENTITY OwnerPrefsDlg.History			"Verlauf">
+<!ENTITY OwnerPrefsDlg.Privacy			"Datenschutz">
+<!ENTITY OwnerPrefsDlg.SMS				"SMS &amp; Telefon">
+<!ENTITY OwnerPrefsDlg.Connection		"Verbindung">
+<!ENTITY OwnerPrefsDlg.Lists			"Datenschutzliste">
+<!ENTITY OwnerPrefsDlg.Advanced			"Erweitert">
+
+<!-- Tab pages groups labels -->
+<!ENTITY OwnerPrefsDlg.TabGroups.Customization	"Anpassung">
+<!ENTITY OwnerPrefsDlg.TabGroups.Privacy		"Datenschutz &amp; Sicherheit">
+<!ENTITY OwnerPrefsDlg.TabGroups.Advanced		"Erweitert">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/OwnerPrefsDlg.dtd">
+%englishFallbackDTD;

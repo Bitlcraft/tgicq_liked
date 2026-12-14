@@ -1,0 +1,103 @@
+<!-- Remove owner dialog strings -->
+
+<!-- Show / Hide -->
+<!ENTITY popup.ShowOrHide "Tonen/verbergen">
+  <!ENTITY popup.ShowOrHide_accessKey "T">
+
+<!ENTITY contacts.showHide.ShowGroups "Groepen">
+<!ENTITY contacts.showHide.ShowGroups_accessKey "G">
+<!ENTITY contacts.showHide.ShowOffline "Offline contacten">
+  <!ENTITY contacts.showHide.ShowOffline_accessKey "O">
+
+<!ENTITY contacts.showHide.ShowContactLine "Snelle toegang">
+  <!ENTITY contacts.showHide.ShowContactLine_accessKey "S">
+<!ENTITY contacts.showHide.ShowContactDevil "Devils">
+  <!ENTITY contacts.showHide.ShowContactDevil_accessKey "D">
+
+  <!-- sort contacts -->
+  <!ENTITY popup.SortContacts   "Sorteren op">
+    <!ENTITY popup.SortContacts_accessKey   "r">
+
+<!ENTITY contacts.sortContacts.ByName   "Naam">
+  <!ENTITY contacts.sortContacts.ByName_accessKey   "N">
+<!ENTITY contacts.sortContacts.ByStatus   "Status">
+  <!ENTITY contacts.sortContacts.ByStatus_accessKey   "a">
+<!ENTITY contacts.sortContacts.ByPopularity   "Populariteit">
+  <!ENTITY contacts.sortContacts.ByPopularity_accessKey   "P">
+<!ENTITY contacts.sortContacts.ByLastOnline   "Recent contact">
+  <!ENTITY contacts.sortContacts.ByLastOnline_accessKey   "Recent contact">
+
+<!-- Privacy Lists -->
+<!ENTITY popup.PrivacyLists   "Privacylijsten">
+  <!ENTITY popup.PrivacyLists_accessKey   "P">
+<!ENTITY contacts.privacyLists.AddToVisible				"Toevoegen aan mijn zichtbare lijst">
+  <!ENTITY contacts.privacyLists.AddToVisible_accessKey				"T">
+<!ENTITY contacts.privacyLists.RemoveFromVisible		"Verwijderen van mijn zichtbare lijst">
+  <!ENTITY contacts.privacyLists.RemoveFromVisible_accessKey		"V">
+<!ENTITY contacts.privacyLists.AddToInvisible			"Toevoegen aan mijn onzichtbare lijst">
+  <!ENTITY contacts.privacyLists.AddToInvisible_accessKey			"o">
+<!ENTITY contacts.privacyLists.RemoveFromInvisible		"Verwijderen van mijn onzichtbare lijst">
+  <!ENTITY contacts.privacyLists.RemoveFromInvisible_accessKey		"j">
+<!ENTITY contacts.privacyLists.AddToIgnore				"Toevoegen aan mijn zwarte lijst">
+  <!ENTITY contacts.privacyLists.AddToIgnore_accessKey				"g">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore			"Verwijderen van mijn zwarte lijst">
+  <!ENTITY contacts.privacyLists.RemoveFromIgnore_accessKey			"z">
+
+<!-- 'Not in list' user items -->
+<!ENTITY contacts.notInList.AddToContactList			"Toevoegen aan mijn lijst van contactpersonen">
+<!ENTITY contacts.notInList.AddToIgnoreList				"Toevoegen aan mijn zwarte lijst">
+<!ENTITY contacts.notInList.ReportAsSpam				"Als spam rapporteren">
+
+<!-- status -->
+<!ENTITY status.ChangeStatus   "Mijn status wijzigen">
+  <!ENTITY status.ChangeStatus_accessKey   "M">
+		
+<!-- communication tools -->
+<!ENTITY popup.CommTools  "Starten...">
+  <!ENTITY popup.CommTools_accessKey  "S">
+<!ENTITY user.commTools.IM "Bericht">
+  <!ENTITY user.commTools.IM_accessKey "B">
+<!ENTITY user.commTools.SMS "SMS-bericht">
+  <!ENTITY user.commTools.SMS_accessKey "S">
+<!ENTITY user.commTools.VoiceCall "Stemoproep">
+  <!ENTITY user.commTools.VoiceCall_accessKey "t">
+<!ENTITY user.commTools.VideoCall "Video-oproep">
+  <!ENTITY user.commTools.VideoCall_accessKey "V">
+<!ENTITY user.commTools.PhoneCall "Telefoonoproep">
+  <!ENTITY user.commTools.PhoneCall_accessKey "f">
+<!ENTITY user.commTools.FileTransfter "Bestandsoverdracht">
+  <!ENTITY user.commTools.FileTransfter_accessKey "o">
+
+<!-- user contact related -->
+<!ENTITY user.contact.Delete "Verwijderen">
+  <!ENTITY user.contact.Delete_accessKey "j">
+<!ENTITY user.contact.Rename "Hernoemen">
+  <!ENTITY user.contact.Rename_accessKey "H">
+<!ENTITY user.contact.MoveToGroup "Verplaatsen">
+  <!ENTITY user.contact.MoveToGroup_accessKey "V">
+<!ENTITY user.contact.RequestAuthorization "Status ophalen">
+  <!ENTITY user.contact.RequestAuthorization_accessKey "S">
+<!ENTITY user.contact.AddNotInListUser "Toevoegen aan mijn lijst van contactpersonen">
+  <!ENTITY user.contact.AddNotInListUser_accessKey "T">
+<!ENTITY user.contact.ReportAsSpam "Als spam rapporteren">
+	<!ENTITY user.contact.ReportAsSpam_accessKey "r">
+
+<!ENTITY user.receivePendingEvent "Berichten openen">
+<!ENTITY user.ignorePendingEvent "Bericht verwijderen">
+
+<!-- group related -->
+<!ENTITY popup.Groups "Groepen">
+  <!ENTITY popup.Groups_accessKey "G">
+ <!ENTITY groups.NewGroup "Een nieuwe groep aanmaken">
+  <!ENTITY groups.NewGroup_accessKey "n">
+<!ENTITY groups.CloseAll "Alle groepen samenvouwen">
+  <!ENTITY groups.CloseAll_accessKey "s">
+<!ENTITY groups.OpenAll "Alle groepen uitvouwen">
+  <!ENTITY groups.OpenAll_accessKey "u">
+<!ENTITY groups.Rename "Hernoemen">
+  <!ENTITY groups.Rename_accessKey "H">
+<!ENTITY groups.Delete "Verwijderen">
+  <!ENTITY groups.Delete_accessKey "V">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PopupMenus.dtd">
+%englishFallbackDTD;

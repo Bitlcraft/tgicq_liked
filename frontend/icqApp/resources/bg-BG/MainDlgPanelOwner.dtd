@@ -1,0 +1,14 @@
+<!ENTITY CLSuggest.SearchICQFor "Търси &#37;s в ICQ">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Обади се на &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Изпрати SMS на &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Търси &#37;s в Интернет">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Хронология">
+<!ENTITY CLSuggest.ClearHistory "Изчисти хронологията">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Център за игри, романтика, приятелство, мобилни комуникации и още много неща скоро с Xtraz.">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

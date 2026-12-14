@@ -1,0 +1,31 @@
+<!ENTITY SMS.StatusFailed "Verzending SMS-bericht mislukt">
+<!ENTITY SMS.StatusSending "Verzenden is bezig...">
+<!ENTITY SMS.SentByText "Sms verzonden door ">
+<!ENTITY SMS.ActionResend "Opnieuw verzenden">
+
+<!ENTITY SMS.BalanceText "U hebt nog &#37;d SMS-berichten">
+<!ENTITY SMS.URLDefineNumber "Voer een mobiel nummer in voor &#37;s">
+<!ENTITY SMS.URLDefineNumberForTemporerySMSUser "Voer een mobiel nummer in">
+
+<!-- Texts for action link in the curtain -->
+<!-- S_OK  -->
+<!ENTITY SMS.0 "Meer info">
+<!-- LOW_BALANCE  -->
+<!ENTITY SMS.0x00040950 "Meer kopen">
+<!-- What is the Rate limit link for? M_CORE_E_SMS_RATE_LIMIT -->
+<!ENTITY SMS.80040953 "Klik hier">
+<!-- M_CORE_E_SMS_USER_NOT_ACTIVATED -->
+<!ENTITY SMS.80040954 "Klik hier om uw account te activeren">
+<!-- M_CORE_E_SMS_NO_BALANCE -->
+<!ENTITY SMS.80040955 "Klik hier om SMS-berichten te kopen">
+<!-- M_CORE_E_SMS_NOT_REGISTERED -->
+<!ENTITY SMS.80040956 "Nu inschrijven">
+<!-- M_CORE_E_SMS_PAY_AS_YOU_GO -->
+<!ENTITY SMS.80040957 "Klik hier om de accountgegevens in te voeren">
+<!-- What is the Blocked link for? M_CORE_E_SMS_ACCOUNT_BLOCKED -->
+<!ENTITY SMS.80040958 "Klik hier">
+<!-- What is the Max activations link for? M_CORE_E_SMS_MAX_ACTIVATIONS -->
+<!ENTITY SMS.80040959 "Klik hier">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/SMS.dtd">
+%englishFallbackDTD;

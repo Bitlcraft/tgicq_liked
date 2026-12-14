@@ -1,0 +1,16 @@
+<!-- Login screen strings -->
+<!ENTITY deleteGroupDlg.title "Odstranit skupinu">
+<!ENTITY DeleteGroupDlg.Message "Opravdu chcete odstranit skupinu &#37;s?">
+<!ENTITY deleteGroupDlg.moveContactsToGroup "Přesunout kontakty do:">
+<!ENTITY DeleteGroupDlg.DeleteGroupAndContacts "Odstranit všechny kontakty ve skupině &#37;s">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList "Přesunout kontakty do seznamu ignorovaných">
+<!ENTITY deleteGroupDlg.moveContactsToIgnoreList_accessKey "P">
+
+
+
+
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/DeleteGroupDlg.dtd">
+%englishFallbackDTD;

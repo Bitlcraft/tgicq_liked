@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DOCUMENT>
+<RESSET TYPE="SMILEYSET" ID="yelloanim">
+  <NAME LANG="EN" TEXT="ICQ5.0" /> 
+  <PALETTE_ICON /> 
+	
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley15.gif">
+		<KEY TEXT="[:-}" /> 
+		<NAME LANG="EN" TEXT="Listening to music" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley16.gif">
+		<KEY TEXT="@=" /> 
+		<NAME LANG="EN" TEXT="Bomb" /> 
+	</RESREC>
+  	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley17.gif">
+		<KEY TEXT="*JOKINGLY*" /> 
+		<NAME LANG="EN" TEXT="Laughing" /> 
+	</RESREC>
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley18.gif">
+		<KEY TEXT=":-\" /> 
+		<KEY TEXT=":-/" /> 
+		<NAME LANG="EN" TEXT="Mad" /> 
+	</RESREC>
+    <RESREC TYPE="SMILEY" FONT="3" FILE="Smiley19.gif">
+		<KEY TEXT="*TIRED*" /> 
+		<NAME LANG="EN" TEXT="Falling asleep" /> 
+	</RESREC>
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley20.gif">
+		<KEY TEXT="*THUMBS UP*" /> 
+		<NAME LANG="EN" TEXT="Thumbs up" /> 
+	</RESREC>
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley21.gif">
+		<KEY TEXT=":'-(" /> 
+		<KEY TEXT=":'(" /> 
+		<NAME LANG="EN" TEXT="Crying" /> 
+	</RESREC>
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley22.gif">
+		<KEY TEXT=":-@" /> 
+		<KEY TEXT=">:O" /> 
+		<NAME LANG="EN" TEXT="Scream" /> 
+	</RESREC>
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley23.gif">
+		<KEY TEXT=":-!" /> 
+		<KEY TEXT=":*)" /> 
+		<NAME LANG="EN" TEXT="Gross" /> 
+	</RESREC> 
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley24.gif">
+		<KEY TEXT="*DRINK*" /> 
+		<NAME LANG="EN" TEXT="Drinking" /> 
+	</RESREC> 
+    <RESREC TYPE="SMILEY" FONT="3" FILE="Smiley25.gif">
+		<KEY TEXT="*KISSED*" /> 
+		<NAME LANG="EN" TEXT="Kissed" /> 
+	</RESREC> 
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley26.gif">
+		<KEY TEXT=":-D" /> 
+		<KEY TEXT=":D" /> 
+		<NAME LANG="EN" TEXT="Laughing out loud (LOL)" /> 
+	</RESREC> 
+   	<RESREC TYPE="SMILEY" FONT="3" FILE="Smiley27.gif">
+		<KEY TEXT="*STOP*" /> 
+		<NAME LANG="EN" TEXT="Stop" /> 
+	</RESREC> 
+    <RESREC TYPE="SMILEY" FONT="3" FILE="Smiley28.gif">
+		<KEY TEXT="*IN LOVE*" /> 
+		<NAME LANG="EN" TEXT="In love" /> 
+	</RESREC> 
+
+  </RESSET>
+  </DOCUMENT>

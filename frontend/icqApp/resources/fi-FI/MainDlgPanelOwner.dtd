@@ -1,0 +1,13 @@
+﻿<!ENTITY CLSuggest.SearchICQFor "Hae ICQ:sta &#37;s">
+<!ENTITY CLSuggest.DisplayNameAndMatch "&#37;s (&#37;s)">
+<!ENTITY CLSuggest.CallFormat "Soita henkilölle &#37;s">
+<!ENTITY CLSuggest.SmsFormat "Lähetä tekstiviesti henkilölle &#37;s">
+<!ENTITY CLSuggest.SearchWebFormat "Hae netistä &#37;s">
+<!ENTITY CLSuggest.SuggestHistoryHeader "Historia">
+<!ENTITY CLSuggest.ClearHistory "Tyhjennä historia">
+<!ENTITY CLSuggest.IcqUsersHeader "ICQ">
+
+<!ENTITY MainDlgPanelOwner.DisabledXtraz "Xtraz-palvelut tulossa - pelikeskus, rakkaus, ystävyys, mobiili ja paljon muuta.">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/MainDlgPanelOwner.dtd">
+%englishFallbackDTD;

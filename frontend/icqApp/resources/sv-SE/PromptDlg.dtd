@@ -1,0 +1,8 @@
+<!ENTITY PromptDlg.SuppressNotification "Visa inte detta meddelande igen">
+<!ENTITY PromptDlg.SuppressQuestion "Fråga inte igen">
+<!ENTITY PromptDlg.SuppressWarning "Visa inte denna varning igen">
+<!ENTITY PromptDlg.Suppress_accessKey "d">
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

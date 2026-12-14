@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Filename: Statuses.style.box -->
+<library xmlns="http://www.aol.com/boxely/resource.xsd"
+         xmlns:box="http://www.aol.com/boxely/box.xsd"
+         xmlns:s="http://www.aol.com/boxely/style.xsd"
+         xmlns:on="http://www.aol.com/boxely/reaction.xsd">
+		 
+ 	<!-- Connect status icons -->
+	<bitmap id="image.Status.Overlay.Away" 	src="../images/Common/IcqIcons/IcqStateIcons/Statuses/away.png"/>
+    <bitmap id="image.Status.Overlay.Busy" 	src="../images/Common/IcqIcons/IcqStateIcons/Statuses/busy.png"/>
+    <bitmap id="image.Status.Overlay.Out" 	src="../images/Common/IcqIcons/IcqStateIcons/Statuses/na.png"/>
+
+	<!-- Used as icon over moods -->
+	<bitmap id="image.Visibility.Overlay.Invisible"	src="../images/Common/IcqIcons/IcqStateIcons/invisible.png"/>
+ 
+	<!-- Standard Mood -->
+    <bitmap id="image.Mood.Standard" 		src="../images/Common/IcqIcons/IcqStateIcons/Moods/standard.png"/>
+ 
+	<!-- Used for menu items -->
+ 	<bitmap id="image.Invisibility.Active" 		src="../images/Common/IcqIcons/StatusIcons/status_avail_inv.png"/>
+    <bitmap id="image.Invisibility.NotActive" 	src="../images/Common/IcqIcons/IcqStateIcons/Moods/standard.png"/>
+    		 
+	<!-- Domain: Phone -->
+	<bitmap id="image.Status.Phone.Unknown" src="../images/Common/IcqIcons/IcqStateIcons/Statuses/phone_undefined.png"/>
+	<bitmap id="image.Status.Phone.Offline" src="../images/Common/IcqIcons/IcqStateIcons/Statuses/phone_offline.png"/>
+	<bitmap id="image.Status.Phone.Available" src="../images/Common/IcqIcons/IcqStateIcons/Statuses/phone.png"/>
+
+	<!-- Domain: ICQ -->
+	<bitmap id="image.Status.ICQ.Unknown" src="../images/Common/IcqIcons/IcqStateIcons/Statuses/undefined.png"/>
+	<bitmap id="image.Status.ICQ.Offline" src="../images/Common/IcqIcons/IcqStateIcons/Statuses/offline.png"/>
+	<bitmap id="image.Status.ICQ.Available" src="../images/Common/IcqIcons/IcqStateIcons/Moods/standard.png"/>
+
+	<!-- special image for auto-sms -->
+	<bitmap id="image.Status.ICQ.AutoSMS" src="../images/Common/IcqIcons/IcqStateIcons/auto-sms.png"/>
+	
+	<!-- Domain: AOL -->
+	<bitmap id="image.Status.AOL.Unknown" src="../images/Common/IcqIcons/IcqStateIcons/Statuses/aim_undefined.png"/>
+	<bitmap id="image.Status.AOL.Offline" src="../images/Common/IcqIcons/IcqStateIcons/Statuses/aim_offline.png"/>
+	<bitmap id="image.Status.AOL.Available" src="../images/Common/IcqIcons/IcqStateIcons/Moods/aim.png"/>
+
+	<!-- Typing indicator -->
+	<bitmap id="image.Status.Typing" src="../images/Common/IcqIcons/StatusIcons/typing.png"/>
+	<bitmap id="image.Status.Transparent" src="../images/Common/IcqIcons/StatusIcons/transparent.png"/>
+	
+	<!-- Domain: ICQ, kUserStatus_Unknown -->
+	<bitmap id="image.Status.ICQ.UnknownAvailableOffline" src="../images/Common/IcqIcons/StatusIcons/phoneStatus_unk.png"/>
+	<bitmap id="image.Status.ICQ.Unknown" src="../images/Common/IcqIcons/StatusIcons/status_unk.png"/>
+	<!-- Domain: ICQ, kUserStatus_Offline -->
+	<bitmap id="image.Status.ICQ.AvailableOffline" src="../images/Common/IcqIcons/StatusIcons/status_availOff.png"/>
+	<bitmap id="image.Status.ICQ.Offline" src="../images/Common/IcqIcons/StatusIcons/status_off.png"/>
+	<!-- Domain: ICQ, kUserStatus_Available -->
+	<bitmap id="image.Status.ICQ.InvisibleAvailable" src="../images/Common/IcqIcons/StatusIcons/status_invisibleAvail.png"/>
+	<bitmap id="image.Status.ICQ.Available" src="../images/Common/IcqIcons/StatusIcons/status_avail.png"/>
+	<!-- Domain: ICQ, kUserStatus_Away -->
+	<bitmap id="image.Status.ICQ.InvisibleAway" src="../images/Common/IcqIcons/StatusIcons/status_invisibleAway.png"/>
+	<bitmap id="image.Status.ICQ.Away" src="../images/Common/IcqIcons/StatusIcons/status_away.png"/>
+	<!-- Domain: ICQ, kUserStatus_Out -->
+	<bitmap id="image.Status.ICQ.InvisibleOut" src="../images/Common/IcqIcons/StatusIcons/status_invisibleOut.png"/>
+	<bitmap id="image.Status.ICQ.Out" src="../images/Common/IcqIcons/StatusIcons/status_out.png"/>
+	<!-- Domain: ICQ, kUserStatus_Dnd -->
+	<bitmap id="image.Status.ICQ.InvisibleDnd" src="../images/Common/IcqIcons/StatusIcons/status_invisibleDnd.png"/>
+	<bitmap id="image.Status.ICQ.Dnd" src="../images/Common/IcqIcons/StatusIcons/status_dnd.png"/>
+	<!-- Domain: ICQ, kUserStatus_Busy -->
+	<bitmap id="image.Status.ICQ.InvisibleBusy" src="../images/Common/IcqIcons/StatusIcons/status_invisibleDnd.png"/>
+	<bitmap id="image.Status.ICQ.Busy" src="../images/Common/IcqIcons/StatusIcons/status_dnd.png"/>
+
+	<!-- Domain: kUserDomain_External -->
+	<bitmap id="image.Status.External" src="../images/Common/IcqIcons/StatusIcons/phoneStatus_avail.png"/>
+	<!-- Domain: kUserDomain_AOL, kUserStatus_Unknown -->
+	<bitmap id="image.Status.AOL.Unknown" src="../images/Common/IcqIcons/StatusIcons/aimStatus_unk.png"/>
+	<!-- Domain: kUserDomain_AOL, kUserStatus_Offline -->
+	<bitmap id="image.Status.AOL.Offline" src="../images/Common/IcqIcons/StatusIcons/aimStatus_off.png"/>
+	<!-- Domain: kUserDomain_AOL, kUserStatus_Available -->
+	<bitmap id="image.Status.AOL.Available" src="../images/Common/IcqIcons/StatusIcons/aimStatus_avail.png"/>
+	<!-- Domain: kUserDomain_AOL, kUserStatus_Away -->
+	<bitmap id="image.Status.AOL.Away" src="../images/Common/IcqIcons/StatusIcons/aimStatus_away.png"/>
+	
+	<!-- Owner statuses -->
+	<bitmap id="image.Status.Owner.Unknown" src="../images/Common/IcqIcons/StatusIcons/status_unk.png"/>
+	<!-- kUserStatus_Offline -->
+	<bitmap id="image.Status.Owner.Offline" src="../images/Common/IcqIcons/StatusIcons/status_off.png"/>
+	<!-- kUserStatus_Available -->
+	<bitmap id="image.Status.Owner.Available" src="../images/Common/IcqIcons/StatusIcons/status_avail.png"/>
+	<!-- kUserStatus_Away -->
+	<bitmap id="image.Status.Owner.Away" src="../images/Common/IcqIcons/StatusIcons/status_away.png"/>
+	<!-- kUserStatus_Out -->
+	<bitmap id="image.Status.Owner.Out" src="../images/Common/IcqIcons/StatusIcons/status_out.png"/>
+	<!-- kUserStatus_Dnd -->
+	<bitmap id="image.Status.Owner.Dnd" src="../images/Common/IcqIcons/StatusIcons/status_dnd.png"/>
+	<!-- kUserStatus_Busy -->
+	<bitmap id="image.Status.Owner.Busy" src="../images/Common/IcqIcons/StatusIcons/status_dnd.png"/>
+	
+</library>

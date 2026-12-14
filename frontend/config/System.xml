@@ -1,0 +1,23 @@
+<r>
+	<fs>
+		<f name="Key" type="string" alias="c" index="true"/>
+		<f name="Value" type="string" alias="d"/>
+	</fs>
+	<is>
+		<i c="ConfigFilesLoaderInterval" d="1"/>
+		<i c="ConfigFilesUrlFormat" d="http://127.0.0.1"/>
+		<i c="CountryCodeUrl" d="http://xtraz.icq.com/xtraz/srv/gt/gt.php"/>
+		<i c="StatsUrl" d="http://cb.icq.com/cb/icqsrp/%ClientId%/srp.cb"/>
+		<i c="InteractionReportInterval" d="60"/>
+		<i c="AlternateHostPort" d="443"/>
+		<i c="CheckDefaultInterval" d="300"/>
+		<i c="MaxImMsg" d="2500"/>
+		<i c="CountryCodeDetectInterval" d="14"/>
+		<i c="QueryMultiInfoDelay" d="4000"/>
+		<i c="UpdateSessionKeyInterval" d="15"/>
+		<i c="UpdateEmailUrl" d="http://www.icq.com/register/email_activation/sendEmailActivation.php"/>
+		<i c="CookieContent" d="icq_client_ver=%Version%;icq_client_lang_id=%LangId%;icq_client_dest=%DistId%;icq_client_partner_id=%PartnerId%;geo=%DetectedCountryCode%;karma_ud=sn=%ScreenName%,sk=%SessionKey%;icq_user_age=%Age%;icq_user_gender=%Gender%"/>
+		<i c="CookieExpDays" d="730"/>
+		<i c="DownloadEmoticonGalleriesUrl" d="http://www.icq.com/download/icq6/download_emoticons.html"/>
+	</is>
+</r>

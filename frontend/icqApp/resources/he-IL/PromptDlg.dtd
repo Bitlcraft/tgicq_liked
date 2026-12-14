@@ -1,0 +1,7 @@
+<!ENTITY PromptDlg.SuppressNotification "אל תציג הודעה זו שוב">
+<!ENTITY PromptDlg.SuppressQuestion "אל תשאל אותי שוב">
+<!ENTITY PromptDlg.SuppressWarning "אל תציג אזהרה זו שוב">
+<!ENTITY PromptDlg.Suppress_accessKey "א">
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/PromptDlg.dtd">
+%englishFallbackDTD;

@@ -1,0 +1,79 @@
+<!-- ICQ6 Remove Owner content box file -->
+<!DOCTYPE window [
+  <!ENTITY % common SYSTEM "box://icqApp/resources/common.dtd">
+  <!ENTITY % roDlg SYSTEM "box://icqApp/resources/RemoveOwnerDlg.dtd">
+  %common;
+  %roDlg;
+]>
+
+<!-- Boxely gadget libraries !-->
+<?import href="box://boxelyToolkit/content/windowingPack/windowGadgets.box"?>
+
+<!-- ICQ Libraries -->
+<?import href="box://icqApp/theme/MUIUtils/Dialog.style.box"?>
+<?import href="box://icqApp/content/MUICore/MainDlgPanelLogin.box"?>
+<?import href="box://icqApp/theme/MUIcore/DeleteUserDlg.style.box"?>
+<?import href="box://icqApp/theme/MUICore/RemoveOwnerDlgStyle.box"?>
+
+<icqWindow
+		xmlns="http://www.aol.com/boxely/box.xsd"
+        xmlns:s="http://www.aol.com/boxely/style.xsd"
+        xmlns:on="http://www.aol.com/boxely/reaction.xsd"
+        id="removeOwnerDialog" translucent="false" chromeless="true"
+        title="&removeOwnerDlg.title;"
+        s:width="320" s:height="300"
+        minimizable="false"
+        maximizable="false"
+        resizable="false"
+        icon="#image.icqWindow.win-default-icon">
+
+  <code id="nobj" language="nativeObject" src="MNObjFactory.createInstance"/>
+	<vbox id="inputArea" style="inputArea">
+		<hbox style="inputAreaHedear">
+			<vbox style="inputAreaHedear_1">
+        <aolLabel style="sGlbTitleBlue" value="&RemoveOwnerDlg.Header;" s:maxWidth="70" s:crop="right"/>
+      </vbox>
+			<vbox style="inputAreaHedear_2">
+        <aolLabel style="sGlbTitleBlue" value="dynamically created in code" id="header" s:maxWidth="70" crop="right"/>
+      </vbox>
+			<vbox style="inputAreaHedear_1">
+        <aolLabel style="sGlbTitleBlue" value="&RemoveOwnerDlg.Header_2;" s:maxWidth="131" s:crop="right"/>
+      </vbox>
+		</hbox>
+		
+		<radioBox id="removeMode" style="radioBoxStyle">
+			<vbox>
+				<vbox style="radioBoxStyle_1">
+					<aolRadioButton id="basicRemove" style="radioBoxStyle_1_1" label="&removeOwnerDlg.basicRemove;" selected="true"/>
+					<aolLabel id="basicRemoveDescr" style="radioBoxStyle_1_2" wordwrap="true" value="&removeOwnerDlg.basicRemoveDescr;" autoTooltip="aolCell" toolTip="&removeOwnerDlg.basicRemoveDescr;"/>
+				</vbox>
+				<vbox style="radioBoxStyle_2">
+					<aolRadioButton id="fullRemove" style="radioBoxStyle_1_1" label="&removeOwnerDlg.fullRemove;"/>
+					<aolLabel style="radioBoxStyle_1_2" wordwrap="true" value="&removeOwnerDlg.fullRemoveDescr;" autoTooltip="aolCell" toolTip="&removeOwnerDlg.fullRemoveDescr;"/>
+				</vbox>
+			</vbox>
+		</radioBox>
+		
+		<hbox style="AccountPasswordBoxStyle">
+			<aolLabel style="AccountPasswordBoxStyle_1" value="&removeOwnerDlg.passwordLabel;" autoTooltip="aolCell">
+				<binding elementSource="fullRemove" targetProperty="disabled" path="selected" sourceTransformer="toolkit:not" method="oneWay" />
+			</aolLabel>
+			<hbox style="AccountPasswordBoxStyle_2">
+				<aolPasswordInput id="passwordInput" style="AccountPasswordBoxStyle_2_1">
+					<binding elementSource="fullRemove" targetProperty="disabled" path="selected" sourceTransformer="toolkit:not" method="oneWay" />
+				</aolPasswordInput>
+			</hbox>
+		</hbox>
+	</vbox>
+	<vbox style="animation_2">
+		<aolLabel id="status" value="&removeOwnerDlg.verify;" hidden="true" s:fontBold="true" s:maxWidth="250" s:crop="right"/>
+	</vbox> 
+	 <icqSeparator style="icqSeparator"/>
+	<vbox id="buttons" style="buttons">
+	   <hbox style="buttons_1">
+			<icqPushButton id="idOK" style="buttons_1_1" label="&common.dialog.ok;" accessKey="&common.dialog.ok_accessKey;" defaultButton="true"/>
+			<icqPushButton id="idCancel" style="buttons_1_1" label="&common.dialog.cancel;" accessKey="&removeOwnerDlg.cancel_accessKey;"/>
+		</hbox>
+	</vbox>
+
+</icqWindow>

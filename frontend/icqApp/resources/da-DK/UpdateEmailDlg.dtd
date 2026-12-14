@@ -1,0 +1,22 @@
+﻿<!-- Details screen strings -->
+<!ENTITY UpdateEmailDlg.Title "Rediger e-mail">
+
+<!ENTITY UpdateEmailDlg.ReplaceLabel "Skift &#37;s til:">
+<!ENTITY UpdateEmailDlg.ReplaceLabelNoEmail "Indtast en e-mail-adresse:">
+<!ENTITY UpdateEmailDlg.EmailLabel "E-mail:">
+<!ENTITY UpdateEmailDlg.EmailAlreadyUsedByYou "Du kan ikke indtaste den samme e-mail-adresse to gange">
+<!ENTITY UpdateEmailDlg.ProcessingUpdateEmail "Under ekspedition...">
+
+<!-- Buttons !-->
+<!ENTITY UpdateEmailDlg.OK "OK">
+	<!ENTITY UpdateEmailDlg.OK_toolTip "OK">
+	<!ENTITY UpdateEmailDlg.OK_accessKey "O">
+
+<!ENTITY UpdateEmailDlg.Cancel "Annuller">
+	<!ENTITY UpdateEmailDlg.Cancel_toolTip "Annuller">
+	<!ENTITY UpdateEmailDlg.Cancel_accessKey "A">
+
+
+
+<!ENTITY % englishFallbackDTD SYSTEM "../en-US/UpdateEmailDlg.dtd">
+%englishFallbackDTD;
